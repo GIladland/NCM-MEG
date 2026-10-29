@@ -1,0 +1,28 @@
+{
+  "checked_utc": "2026-10-28T18:47:28.350214+00:00",
+  "experiment_id": "NCM-055",
+  "registered_endpoint": 60000,
+  "updates_completed": 20000,
+  "cursor_epoch": 15,
+  "latest_completed_scored_epoch": 14,
+  "latest_scored_update": 19810,
+  "segment_job_id": "9200219",
+  "segment_status": "COMPLETED",
+  "next_segment_job_id": "9202665",
+  "next_segment_status": "PENDING",
+  "pending_reason": "Priority",
+  "remaining_segment_jobs": [
+    "9202665",
+    "9202666",
+    "9202667",
+    "9202668"
+  ],
+  "corrected_saturation_continuation": {
+    "experiment_id": "NCM-069",
+    "job_id": "9202943",
+    "depends_on": "9202668",
+    "minimum_epochs": 50
+  },
+  "wandb_run_id": "ncm-055-raw-meg-dual-held-s82",
+  "note": "W&B segment finish is not completion of the registered scientific endpoint. Existing next segment resumes the same run and full state."
+}

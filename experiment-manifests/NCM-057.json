@@ -1,0 +1,110 @@
+{
+  "artifact_root": "/Users/gilad/Desktop/Projects/BrainNCM/artifacts/NCM-057",
+  "bootstrap": {
+    "draws": 20000,
+    "seed": 82,
+    "unit": "paired sentence row, descriptive historical diagnostic only"
+  },
+  "completion_gate": {
+    "conditions": [
+      "matched",
+      "circular",
+      "shuffled",
+      "absent",
+      "mean_prediction",
+      "frequency_prior"
+    ],
+    "required": "94 unique exact paired references, every original condition, lexical metrics and BERTScore, paired model interval, row map and source provenance",
+    "rows_per_condition": 94
+  },
+  "controls": [
+    "matched",
+    "circular",
+    "shuffled",
+    "absent",
+    "mean_prediction",
+    "frequency_prior"
+  ],
+  "data_policy": {
+    "final_test_access": false,
+    "generation_inputs": "Previously generated from raw-MEG conformer predictions or registered controls only",
+    "no_calibration_or_selection": true,
+    "no_exact_generation": true,
+    "no_generation": true,
+    "no_training": true,
+    "reference_use": "scoring and deterministic exact (session,target text) alignment only; no model inputs"
+  },
+  "evidence_label": "HISTORICALLY_EXPOSED_POSTHOC_METRIC_DIAGNOSTIC",
+  "experiment_id": "NCM-057",
+  "frozen_parameter_groups": [
+    "all scorer parameters; all generation models untouched"
+  ],
+  "launcher": {
+    "execution": "local CPU scoring offline cached weights",
+    "python": "/Users/gilad/opt/anaconda3/envs/meg2sem/bin/python",
+    "scheduler_job_id": null
+  },
+  "metric": {
+    "aggregation": "row-macro precision recall F1; WER corpus pooled; all-word F1 row macro",
+    "also_report_raw": true,
+    "batch_size": 32,
+    "comparison": "same94 matched outputs; all original registered controls preserved separately; no control reassignment",
+    "config_sha256": "82ba49810e6441735e696033ac2512ee09da555507b2917ac3865b202d592cc3",
+    "cpu_threads": 4,
+    "device": "cpu",
+    "idf": false,
+    "model_revision": "722cf37b1afa9454edce342e7895e588b6ff1d59",
+    "model_snapshot": "/Users/gilad/.cache/huggingface/hub/models--roberta-large/snapshots/722cf37b1afa9454edce342e7895e588b6ff1d59",
+    "model_type": "roberta-large",
+    "name": "BERTScore",
+    "num_layers": 17,
+    "rescale_with_baseline": true
+  },
+  "optimizer": null,
+  "parents": {
+    "legacy425": {
+      "path": "/Users/gilad/Desktop/Projects/BrainNCM/artifacts/NCM-057/input_ncm050_epoch040.json",
+      "sha256": "32aec93cfe25ecf1a4a4a74e6c90d809b44262e4e62fe4ca820b349d71e7e4db"
+    },
+    "raw400": {
+      "path": "/Users/gilad/Desktop/Projects/BrainNCM/artifacts/NCM-056/input_ncm055_full400_epoch009.json",
+      "sha256": "8bb4a7c39f451762094542c6c013b37a4c24cc4c71d46bdf1572689144ca52cc"
+    },
+    "raw_result": {
+      "path": "/Users/gilad/Desktop/Projects/BrainNCM/artifacts/NCM-056/result.json",
+      "sha256": "e2d622c32088ef927e27cdecabd0f5d267167e73899743eb5690fc1bf9bf86ad"
+    },
+    "raw_rows": {
+      "path": "/Users/gilad/Desktop/Projects/BrainNCM/artifacts/NCM-056/row_scores.json",
+      "sha256": "2c71c5cbbb31a2fd014edcc491201131c57abc9f0d811eb33cfbca26de62b6e7"
+    }
+  },
+  "prerequisites": {
+    "cached_scores": "NCM-056 completed all400 allcontrols with identical scorer model/hash",
+    "parent_generations": "NCM-055 epoch9 full400 and NCM-050 epoch40 full425 complete"
+  },
+  "primary_metric": "Original strict content-word F1 relative to strongest registered control remains primary; BERTScore diagnostic only.",
+  "principal_change": "Add post-hoc aligned cross-model metric comparison on saved outputs; reuse NCM-056 row BERTScores and score legacy epoch40 outputs only.",
+  "question": "Compare NCM-055 epoch9 and NCM-050 epoch40 on exactly the same 94 Sherlock1 sessions11/12 reference rows.",
+  "seeds": {
+    "bootstrap_seed": 82,
+    "generation_seed": "unchanged NCM-055 seed82"
+  },
+  "selection_role": "diagnostic_only_never_selects_or_stops",
+  "source": {
+    "path": "/Users/gilad/Desktop/Projects/BrainNCM/scripts/compare_ncm055_epoch9_ncm050_epoch40.py",
+    "sha256": "dd485df72f5434fab2cea27ebed2ec2b2f4a32f2ba0a799f728e69f2582dd28b"
+  },
+  "stage": "posthoc_metric_diagnostic",
+  "status": "REGISTERED",
+  "test_lock_state": "CLOSED",
+  "text_exposure_policy": "All 400 rows historically development-exposed; references used by scorer only.",
+  "trainable_parameter_groups": [],
+  "wandb": {
+    "group": "NCM-057-posthoc-metric",
+    "logging": "registered identity; local manifest-bound JSON artifacts",
+    "project": "Principled_BrainNCM",
+    "run_id": "ncm057-e9-e40-shared94",
+    "run_name": "NCM-057 epoch9 vs epoch40 shared94 metric comparison"
+  }
+}

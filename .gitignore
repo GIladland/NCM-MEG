@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# macOS and editors
+.DS_Store
+.idea/
+.vscode/
+*~
+
+# Experiment data and model artifacts. These are manifest-bound but not public.
+/artifacts/
+/data/
+/cache/
+/wandb/
+/.wandb-cache/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.npy
+*.npz
+*.h5
+*.hdf5
+
+# Scheduler/runtime outputs
+slurm-*.out
+submit-jobs/*.out
+submit-jobs/*.err
+*.log
+
+# Upstream NCM is pinned by revision and cloned separately.
+/vendor/ncm/
+

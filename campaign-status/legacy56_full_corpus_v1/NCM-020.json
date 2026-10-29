@@ -1,0 +1,29 @@
+{
+  "experiment_id": "NCM-020",
+  "job_id": "9190492",
+  "cluster": "htc",
+  "submission_status": "RUNNING",
+  "manifest_sha256": "db647ef0567f3fea997cb61a92247ffa3ddfda40bacd7cca4d3c3dacbd4eb458",
+  "source_rows": 36671,
+  "train_rows": 32602,
+  "development_rows": 3403,
+  "excluded_sherlock1_sessions": [
+    11,
+    12
+  ],
+  "artifact_root": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-020",
+  "node": "htc-g011",
+  "local_inventory_verification": "passed: 36671 rows, 92 acquisition-ordered groups, zero group and normalized exact-text overlap",
+  "wandb_url": "https://wandb.ai/giladland-university-of-oxford/Principled_BrainNCM/runs/ncm020-legacy56-s82",
+  "startup_status": "FIRST_RECORDING_PREDICTIONS_VERIFIED",
+  "startup_verified_recording_chunks": 5,
+  "first_recording_prediction_shape": [
+    199,
+    1536
+  ],
+  "finite": true,
+  "unit_norm_max_error": 1.1920928955078125e-07,
+  "source_unique_exact_sentences": 35549,
+  "NCM_train_unique_exact_sentences": 32110,
+  "NCM_development_unique_exact_sentences": 3359
+}

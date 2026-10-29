@@ -1,0 +1,99 @@
+{
+  "schema": "brainncm_ncm_incumbent_registry_v1",
+  "as_of_utc": "2026-10-29T06:26:31Z",
+  "status": "BEST_OBSERVED_DEVELOPMENT_DIAGNOSTIC_NOT_A_PASS",
+  "setup_family": {
+    "name": "legacy56 predicted-ADA soft-prefix plus NCM transformer",
+    "lineage": [
+      "NCM-033",
+      "NCM-034",
+      "NCM-050"
+    ],
+    "representation_source": "56xy56zr epoch152 MEG-predicted ADA only",
+    "generator_initialization": "released XSum generator/tokenizer pair",
+    "train_rows": 32602,
+    "validation_rows": 3403,
+    "trainable_parameter_groups": [
+      "all ADASoftPrefix parameters",
+      "all NCM next-concept transformer parameters"
+    ],
+    "frozen_parameter_groups": [
+      "56xy56zr MEG encoder",
+      "GPT-2 pre-tokenizer",
+      "entire VQ text autoencoder and codebooks"
+    ],
+    "optimizer": {
+      "name": "AdamW",
+      "batch_size": 8,
+      "bridge_learning_rate": 0.0003,
+      "ncm_learning_rate": 0.00001,
+      "weight_decay": 0.01,
+      "condition_dropout_training_only": 0.1
+    },
+    "generation": {
+      "decoding": "greedy",
+      "cfg": false,
+      "eval_mode": true,
+      "dropout_active_at_inference": false
+    }
+  },
+  "best_observed_diagnostic_point": {
+    "experiment_id": "NCM-050",
+    "epoch": 43,
+    "global_step": 175268,
+    "evaluation_panel": "historically exposed Sherlock1 sessions11/12",
+    "rows": 425,
+    "rows_with_nonzero_matched_strict_f1": 32,
+    "matched_strict_content_f1": 0.012932221813116242,
+    "circular_strict_content_f1": 0.007327991338696604,
+    "shuffled_strict_content_f1": 0.006624642845367668,
+    "strongest_control": "frequency_prior",
+    "strongest_control_strict_content_f1": 0.026791377302759548,
+    "primary_margin": -0.013859155489643307,
+    "saved_model_checkpoint": false,
+    "saved_outputs_and_metrics": true,
+    "selection_role": "post-hoc best observed epoch; not a preregistered selected checkpoint"
+  },
+  "best_preserved_reusable_snapshot": {
+    "experiment_id": "NCM-050",
+    "epoch": 40,
+    "global_step": 163040,
+    "remote_checkpoint": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-050/epoch_040.pt",
+    "matched_strict_content_f1_on_same_425_rows": 0.012268283003860337,
+    "strongest_control": "frequency_prior",
+    "strongest_control_strict_content_f1": 0.026791377302759548,
+    "primary_margin": -0.014523094298899211
+  },
+  "fixed_saturated_endpoint": {
+    "experiment_id": "NCM-050",
+    "epoch": 50,
+    "global_step": 203800,
+    "matched_strict_content_f1_on_same_425_rows": 0.009752766051714174,
+    "strongest_control": "frequency_prior",
+    "strongest_control_strict_content_f1": 0.026791377302759548,
+    "primary_margin": -0.017038611251045374,
+    "registered_saturation_rule_satisfied": true
+  },
+  "interpretation": {
+    "why_incumbent": "Highest valid deterministic matched strict-content F1 observed so far on the substantial historical sessions11/12 panel; it also beats circular and shuffled controls at epoch 43.",
+    "why_not_a_pass": "The frequency-prior control is more than twice as high, the primary margin is negative, only 32 of 425 rows have any strict overlap, and the panel is development-exposed.",
+    "test_evidence": false,
+    "authorization_to_reuse_or_launch": false
+  },
+  "initial_challenge_targets": {
+    "matched_strict_content_f1_must_exceed": 0.012932221813116242,
+    "nonzero_hit_rate_must_exceed": 0.07529411764705882,
+    "same_425_row_panel_minimum_hits": 33,
+    "comparable_400_row_panel_minimum_hits": 31,
+    "comparison_requirements": "Use deterministic eval-mode generation and report the same registered controls. Compare hit rates rather than raw hit counts when panel sizes differ.",
+    "promotion_caveat": "These are initial incumbent-beating targets only. Scientific promotion still requires improvement against the strongest registered control and the applicable registered stage gate."
+  },
+  "supersession_rule": "Replace this incumbent only after a completed deterministic held-panel evaluation reports generated strict content-word F1 and the registered strongest-control margin. Capacity fits and semantic-only metrics cannot supersede it.",
+  "evidence": {
+    "setup_manifest": "experiment-manifests/NCM-050.json",
+    "saved_epoch43_metrics": "campaign-status/ncm050_epoch43_saved_metrics.json",
+    "epoch43_metric_audit": "artifacts/NCM-071/result.json",
+    "epoch40_metric_input": "artifacts/NCM-057/input_ncm050_epoch040.json",
+    "epoch43_source_artifact_remote": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-050/sessions11_12_epoch_043.json"
+  }
+}

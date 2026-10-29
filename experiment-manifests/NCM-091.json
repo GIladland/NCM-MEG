@@ -1,0 +1,255 @@
+{
+  "architecture": {
+    "active_prefix_tokens": 32,
+    "conditioning": "mask-aware temporal MEG tokens projected into NCM soft-prefix space; no cross-attention and no row-specific ADA prefix",
+    "positional_encoding": "sinusoidal relative position within the MEG window",
+    "prefix_dim": 384,
+    "prefix_len": 512,
+    "resampler_dim": 256,
+    "resampler_layers": 2,
+    "source_dim": 192
+  },
+  "artifact_root": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-091",
+  "baseline": "NCM-064/NCM-075 temporal-MEG cross-attention arm with the same sealed NCM-055 epoch14/update19810 model-weight warm start",
+  "campaign": "temporal_meg_soft_prefix_epoch50_v1",
+  "checkpoint_policy": "Atomic complete model/optimizer/scheduler/Python/NumPy/CPU-CUDA RNG/order/cursor state every250 updates and each complete epoch.",
+  "completion_gate": {
+    "early_stopping": false,
+    "updates": 2
+  },
+  "control_definitions": {
+    "absent": "learned null prefix trained with10% training-only dropout",
+    "circular": "fixed acquisition-order within-recording circular temporal-prefix reassignment",
+    "frequency_prior": "deterministic training-frequency lexical baseline",
+    "matched": "own temporal-MEG soft prefix",
+    "mean_prediction": "mean active prefix computed from current training rows only",
+    "shuffled": "seed82 within-recording temporal-prefix derangement"
+  },
+  "controls": [
+    "matched",
+    "circular",
+    "shuffled",
+    "absent",
+    "mean_prediction",
+    "frequency_prior"
+  ],
+  "data": {
+    "assets": "/data/engs-pnpl/glandau/elf-cache/pbd001_simple_sentence_meg2sem_20261018",
+    "held94": "exact Sherlock1 sessions11/12 slice from the same full400 generation pass",
+    "historical_development_groups": [
+      "0:11:Sherlock1:2",
+      "0:12:Sherlock1:2",
+      "0:6:Sherlock8:1"
+    ],
+    "original_stage0": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-046",
+    "prospective_final_test": "closed and unavailable",
+    "selected_training_rows": 4,
+    "selection_root": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-060",
+    "train_rows": 11315,
+    "validation_rows": 400
+  },
+  "environment": {
+    "elf_scripts": "/data/engs-pnpl/glandau/BrainDiffusion/ELF/scripts",
+    "meg2sem_root": "/data/engs-pnpl/glandau/MEG2SEM/MEG2SEM",
+    "xsum_dir": "/data/engs-pnpl/glandau/BrainNCM/artifacts/xsum"
+  },
+  "evidence_label": "HISTORICALLY_EXPOSED_WARM_START_TEMPORAL_PREFIX_DIAGNOSTIC",
+  "experiment_id": "NCM-091",
+  "frozen_parameters": [
+    "entire VQ text autoencoder",
+    "VQ codebooks",
+    "GPT-2 tokenizer"
+  ],
+  "no_exact_generation": true,
+  "optimizer": {
+    "amp": false,
+    "batch_size": 8,
+    "condition_dropout": 0.1,
+    "conditioning_learning_rate": 0.0003,
+    "conformer_learning_rate": 0.0001,
+    "contrastive_temperature": 0.07,
+    "eval_batch_size": 16,
+    "gradient_clip_norm": 1.0,
+    "name": "AdamW",
+    "ncm_learning_rate": 1e-06,
+    "num_workers": 0,
+    "schedule": "fresh cosine horizon60000; minimum ratio0.1",
+    "semantic_contrastive_weight": 2.0,
+    "semantic_cosine_weight": 3.0,
+    "weight_decay": 0.01
+  },
+  "parents": {
+    "campaign_contract": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/experiment-manifests/temporal_meg_soft_prefix_epoch50_v1.contract.md",
+      "required_now": true,
+      "sha256": "0228b7ed64338a43a56553da8bfa603a85fe9442c4776a994384efa16fd8b411"
+    },
+    "conformer_source": {
+      "path": "/data/engs-pnpl/glandau/MEG2SEM/MEG2SEM/brainmagick/brain_model.py",
+      "required_now": true,
+      "sha256": "130b5ff689fb0e567eb44ea6b7f68f21c276a2ac27c4e6469e3c49b295baba4d"
+    },
+    "launcher": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/temporal_prefix.sbatch",
+      "required_now": true,
+      "sha256": "3afeebe3cce1f6343e95ccd28e4ddaf78ff0d220e2f5323d31307f3778c03e53"
+    },
+    "ncm034_epoch20": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-034/epoch_020.pt",
+      "required_now": true,
+      "sha256": "909f2301b4b93c68fa0126fda3af6f1d3648a9a90ba71bed9e4ea58e26abd820"
+    },
+    "ncm034_manifest": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/experiment-manifests/NCM-034.json",
+      "required_now": true,
+      "sha256": "c356e8eee099dcc318f2dd750b12be5cd79efb96a3104898896da8dec1486a1f"
+    },
+    "raw_asset_audit": {
+      "path": "/data/engs-pnpl/glandau/elf-cache/pbd001_simple_sentence_meg2sem_20261018/audit.json",
+      "required_now": true,
+      "sha256": "44004812655eace435660a9c5740c71a60dd1e75ebc6adfe77483b149196ddcf"
+    },
+    "raw_metadata": {
+      "path": "/data/engs-pnpl/glandau/elf-cache/pbd001_simple_sentence_meg2sem_20261018/metadata.npz",
+      "required_now": true,
+      "sha256": "ec857fb37236c60b1502fcd74ff9a571b85548432ec0fc13e81432ee811b9daa"
+    },
+    "raw_signals_manifest": {
+      "path": "/data/engs-pnpl/glandau/elf-cache/pbd001_simple_sentence_meg2sem_20261018/signals.json",
+      "required_now": true,
+      "sha256": "f468cf391250d9b797505d0357c55b9c8f5d06423e87b2ea39fce2b4b7c9f8be"
+    },
+    "raw_train_indices": {
+      "path": "/data/engs-pnpl/glandau/elf-cache/pbd001_simple_sentence_meg2sem_20261018/train_indices.npy",
+      "required_now": true,
+      "sha256": "9e7f1a533144244a044a5ea265427b46e16ba2dc645d5a2bc69d5c0fe8def36b"
+    },
+    "raw_validation_indices": {
+      "path": "/data/engs-pnpl/glandau/elf-cache/pbd001_simple_sentence_meg2sem_20261018/validation_indices.npy",
+      "required_now": true,
+      "sha256": "8532e9df02c862af231adac067f729dd4ec5c489ab0ec1972bb944e7d8581beb"
+    },
+    "registration_source": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/scripts/register_temporal_prefix.py",
+      "required_now": true,
+      "sha256": "bb25e64c836ce1c85495dfda8b74f55fc23b6deccb15198fbf647440ad45d99a"
+    },
+    "resampler_source": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/brainncm/temporal_memory.py",
+      "required_now": true,
+      "sha256": "adce656e733520e8e7b6e8624b84e2edfd5352be20832def6f692ae4ce6be3a1"
+    },
+    "selection_manifest": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/experiment-manifests/NCM-060.json",
+      "required_now": true,
+      "sha256": "91fc749dc6f941f8fcba333a379ae0171c725f7f07cd16240188aa64704b6e7b"
+    },
+    "soft_prefix_source": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/brainncm/soft_prefix.py",
+      "required_now": true,
+      "sha256": "bf1dfb65c73a53adce02c11922ab59882a2107356c74aa3245cf9aa4b858ab6b"
+    },
+    "source_manifest": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/experiment-manifests/NCM-055.json",
+      "required_now": true,
+      "sha256": "f95208ba1f6991f5b8d85adb18881308ea36b65205bdd3cce0433bd0f2fbc06d"
+    },
+    "stage0_audit": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-046/audit.json",
+      "required_now": true,
+      "sha256": "81bedd618c62a7775c93a739497c2dba58796e49242fda185d90caf9d1cd6108"
+    },
+    "stage0_ready": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-046/READY.json",
+      "required_now": true,
+      "sha256": "99a6ebf5f3bd0d22e5d0fe73db4dfb98f02addc79fc7d1fa99f747a9876bd504"
+    },
+    "strict_metric_source": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/brainncm/strict_content_words.py",
+      "required_now": true,
+      "sha256": "576e7f52b475b7dbca1267616103ce8dbae5c74db35438628db291775ba3624c"
+    },
+    "temporal_prefix_source": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/brainncm/temporal_prefix.py",
+      "required_now": true,
+      "sha256": "ba059370de36081724660af83b88f14e3159e361c0ab10f5a6b059e3aa8efb83"
+    },
+    "trainer_source": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/scripts/train_temporal_prefix.py",
+      "required_now": true,
+      "sha256": "237550900e96e2c3359a32e57d7a06abfe2099f802265254b2b9a9b182923c7f"
+    },
+    "warm_snapshot": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/temporal_xattn_parent_v1/resume.pt",
+      "required_now": true,
+      "sha256": "7b778f6eca7e16c4cde7f19779238241538aa2c4370e1b9e634bf5e5359febac"
+    },
+    "xsum_manifest": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/xsum/manifest.json",
+      "required_now": true,
+      "sha256": "3289533d75e6422343ac03b0ca5222e00194e2371f62b49d8b3248029d47717a"
+    }
+  },
+  "prerequisites": {
+    "selection_audit": {
+      "allowed_status": [
+        "PASSED"
+      ],
+      "marker": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-060/READY.json"
+    }
+  },
+  "primary_metric": {
+    "margin": "matched minus maximum of all five registered controls",
+    "name": "core_lexical_v1 row-macro strict content-word F1",
+    "reporting": "exact nonzero-content count/rate, all controls, word metrics, WER, collapse, per-recording operands and complete strings"
+  },
+  "principal_change": "Conditioning interface only: project the same 32-token temporal resampler output into the native 384-D NCM soft prefix instead of separate 768-D cross-attention memory.",
+  "question": "How well does mask-aware temporal MEG conditioning work when injected through NCM's native soft-prefix interface through 50 epochs?",
+  "registration_date": "2026-10-29",
+  "representation_source": "Raw-MEG conformer states before attention pooling, with the inherited true-length mask; no exact text representation.",
+  "schema": "brainncm_experiment_v1",
+  "seeds": {
+    "bootstrap_seed": 82,
+    "decoding": "greedy, CFG off, eval mode",
+    "parameter_seed": 82,
+    "permutation_seed": 82
+  },
+  "selection_rule": "No outcome-dependent stop or recipe change. Fitted gates use fixed endpoints; NCM-094 preserves every epoch and reports the fixed epoch50 endpoint.",
+  "stage": "smoke",
+  "status": "REGISTERED",
+  "success_gate": {
+    "diagnostic_only": true,
+    "formal_stage3_pass": false
+  },
+  "test_lock_state": "LOCKED_UNAVAILABLE",
+  "text_exposure_policy": "Targets/code labels are teacher-forced training or scorer inputs only. Generation receives temporal MEG prefix tokens or registered controls, never target text/code/ADA/length, exact ADA, retrieval, sentence identity or acquisition time.",
+  "trainable_parameters": [
+    "all warm-start conformer parameters",
+    "all warm-start base NCM parameters",
+    "new two-layer temporal resampler, 384-D output projection and learned null prefix"
+  ],
+  "user_authorization": {
+    "qos": "standard only; no priority",
+    "request": "Run the temporal-prefix arm and see how good it gets in 50 epochs."
+  },
+  "wandb": {
+    "group": "temporal_meg_soft_prefix_epoch50_v1",
+    "project": "Principled_BrainNCM",
+    "resume": "allow only for exact full-state scheduler continuation",
+    "run_id": "ncm091-temporal-prefix-smoke-s82",
+    "run_name": "NCM-091 temporal MEG soft prefix smoke"
+  },
+  "warm_start": {
+    "conformer_source_sha256": "130b5ff689fb0e567eb44ea6b7f68f21c276a2ac27c4e6469e3c49b295baba4d",
+    "epoch_cursor": 14,
+    "metadata_method": "non-executing pickle opcode inspection; full tensor/state checks repeat on GPU before training",
+    "mode": "model weights only; every stage starts independently with a fresh optimizer and fresh prefix module; capacity weights are never promoted",
+    "pilot_initialization": "model weights only; fresh optimizers for both new-architecture arms; original run unchanged",
+    "row_cursor": 0,
+    "selection": "latest atomic training checkpoint at registration, independent of diagnostic outcomes",
+    "snapshot_sha256": "7b778f6eca7e16c4cde7f19779238241538aa2c4370e1b9e634bf5e5359febac",
+    "source_experiment": "NCM-055",
+    "source_manifest_sha256": "f95208ba1f6991f5b8d85adb18881308ea36b65205bdd3cce0433bd0f2fbc06d",
+    "update": 19810
+  }
+}

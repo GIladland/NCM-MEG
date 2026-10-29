@@ -1,0 +1,46 @@
+{
+  "registered_at": "2026-10-29T08:15:00+02:00",
+  "request": "Use shorter allocations for the remaining NCM-055 path to 60000 updates because the queue wait is too long.",
+  "scientific_change": false,
+  "qos": "standard",
+  "active_unchanged": {
+    "job_id": "9202666",
+    "segment": "30000-to-40000 updates",
+    "state": "RUNNING",
+    "start_utc": "2026-10-29T06:01:31Z",
+    "action": "Do not interrupt or alter the active allocation."
+  },
+  "pending_changes": {
+    "9202667": {
+      "segment": "40000-to-50000 updates",
+      "partition_before": "short",
+      "partition_after": "interactive",
+      "time_before": "06:00:00",
+      "time_after": "04:00:00"
+    },
+    "9202668": {
+      "segment": "50000-to-60000 updates",
+      "partition_before": "short",
+      "partition_after": "interactive",
+      "time_before": "06:00:00",
+      "time_after": "04:00:00"
+    },
+    "9202943": {
+      "experiment_id": "NCM-069",
+      "role": "corrected deterministic eval-mode saturation continuation after update60000",
+      "partition_before": "short",
+      "partition_after": "interactive",
+      "time_unchanged": "04:00:00"
+    }
+  },
+  "runtime_basis": "The immediately preceding 20000-to30000 exact segment completed on RTX8000 in 02:32:21; four hours preserves over one hour of allocation margin for each same-size 10000-update segment.",
+  "invariants": [
+    "No priority QoS.",
+    "No active job is interrupted.",
+    "NCM-055 remains one exact lineage with unchanged model, data, optimizer, scheduler, RNG, sampler, cursor, W&B identity, and 60000-update endpoint.",
+    "Dependencies remain 9202666 afterok 9202667 afterok 9202668 afterok 9202943.",
+    "NCM-069 retains the registered minimum-50/maximum-100 epoch saturation rule and deterministic eval-mode correction.",
+    "No protected test opens and old dropout-active diagnostics remain quarantined."
+  ],
+  "failure_policy": "A timeout or allocation failure is infrastructure-incomplete; preserve the last atomic full-state checkpoint and resume the same lineage without interpreting the partial segment."
+}

@@ -1,0 +1,23 @@
+{
+  "artifact_root": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-033",
+  "development_rows": 3403,
+  "epochs": 1,
+  "expected_optimizer_updates": 4076,
+  "experiment_id": "NCM-033",
+  "job_id": "9193022;htc",
+  "launcher_sha256": "3a1364f70826e9153c48d34046c343c42327891c62bf703b3771819bba4d6bc7",
+  "manifest_sha256": "fec337aee7cf1aa0bd9cb7ca8480bc6354c97606eb1013105e7d430bb2d9a7e4",
+  "preflight": "passed",
+  "submission_status": "RUNNING",
+  "test_lock_state": "LOCKED_UNAVAILABLE",
+  "train_rows": 32602,
+  "wandb_url": "https://wandb.ai/giladland-university-of-oxford/Principled_BrainNCM/runs/ncm033-legacy56-one-epoch-s82",
+  "scheduler_walltime_override": {
+    "hours": 4,
+    "reason": "Shorter allocation for earlier backfill; one-epoch scientific budget unchanged; exact resume remains available.",
+    "timestamp_utc": "2026-10-26T19:33:45.316008+00:00"
+  },
+  "node": "htc-g011",
+  "job_start_preflight": "passed",
+  "last_verified_utc": "2026-10-26T19:35:31.409901+00:00"
+}

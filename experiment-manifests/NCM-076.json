@@ -1,0 +1,80 @@
+{
+  "artifact_root": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-076",
+  "baseline": "Immutable NCM-055, NCM-069, and NCM-075 validation JSON artifacts",
+  "campaign": "ncm_memory_vs_direct60k_wandb_v1",
+  "data_policy": "Read only already generated historical-development metric artifacts; references are used only by the frozen scorer to recover registered hit counts.",
+  "experiment_id": "NCM-076",
+  "no_exact_generation": true,
+  "no_training_or_generation": true,
+  "parents": {
+    "direct60k_manifest": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/experiment-manifests/NCM-055.json",
+      "sha256": "f95208ba1f6991f5b8d85adb18881308ea36b65205bdd3cce0433bd0f2fbc06d"
+    },
+    "direct60k_corrected_manifest": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/experiment-manifests/NCM-069.json",
+      "sha256": "9314708827660e3e9329e179c46498c84516913bc66de06a0f77a89b4a56d40b"
+    },
+    "launcher": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/sync_ncm_memory_vs_direct_wandb.sbatch",
+      "sha256": "89720bd9d17429387560a26e603fd8f6220f85ac3efdba63496b94eba44e9b50"
+    },
+    "strict_metric": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/brainncm/strict_content_words.py",
+      "sha256": "576e7f52b475b7dbca1267616103ce8dbae5c74db35438628db291775ba3624c"
+    },
+    "temporal_manifest": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/experiment-manifests/NCM-075.json",
+      "sha256": "fb183fc0d098ce818287004295c1b7d2cc46c849f656f0c3e59c56633a5ae65a"
+    },
+    "uploader": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/scripts/sync_ncm_memory_vs_direct_wandb.py",
+      "sha256": "0d17cfd04cb94aa87ac16566d7615f125fc98d637e53fe62d4209d6176b393c6"
+    }
+  },
+  "prelaunch_repair": {
+    "failed_attempt_effect": "The temporal W&B run shell was initialized, but validation failed before any metric row or local sync state was written.",
+    "failure": "The derived temporal held94 artifact omits redundant top-level epoch, update, and manifest metadata.",
+    "original_manifest_sha256": "134a384d5ec50cfe583d516b56afebc47dd3f09e1eb7ff06db157aa995957047",
+    "original_uploader_sha256": "47bf64213da9f54c3c8468b44286d50f2f202b8fc4fbe992c41fbf0d0d7e1f59",
+    "repair": "Validate held94 as an exact (group, target, every-condition output) projection of its registered full400 parent; require any metadata that is present to agree.",
+    "scientific_change": false
+  },
+  "principal_change": "Visualization only: mirror all source trajectories under identical W&B metric names with completed epoch as the shared x-axis.",
+  "question": "How do temporal-memory and normal direct-60k validation trajectories compare on the same epoch-indexed metrics?",
+  "registration_date": "2026-10-29",
+  "schema": "brainncm_experiment_v1",
+  "selection_role": "visualization_only_never_selects_stops_or_changes_training",
+  "series": [
+    "temporal_memory",
+    "direct60k_archived_dropout",
+    "direct60k_corrected_eval"
+  ],
+  "source_policy": {
+    "direct60k_archived_dropout": "NCM-055 per-complete-epoch full400 and held94 artifacts; explicitly labeled dropout-active and invalid as deterministic-greedy evidence.",
+    "direct60k_corrected_eval": "NCM-069 per-complete-epoch full400 and held94 artifacts when available; deterministic eval mode.",
+    "temporal_memory": "NCM-075 per-complete-epoch full400 and held94 artifacts; deterministic eval mode."
+  },
+  "stage": "metric-visualization-only",
+  "status": "REGISTERED",
+  "sync_policy": {
+    "append_only": true,
+    "artifact_hashes_preserved": true,
+    "future_sync": "Run immediately, then after every registered NCM-075 scheduler segment; each sync also picks up newly available direct-60k/NCM-069 epochs.",
+    "metric_names_identical_across_runs": true,
+    "step_metric": "epoch"
+  },
+  "test_lock_state": "LOCKED_UNAVAILABLE",
+  "trainable_parameter_groups": [],
+  "user_authorization": "User requests W&B visibility and a plot comparing temporal memory with normal direct 60k.",
+  "wandb": {
+    "entity": "giladland-university-of-oxford",
+    "group": "ncm076-memory-vs-direct60k",
+    "project": "Principled_BrainNCM",
+    "runs": {
+      "direct60k_archived_dropout": "ncm076-direct60k-archived-dropout",
+      "direct60k_corrected_eval": "ncm076-direct60k-corrected-eval",
+      "temporal_memory": "ncm076-temporal-memory-trajectory"
+    }
+  }
+}

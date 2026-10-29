@@ -1,0 +1,42 @@
+{
+  "active_parent_job": 9200219,
+  "authorization": "User requests expedite both lineages to at least50 epochs and saturation.",
+  "experiment_id": "NCM-055",
+  "hours_per_segment": 6,
+  "operation": "scheduler-only backfill subdivision",
+  "parents": {
+    "experiment-manifests/NCM-055.json": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/experiment-manifests/NCM-055.json",
+      "sha256": "f95208ba1f6991f5b8d85adb18881308ea36b65205bdd3cce0433bd0f2fbc06d"
+    },
+    "experiment-manifests/saturation_extensions_v1.contract.md": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/experiment-manifests/saturation_extensions_v1.contract.md",
+      "sha256": "baf6850ff55f00546ff1c2ac000fd1ede1f1be84db7b0bb75cf4f8f50e004685"
+    },
+    "scripts/validate_ncm055_backfill.py": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/scripts/validate_ncm055_backfill.py",
+      "sha256": "9d40fc6ee36dc49c8861afc2a5cf9433c293aa298ada5b99d0971af039957009"
+    },
+    "submit-jobs/resume_ncm055_backfill.sbatch": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/resume_ncm055_backfill.sbatch",
+      "sha256": "0702b5afeefc80e8fc50ccabae6cec056e669cf77234d4310c434b6e119679ef"
+    },
+    "submit-jobs/train_ncm055_raw_meg_60k_dual_held.sbatch": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/train_ncm055_raw_meg_60k_dual_held.sbatch",
+      "sha256": "297fb0d592af81243da3e115cf8ada402cac2e912d0aeb287e71e265ff5bce78"
+    }
+  },
+  "preserve": "all model/optimizer/scheduler/RNG/order/cursor state; original60k endpoint and all per-epoch diagnostics",
+  "replace_pending_jobs": [
+    9200220,
+    9200221
+  ],
+  "replacement_segment_end_updates": [
+    30000,
+    40000,
+    50000,
+    60000
+  ],
+  "scientific_change": false,
+  "scientific_manifest_sha256": "f95208ba1f6991f5b8d85adb18881308ea36b65205bdd3cce0433bd0f2fbc06d"
+}

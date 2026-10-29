@@ -1,0 +1,53 @@
+{
+  "checked_utc": "2026-10-29T10:06:00Z",
+  "lineage": "NCM-055 -> NCM-069",
+  "status": "RUNNING_NOT_FAILED",
+  "current_job": {
+    "job_id": 9202667,
+    "role": "exact 40000-to-50000 optimizer-update continuation",
+    "state": "RUNNING",
+    "node": "htc-g011",
+    "qos": "standard",
+    "started_utc": "2026-10-29T08:14:53Z",
+    "time_limit": "04:00:00"
+  },
+  "latest_complete_validation": {
+    "epoch": 32,
+    "update": 45280,
+    "artifact": "artifacts/NCM-055/held_full_400_epoch_032.json",
+    "written_utc": "2026-10-29T09:52:25Z",
+    "matched_strict_f1": 0.010108,
+    "primary_margin": -0.031241,
+    "held94_matched_strict_f1": 0.010638,
+    "held94_margin": -0.018897,
+    "diagnostic_caveat": "Original NCM-055 generation kept NCM dropout active; archived strings are descriptive and invalid as deterministic-greedy evidence."
+  },
+  "next_jobs": [
+    {
+      "job_id": 9202668,
+      "role": "exact 50000-to-60000 continuation",
+      "dependency": "afterok:9202667",
+      "state": "PENDING_DEPENDENCY",
+      "qos": "standard"
+    },
+    {
+      "job_id": 9202943,
+      "experiment_id": "NCM-069",
+      "role": "eval-mode-corrected continuation from update60000 through minimum epoch50 and registered saturation",
+      "dependency": "afterok:9202668",
+      "state": "PENDING_DEPENDENCY",
+      "qos": "standard",
+      "automatic_successful_chunking": "four complete epochs per allocation through epoch100 maximum"
+    }
+  ],
+  "epoch50_path": {
+    "registered": true,
+    "first_corrected_chunk_endpoint": 46,
+    "second_corrected_chunk_endpoint": 50,
+    "minimum_epoch": 50,
+    "maximum_epoch": 100,
+    "stop_rule": "five consecutive corrected epochs jointly flat in matched strict F1, strongest-control margin, and validation code loss",
+    "duplicate_writer_submitted": false
+  },
+  "prospective_test_access": "none"
+}

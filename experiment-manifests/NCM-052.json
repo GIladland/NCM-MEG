@@ -1,0 +1,81 @@
+{
+  "experiment_id": "NCM-052",
+  "stage": "posthoc_metric_diagnostic",
+  "status": "REGISTERED",
+  "question": "Does NCM-050 epoch-25 matched conditioning improve contextual semantic similarity to Sherlock1 sessions 11/12 references relative to the fixed within-session circular control?",
+  "principal_change": "Add one post-hoc BERTScore diagnostic to already generated, immutable matched and circular outputs; perform no training, decoding, checkpoint selection, or generation.",
+  "evidence_label": "HISTORICALLY_EXPOSED_POSTHOC_METRIC_DIAGNOSTIC",
+  "selection_role": "diagnostic_only_never_selects_or_stops",
+  "artifact_root": "/Users/gilad/Desktop/Projects/BrainNCM/artifacts/NCM-052",
+  "parent_artifact": {
+    "path": "/Users/gilad/Desktop/Projects/BrainNCM/artifacts/NCM-052/input_ncm050_sessions11_12_epoch_025.json",
+    "sha256": "97d455d1d7b646df48e5ecd792890dc565e969b59001435c94233896162bfd31",
+    "experiment_id": "NCM-050",
+    "epoch": 25,
+    "rows": 425,
+    "sessions": {
+      "11": 217,
+      "12": 208
+    }
+  },
+  "data_policy": {
+    "role": "already-opened historically exposed post-hoc diagnostic panel",
+    "conditions": [
+      "matched",
+      "circular"
+    ],
+    "reference_use": "scoring only",
+    "no_training": true,
+    "no_generation": true,
+    "no_normalization_or_calibration": true,
+    "no_checkpoint_selection": true,
+    "no_final_test_claim": true
+  },
+  "metric": {
+    "name": "BERTScore",
+    "model_type": "roberta-large",
+    "num_layers": 17,
+    "idf": false,
+    "rescale_with_baseline": true,
+    "language": "en",
+    "batch_size": 32,
+    "cpu_threads": 4,
+    "aggregation": "row-macro precision, recall, and F1",
+    "comparison": "paired matched minus circular F1 on identical reference rows",
+    "model_resolution": "Resolve the named Hugging Face model at runtime and record the resolved commit and BERTScore hash in the sealed result."
+  },
+  "bootstrap": {
+    "draws": 20000,
+    "seed": 82,
+    "unit": "sentence row",
+    "interval": "paired percentile 95% confidence interval for mean matched-minus-circular F1"
+  },
+  "source": {
+    "path": "/Users/gilad/Desktop/Projects/BrainNCM/scripts/score_ncm050_epoch25_bertscore.py",
+    "sha256": "c0347dbe0c5b0eda8946b137db62e591a6fd9d8674e83ae5f7f97bbaf015e7ae"
+  },
+  "launcher": {
+    "execution": "local read-only scoring with the existing meg2sem conda environment",
+    "python": "/Users/gilad/opt/anaconda3/envs/meg2sem/bin/python",
+    "scheduler_job_id": null
+  },
+  "trainable_parameter_groups": [],
+  "wandb": {
+    "project": "Principled_BrainNCM",
+    "group": "NCM-052-posthoc-metric",
+    "run_name": "NCM-052 epoch25 BERTScore matched vs circular",
+    "run_id": "ncm052-epoch25-bertscore",
+    "logging": "identity registered; result is preserved as a manifest-bound JSON artifact"
+  },
+  "completion_gate": {
+    "required_rows_per_condition": 425,
+    "required_outputs": [
+      "matched and circular row-macro BERTScore precision/recall/F1",
+      "paired F1 difference",
+      "paired 20000-draw bootstrap interval",
+      "per-session F1 comparison",
+      "model/package provenance"
+    ],
+    "selection": "none"
+  }
+}

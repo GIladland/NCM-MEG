@@ -1,0 +1,87 @@
+{
+  "artifact_root": "/Users/gilad/Desktop/Projects/BrainNCM/artifacts/NCM-089",
+  "bootstrap": {
+    "draws": 20000,
+    "seed": 82,
+    "unit": "paired sentence row; descriptive historically exposed diagnostic only"
+  },
+  "completion_gate": {
+    "conditions": ["matched", "circular", "shuffled", "absent", "mean_prediction", "frequency_prior"],
+    "required": "All 400 rows and six conditions; raw and baseline-rescaled BERTScore precision/recall/F1; matched-minus-control paired intervals and win counts; per-recording operands; immutable provenance",
+    "rows_per_condition": 400
+  },
+  "controls": ["matched", "circular", "shuffled", "absent", "mean_prediction", "frequency_prior"],
+  "data_fingerprints": {
+    "groups_sha256": "6e6745315edd0c624c2d68582e3e386423c225e1b00e88adbf172c03a722af7f",
+    "references_sha256": "0a6a45251fd8eee9218dbaed6082f49a91c27ca0004f0152da911cb060756009"
+  },
+  "data_policy": {
+    "final_test_access": false,
+    "generation_inputs": "Immutable deterministic eval-mode NCM-069 epoch44 strings generated only from matched raw-MEG predictions or registered controls",
+    "no_calibration_or_selection": true,
+    "no_exact_generation": true,
+    "no_generation": true,
+    "no_training": true,
+    "reference_use": "frozen scorer only"
+  },
+  "evidence_label": "HISTORICALLY_EXPOSED_DETERMINISTIC_POSTHOC_METRIC_DIAGNOSTIC",
+  "experiment_id": "NCM-089",
+  "frozen_parameter_groups": ["all BERTScore parameters; all generation models untouched"],
+  "launcher": {
+    "execution": "local CPU scoring with offline cached weights",
+    "python": "/Users/gilad/opt/anaconda3/envs/meg2sem/bin/python",
+    "scheduler_job_id": null
+  },
+  "metric": {
+    "aggregation": "row-macro precision recall F1",
+    "also_report_raw": true,
+    "batch_size": 32,
+    "config_sha256": "82ba49810e6441735e696033ac2512ee09da555507b2917ac3865b202d592cc3",
+    "cpu_threads": 4,
+    "device": "cpu",
+    "idf": false,
+    "model_revision": "722cf37b1afa9454edce342e7895e588b6ff1d59",
+    "model_snapshot": "/Users/gilad/.cache/huggingface/hub/models--roberta-large/snapshots/722cf37b1afa9454edce342e7895e588b6ff1d59",
+    "model_type": "roberta-large",
+    "name": "BERTScore",
+    "num_layers": 17,
+    "rescale_with_baseline": true
+  },
+  "optimizer": null,
+  "parent_artifact": {
+    "epoch": 44,
+    "experiment_id": "NCM-069",
+    "generation_manifest_sha256": "9314708827660e3e9329e179c46498c84516913bc66de06a0f77a89b4a56d40b",
+    "path": "/Users/gilad/Desktop/Projects/BrainNCM/artifacts/NCM-089/input_ncm069_full400_epoch044.json",
+    "rows": 400,
+    "sha256": "1c002b55f8dcba9d2e759fcaaaf40c22d59b427a275c5db6c58f59fff70c68c2",
+    "update": 62260
+  },
+  "prerequisites": {
+    "metric_recipe": "Frozen NCM-056/NCM-070 RoBERTa-large layer17, no IDF, English baseline rescaling",
+    "parent_generation": "Complete deterministic eval-mode epoch44 panel with all 400 rows and six conditions"
+  },
+  "primary_metric": "Strict content-word F1 relative to the strongest registered control remains primary; BERTScore is secondary only.",
+  "principal_change": "Add frozen BERTScore scoring to immutable deterministic NCM-069 epoch44 strings; no training, generation, selection, calibration, or stopping action.",
+  "question": "For the best observed deterministic direct-60k checkpoint, what is BERTScore for matched versus shuffled and every registered control?",
+  "registration_date": "2026-10-29",
+  "seeds": {"bootstrap_seed": 82, "generation_seed": "unchanged NCM-069 seed82 deterministic strings"},
+  "selection_role": "diagnostic_only_never_selects_or_stops",
+  "source": {
+    "path": "/Users/gilad/Desktop/Projects/BrainNCM/scripts/score_ncm069_epoch44_bertscore.py",
+    "sha256": "6f019b13da474318d18c2b2002f1449f10d7062d18c9a136f031093e2d71eec0"
+  },
+  "stage": "posthoc_metric_diagnostic",
+  "status": "REGISTERED",
+  "strict_definition_sha256": "576e7f52b475b7dbca1267616103ce8dbae5c74db35438628db291775ba3624c",
+  "test_lock_state": "CLOSED",
+  "text_exposure_policy": "All 400 rows are historical development-exposed; references are scorer-only and never generation inputs.",
+  "trainable_parameter_groups": [],
+  "wandb": {
+    "group": "NCM-089-posthoc-metric",
+    "logging": "manifest-bound local JSON artifacts",
+    "project": "Principled_BrainNCM",
+    "run_id": "ncm089-direct-e44-bertscore",
+    "run_name": "NCM-089 direct deterministic epoch44 BERTScore all controls"
+  }
+}

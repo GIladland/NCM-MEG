@@ -1,0 +1,200 @@
+{
+  "artifact_root": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-043",
+  "baseline": "The preserved 56xy56zr epoch-152 prediction cache, previously mislabeled as session 11 only.",
+  "campaign": "legacy56_sherlock12_fixed_eval_v1",
+  "completion_gate": {
+    "rows": 425,
+    "session_rows": {
+      "11": 217,
+      "12": 208
+    }
+  },
+  "controls": [
+    "matched",
+    "circular",
+    "shuffled",
+    "absent",
+    "mean_prediction",
+    "frequency_prior"
+  ],
+  "data": {
+    "grouping": "Sherlock1 session",
+    "length_policy": "GPT-2 tokens including EOS <=48; no truncation",
+    "prediction_provenance": "encoder_unseen_historically_exposed",
+    "session_rows": {
+      "11": 217,
+      "12": 208
+    },
+    "split_audit_path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-043/audit.json",
+    "test_path": null,
+    "train_rows": 0,
+    "validation_rows": 425
+  },
+  "evidence_label": "ENCODER_UNSEEN_HISTORICALLY_EXPOSED_DIAGNOSTIC",
+  "experiment_id": "NCM-043",
+  "frozen_parameters": [
+    "56xy56zr epoch-152 encoder and all cached predictions"
+  ],
+  "no_exact_generation": true,
+  "optimizer": {
+    "name": null,
+    "reason": "deterministic asset preparation"
+  },
+  "parents": {
+    "gpt2_tokenizer": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/xsum/gpt2/tokenizer.json",
+      "required_now": false,
+      "required_on_cluster": true,
+      "sha256": "8414cab924d8b9b33013f0d221c5862f365ee9be39c5c2bfae8a5a9e970478a6"
+    },
+    "launcher": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/prepare_ncm043_sherlock12.sbatch",
+      "required_now": false,
+      "required_on_cluster": true,
+      "sha256": "691107feb550f2673f93d8cebafd7b7b1503e1697cd3d7d29f8dad78e907fa1b"
+    },
+    "legacy_checkpoint": {
+      "path": "/data/engs-pnpl/glandau/MEG2SEM/MEG2SEM/wandb/56xy56zr/checkpoints/ctrl_nohard_seed49-epoch=152-val_loss=15.24.ckpt",
+      "required_now": false,
+      "required_on_cluster": true,
+      "sha256": "1709db9d807dfb522da5a8b40e4a0f61229ee3cc85431a80a6cc6b4f29fbf74e"
+    },
+    "panel_builder": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/scripts/prepare_legacy56_sherlock12_panel.py",
+      "required_now": false,
+      "required_on_cluster": true,
+      "sha256": "b5aff9016832cea4e1ea36b4b06f0dfdae9924eb78170ff74d8e482e390fe941"
+    },
+    "registration": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/scripts/register_legacy56_sherlock12_panel.py",
+      "required_now": false,
+      "required_on_cluster": true,
+      "sha256": "f602146e409bca0e2e028e1782099db017fd2182cc13bf7efa46c4b30e3d868d"
+    },
+    "scientific_contract": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/experiment-manifests/legacy56_sherlock12_fixed_eval_v1.contract.md",
+      "required_now": false,
+      "required_on_cluster": true,
+      "sha256": "b5697d724d83d3197fc7dfc99305c46c700825993d5c00c143f133328f49f880"
+    },
+    "semantic_vectors_0": {
+      "path": "/data/engs-pnpl/glandau/MEG2SEM/MEG2SEM/utils/models_evaluation/models_outputs/56xy56zr_ep152/semantic_vectors_0.csv",
+      "required_now": false,
+      "required_on_cluster": true,
+      "sha256": "756281ac6ccc26f13484e7dcbe79d5a049c6f70893ad94a763b3d87713080b5b"
+    },
+    "semantic_vectors_1": {
+      "path": "/data/engs-pnpl/glandau/MEG2SEM/MEG2SEM/utils/models_evaluation/models_outputs/56xy56zr_ep152/semantic_vectors_1.csv",
+      "required_now": false,
+      "required_on_cluster": true,
+      "sha256": "5cd47c0a8b639f3a260a03c797f179e57e8483a8e710a7a46e5423aa6bf3e83b"
+    },
+    "semantic_vectors_2": {
+      "path": "/data/engs-pnpl/glandau/MEG2SEM/MEG2SEM/utils/models_evaluation/models_outputs/56xy56zr_ep152/semantic_vectors_2.csv",
+      "required_now": false,
+      "required_on_cluster": true,
+      "sha256": "feafd3bf0ce02b19fcc6dc521ed12eb75124f2b95f398e1f6004eaafbba243bd"
+    },
+    "semantic_vectors_3": {
+      "path": "/data/engs-pnpl/glandau/MEG2SEM/MEG2SEM/utils/models_evaluation/models_outputs/56xy56zr_ep152/semantic_vectors_3.csv",
+      "required_now": false,
+      "required_on_cluster": true,
+      "sha256": "dc6f064772004cb2989b631b6a84db4233f43780d410301b29609b34e011f03a"
+    },
+    "semantic_vectors_4": {
+      "path": "/data/engs-pnpl/glandau/MEG2SEM/MEG2SEM/utils/models_evaluation/models_outputs/56xy56zr_ep152/semantic_vectors_4.csv",
+      "required_now": false,
+      "required_on_cluster": true,
+      "sha256": "c77f1914fda13253815b311d54489b88c96cd5b3e18aea7c83ca8b66e6961e1f"
+    },
+    "semantic_vectors_5": {
+      "path": "/data/engs-pnpl/glandau/MEG2SEM/MEG2SEM/utils/models_evaluation/models_outputs/56xy56zr_ep152/semantic_vectors_5.csv",
+      "required_now": false,
+      "required_on_cluster": true,
+      "sha256": "ddba9d9449bd6bd72372fe16a46a5cb5be07cc8711411b2fd18ab3aac9c1a945"
+    },
+    "semantic_vectors_6": {
+      "path": "/data/engs-pnpl/glandau/MEG2SEM/MEG2SEM/utils/models_evaluation/models_outputs/56xy56zr_ep152/semantic_vectors_6.csv",
+      "required_now": false,
+      "required_on_cluster": true,
+      "sha256": "8a34a2082cb73ab78b6be0133bfec788536e26cc7c727d064fb588135785795f"
+    },
+    "semantic_vectors_7": {
+      "path": "/data/engs-pnpl/glandau/MEG2SEM/MEG2SEM/utils/models_evaluation/models_outputs/56xy56zr_ep152/semantic_vectors_7.csv",
+      "required_now": false,
+      "required_on_cluster": true,
+      "sha256": "10386b836551748bb32a62d35d2bd58189e33def1b5783606c232663f6e58f9b"
+    },
+    "semantic_vectors_8": {
+      "path": "/data/engs-pnpl/glandau/MEG2SEM/MEG2SEM/utils/models_evaluation/models_outputs/56xy56zr_ep152/semantic_vectors_8.csv",
+      "required_now": false,
+      "required_on_cluster": true,
+      "sha256": "f8127e6d5972b722ab389cd0ce3dc3d6cc60925f1b7b06ba080c62eca9edefbc"
+    },
+    "semantic_vectors_9": {
+      "path": "/data/engs-pnpl/glandau/MEG2SEM/MEG2SEM/utils/models_evaluation/models_outputs/56xy56zr_ep152/semantic_vectors_9.csv",
+      "required_now": false,
+      "required_on_cluster": true,
+      "sha256": "1227f6eb75823f44c04a8d7fbd8d545e20f2b1fc615fd5c910b65382166b1a50"
+    },
+    "session11_events": {
+      "path": "/data/engs-pnpl/glandau/MEG2SEM/LibriBrain/Sherlock1/derivatives/events/sub-0_ses-11_task-Sherlock1_run-2_semantic_vectors.npz",
+      "required_now": false,
+      "required_on_cluster": true,
+      "sha256": "ee54297d2f0128845d289f3fdd51107fb9c38188706055f733c8d70452494f5f"
+    },
+    "session12_events": {
+      "path": "/data/engs-pnpl/glandau/MEG2SEM/LibriBrain/Sherlock1/derivatives/events/sub-0_ses-12_task-Sherlock1_run-2_semantic_vectors.npz",
+      "required_now": false,
+      "required_on_cluster": true,
+      "sha256": "c2d70ff45a7867bc34385cfd8e6ab06d0e7986de58a90d575b24eb3d9c367497"
+    },
+    "strict_metric": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/brainncm/strict_content_words.py",
+      "required_now": false,
+      "required_on_cluster": true,
+      "sha256": "576e7f52b475b7dbca1267616103ce8dbae5c74db35438628db291775ba3624c"
+    },
+    "validator": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/scripts/validate_legacy56_sherlock12.py",
+      "required_now": false,
+      "required_on_cluster": true,
+      "sha256": "b328a401a6cdf8446aa37062d67fdcc24aa336e7e0130d1ab0568f98e7bc69f3"
+    }
+  },
+  "prerequisites": {},
+  "primary_metric": {
+    "future_generation_metric": "core_lexical_v1 row-macro strict content-word F1",
+    "name": "asset integrity"
+  },
+  "principal_change": "Correct the immutable cached rows to 217 session-11 and 208 session-12 scorer rows by exact sentence membership.",
+  "question": "Does the historical 425-row cache exactly represent Sherlock1 sessions 11/12 and provide a predicted-only fixed evaluation panel?",
+  "representation_source": "Frozen 56xy56zr epoch-152 MEG-predicted ADA on encoder-unseen Sherlock1 sessions 11/12.",
+  "schema": "brainncm_experiment_v1",
+  "seeds": {
+    "decoding": "greedy",
+    "parameter_seed": null,
+    "permutation_seed": 82
+  },
+  "selection_rule": "No selection; deterministic source-to-session correction.",
+  "stage": "0-sherlock12-panel",
+  "status": "PLANNED",
+  "success_gate": {
+    "exact_425_row_multiset": true,
+    "target_ada_absent": true
+  },
+  "test_lock_state": "OPENED_HISTORICAL_DIAGNOSTIC",
+  "text_exposure_policy": "Target sentences are scorer labels only. Cached target ADA is never parsed or exported.",
+  "trainable_parameters": [],
+  "user_override": {
+    "date": "2026-10-27",
+    "request": "ok, so let's see the results on sherlock1 sessions 11/12 from epoch 1 to 15 please",
+    "scope": "Fixed epochs 1,5,10,15; no training, tuning, selection, or untouched-test claim."
+  },
+  "wandb": {
+    "group": "legacy56_sherlock12_fixed_eval_v1",
+    "project": "Principled_BrainNCM",
+    "run_id": "ncm043-sherlock12-panel",
+    "run_name": "NCM-043 corrected Sherlock1 sessions 11/12 panel"
+  }
+}

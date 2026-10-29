@@ -1,0 +1,10 @@
+{
+  "experiment_id": "NCM-035",
+  "job_id": "9194109;htc",
+  "launcher_sha256": "521fd16ae6c1f0dff0b966aacd81237968814baedeafe5f7dbb0e404057b28c1",
+  "manifest": "/data/engs-pnpl/glandau/BrainNCM/experiment-manifests/NCM-035.json",
+  "manifest_sha256": "714ca488ce45d8eb1c62394eb4f0cb6233d0d9c80893216c38186fe0b9bcda62",
+  "stage_index": 0,
+  "status": "passed",
+  "wandb_url": "https://wandb.ai/giladland-university-of-oxford/Principled_BrainNCM/runs/ncm035-legacy56-t5-s82"
+}

@@ -1,0 +1,420 @@
+{
+  "architecture": {
+    "conditioning": "MEG memory only; shared learned null prefix; no row-specific ADA prefix",
+    "cross_attention_blocks": [
+      2,
+      5,
+      8,
+      11
+    ],
+    "gate_init": 0.01,
+    "generator_dim": 768,
+    "memory_dim": 256,
+    "memory_dropout": 0.0,
+    "memory_layers": 2,
+    "memory_tokens": 32,
+    "source_dim": 192
+  },
+  "arms": [
+    "pooled"
+  ],
+  "artifact_root": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-084",
+  "baseline": "NCM-067 pooled-memory cross-attention recipe and sealed NCM-055 epoch14/update19810 model weights",
+  "campaign": "pooled_bilateral5s_cross_attention_recovery_v1",
+  "checkpoint_policy": "Atomic complete model/optimizer/scheduler/Python/NumPy/CPU-CUDA RNG/order/cursor state every250 updates and each complete epoch.",
+  "completion_gate": {
+    "early_stopping": false,
+    "updates": 2
+  },
+  "control_definitions": {
+    "absent": "learned null memory trained with10% training-only dropout",
+    "circular": "fixed acquisition-order within-recording circular pooled-memory reassignment",
+    "frequency_prior": "deterministic training-frequency lexical baseline",
+    "matched": "own pooled prediction from the bilateral-5s MEG crop",
+    "mean_prediction": "mean pooled memory computed from training rows only",
+    "shuffled": "seed82 within-recording pooled-memory derangement"
+  },
+  "controls": [
+    "matched",
+    "circular",
+    "shuffled",
+    "absent",
+    "mean_prediction",
+    "frequency_prior"
+  ],
+  "data": {
+    "assets": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-083/assets",
+    "base_assets": "/data/engs-pnpl/glandau/elf-cache/pbd001_simple_sentence_meg2sem_20261018",
+    "historical_development_groups": [
+      "0:11:Sherlock1:2",
+      "0:12:Sherlock1:2",
+      "0:6:Sherlock8:1"
+    ],
+    "original_stage0": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-046",
+    "protected_confirmation_and_final_test": "closed; no signals, targets, generations, metrics, normalization, calibration or selection",
+    "selected_training_rows": 4,
+    "selection_root": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-083",
+    "source_assets": "/data/engs-pnpl/glandau/elf-cache/pbd017_bilateral5s_meg_20261019",
+    "train_rows": 11315,
+    "validation_rows": 400,
+    "window": {
+      "added_prefix_seconds": 5.0,
+      "added_suffix_seconds": 5.0,
+      "padded_samples": 5750,
+      "padded_seconds": 23.0,
+      "sample_frequency": 250,
+      "total_extra_tail_seconds": 6.0,
+      "total_prefix_seconds": 5.5
+    }
+  },
+  "environment": {
+    "elf_scripts": "/data/engs-pnpl/glandau/BrainDiffusion/ELF/scripts",
+    "meg2sem_root": "/data/engs-pnpl/glandau/MEG2SEM/MEG2SEM",
+    "xsum_dir": "/data/engs-pnpl/glandau/BrainNCM/artifacts/xsum"
+  },
+  "evidence_label": "HISTORICALLY_EXPOSED_POOLED_BILATERAL5S_PILOT",
+  "experiment_id": "NCM-084",
+  "frozen_parameters": [
+    "entire VQ text autoencoder",
+    "VQ codebooks",
+    "GPT-2 tokenizer"
+  ],
+  "no_exact_generation": true,
+  "optimizer": {
+    "amp": false,
+    "batch_size": 8,
+    "condition_dropout": 0.1,
+    "conditioning_learning_rate": 0.0003,
+    "conformer_learning_rate": 0.0001,
+    "contrastive_temperature": 0.07,
+    "eval_batch_size": 16,
+    "gradient_clip_norm": 1.0,
+    "name": "AdamW",
+    "ncm_learning_rate": 1e-06,
+    "num_workers": 0,
+    "schedule": "fresh cosine horizon60000; minimum ratio0.1",
+    "semantic_contrastive_weight": 2.0,
+    "semantic_cosine_weight": 3.0,
+    "weight_decay": 0.01
+  },
+  "parents": {
+    "asset_audit_source": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/scripts/prepare_pooled_bilateral5s_recovery.py",
+      "required_now": true,
+      "sha256": "a4e2706d225c4f4f62326fba2202465853ae9529cee1a84b2c480c75cbd41861"
+    },
+    "audit_launcher": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/pooled_bilateral5s_recovery_audit.sbatch",
+      "required_now": true,
+      "sha256": "ebd517bf956a0761548b813243681abfa0af7e0930d169dd7300641e66de67e6"
+    },
+    "bilateral_source_audit": {
+      "path": "/data/engs-pnpl/glandau/elf-cache/pbd017_bilateral5s_meg_20261019/audit.json",
+      "required_now": true,
+      "sha256": "6ea98cee117031acda2b63f237141200199be28f2814fc491488f2a539a7ee9e"
+    },
+    "bilateral_source_metadata": {
+      "path": "/data/engs-pnpl/glandau/elf-cache/pbd017_bilateral5s_meg_20261019/metadata.npz",
+      "required_now": true,
+      "sha256": "ec857fb37236c60b1502fcd74ff9a571b85548432ec0fc13e81432ee811b9daa"
+    },
+    "bilateral_source_signals": {
+      "path": "/data/engs-pnpl/glandau/elf-cache/pbd017_bilateral5s_meg_20261019/signals.json",
+      "required_now": true,
+      "sha256": "5065bf33714b12ec1c26281cbf4c1a5b29a437a059af301a17b58c8afadc9801"
+    },
+    "campaign_contract": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/experiment-manifests/pooled_bilateral5s_recovery_v1.contract.md",
+      "required_now": true,
+      "sha256": "d085fd8ee33b979a13e201d90fca507372daef51b70d315c49f17aaf82837a25"
+    },
+    "capacity32_pass": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-048/PASSED.json",
+      "required_now": true,
+      "sha256": "d3d40c3f69480294cd1431bb37605ff69a0d17c6c8396dc60d3d39dc18faa610"
+    },
+    "collapse_diagnostics": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/brainncm/collapse_diagnostics.py",
+      "required_now": true,
+      "sha256": "ed1bf507f58ac50b426b063b8762a0a523b230229b4a7c0dc603c1faf19ab081"
+    },
+    "conformer_source": {
+      "path": "/data/engs-pnpl/glandau/MEG2SEM/MEG2SEM/brainmagick/brain_model.py",
+      "required_now": true,
+      "sha256": "130b5ff689fb0e567eb44ea6b7f68f21c276a2ac27c4e6469e3c49b295baba4d"
+    },
+    "failed_audit_manifest": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/experiment-manifests/NCM-077.json",
+      "required_now": true,
+      "sha256": "40009b2153c53f9c1f74d9cea0a8758247f8eb92ec60cff5ee01796589813b8d"
+    },
+    "failed_smoke_manifest": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/experiment-manifests/NCM-078.json",
+      "required_now": true,
+      "sha256": "9df42e268214bb70059dd8f3ffa894c9b18d375bbc9c245d269a7922f62baf1d"
+    },
+    "launcher": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/train_ncm049_raw_meg_60k.sbatch",
+      "required_now": true,
+      "sha256": "f1addceb15f7faeb5ed2f81a75aa496c41c802ce191c4fc53410898da1194e8c"
+    },
+    "long_context_audit_manifest": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/experiment-manifests/NCM-083.json",
+      "required_now": true,
+      "sha256": "4fe3618f31837304ff60754939aa8084facbd087f426ef9330bcdf75396e431a"
+    },
+    "ncm034_epoch20": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-034/epoch_020.pt",
+      "required_now": true,
+      "sha256": "909f2301b4b93c68fa0126fda3af6f1d3648a9a90ba71bed9e4ea58e26abd820"
+    },
+    "ncm034_manifest": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/experiment-manifests/NCM-034.json",
+      "required_now": true,
+      "sha256": "c356e8eee099dcc318f2dd750b12be5cd79efb96a3104898896da8dec1486a1f"
+    },
+    "per_epoch_contract": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/experiment-manifests/raw_meg_conformer_ncm_60k_dual_held_v1.contract.md",
+      "required_now": true,
+      "sha256": "04cde49bddaf0b8eff4ce3852a812f391b6f5a5c1963c6f01fa767187c3e3f3c"
+    },
+    "per_epoch_launcher": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/train_ncm055_raw_meg_60k_dual_held.sbatch",
+      "required_now": true,
+      "sha256": "297fb0d592af81243da3e115cf8ada402cac2e912d0aeb287e71e265ff5bce78"
+    },
+    "per_epoch_registration": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/scripts/register_raw_meg_ncm051.py",
+      "required_now": true,
+      "sha256": "3f6ff6cf1952b246c0c00cd70c9060f7bb4b3f455107430c970935c7f32860d6"
+    },
+    "per_epoch_trainer": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/scripts/train_raw_meg_ncm_60k_dual_held.py",
+      "required_now": true,
+      "sha256": "36b0c2886db80f4f6346477655a6bb4d0d7b19165a118845184dbfa99a4755f1"
+    },
+    "per_epoch_validator": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/scripts/validate_raw_meg_ncm_60k_dual_held.py",
+      "required_now": true,
+      "sha256": "57cf7f8ecfa34ad84d8d79a7ddd868ddd935f0b7ebe32f51d6331cfc18ef3aac"
+    },
+    "pooled_baseline_manifest": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/experiment-manifests/NCM-067.json",
+      "required_now": true,
+      "sha256": "91dc74e6b5cc81db236a2657d0be8bbb76be54b59f2f23442d662eebfcc7e37d"
+    },
+    "raw_asset_audit": {
+      "path": "/data/engs-pnpl/glandau/elf-cache/pbd001_simple_sentence_meg2sem_20261018/audit.json",
+      "required_now": true,
+      "sha256": "44004812655eace435660a9c5740c71a60dd1e75ebc6adfe77483b149196ddcf"
+    },
+    "raw_metadata": {
+      "path": "/data/engs-pnpl/glandau/elf-cache/pbd001_simple_sentence_meg2sem_20261018/metadata.npz",
+      "required_now": true,
+      "sha256": "ec857fb37236c60b1502fcd74ff9a571b85548432ec0fc13e81432ee811b9daa"
+    },
+    "raw_signals_manifest": {
+      "path": "/data/engs-pnpl/glandau/elf-cache/pbd001_simple_sentence_meg2sem_20261018/signals.json",
+      "required_now": true,
+      "sha256": "f468cf391250d9b797505d0357c55b9c8f5d06423e87b2ea39fce2b4b7c9f8be"
+    },
+    "raw_train_indices": {
+      "path": "/data/engs-pnpl/glandau/elf-cache/pbd001_simple_sentence_meg2sem_20261018/train_indices.npy",
+      "required_now": true,
+      "sha256": "9e7f1a533144244a044a5ea265427b46e16ba2dc645d5a2bc69d5c0fe8def36b"
+    },
+    "raw_validation_indices": {
+      "path": "/data/engs-pnpl/glandau/elf-cache/pbd001_simple_sentence_meg2sem_20261018/validation_indices.npy",
+      "required_now": true,
+      "sha256": "8532e9df02c862af231adac067f729dd4ec5c489ab0ec1972bb944e7d8581beb"
+    },
+    "registration": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/scripts/register_raw_meg_ncm_60k.py",
+      "required_now": true,
+      "sha256": "c4e47eb4dc4805cfccbcf11afae2c68d4024ea43a08c0f52517cf3f19dac243e"
+    },
+    "registration_source": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/scripts/register_pooled_bilateral5s_recovery_stages.py",
+      "required_now": true,
+      "sha256": "ca719920ab575a0d3220f09fdfc91ee73d6481573acc5ee117e40ba66c860f77"
+    },
+    "scientific_contract": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/experiment-manifests/raw_meg_conformer_ncm_60k_v1.contract.md",
+      "required_now": true,
+      "sha256": "54191336b3042725f07c6fd0f61a97e94add53e120d9cf7c31c3b253c384c417"
+    },
+    "scope_change_predecessor_manifest": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/experiment-manifests/NCM-049.json",
+      "required_now": true,
+      "sha256": "6715815f0f416a5662ba1a194b32b89132520a61ad0031b8814d138049ae3a63"
+    },
+    "shared_stage_trainer": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/scripts/train_temporal_memory_pilot.py",
+      "required_now": true,
+      "sha256": "a7580a6fd12db6c9592e6c49b52c8e47e757e64cb9d84b7c838d5436a03e889b"
+    },
+    "source_manifest": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/experiment-manifests/NCM-055.json",
+      "required_now": true,
+      "sha256": "f95208ba1f6991f5b8d85adb18881308ea36b65205bdd3cce0433bd0f2fbc06d"
+    },
+    "stage0_audit": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-046/audit.json",
+      "required_now": true,
+      "sha256": "81bedd618c62a7775c93a739497c2dba58796e49242fda185d90caf9d1cd6108"
+    },
+    "stage0_ready": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-046/READY.json",
+      "required_now": true,
+      "sha256": "99a6ebf5f3bd0d22e5d0fe73db4dfb98f02addc79fc7d1fa99f747a9876bd504"
+    },
+    "stage0_runner": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/scripts/prepare_raw_meg_ncm_60k.py",
+      "required_now": true,
+      "sha256": "146de5ab32a073033a3ebde4e887452bbb5c571aade18dce00f77ead0c4965d1"
+    },
+    "stage_launcher": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/pooled_bilateral5s_recovery_stage.sbatch",
+      "required_now": true,
+      "sha256": "6657c5f6fa48d6e8c0e18d9271f6efa8c5699044eee24e1919691591eec0687d"
+    },
+    "stage_wrapper": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/scripts/train_pooled_bilateral5s_recovery_stages.py",
+      "required_now": true,
+      "sha256": "92ba1e3e4d0b4a139452fa4f162fad2b1b05e91ed6d5dea4ee080ec300d304ab"
+    },
+    "temporal_compare_temporal_memory_pilots.py": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/scripts/compare_temporal_memory_pilots.py",
+      "required_now": true,
+      "sha256": "e83b80b7eac52fb5851f0b57f9f2f564f6cef0d0ecefcaf2a74cff85d0c7f67e"
+    },
+    "temporal_prepare_temporal_memory_pilot.py": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/scripts/prepare_temporal_memory_pilot.py",
+      "required_now": true,
+      "sha256": "e450055ce34bf1f92fe04ec0adcc6e9541e97a2786dc5d73957c1e6ea12e5db8"
+    },
+    "temporal_register_temporal_memory_pilot.py": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/scripts/register_temporal_memory_pilot.py",
+      "required_now": true,
+      "sha256": "7ce9cf1e23501c6b0fb9a3114a68cc8535c87217cc23c58649e184ca7fc77cfc"
+    },
+    "temporal_selection_manifest": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/experiment-manifests/NCM-060.json",
+      "required_now": true,
+      "sha256": "91fc749dc6f941f8fcba333a379ae0171c725f7f07cd16240188aa64704b6e7b"
+    },
+    "temporal_temporal_meg_memory_cross_attention_v1.contract.md": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/experiment-manifests/temporal_meg_memory_cross_attention_v1.contract.md",
+      "required_now": true,
+      "sha256": "466c19d33bcfcc0079bcab07441d65acd3ce36c9cf2c53f1c4573996fd6599ae"
+    },
+    "temporal_temporal_memory.py": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/brainncm/temporal_memory.py",
+      "required_now": true,
+      "sha256": "adce656e733520e8e7b6e8624b84e2edfd5352be20832def6f692ae4ce6be3a1"
+    },
+    "temporal_temporal_memory_cpu.sbatch": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/temporal_memory_cpu.sbatch",
+      "required_now": true,
+      "sha256": "f6a9f1a915b829971df3f162595e462da894837d37b7481f6c77e0bdef187b59"
+    },
+    "temporal_temporal_memory_pilot.sbatch": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/temporal_memory_pilot.sbatch",
+      "required_now": true,
+      "sha256": "7e20c060ab86be2d64fd6d9d9f2b6f9b8a9f906055f3860c1cb455e400019350"
+    },
+    "temporal_train_temporal_memory_pilot.py": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/scripts/train_temporal_memory_pilot.py",
+      "required_now": true,
+      "sha256": "a7580a6fd12db6c9592e6c49b52c8e47e757e64cb9d84b7c838d5436a03e889b"
+    },
+    "trainer": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/scripts/train_raw_meg_ncm_60k.py",
+      "required_now": true,
+      "sha256": "8a3abc9aa54663521e9b73774505415a41fe632c81b0253a1c22c5a80682290e"
+    },
+    "validator": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/scripts/validate_raw_meg_ncm_60k.py",
+      "required_now": true,
+      "sha256": "bf6be7be01de05eabc4086e1a8573c463653aa6ae8cff5dd3104a48b1d4fd6c2"
+    },
+    "warm_snapshot": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/temporal_xattn_parent_v1/resume.pt",
+      "required_now": true,
+      "sha256": "7b778f6eca7e16c4cde7f19779238241538aa2c4370e1b9e634bf5e5359febac"
+    },
+    "xsum_manifest": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/xsum/manifest.json",
+      "required_now": true,
+      "sha256": "3289533d75e6422343ac03b0ca5222e00194e2371f62b49d8b3248029d47717a"
+    }
+  },
+  "prerequisites": {
+    "audit": {
+      "allowed_status": [
+        "PASSED"
+      ],
+      "marker": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-083/READY.json"
+    }
+  },
+  "primary_metric": {
+    "binding_margin": "matched minus maximum of circular, shuffled, absent, mean_prediction and frequency_prior",
+    "name": "core_lexical_v1 row-macro strict content-word F1",
+    "permutation_eligibility": "matched must exceed both circular and shuffled",
+    "selection": "among permutation-eligible checkpoints, greatest binding margin; then matched F1; then earliest epoch"
+  },
+  "principal_change": "MEG crop only: add five seconds before and five seconds after the existing crop; pooled conditioning architecture and all optimization science remain fixed.",
+  "question": "Does adding five seconds of raw MEG before and after the sentence crop improve pooled cross-attention content generation?",
+  "registration_date": "2026-10-29",
+  "representation_source": "The conformer's attention-pooled state from the audited bilateral-5s raw MEG crop; no fitted ELF artifact or exact text representation.",
+  "schema": "brainncm_experiment_v1",
+  "seeds": {
+    "bootstrap_seed": 82,
+    "decoding": "greedy, CFG off",
+    "parameter_seed": 82,
+    "permutation_seed": 82
+  },
+  "selection_rule": "Fitted stages use the fixed endpoint only. The two-epoch pilot preserves both epochs; no outcome-dependent stop or recipe change. If neither epoch beats both permutation controls, report no eligible checkpoint.",
+  "stage": "smoke",
+  "status": "REGISTERED",
+  "success_gate": {
+    "diagnostic_only": true,
+    "formal_stage3_pass": false
+  },
+  "test_lock_state": "LOCKED_UNAVAILABLE",
+  "text_exposure_policy": "Historical development targets are scorer-only. Training target codes and ADA are labels only. Free generation accepts pooled MEG memory or registered controls, never target text/code/ADA/length or retrieval.",
+  "trainable_parameters": [
+    "all warm-start conformer parameters",
+    "all warm-start base NCM parameters",
+    "new two-layer pooled-MEG resampler and learned null memory/prefix",
+    "new gated cross-attention adapters after blocks3/6/9/12"
+  ],
+  "user_authorization": {
+    "qos": "standard only; no priority",
+    "request": "Try a pooled run with five seconds of MEG prefix and suffix, 60k training schedule, at most50 epochs; expedite if needed."
+  },
+  "wandb": {
+    "group": "pooled_bilateral5s_cross_attention_recovery_v1",
+    "logging": "online for GPU stages; manifest-bound JSON for audit",
+    "project": "Principled_BrainNCM",
+    "run_ids": {
+      "pooled": "ncm084-pooled-bilateral5s-smoke-s82"
+    },
+    "run_names": {
+      "pooled": "NCM-084 pooled bilateral5s smoke"
+    }
+  },
+  "warm_start": {
+    "conformer_source_sha256": "130b5ff689fb0e567eb44ea6b7f68f21c276a2ac27c4e6469e3c49b295baba4d",
+    "epoch_cursor": 14,
+    "metadata_method": "non-executing pickle opcode inspection; full tensor/state checks repeat on GPU before training",
+    "mode": "model weights only; every optimizer-bearing stage restarts independently with fresh optimizer and conditioning modules",
+    "pilot_initialization": "model weights only; fresh optimizers for both new-architecture arms; original run unchanged",
+    "row_cursor": 0,
+    "selection": "latest atomic training checkpoint at registration, independent of diagnostic outcomes",
+    "snapshot_sha256": "7b778f6eca7e16c4cde7f19779238241538aa2c4370e1b9e634bf5e5359febac",
+    "source_experiment": "NCM-055",
+    "source_manifest_sha256": "f95208ba1f6991f5b8d85adb18881308ea36b65205bdd3cce0433bd0f2fbc06d",
+    "update": 19810
+  }
+}

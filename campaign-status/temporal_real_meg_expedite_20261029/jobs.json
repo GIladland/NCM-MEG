@@ -1,0 +1,30 @@
+{
+  "qos": "standard",
+  "partition": "interactive",
+  "node": "htc-g011",
+  "capacity32_started_utc": "2026-10-29T06:02:16Z",
+  "capacity32_started_jerusalem": "2026-10-29T08:02:16+02:00",
+  "running": {
+    "9202848": {
+      "experiment_id": "NCM-063",
+      "arm": "temporal",
+      "budget_updates": 10000,
+      "time_limit": "10:00:00",
+      "wandb_url": "https://wandb.ai/giladland-university-of-oxford/Principled_BrainNCM/runs/ncm063-temporal-capacity32-s82",
+      "on_node_preflight": "passed"
+    },
+    "9202851": {
+      "experiment_id": "NCM-066",
+      "arm": "pooled",
+      "budget_updates": 10000,
+      "time_limit": "10:00:00",
+      "wandb_url": "https://wandb.ai/giladland-university-of-oxford/Principled_BrainNCM/runs/ncm066-pooled-capacity32-s82",
+      "on_node_preflight": "passed"
+    }
+  },
+  "dependency_gated": {
+    "9202849": "NCM-064 temporal two-epoch all-row pilot afterok NCM-063",
+    "9202852": "NCM-067 pooled two-epoch all-row pilot afterok NCM-066",
+    "9202853": "NCM-068 paired report afterok both pilots"
+  }
+}

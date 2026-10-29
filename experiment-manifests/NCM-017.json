@@ -1,0 +1,141 @@
+{
+  "artifact_root": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-017",
+  "baseline": "The preserved 425-row epoch-152 semantic-vector tables.",
+  "completion_gate": {
+    "source_rows": 425,
+    "train_rows": 340,
+    "validation_rows": 85
+  },
+  "controls": [
+    "geometry-only paired target ADA audit, unavailable to generation"
+  ],
+  "data": {
+    "exact_train_validation_text_overlap": 0,
+    "grouping": "exact target sentence",
+    "length_policy": "GPT-2 tokens plus EOS at most 48; every excluded source row is counted.",
+    "prediction_provenance": "legacy_56xy56zr_session11_exposure_affected",
+    "source_recording": "0:11:Sherlock1:2",
+    "split_audit_path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-017-source-audit.json",
+    "test_path": null,
+    "train_rows": 340,
+    "validation_rows": 85
+  },
+  "evidence_label": "LEGACY_EXPOSURE_AFFECTED_DIAGNOSTIC",
+  "experiment_id": "NCM-017",
+  "frozen_parameters": [
+    "cached 56xy56zr predictions",
+    "GPT-2 tokenizer"
+  ],
+  "no_exact_generation": true,
+  "optimizer": {
+    "name": null,
+    "reason": "deterministic asset preparation"
+  },
+  "parents": {
+    "gpt2_tokenizer": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/xsum/gpt2/tokenizer.json",
+      "required_now": true,
+      "sha256": "8414cab924d8b9b33013f0d221c5862f365ee9be39c5c2bfae8a5a9e970478a6"
+    },
+    "legacy_run_report": {
+      "path": "/data/engs-pnpl/glandau/MEG2SEM/MEG2SEM/utils/models_evaluation/models_outputs/56xy56zr_ep152/wandb_run_eval_report.txt",
+      "required_now": true,
+      "sha256": "05e4d60732b1103e3268241a03376b3c1c86c8dbf785b7ecdfcca0e8fd3f4a0f"
+    },
+    "legacy_validation_summary": {
+      "path": "/data/engs-pnpl/glandau/MEG2SEM/MEG2SEM/utils/models_evaluation/models_outputs/56xy56zr_ep152/validation_summary.csv",
+      "required_now": true,
+      "sha256": "0c7fcebd82857ff82cee12e8550208cc03966d90a08ad36e925b6f2fa9e69723"
+    },
+    "pack_builder": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/scripts/prepare_legacy56_cached_pack.py",
+      "required_now": true,
+      "sha256": "d45e757734c9bb52fe018b2d1d8a00d0f37619c6844ecb01f0dd682490100c64"
+    },
+    "semantic_vectors_0": {
+      "path": "/data/engs-pnpl/glandau/MEG2SEM/MEG2SEM/utils/models_evaluation/models_outputs/56xy56zr_ep152/semantic_vectors_0.csv",
+      "required_now": true,
+      "sha256": "756281ac6ccc26f13484e7dcbe79d5a049c6f70893ad94a763b3d87713080b5b"
+    },
+    "semantic_vectors_1": {
+      "path": "/data/engs-pnpl/glandau/MEG2SEM/MEG2SEM/utils/models_evaluation/models_outputs/56xy56zr_ep152/semantic_vectors_1.csv",
+      "required_now": true,
+      "sha256": "5cd47c0a8b639f3a260a03c797f179e57e8483a8e710a7a46e5423aa6bf3e83b"
+    },
+    "semantic_vectors_2": {
+      "path": "/data/engs-pnpl/glandau/MEG2SEM/MEG2SEM/utils/models_evaluation/models_outputs/56xy56zr_ep152/semantic_vectors_2.csv",
+      "required_now": true,
+      "sha256": "feafd3bf0ce02b19fcc6dc521ed12eb75124f2b95f398e1f6004eaafbba243bd"
+    },
+    "semantic_vectors_3": {
+      "path": "/data/engs-pnpl/glandau/MEG2SEM/MEG2SEM/utils/models_evaluation/models_outputs/56xy56zr_ep152/semantic_vectors_3.csv",
+      "required_now": true,
+      "sha256": "dc6f064772004cb2989b631b6a84db4233f43780d410301b29609b34e011f03a"
+    },
+    "semantic_vectors_4": {
+      "path": "/data/engs-pnpl/glandau/MEG2SEM/MEG2SEM/utils/models_evaluation/models_outputs/56xy56zr_ep152/semantic_vectors_4.csv",
+      "required_now": true,
+      "sha256": "c77f1914fda13253815b311d54489b88c96cd5b3e18aea7c83ca8b66e6961e1f"
+    },
+    "semantic_vectors_5": {
+      "path": "/data/engs-pnpl/glandau/MEG2SEM/MEG2SEM/utils/models_evaluation/models_outputs/56xy56zr_ep152/semantic_vectors_5.csv",
+      "required_now": true,
+      "sha256": "ddba9d9449bd6bd72372fe16a46a5cb5be07cc8711411b2fd18ab3aac9c1a945"
+    },
+    "semantic_vectors_6": {
+      "path": "/data/engs-pnpl/glandau/MEG2SEM/MEG2SEM/utils/models_evaluation/models_outputs/56xy56zr_ep152/semantic_vectors_6.csv",
+      "required_now": true,
+      "sha256": "8a34a2082cb73ab78b6be0133bfec788536e26cc7c727d064fb588135785795f"
+    },
+    "semantic_vectors_7": {
+      "path": "/data/engs-pnpl/glandau/MEG2SEM/MEG2SEM/utils/models_evaluation/models_outputs/56xy56zr_ep152/semantic_vectors_7.csv",
+      "required_now": true,
+      "sha256": "10386b836551748bb32a62d35d2bd58189e33def1b5783606c232663f6e58f9b"
+    },
+    "semantic_vectors_8": {
+      "path": "/data/engs-pnpl/glandau/MEG2SEM/MEG2SEM/utils/models_evaluation/models_outputs/56xy56zr_ep152/semantic_vectors_8.csv",
+      "required_now": true,
+      "sha256": "f8127e6d5972b722ab389cd0ce3dc3d6cc60925f1b7b06ba080c62eca9edefbc"
+    },
+    "semantic_vectors_9": {
+      "path": "/data/engs-pnpl/glandau/MEG2SEM/MEG2SEM/utils/models_evaluation/models_outputs/56xy56zr_ep152/semantic_vectors_9.csv",
+      "required_now": true,
+      "sha256": "1227f6eb75823f44c04a8d7fbd8d545e20f2b1fc615fd5c910b65382166b1a50"
+    },
+    "source_audit": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-017-source-audit.json",
+      "required_now": true,
+      "sha256": "84cddbf61a3196a6ea9ce20e0441781fb4b9475227965c75a511da22e7fa46b4"
+    }
+  },
+  "prerequisites": {},
+  "primary_metric": {
+    "generation_metric": null,
+    "name": "pack integrity and paired predicted-ADA cosine audit"
+  },
+  "principal_change": "Group all repeated rows by exact sentence, assign 80% of unique sentences to training and 20% to development with seed 82, and exclude only targets exceeding NCM's 48-token schedule.",
+  "question": "Can the complete cached 56xy56zr epoch-152 session11 table be converted into an NCM-ready predicted-ADA corpus without sentence leakage or forbidden generation inputs?",
+  "representation_source": "Cached MEG-predicted ADA from frozen 56xy56zr epoch 152.",
+  "schema": "brainncm_experiment_v1",
+  "seeds": {
+    "decoding": null,
+    "split_seed": 82
+  },
+  "selection_rule": "No model selection; deterministic sentence-grouped split fixed before generation.",
+  "stage": "0-legacy-cached-pack",
+  "status": "PLANNED",
+  "success_gate": {
+    "all_425_rows_audited": true,
+    "finite_normalized_predictions": true,
+    "zero_sentence_overlap": true
+  },
+  "test_lock_state": "LOCKED_UNAVAILABLE",
+  "text_exposure_policy": "Target-derived ADA is isolated in a geometry-only artifact. The NCM pack contains only MEG-predicted ADA and target text labels.",
+  "trainable_parameters": [],
+  "wandb": {
+    "group": "NCM-017_legacy56_cached_pack",
+    "project": "Principled_BrainNCM",
+    "run_id": "ncm017-cached-pack",
+    "run_name": "NCM-017 cached 56xy56zr pack"
+  }
+}

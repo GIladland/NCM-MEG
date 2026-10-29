@@ -1,0 +1,300 @@
+{
+  "artifact_root": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-044",
+  "baseline": "The same current NCM-033/034 lineage; all checkpoints and both sessions are fixed before evaluation.",
+  "campaign": "legacy56_sherlock12_fixed_eval_v1",
+  "checkpoints": {
+    "1": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-033/best.pt",
+      "sha256": "3f4c127cf510757eaef1d56cc686abc74e5dc82cf4db12be08af831bef19dc9b",
+      "source_manifest_sha256": "fec337aee7cf1aa0bd9cb7ca8480bc6354c97606eb1013105e7d430bb2d9a7e4"
+    },
+    "10": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-034/epoch_010.pt",
+      "sha256": "56afca9e504c6f73da10f28c40a9863919298cae58e3a424990645d363e28281",
+      "source_manifest_sha256": "c356e8eee099dcc318f2dd750b12be5cd79efb96a3104898896da8dec1486a1f"
+    },
+    "15": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-034/epoch_015.pt",
+      "sha256": "44e00a332a1323d72eb57620ca2fff85ed5f2127683055d9c1e311b3bd1aff19",
+      "source_manifest_sha256": "c356e8eee099dcc318f2dd750b12be5cd79efb96a3104898896da8dec1486a1f"
+    },
+    "5": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-034/epoch_005.pt",
+      "sha256": "2889a8f84d8e2bb73f9673db7c6e9714ae18857f1ac19b5d07ee3405d1533ad4",
+      "source_manifest_sha256": "c356e8eee099dcc318f2dd750b12be5cd79efb96a3104898896da8dec1486a1f"
+    }
+  },
+  "completion_gate": {
+    "checkpoint_epochs": [
+      1,
+      5,
+      10,
+      15
+    ],
+    "panel_rows": 425
+  },
+  "controls": [
+    "matched",
+    "circular",
+    "shuffled",
+    "absent",
+    "mean_prediction",
+    "frequency_prior"
+  ],
+  "data": {
+    "grouping": "within Sherlock1 session",
+    "panel_path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-043/predicted_ada_matched.npz",
+    "prediction_provenance": "encoder_unseen_historically_exposed",
+    "session_rows": {
+      "11": 217,
+      "12": 208
+    },
+    "split_audit_path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-043/audit.json",
+    "test_path": null,
+    "text_overlap_report": "all rows and exact-training-text-disjoint subset",
+    "train_rows": 32602,
+    "training_exclusion": "NCM-033/034 training pack contains no Sherlock1 session 11 or 12 rows",
+    "training_pack": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-020/predicted_ada_matched.npz",
+    "validation_rows": 425
+  },
+  "evidence_label": "ENCODER_UNSEEN_HISTORICALLY_EXPOSED_DIAGNOSTIC",
+  "experiment_id": "NCM-044",
+  "frozen_parameters": [
+    "NCM bridge",
+    "next-concept transformer",
+    "VQ-VAE",
+    "56xy56zr predictions"
+  ],
+  "no_exact_generation": true,
+  "optimizer": {
+    "eval_batch_size": 16,
+    "name": null,
+    "reason": "frozen checkpoint evaluation"
+  },
+  "parents": {
+    "collapse_diagnostics": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/brainncm/collapse_diagnostics.py",
+      "required_now": false,
+      "required_on_cluster": true,
+      "sha256": "ed1bf507f58ac50b426b063b8762a0a523b230229b4a7c0dc603c1faf19ab081"
+    },
+    "epoch_001_checkpoint": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-033/best.pt",
+      "required_now": false,
+      "required_on_cluster": true,
+      "sha256": "3f4c127cf510757eaef1d56cc686abc74e5dc82cf4db12be08af831bef19dc9b"
+    },
+    "epoch_005_checkpoint": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-034/epoch_005.pt",
+      "required_now": false,
+      "required_on_cluster": true,
+      "sha256": "2889a8f84d8e2bb73f9673db7c6e9714ae18857f1ac19b5d07ee3405d1533ad4"
+    },
+    "epoch_010_checkpoint": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-034/epoch_010.pt",
+      "required_now": false,
+      "required_on_cluster": true,
+      "sha256": "56afca9e504c6f73da10f28c40a9863919298cae58e3a424990645d363e28281"
+    },
+    "epoch_015_checkpoint": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-034/epoch_015.pt",
+      "required_now": false,
+      "required_on_cluster": true,
+      "sha256": "44e00a332a1323d72eb57620ca2fff85ed5f2127683055d9c1e311b3bd1aff19"
+    },
+    "evaluator": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/scripts/evaluate_legacy56_sherlock12.py",
+      "required_now": false,
+      "required_on_cluster": true,
+      "sha256": "2b284e531d34ca24d6b061851858197f89802351550ae5f065c574dfc8d254ad"
+    },
+    "launcher": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/evaluate_ncm044_sherlock12.sbatch",
+      "required_now": false,
+      "required_on_cluster": true,
+      "sha256": "aca8eb88a46cfbb09213f7c63658cc54cc4f168b9e1178f904b30fdf244af3e1"
+    },
+    "ncm033_manifest": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/experiment-manifests/NCM-033.json",
+      "required_now": false,
+      "required_on_cluster": true,
+      "sha256": "fec337aee7cf1aa0bd9cb7ca8480bc6354c97606eb1013105e7d430bb2d9a7e4"
+    },
+    "ncm034_manifest": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/experiment-manifests/NCM-034.json",
+      "required_now": false,
+      "required_on_cluster": true,
+      "sha256": "c356e8eee099dcc318f2dd750b12be5cd79efb96a3104898896da8dec1486a1f"
+    },
+    "panel": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-043/predicted_ada_matched.npz",
+      "required_now": false,
+      "required_on_cluster": true,
+      "sha256": "a4bab0fff558636083110924031559b2cc2a0efc7ff95d3f13dfdf45f9d79dcb"
+    },
+    "panel_audit": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-043/audit.json",
+      "required_now": false,
+      "required_on_cluster": true,
+      "sha256": "ff9124eb1339f5894df0b37881aaf25b0a2dcf71c3bc4ad638b28e413a533556"
+    },
+    "panel_manifest": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/experiment-manifests/NCM-043.json",
+      "required_now": false,
+      "required_on_cluster": true,
+      "sha256": "172e3ba9fc6caf24da787048accb23c9b45601987619e30aac9035bbaec70e8c"
+    },
+    "panel_marker": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-043/PASSED.json",
+      "required_now": false,
+      "required_on_cluster": true,
+      "sha256": "e864129f510f19d3d65c6e5b1bf611dcff42ed49da2adf2e099babe4022a6811"
+    },
+    "registration": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/scripts/register_legacy56_sherlock12_eval.py",
+      "required_now": false,
+      "required_on_cluster": true,
+      "sha256": "cbeeb13e436c6438cf671e1d088a487fa97168f5e7fa0d58249a5693bf82edfc"
+    },
+    "scientific_contract": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/experiment-manifests/legacy56_sherlock12_fixed_eval_v1.contract.md",
+      "required_now": false,
+      "required_on_cluster": true,
+      "sha256": "b5697d724d83d3197fc7dfc99305c46c700825993d5c00c143f133328f49f880"
+    },
+    "secondary_metrics": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/brainncm/generation_diagnostics.py",
+      "required_now": false,
+      "required_on_cluster": true,
+      "sha256": "9d024a1475193a33c2a9bfd04b4d951507803a9fe6ed6d37ac9e30bdf0a65fe4"
+    },
+    "soft_prefix": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/brainncm/soft_prefix.py",
+      "required_now": false,
+      "required_on_cluster": true,
+      "sha256": "bf1dfb65c73a53adce02c11922ab59882a2107356c74aa3245cf9aa4b858ab6b"
+    },
+    "strict_metric": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/brainncm/strict_content_words.py",
+      "required_now": false,
+      "required_on_cluster": true,
+      "sha256": "576e7f52b475b7dbca1267616103ce8dbae5c74db35438628db291775ba3624c"
+    },
+    "train_capacity": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/scripts/train_capacity.py",
+      "required_now": false,
+      "required_on_cluster": true,
+      "sha256": "e5819b6b465a8acc63bbd8d1b279dcbd2507be6484600c88ff32c390ab83bdfb"
+    },
+    "train_validation_evaluator": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/scripts/train_validation_pilot.py",
+      "required_now": false,
+      "required_on_cluster": true,
+      "sha256": "83076c9dc6d539924141e09022e060f392cc480f2475bdc8f220bd5ef5c7150b"
+    },
+    "training_pack": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-020/predicted_ada_matched.npz",
+      "required_now": false,
+      "required_on_cluster": true,
+      "sha256": "b5423744f7dfe7effd5d5b0c598222f6895e9e0b3a4cdf2df8062a1be1fe3fdf"
+    },
+    "validator": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/scripts/validate_legacy56_sherlock12.py",
+      "required_now": false,
+      "required_on_cluster": true,
+      "sha256": "b328a401a6cdf8446aa37062d67fdcc24aa336e7e0130d1ab0568f98e7bc69f3"
+    },
+    "xsum_config.yaml": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/xsum/config.yaml",
+      "required_now": false,
+      "required_on_cluster": true,
+      "sha256": "5dee6b7339645a22362f695fbadb27df6e5254db2d3be0bff8516138d95da493"
+    },
+    "xsum_generator.pt": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/xsum/generator.pt",
+      "required_now": false,
+      "required_on_cluster": true,
+      "sha256": "f152f390253de886e46303654f01b9e7a2586e609ba3d6b5e86d5969903b1fd4"
+    },
+    "xsum_gpt2_config.json": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/xsum/gpt2/config.json",
+      "required_now": false,
+      "required_on_cluster": true,
+      "sha256": "0daed7749b4f02b8f76240d5444551d7b08712dab4d0adb8239c56ba823bb7b4"
+    },
+    "xsum_gpt2_merges.txt": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/xsum/gpt2/merges.txt",
+      "required_now": false,
+      "required_on_cluster": true,
+      "sha256": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5"
+    },
+    "xsum_gpt2_tokenizer.json": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/xsum/gpt2/tokenizer.json",
+      "required_now": false,
+      "required_on_cluster": true,
+      "sha256": "8414cab924d8b9b33013f0d221c5862f365ee9be39c5c2bfae8a5a9e970478a6"
+    },
+    "xsum_gpt2_tokenizer_config.json": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/xsum/gpt2/tokenizer_config.json",
+      "required_now": false,
+      "required_on_cluster": true,
+      "sha256": "5e04eb606e3a1583530a42e36c2a6b6615c86f34fe77e44d9ddeb43ff940931f"
+    },
+    "xsum_gpt2_vocab.json": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/xsum/gpt2/vocab.json",
+      "required_now": false,
+      "required_on_cluster": true,
+      "sha256": "196139668be63f3b5d6574427317ae82f612a97c5d1cdaf36ed2256dbf636783"
+    },
+    "xsum_manifest": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/xsum/manifest.json",
+      "required_now": false,
+      "required_on_cluster": true,
+      "sha256": "3289533d75e6422343ac03b0ca5222e00194e2371f62b49d8b3248029d47717a"
+    },
+    "xsum_tokenizer.pt": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/xsum/tokenizer.pt",
+      "required_now": false,
+      "required_on_cluster": true,
+      "sha256": "1f806ddaf8e023d1933e95efeabcaaf99f795576c0a05045f1a0f9389ab34fa7"
+    }
+  },
+  "prerequisites": {},
+  "primary_metric": {
+    "margin": "matched minus maximum registered control",
+    "metric_sha256": "576e7f52b475b7dbca1267616103ce8dbae5c74db35438628db291775ba3624c",
+    "name": "core_lexical_v1 row-macro strict content-word F1"
+  },
+  "principal_change": "Evaluate four frozen training epochs on the corrected 425-row sessions 11/12 predicted-MEG panel.",
+  "question": "Across fixed epochs 1, 5, 10, and 15, do current NCM generations from encoder-unseen sessions 11/12 improve in content and collapse without exceeding registered controls?",
+  "representation_source": "Frozen 56xy56zr epoch-152 MEG-predicted ADA on Sherlock1 sessions 11/12 only.",
+  "schema": "brainncm_experiment_v1",
+  "seeds": {
+    "bootstrap_seed": 82,
+    "decoding": "greedy, CFG off",
+    "parameter_seed": 82,
+    "permutation_seed": 82
+  },
+  "selection_rule": "No selection; report all fixed checkpoints in epoch order.",
+  "stage": "historical-sherlock12-fixed-eval",
+  "status": "PLANNED",
+  "success_gate": {
+    "diagnostic_only": true,
+    "formal_held_meg_claim": false,
+    "threshold": null
+  },
+  "test_lock_state": "OPENED_HISTORICAL_DIAGNOSTIC",
+  "text_exposure_policy": "Panel target text is used only for scoring and target-code teacher-forced loss; generation inputs are predicted ADA or registered controls.",
+  "trainable_parameters": [],
+  "user_override": {
+    "date": "2026-10-27",
+    "request": "ok, so let's see the results on sherlock1 sessions 11/12 from epoch 1 to 15 please",
+    "scope": "Fixed epochs 1,5,10,15; no training, tuning, selection, or untouched-test claim."
+  },
+  "wandb": {
+    "group": "legacy56_sherlock12_fixed_eval_v1",
+    "project": "Principled_BrainNCM",
+    "run_id": "ncm044-sherlock12-e1-e15-s82",
+    "run_name": "NCM-044 fixed epochs 1 5 10 15 on Sherlock1 sessions 11 12"
+  }
+}

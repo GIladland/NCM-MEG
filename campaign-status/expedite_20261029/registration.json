@@ -1,0 +1,80 @@
+{
+  "authorization": "User: expedite its running, what about non pool meg run?",
+  "experiment_id": "NCM-055",
+  "initial_checkpoint": {
+    "bytes": 1283128644,
+    "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-055/resume.pt",
+    "sha256": "57458760ce35d30aa1c939ddde1f948c5d31cde3b0dbea23e06a308ef5e0ea58"
+  },
+  "operation": "scheduler-only acceleration of existing authorized lineages",
+  "parents": {
+    "prefix_launcher": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/ncm055_short_prefix.sbatch",
+      "sha256": "3aeb085f0555e0dc2c2d745968d3a6ce57b96a8d241cfa889b772321b99a02b4"
+    },
+    "prefix_validator": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/scripts/validate_ncm055_short_prefix.py",
+      "sha256": "709e46774d55ec65d6580cf21f1c0c54233ef906bd52cea7cf03cdd33bea456c"
+    },
+    "scientific_launcher": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/train_ncm055_raw_meg_60k_dual_held.sbatch",
+      "sha256": "297fb0d592af81243da3e115cf8ada402cac2e912d0aeb287e71e265ff5bce78"
+    },
+    "scientific_manifest": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/experiment-manifests/NCM-055.json",
+      "sha256": "f95208ba1f6991f5b8d85adb18881308ea36b65205bdd3cce0433bd0f2fbc06d"
+    },
+    "scientific_trainer": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/scripts/train_raw_meg_ncm_60k_dual_held.py",
+      "sha256": "36b0c2886db80f4f6346477655a6bb4d0d7b19165a118845184dbfa99a4755f1"
+    },
+    "scientific_validator": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/scripts/validate_raw_meg_ncm_60k_dual_held.py",
+      "sha256": "57cf7f8ecfa34ad84d8d79a7ddd868ddd935f0b7ebe32f51d6331cfc18ef3aac"
+    }
+  },
+  "prefix": {
+    "cpus": 6,
+    "end_update": 22000,
+    "gpu_constraint": "gpu_sku:L40S|gpu_sku:A100|gpu_sku:H100",
+    "host_memory_gb": 64,
+    "next_job": "9202665",
+    "next_job_end_update": 30000,
+    "start_update": 20000,
+    "submission_safety": "hold next job; submit prefix held; bind original next job afterok prefix; release only after verification",
+    "walltime": "02:00:00"
+  },
+  "preserve": [
+    "original NCM-055 manifest and W&B ID",
+    "model optimizer scheduler all RNG order cursor",
+    "all registered observations and controls",
+    "full60000-update endpoint",
+    "NCM-069 corrected diagnostic continuation",
+    "temporal/pooled model initialization budgets5000/10000/2830 and gate thresholds",
+    "all existing downstream dependencies except insert prefix before9202665"
+  ],
+  "priority_changes": {
+    "nice": 100,
+    "older_own_pending_brainncm_jobs": [
+      "9199990",
+      "9200031",
+      "9200032",
+      "9200237",
+      "9200768"
+    ],
+    "scope": "lower only these older queued NCM branches relative to raw/temporal priorities; preserve every job and scientific budget"
+  },
+  "registered_utc": "2026-10-28T22:27:48.511232+00:00",
+  "retry_policy": "No speculative duplicates, no automatic retry after scientific failure, and no final-test access.",
+  "scientific_change": false,
+  "temporal_pooled_changes": {
+    "basis": "Original raw four-row5000-update fit completed in1h39m on V100; paired cached-row pilot smoke7m24s on L40S. Keep original GPU eligibility and5000-update gates.",
+    "jobs": {
+      "9202847": "NCM-062",
+      "9202850": "NCM-065"
+    },
+    "new_walltime": "02:30:00",
+    "old_walltime": "04:00:00",
+    "on_timeout": "infrastructure incomplete, preserve full checkpoint; no dependent gate promotion"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "evidence/legacy56/source/base.py": "dc488958e97eb3622568ad648a727c2a030eccf2240e4d0510f8edff174e2eb6",
+  "evidence/legacy56/source/libribrain_semantic_dataset.py": "8e984cec728f52e9b2ef0f2bcd77ebd571506f1e9846a3c4982b56ea6dd96b5e",
+  "evidence/legacy56/source/semantic_decoder.py": "c9d0953a291244ed259956faff721d150e4d57d902bc6608ae1834da63b5aa21",
+  "evidence/legacy56/source/semantic_vectors.py": "31d3a1be58f10fac3512cd44612b3763e4786142cd459d95cdee5a6bd3c4b382",
+  "evidence/legacy56/source/train.py": "e6f6ac0a3deaaecb0e8729cd56ea88d8ef48a1d66e7d929ed4013054b2978642"
+}

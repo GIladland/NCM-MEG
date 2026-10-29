@@ -1,0 +1,11 @@
+{
+  "experiment_id": "NCM-076",
+  "failed_attempt_effect": "Temporal W&B run shell initialized; no metric row or local sync state written.",
+  "failure": "Derived temporal held94 slice lacks redundant top-level epoch, update, and manifest fields.",
+  "original_manifest_sha256": "134a384d5ec50cfe583d516b56afebc47dd3f09e1eb7ff06db157aa995957047",
+  "original_uploader_sha256": "47bf64213da9f54c3c8468b44286d50f2f202b8fc4fbe992c41fbf0d0d7e1f59",
+  "repair": "Bind held94 to full400 by exact group, target, and all-condition output projection; validate optional metadata when present.",
+  "revised_uploader_sha256": "0d17cfd04cb94aa87ac16566d7615f125fc98d637e53fe62d4209d6176b393c6",
+  "scientific_change": false,
+  "test_opened": false
+}

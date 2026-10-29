@@ -1,0 +1,101 @@
+{
+  "artifact_root": "/Users/gilad/Desktop/Projects/BrainNCM/artifacts/NCM-090",
+  "bootstrap": {
+    "draws": 20000,
+    "seed": 82,
+    "unit": "paired sentence row; descriptive historically exposed diagnostic only"
+  },
+  "completion_gate": {
+    "conditions": ["matched", "circular", "shuffled", "absent", "mean_prediction", "frequency_prior"],
+    "required": "All 400 rows and six conditions; SBERT cosine, paired intervals and wins, strongest semantic control, per-recording operands, immutable provenance",
+    "rows_per_condition": 400
+  },
+  "controls": ["matched", "circular", "shuffled", "absent", "mean_prediction", "frequency_prior"],
+  "data_fingerprints": {
+    "groups_sha256": "6e6745315edd0c624c2d68582e3e386423c225e1b00e88adbf172c03a722af7f",
+    "references_sha256": "0a6a45251fd8eee9218dbaed6082f49a91c27ca0004f0152da911cb060756009"
+  },
+  "data_policy": {
+    "final_test_access": false,
+    "generation_inputs": "Immutable deterministic eval-mode NCM-069 epoch44 strings generated only from matched raw-MEG predictions or registered controls",
+    "no_calibration_or_selection": true,
+    "no_exact_generation": true,
+    "no_generation": true,
+    "no_training": true,
+    "reference_use": "frozen scorer only"
+  },
+  "evidence_label": "HISTORICALLY_EXPOSED_DETERMINISTIC_POSTHOC_METRIC_DIAGNOSTIC",
+  "experiment_id": "NCM-090",
+  "frozen_parameter_groups": ["all SBERT parameters; all generation models untouched"],
+  "launcher": {
+    "execution": "local CPU scoring with offline cached weights",
+    "python": "/Users/gilad/opt/anaconda3/envs/meg2sem/bin/python",
+    "scheduler_job_id": null
+  },
+  "metric": {
+    "adaptation": "none; public frozen pretrained scorer",
+    "aggregation": "row-macro paired reference/generation cosine; identical references across conditions",
+    "asset_sha256": {
+      "1_Pooling/config.json": "a37f83ada23e7887be6b88f4998927dbeac0038af301553c7cd5461413bf1a56",
+      "README.md": "89a1a9c3290fe58e76c939b578c48a14331dc7bfcaaf5a53102adb183da6f96a",
+      "config.json": "d46a3e04ded82bba22528424480697d394eeda6a27484e08c5bb2bdf5906cfa0",
+      "config_sentence_transformers.json": "061ca9d39661d6c6d6de5ba27f79a1cd5770ea247f8d46412a68a498dc5ac9f3",
+      "model.safetensors": "78c0197b6159d92658e319bc1d72e4c73a9a03dd03815e70e555c5ef05615658",
+      "modules.json": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf",
+      "sentence_bert_config.json": "cabfacded9272091a06ff595a46ef027a76ddf4ac9e77d0fcf11c605748f1667",
+      "special_tokens_map.json": "9ef40e9c160511bf3f46ceb71f1471dafa1e9473d5120bb816c36b2efa75f8ba",
+      "tokenizer.json": "b8be2c30ba5dd723a6d5ee26d013da103d5408d92ddcb23747622f9e48f1d842",
+      "tokenizer_config.json": "67f2ff7e223518e729869bb3a70f0caf8368fe549383fc11cfe2dfb42fffc268",
+      "vocab.txt": "dbd90cb94e2247bd4d4ccaecbf616d2290e66691d7d5e5bb81f063c2d0649ada"
+    },
+    "batch_size": 32,
+    "cpu_threads": 4,
+    "device": "cpu",
+    "dtype": "float32 embeddings; float64 cosine accumulation",
+    "embedding_dimension": 768,
+    "max_seq_length": 384,
+    "model_id": "sentence-transformers/all-mpnet-base-v2",
+    "model_revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+    "model_snapshot": "/Users/gilad/.cache/huggingface/hub/models--sentence-transformers--all-mpnet-base-v2/snapshots/e8c3b32edf5434bc2275fc9bab85f82640a19130",
+    "name": "SBERT sentence cosine similarity",
+    "normalize_embeddings": true,
+    "pooling": "checkpoint-defined attention-mask mean pooling then L2 normalization"
+  },
+  "optimizer": null,
+  "parent_artifact": {
+    "epoch": 44,
+    "experiment_id": "NCM-069",
+    "generation_manifest_sha256": "9314708827660e3e9329e179c46498c84516913bc66de06a0f77a89b4a56d40b",
+    "path": "/Users/gilad/Desktop/Projects/BrainNCM/artifacts/NCM-089/input_ncm069_full400_epoch044.json",
+    "rows": 400,
+    "sha256": "1c002b55f8dcba9d2e759fcaaaf40c22d59b427a275c5db6c58f59fff70c68c2",
+    "update": 62260
+  },
+  "prerequisites": {
+    "metric_recipe": "Frozen NCM-072 all-mpnet-base-v2 checkpoint-defined mean pooling and L2 normalization",
+    "parent_generation": "Complete deterministic eval-mode epoch44 panel with all 400 rows and six conditions"
+  },
+  "primary_metric": "Strict content-word F1 relative to the strongest registered control remains primary; SBERT is secondary only.",
+  "principal_change": "Add frozen SBERT cosine scoring to immutable deterministic NCM-069 epoch44 strings; no training, generation, selection, calibration, or stopping action.",
+  "question": "For the best observed deterministic direct-60k checkpoint, what is SBERT similarity for matched versus shuffled and every registered control?",
+  "registration_date": "2026-10-29",
+  "seeds": {"bootstrap_seed": 82, "generation_seed": "unchanged NCM-069 seed82 deterministic strings", "parameter_seed": 82},
+  "selection_role": "diagnostic_only_never_selects_or_stops",
+  "source": {
+    "path": "/Users/gilad/Desktop/Projects/BrainNCM/scripts/score_ncm069_epoch44_sbert.py",
+    "sha256": "7d1b90fc41b5a48806f54982b6b98f87d4e997c6633a1c8cddcd472e92c7ab38"
+  },
+  "stage": "posthoc_metric_diagnostic",
+  "status": "REGISTERED",
+  "strict_definition_sha256": "576e7f52b475b7dbca1267616103ce8dbae5c74db35438628db291775ba3624c",
+  "test_lock_state": "CLOSED",
+  "text_exposure_policy": "All 400 rows are historical development-exposed; references are scorer-only and never generation inputs.",
+  "trainable_parameter_groups": [],
+  "wandb": {
+    "group": "NCM-090-posthoc-metric",
+    "logging": "manifest-bound local JSON artifacts",
+    "project": "Principled_BrainNCM",
+    "run_id": "ncm090-direct-e44-sbert",
+    "run_name": "NCM-090 direct deterministic epoch44 SBERT all controls"
+  }
+}

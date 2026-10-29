@@ -1,0 +1,46 @@
+{
+  "campaign": "pooled_bilateral5s_epoch50_v1",
+  "contract_sha256": "3f234f4ef2c96b6fff836768ec8e14195ceed1dea000bf4af974b0e2fc54fd61",
+  "historical_evidence": "PBD-017 defined the exact bilateral five-second crop but did not establish a robust gain; later PBD-030/031 five-second prefix/suffix arms did not improve PBD-026.",
+  "ncm077_audit_execution": {
+    "execution": "Direct hash/metadata-only login-node audit; no model computation or generation.",
+    "original_scheduler_job": 9206696,
+    "original_scheduler_job_disposition": "Canceled while held with zero runtime after direct audit passed.",
+    "result": "PASSED",
+    "validation_rows_generated": 0
+  },
+  "manifest_sha256": {
+    "NCM-077": "40009b2153c53f9c1f74d9cea0a8758247f8eb92ec60cff5ee01796589813b8d",
+    "NCM-078": "9df42e268214bb70059dd8f3ffa894c9b18d375bbc9c245d269a7922f62baf1d",
+    "NCM-079": "aa8a7194b28bee271f6eed5655e01d1c7bc45b70130174be8e6691895402c453",
+    "NCM-080": "b2368b257bd3b25651973ee59cc56bc661ceff1f3e8006a564aeaeec0cb70196",
+    "NCM-081": "b140fe9c749483aec8ff44162eb6ca19d8418ae8b4c632bdbd388eaa8bb90436"
+  },
+  "model_principal_change": "Add five seconds before and after the existing raw-MEG crop while retaining NCM-067 pooled-memory cross-attention.",
+  "ncm082_registration": "Deferred fail-closed until NCM-081 epoch2 exists; a standard-QoS dependent controller will hash-bind its exact full state before submitting the epoch3-50 continuation.",
+  "permutation_selection": "An epoch is eligible only if matched strict F1 exceeds both circular and shuffled. Eligible epochs are selected by strongest-registered-control margin, then matched F1, then earliest epoch.",
+  "qos": "standard",
+  "released": true,
+  "schedule": "Fresh cosine horizon60000 with 0.1 floor; fixed maximum epoch50/update70750; no extension or outcome-dependent stopping.",
+  "scheduler_acceleration": {
+    "NCM-078": "Pending smoke only: move to standard-QoS interactive, 30 minutes, 3 CPUs and 24GB host RAM to use an otherwise idle GPU; scientific two-update budget unchanged."
+  },
+  "scheduler_jobs": [
+    {"experiment_id": "NCM-077", "job_id": 9206696, "afterok": null, "disposition": "canceled held zero-runtime after direct audit passed"},
+    {"experiment_id": "NCM-078", "job_id": 9206697, "afterok": null, "runtime_gate": "artifacts/NCM-077/READY.json"},
+    {"experiment_id": "NCM-079", "job_id": 9206698, "afterok": 9206697},
+    {"experiment_id": "NCM-080", "job_id": 9206699, "afterok": 9206698},
+    {"experiment_id": "NCM-081", "job_id": 9206700, "afterok": 9206699},
+    {"experiment_id": "NCM-082-registration-controller", "job_id": 9206701, "afterok": 9206700}
+  ],
+  "stage_chain": [
+    "NCM-077 raw-asset audit",
+    "NCM-078 two-update smoke",
+    "NCM-079 independent four-row fitted gate",
+    "NCM-080 independent 32-row fitted gate",
+    "NCM-081 independent two-epoch long-context pilot",
+    "NCM-082 exact NCM-081 continuation through epoch50"
+  ],
+  "test_lock_state": "LOCKED_UNAVAILABLE",
+  "user_authorization": "Try pooled conditioning with five seconds of MEG prefix and suffix, a 60k schedule, no more than50 epochs, expediting if needed."
+}

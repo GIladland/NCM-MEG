@@ -1,0 +1,39 @@
+{
+  "verified_at": "2026-10-29T08:15:00+02:00",
+  "active": {
+    "9202666": {
+      "state": "RUNNING",
+      "partition": "short",
+      "qos": "standard",
+      "node": "htc-g071",
+      "time_limit": "06:00:00",
+      "action": "unchanged"
+    }
+  },
+  "pending_chain": {
+    "9202667": {
+      "state": "PENDING/Dependency",
+      "dependency": "afterok:9202666",
+      "partition": "interactive",
+      "qos": "standard",
+      "time_limit": "04:00:00",
+      "endpoint_update": 50000
+    },
+    "9202668": {
+      "state": "PENDING/Dependency",
+      "dependency": "afterok:9202667",
+      "partition": "interactive",
+      "qos": "standard",
+      "time_limit": "04:00:00",
+      "endpoint_update": 60000
+    },
+    "9202943": {
+      "experiment_id": "NCM-069",
+      "state": "PENDING/Dependency",
+      "dependency": "afterok:9202668",
+      "partition": "interactive",
+      "qos": "standard",
+      "time_limit": "04:00:00"
+    }
+  }
+}

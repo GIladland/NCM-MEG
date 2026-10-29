@@ -1,0 +1,122 @@
+<div id="direct60k-unique-fraction" class="direct60k-viz">
+  <h2>Direct-60k unique-output fraction</h2>
+  <div class="text-small text-muted">Epochs 1–42 used dropout-active inference; the valid deterministic curve begins at epoch 43.</div>
+  <div class="direct60k-chart"></div>
+  <div class="sr-only">The archived dropout-active unique fraction rose from 77.5 percent at epoch 1 to 91.75 percent at epoch 40. These values are not deterministic. Corrected deterministic values are 59 percent at epoch 43 and 62.5 percent at epoch 44.</div>
+</div>
+
+<style>
+  #direct60k-unique-fraction { width: 100%; color: var(--foreground); }
+  #direct60k-unique-fraction h2 { margin: 0 0 4px 0; }
+  #direct60k-unique-fraction .direct60k-chart { width: 100%; margin-top: 12px; }
+  #direct60k-unique-fraction .chart-frame,
+  #direct60k-unique-fraction .grid-line,
+  #direct60k-unique-fraction .correction-line { stroke: var(--border); fill: none; }
+  #direct60k-unique-fraction .grid-line { opacity: 0.6; }
+  #direct60k-unique-fraction .correction-line { stroke-dasharray: 4 4; stroke-width: 1.5; }
+  #direct60k-unique-fraction .archived-line { stroke: var(--viz-series-2); stroke-width: 2; stroke-dasharray: 5 4; fill: none; }
+  #direct60k-unique-fraction .corrected-line { stroke: var(--viz-series-1); stroke-width: 2.5; fill: none; }
+  #direct60k-unique-fraction .archived-point { fill: var(--viz-series-2); }
+  #direct60k-unique-fraction .corrected-point { fill: var(--viz-series-1); }
+  #direct60k-unique-fraction svg text { fill: var(--foreground); font-size: 12px; font-weight: 400; }
+  #direct60k-unique-fraction svg text.muted { fill: var(--muted-foreground); }
+  #direct60k-unique-fraction svg text.value-label { font-weight: 500; }
+</style>
+
+<script>
+(() => {
+  const root = document.getElementById('direct60k-unique-fraction');
+  const host = root.querySelector('.direct60k-chart');
+  const archived = [
+    [1,.775],[2,.8275],[3,.8075],[4,.8325],[5,.8475],[6,.8425],[7,.8425],[8,.8525],[9,.8575],[10,.8725],
+    [11,.865],[12,.8575],[13,.8725],[14,.87],[15,.915],[16,.8525],[17,.85],[18,.8375],[19,.9125],[20,.87],
+    [21,.8625],[22,.8875],[23,.8925],[24,.9025],[25,.8975],[26,.865],[27,.8775],[28,.9],[29,.88],[30,.9075],
+    [31,.91],[32,.92],[33,.905],[34,.895],[35,.8625],[36,.8875],[37,.9075],[38,.92],[39,.905],[40,.9175],
+    [41,.9075],[42,.9125]
+  ].map(([epoch, fraction]) => ({epoch, fraction}));
+  const corrected = [
+    {epoch: 43, fraction: .59, outputs: 236},
+    {epoch: 44, fraction: .625, outputs: 250}
+  ];
+  const ns = 'http://www.w3.org/2000/svg';
+  const make = (name, attrs = {}) => {
+    const node = document.createElementNS(ns, name);
+    Object.entries(attrs).forEach(([key, value]) => node.setAttribute(key, value));
+    return node;
+  };
+  const label = (parent, value, attrs = {}) => {
+    const node = make('text', attrs);
+    node.textContent = value;
+    parent.appendChild(node);
+    return node;
+  };
+
+  function draw() {
+    host.replaceChildren();
+    const width = Math.max(320, Math.floor(host.getBoundingClientRect().width || 736));
+    const height = width < 480 ? 320 : 350;
+    const margin = {top: 34, right: 32, bottom: 58, left: 70};
+    const innerWidth = width - margin.left - margin.right;
+    const innerHeight = height - margin.top - margin.bottom;
+    const svg = make('svg', {
+      viewBox: `0 0 ${width} ${height}`,
+      width: '100%',
+      role: 'img',
+      'aria-labelledby': 'direct60k-chart-title direct60k-chart-desc'
+    });
+    const title = make('title', {id: 'direct60k-chart-title'});
+    title.textContent = 'Unique-output fraction across the direct-60k trajectory';
+    svg.appendChild(title);
+    const desc = make('desc', {id: 'direct60k-chart-desc'});
+    desc.textContent = 'A dashed dropout-active series covers epochs 1 through 42. A separate solid deterministic series covers epochs 43 and 44.';
+    svg.appendChild(desc);
+
+    const x = epoch => margin.left + ((epoch - 1) / 43) * innerWidth;
+    const yMin = .55;
+    const yMax = .95;
+    const y = value => margin.top + (yMax - value) / (yMax - yMin) * innerHeight;
+    svg.appendChild(make('rect', {
+      x: margin.left, y: margin.top, width: innerWidth, height: innerHeight,
+      class: 'chart-frame', 'data-chart-frame': ''
+    }));
+
+    [.6,.7,.8,.9].forEach(value => {
+      const py = y(value);
+      svg.appendChild(make('line', {x1: margin.left, x2: margin.left + innerWidth, y1: py, y2: py, class: 'grid-line'}));
+      label(svg, `${Math.round(value * 100)}%`, {x: margin.left - 10, y: py + 4, 'text-anchor': 'end', class: 'muted'});
+    });
+    const ticks = width < 480 ? [1,10,20,30,40] : [1,5,10,15,20,25,30,35,40,44];
+    ticks.forEach(epoch => label(svg, String(epoch), {
+      x: x(epoch), y: margin.top + innerHeight + 24, 'text-anchor': 'middle', class: 'muted'
+    }));
+    label(svg, 'Completed epoch', {
+      x: margin.left + innerWidth / 2, y: height - 10, 'text-anchor': 'middle',
+      class: 'axis-title', 'data-axis': 'x'
+    });
+    const yTitle = label(svg, 'Unique-output fraction', {
+      x: 17, y: margin.top + innerHeight / 2, 'text-anchor': 'middle',
+      class: 'axis-title', 'data-axis': 'y'
+    });
+    yTitle.setAttribute('transform', `rotate(-90 17 ${margin.top + innerHeight / 2})`);
+
+    const pathFor = values => values.map((point, index) => `${index ? 'L' : 'M'} ${x(point.epoch)} ${y(point.fraction)}`).join(' ');
+    svg.appendChild(make('path', {d: pathFor(archived), class: 'archived-line'}));
+    archived.forEach(point => svg.appendChild(make('circle', {cx: x(point.epoch), cy: y(point.fraction), r: 2.2, class: 'archived-point'})));
+    svg.appendChild(make('path', {d: pathFor(corrected), class: 'corrected-line'}));
+    corrected.forEach(point => svg.appendChild(make('circle', {cx: x(point.epoch), cy: y(point.fraction), r: 5, class: 'corrected-point'})));
+
+    const correctionX = x(42.5);
+    svg.appendChild(make('line', {x1: correctionX, x2: correctionX, y1: margin.top, y2: margin.top + innerHeight, class: 'correction-line'}));
+    label(svg, 'eval mode fixed', {x: correctionX - 5, y: margin.top + 14, 'text-anchor': 'end', class: 'muted'});
+    label(svg, '77.5%', {x: x(1) + 6, y: y(.775) - 10, 'text-anchor': 'start', class: 'value-label'});
+    label(svg, '91.8% at epoch 40', {x: x(40) - 5, y: y(.9175) - 10, 'text-anchor': 'end', class: 'value-label'});
+    label(svg, '59.0%', {x: x(43) - 5, y: y(.59) + 18, 'text-anchor': 'end', class: 'value-label'});
+    label(svg, '62.5%', {x: x(44) - 5, y: y(.625) - 10, 'text-anchor': 'end', class: 'value-label'});
+    label(svg, 'dropout-active archive', {x: x(22), y: margin.top + 16, 'text-anchor': 'middle', class: 'muted'});
+    host.appendChild(svg);
+  }
+
+  draw();
+  new ResizeObserver(draw).observe(host);
+})();
+</script>

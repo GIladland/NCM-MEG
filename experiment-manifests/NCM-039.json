@@ -1,0 +1,265 @@
+{
+  "adaptation": {
+    "mode": "transformer_contrastive"
+  },
+  "artifact_root": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-039",
+  "baseline": "Released XSum NCM plus fresh ADA bridge, with the same full-transformer adaptation recipe as NCM-033/034.",
+  "campaign": "legacy56_contrastive_v1",
+  "checkpoint_interval_updates": 500,
+  "checkpoint_policy": "Atomic full model/optimizer/RNG/order/cursor state every 500 updates and evaluation; selected and last retained.",
+  "collapse_diagnostics": {
+    "measures": [
+      "unique_output_fraction",
+      "effective_modes",
+      "top_mode_concentration",
+      "adjacent_repetition"
+    ],
+    "required_each_evaluation": true
+  },
+  "completion_gate": {
+    "early_stopping": false,
+    "evaluation_updates": [
+      1,
+      2
+    ],
+    "optimizer_updates": 2
+  },
+  "contrastive_objective": {
+    "apply_to_condition_dropped_rows": false,
+    "loss": "relu(0.20 + matched_token_nll - shuffled_token_nll)",
+    "loss_margin": 0.2,
+    "negative": "fixed seed-82 within-recording shuffled predicted ADA",
+    "weight": 0.2
+  },
+  "controls": [
+    "matched",
+    "circular",
+    "shuffled",
+    "absent",
+    "mean_prediction",
+    "frequency_prior"
+  ],
+  "data": {
+    "capacity_rows_path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-020-inventory-v2/capacity4_source_rows.npy",
+    "eligibility": "GPT-2 tokens including EOS <=48; no target truncation",
+    "excluded_sessions_access": "closed in this campaign; historically exposed",
+    "excluded_sherlock1_sessions": [
+      11,
+      12
+    ],
+    "grouping": "complete recording; one seed-82 SHA-selected development recording per book",
+    "predicted_pack": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-020/predicted_ada_matched.npz",
+    "prediction_provenance": "legacy_encoder_in_sample_training_recordings",
+    "rows_fingerprint": "180a3091c3b639a67dbf71933faecaccab79dc310f81f85df1355dbfb2e9ce4b",
+    "split_audit_path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-020/audit.json",
+    "test_path": null,
+    "text_overlap_policy": "Purge normalized exact text and >=.8 five-gram Jaccard (>=8 words) from training against development",
+    "train_rows": 32602,
+    "validation_rows": 3403
+  },
+  "evidence_label": "LEGACY_EXPOSURE_AFFECTED_DIAGNOSTIC",
+  "experiment_id": "NCM-039",
+  "frozen_parameters": [
+    "56xy56zr MEG encoder",
+    "GPT-2 pre-tokenizer",
+    "entire VQ text autoencoder and codebooks"
+  ],
+  "no_exact_generation": true,
+  "optimizer": {
+    "amp": false,
+    "batch_size": 8,
+    "bridge_learning_rate": 0.0003,
+    "capacity_accumulation": "full panel per optimizer update via microbatches of 8",
+    "condition_dropout": 0.1,
+    "eval_batch_size": 16,
+    "gradient_clip_norm": 1.0,
+    "inference_batch_size": 45,
+    "name": "AdamW",
+    "ncm_learning_rate": 1e-05,
+    "weight_decay": 0.01
+  },
+  "parents": {
+    "capacity_rows": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-020-inventory-v2/capacity4_source_rows.npy",
+      "required_now": true,
+      "sha256": "9e59b988494a6703c9d86caede9a3c745d0fd68ab7f0ccd2046789dd940b69db"
+    },
+    "collapse_diagnostics": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/brainncm/collapse_diagnostics.py",
+      "required_now": true,
+      "sha256": "ed1bf507f58ac50b426b063b8762a0a523b230229b4a7c0dc603c1faf19ab081"
+    },
+    "contract": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/experiment-manifests/legacy56_contrastive_v1.contract.md",
+      "required_now": true,
+      "sha256": "d49dd0899eb80ea3b5d7c1acb07b27b027e2a12cc41e3b50cc031c26166148aa"
+    },
+    "export_manifest": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/experiment-manifests/NCM-020.json",
+      "required_now": true,
+      "sha256": "db647ef0567f3fea997cb61a92247ffa3ddfda40bacd7cca4d3c3dacbd4eb458"
+    },
+    "export_marker": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-020/PASSED.json",
+      "required_now": true,
+      "sha256": "083c5180c0f07ac9af04c5e426c291f76c2268c0c15820788b8b858a27ea57e0"
+    },
+    "launcher_template": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/legacy56_contrastive_gate.template",
+      "required_now": true,
+      "sha256": "c13391ade44540faf9669ee2191488b141468c435af8fb7940578a90d134aba5"
+    },
+    "ncm_models_next_concept.py": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/vendor/ncm/models/next_concept.py",
+      "required_now": true,
+      "sha256": "4a1c483ca3b3522adb5ee754db4917c96ce08a82e992679ad7ed79e8f8c8da9b"
+    },
+    "ncm_models_quant.py": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/vendor/ncm/models/quant.py",
+      "required_now": true,
+      "sha256": "5fd16053a826a5a0af580715a79bb03dc3eea49669514969c1086c445e9c9e2b"
+    },
+    "ncm_models_vqvae.py": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/vendor/ncm/models/vqvae.py",
+      "required_now": true,
+      "sha256": "9873af280da08ca39360388f652f993f17ace761a751ffa812caa706f66f592b"
+    },
+    "predicted_pack": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-020/predicted_ada_matched.npz",
+      "required_now": true,
+      "sha256": "b5423744f7dfe7effd5d5b0c598222f6895e9e0b3a4cdf2df8062a1be1fe3fdf"
+    },
+    "prefix": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/brainncm/soft_prefix.py",
+      "required_now": true,
+      "sha256": "bf1dfb65c73a53adce02c11922ab59882a2107356c74aa3245cf9aa4b858ab6b"
+    },
+    "queue_workflow": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/scripts/queue_legacy56_contrastive.py",
+      "required_now": true,
+      "sha256": "e5af72938521b5f19325432f871513c369130f799e784d12fb555d5ca86187c7"
+    },
+    "registration": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/scripts/register_legacy56_contrastive.py",
+      "required_now": true,
+      "sha256": "7ed373b73f24a0c5abbdf73f4d2fac5ec197f507017435d203df7baeb1fe9c05"
+    },
+    "split_audit": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-020/audit.json",
+      "required_now": true,
+      "sha256": "049c2744ecbcbcc213fdbf57321cc076f903764edc16b84658768174f247aeec"
+    },
+    "strict_metric": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/brainncm/strict_content_words.py",
+      "required_now": true,
+      "sha256": "576e7f52b475b7dbca1267616103ce8dbae5c74db35438628db291775ba3624c"
+    },
+    "trainer": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/scripts/train_legacy56_contrastive.py",
+      "required_now": true,
+      "sha256": "6178e628bf7b26676f96d85fcaf66b806a5c2fc26e39e5648cc64d290a43f53e"
+    },
+    "validator": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/scripts/validate_legacy56_contrastive.py",
+      "required_now": true,
+      "sha256": "3819ffde17deac15d9fd6b7042e6b5e286a8c27fbcf47b504bfdfd1641dfb50a"
+    },
+    "xsum_config.yaml": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/xsum/config.yaml",
+      "required_now": true,
+      "sha256": "5dee6b7339645a22362f695fbadb27df6e5254db2d3be0bff8516138d95da493"
+    },
+    "xsum_generator.pt": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/xsum/generator.pt",
+      "required_now": true,
+      "sha256": "f152f390253de886e46303654f01b9e7a2586e609ba3d6b5e86d5969903b1fd4"
+    },
+    "xsum_gpt2_config.json": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/xsum/gpt2/config.json",
+      "required_now": true,
+      "sha256": "0daed7749b4f02b8f76240d5444551d7b08712dab4d0adb8239c56ba823bb7b4"
+    },
+    "xsum_gpt2_merges.txt": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/xsum/gpt2/merges.txt",
+      "required_now": true,
+      "sha256": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5"
+    },
+    "xsum_gpt2_tokenizer.json": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/xsum/gpt2/tokenizer.json",
+      "required_now": true,
+      "sha256": "8414cab924d8b9b33013f0d221c5862f365ee9be39c5c2bfae8a5a9e970478a6"
+    },
+    "xsum_gpt2_tokenizer_config.json": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/xsum/gpt2/tokenizer_config.json",
+      "required_now": true,
+      "sha256": "5e04eb606e3a1583530a42e36c2a6b6615c86f34fe77e44d9ddeb43ff940931f"
+    },
+    "xsum_gpt2_vocab.json": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/xsum/gpt2/vocab.json",
+      "required_now": true,
+      "sha256": "196139668be63f3b5d6574427317ae82f612a97c5d1cdaf36ed2256dbf636783"
+    },
+    "xsum_manifest": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/xsum/manifest.json",
+      "required_now": true,
+      "sha256": "3289533d75e6422343ac03b0ca5222e00194e2371f62b49d8b3248029d47717a"
+    },
+    "xsum_tokenizer.pt": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/xsum/tokenizer.pt",
+      "required_now": true,
+      "sha256": "1f806ddaf8e023d1933e95efeabcaaf99f795576c0a05045f1a0f9389ab34fa7"
+    }
+  },
+  "prerequisites": {
+    "export": {
+      "allowed_status": [
+        "PASSED"
+      ],
+      "marker": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-020/PASSED.json",
+      "required": true
+    }
+  },
+  "primary_metric": {
+    "margin": "matched minus max of every registered control",
+    "metric_sha256": "576e7f52b475b7dbca1267616103ce8dbae5c74db35438628db291775ba3624c",
+    "name": "core_lexical_v1 row-macro strict content-word F1"
+  },
+  "principal_change": "Add a fixed hinge ranking loss requiring matched predicted ADA to yield lower target-code NLL than a seeded shuffled predicted ADA.",
+  "question": "Does explicit matched-versus-shuffled likelihood ranking reduce NCM collapse and improve row-specific generation?",
+  "representation_source": "56xy56zr epoch152 MEG-predicted ADA only",
+  "schema": "brainncm_experiment_v1",
+  "seeds": {
+    "contrastive_permutation_seed": 82,
+    "decoding": "greedy, CFG off",
+    "parameter_seed": 82,
+    "permutation_seed": 82
+  },
+  "selection_rule": "Greatest worst-control margin, then matched strict F1, then earliest completed cursor; no fitted weights carried between stages.",
+  "source_revision": {
+    "ncm": "c70274273f489abc73832b2b98584a8483b6b203",
+    "source_hashes": "parents"
+  },
+  "stage": "1-legacy56-contrastive",
+  "status": "PLANNED",
+  "success_gate": {
+    "diagnostic_only": true,
+    "formal_stage3_pass": false,
+    "point_signal": {
+      "matched_strict_f1_min": 0.05,
+      "positive_recording_majority": true,
+      "worst_control_margin_min": 0.02
+    }
+  },
+  "test_lock_state": "LOCKED_UNAVAILABLE",
+  "text_exposure_policy": "Training text supplies teacher-forced VQ-code labels only. Development targets are scorer-only. Exact ADA is unavailable.",
+  "trainable_parameters": [
+    "all ADASoftPrefix parameters",
+    "all NCM next-concept transformer parameters"
+  ],
+  "wandb": {
+    "group": "legacy56_contrastive_v1",
+    "project": "Principled_BrainNCM",
+    "run_id": "ncm039-legacy56-contrastive-s82",
+    "run_name": "NCM-039 contrastive predicted-MEG NCM 1-legacy56-contrastive"
+  }
+}

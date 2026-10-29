@@ -1,0 +1,22 @@
+[
+  {
+    "experiment_id": "NCM-058",
+    "job_id": "9202672",
+    "depends_on": "9199797",
+    "minimum_complete_epochs": 50,
+    "maximum_registered_epochs": 100,
+    "stopping": "five consecutive completed epochs jointly flat in matched strict F1, strongest-control margin and validation code loss",
+    "manifest_sha256": "4c971db7c3320d944081638685d4f1f9562f268f767ee4d1de64b72c1924b701",
+    "automatic_successful_segment_continuation": true
+  },
+  {
+    "experiment_id": "NCM-059",
+    "job_id": "9202673",
+    "depends_on": "9202668",
+    "minimum_complete_epochs": 50,
+    "maximum_registered_epochs": 100,
+    "stopping": "five consecutive completed epochs jointly flat in matched strict F1, strongest-control margin and validation code loss",
+    "manifest_sha256": "b5ab95ad903c7fc60203dcc739a89a0d563cff98fd5471d034e57f0de0d36d85",
+    "automatic_successful_segment_continuation": true
+  }
+]

@@ -1,0 +1,150 @@
+{
+  "artifact_root": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-046",
+  "baseline": "Fixed NCM-034 epoch-20 bridge/NCM state; fresh PBD-038 conformer architecture; frozen XSum VQ-VAE.",
+  "campaign": "raw_meg_conformer_ncm_60k_v1",
+  "completion_gate": {
+    "unresolved_overlap": 0,
+    "written_audit": true
+  },
+  "controls": [
+    "matched",
+    "within_recording_circular",
+    "within_recording_shuffled",
+    "absent",
+    "train_prediction_mean",
+    "frequency_prior"
+  ],
+  "data": {
+    "assets": "/data/engs-pnpl/glandau/elf-cache/pbd001_simple_sentence_meg2sem_20261018",
+    "excluded_sherlock1_sessions": [
+      11,
+      12
+    ],
+    "held_report": "Sherlock1 sessions11/12 only",
+    "held_role": "historical diagnostic; not untouched final test",
+    "token_rule": "GPT-2 tokens including EOS <=48"
+  },
+  "evidence_label": "HISTORICALLY_DEVELOPMENT_EXPOSED_SHERLOCK11_12_DIAGNOSTIC",
+  "experiment_id": "NCM-046",
+  "frozen_parameters": [
+    "VQ text autoencoder",
+    "VQ codebooks",
+    "GPT-2 tokenizer"
+  ],
+  "no_exact_generation": true,
+  "parents": {
+    "conformer_source": {
+      "path": "/data/engs-pnpl/glandau/MEG2SEM/MEG2SEM/brainmagick/brain_model.py",
+      "required_now": true,
+      "sha256": "130b5ff689fb0e567eb44ea6b7f68f21c276a2ac27c4e6469e3c49b295baba4d"
+    },
+    "launcher": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/prepare_ncm046_raw_meg_stage0.sbatch",
+      "required_now": true,
+      "sha256": "02903d433926a6fd594bd861b8085013f0e4ad92b19d32e798bfe5d3ea85575f"
+    },
+    "ncm034_epoch20": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-034/epoch_020.pt",
+      "required_now": true,
+      "sha256": "909f2301b4b93c68fa0126fda3af6f1d3648a9a90ba71bed9e4ea58e26abd820"
+    },
+    "ncm034_manifest": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/experiment-manifests/NCM-034.json",
+      "required_now": true,
+      "sha256": "c356e8eee099dcc318f2dd750b12be5cd79efb96a3104898896da8dec1486a1f"
+    },
+    "raw_asset_audit": {
+      "path": "/data/engs-pnpl/glandau/elf-cache/pbd001_simple_sentence_meg2sem_20261018/audit.json",
+      "required_now": true,
+      "sha256": "44004812655eace435660a9c5740c71a60dd1e75ebc6adfe77483b149196ddcf"
+    },
+    "raw_metadata": {
+      "path": "/data/engs-pnpl/glandau/elf-cache/pbd001_simple_sentence_meg2sem_20261018/metadata.npz",
+      "required_now": true,
+      "sha256": "ec857fb37236c60b1502fcd74ff9a571b85548432ec0fc13e81432ee811b9daa"
+    },
+    "raw_signals_manifest": {
+      "path": "/data/engs-pnpl/glandau/elf-cache/pbd001_simple_sentence_meg2sem_20261018/signals.json",
+      "required_now": true,
+      "sha256": "f468cf391250d9b797505d0357c55b9c8f5d06423e87b2ea39fce2b4b7c9f8be"
+    },
+    "raw_train_indices": {
+      "path": "/data/engs-pnpl/glandau/elf-cache/pbd001_simple_sentence_meg2sem_20261018/train_indices.npy",
+      "required_now": true,
+      "sha256": "9e7f1a533144244a044a5ea265427b46e16ba2dc645d5a2bc69d5c0fe8def36b"
+    },
+    "raw_validation_indices": {
+      "path": "/data/engs-pnpl/glandau/elf-cache/pbd001_simple_sentence_meg2sem_20261018/validation_indices.npy",
+      "required_now": true,
+      "sha256": "8532e9df02c862af231adac067f729dd4ec5c489ab0ec1972bb944e7d8581beb"
+    },
+    "registration": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/scripts/register_raw_meg_ncm_60k.py",
+      "required_now": true,
+      "sha256": "c4e47eb4dc4805cfccbcf11afae2c68d4024ea43a08c0f52517cf3f19dac243e"
+    },
+    "scientific_contract": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/experiment-manifests/raw_meg_conformer_ncm_60k_v1.contract.md",
+      "required_now": true,
+      "sha256": "14623b1fba3b9d0647866370e2d9211c277a79aa563d7d3078a7c9f89945eb38"
+    },
+    "stage0_runner": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/scripts/prepare_raw_meg_ncm_60k.py",
+      "required_now": true,
+      "sha256": "146de5ab32a073033a3ebde4e887452bbb5c571aade18dce00f77ead0c4965d1"
+    },
+    "trainer": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/scripts/train_raw_meg_ncm_60k.py",
+      "required_now": true,
+      "sha256": "ca23ef9a24f631056ab7d68b5a57ce64b96c6c4b9fb63f334f0879fb1e384c4d"
+    },
+    "validator": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/scripts/validate_raw_meg_ncm_60k.py",
+      "required_now": true,
+      "sha256": "bf6be7be01de05eabc4086e1a8573c463653aa6ae8cff5dd3104a48b1d4fd6c2"
+    },
+    "xsum_manifest": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/xsum/manifest.json",
+      "required_now": true,
+      "sha256": "3289533d75e6422343ac03b0ca5222e00194e2371f62b49d8b3248029d47717a"
+    }
+  },
+  "primary_metric": {
+    "margin": "matched minus strongest registered control",
+    "name": "core_lexical_v1 row-macro strict content-word F1"
+  },
+  "principal_change": "Audit and freeze the raw-MEG train/capacity/sessions11-12 row populations.",
+  "question": "Can jointly trained raw-MEG conformer conditioning prevent NCM corpus-prior collapse and recover sentence content?",
+  "recovery_history": [
+    {
+      "attempt": 1,
+      "classification": "INFRASTRUCTURE_FAILED",
+      "reason": "stage-0 runner imported a nonexistent tokenizer module before reading or generating scientific rows",
+      "scientific_output_produced": false,
+      "slurm_job_id": "9196587"
+    },
+    {
+      "attempt": 2,
+      "change": "load the identical registered local GPT-2 tokenizer directly"
+    }
+  ],
+  "representation_source": "Raw short-sentence MEG passed through the registered trainable conformer.",
+  "schema": "brainncm_experiment_v1",
+  "seeds": {
+    "bootstrap_seed": 82,
+    "decoding": "greedy, CFG off",
+    "parameter_seed": 82,
+    "permutation_seed": 82
+  },
+  "selection_rule": "Fixed registered endpoint; sessions11/12 are never used for checkpoint selection.",
+  "stage": "0-raw-meg-assets",
+  "status": "PLANNED",
+  "test_lock_state": "NO_PROSPECTIVE_FINAL_TEST_ASSIGNED",
+  "trainable_parameters": [],
+  "wandb": {
+    "group": "raw_meg_conformer_ncm_60k_v1",
+    "project": "Principled_BrainNCM",
+    "run_id": "ncm046-raw-meg-stage0-s82",
+    "run_name": "NCM-046 raw-MEG stage 0 audit"
+  }
+}

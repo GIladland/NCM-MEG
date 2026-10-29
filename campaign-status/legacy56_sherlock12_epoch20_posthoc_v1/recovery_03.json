@@ -1,0 +1,16 @@
+{
+  "attempt": 3,
+  "experiment_id": "NCM-045",
+  "launcher": "submit-jobs/evaluate_ncm045_sherlock12_epoch20_short_recovery3.sbatch",
+  "launcher_sha256": "a8b87a31ab1b5ce99367a58084bcf2a3e92bb6753424b9291218c4bc04fab8f8",
+  "manifest_sha256": "4c1a8bb1cff72a64630f0d9f80802e3721824513e44a8e347cba9829d47ecaf9",
+  "prior_jobs": [
+    "9196413",
+    "9196480",
+    "9196506"
+  ],
+  "reason": "Three devel allocations ended before generations or metrics; request a 20-minute short allocation for the identical sealed evaluation.",
+  "scientific_changes": false,
+  "sealed_full_remote_preflight_manifest_sha256": "4c1a8bb1cff72a64630f0d9f80802e3721824513e44a8e347cba9829d47ecaf9",
+  "status": "REGISTERED_INFRASTRUCTURE_RECOVERY"
+}

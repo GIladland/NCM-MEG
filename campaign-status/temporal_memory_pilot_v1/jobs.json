@@ -1,0 +1,98 @@
+{
+  "campaign": "temporal_meg_memory_cross_attention_v1",
+  "warm_start_epoch": 14,
+  "warm_start_update": 19810,
+  "original_60k_unchanged": true,
+  "complete_source_preflight_passed": true,
+  "jobs": [
+    {
+      "experiment_id": "NCM-060",
+      "job_id": "9202845",
+      "stage": "audit",
+      "depends_on": [],
+      "walltime": "00:30:00",
+      "manifest_sha256": "91fc749dc6f941f8fcba333a379ae0171c725f7f07cd16240188aa64704b6e7b"
+    },
+    {
+      "experiment_id": "NCM-061",
+      "job_id": "9202846",
+      "stage": "smoke",
+      "depends_on": [
+        "9202845"
+      ],
+      "walltime": "01:00:00",
+      "manifest_sha256": "c8ffd2748fe76a9449c88c03783ad89aea9af01c6730a1c767bca3152de4b26a"
+    },
+    {
+      "experiment_id": "NCM-062",
+      "job_id": "9202847",
+      "stage": "temporal_capacity4",
+      "depends_on": [
+        "9202846"
+      ],
+      "walltime": "04:00:00",
+      "manifest_sha256": "eae4d2d694e184951c46621251385cc50e8d4ec7308c8d63ac221cb8fc33d04b"
+    },
+    {
+      "experiment_id": "NCM-063",
+      "job_id": "9202848",
+      "stage": "temporal_capacity32",
+      "depends_on": [
+        "9202847"
+      ],
+      "walltime": "10:00:00",
+      "manifest_sha256": "cabade9e5cf4347a5598ab0b589252534a17a6fb322722cfdd0eef7d61b9b9f9"
+    },
+    {
+      "experiment_id": "NCM-064",
+      "job_id": "9202849",
+      "stage": "temporal_two_epochs",
+      "depends_on": [
+        "9202848"
+      ],
+      "walltime": "04:00:00",
+      "manifest_sha256": "f6476abbbbb1762c9c0db676397c1b5bf3134ab8e56265b68e20164b35f677d8"
+    },
+    {
+      "experiment_id": "NCM-065",
+      "job_id": "9202850",
+      "stage": "pooled_capacity4",
+      "depends_on": [
+        "9202846"
+      ],
+      "walltime": "04:00:00",
+      "manifest_sha256": "c76324f82d0bade4b01aeccbb462eb7f41beb38fa61c106a6456383e504f976e"
+    },
+    {
+      "experiment_id": "NCM-066",
+      "job_id": "9202851",
+      "stage": "pooled_capacity32",
+      "depends_on": [
+        "9202850"
+      ],
+      "walltime": "10:00:00",
+      "manifest_sha256": "c0e6029ad739d69292f2e99ce64c8546c7a1937a205255c92fa13c070dfc14c5"
+    },
+    {
+      "experiment_id": "NCM-067",
+      "job_id": "9202852",
+      "stage": "pooled_two_epochs",
+      "depends_on": [
+        "9202851"
+      ],
+      "walltime": "04:00:00",
+      "manifest_sha256": "91dc74e6b5cc81db236a2657d0be8bbb76be54b59f2f23442d662eebfcc7e37d"
+    },
+    {
+      "experiment_id": "NCM-068",
+      "job_id": "9202853",
+      "stage": "paired_comparison",
+      "depends_on": [
+        "9202849",
+        "9202852"
+      ],
+      "walltime": "00:30:00",
+      "manifest_sha256": "b5df3021a4fe7fc57e45a9d31d1ca88daabcd3358b5c5f8fed33dcb56d846288"
+    }
+  ]
+}

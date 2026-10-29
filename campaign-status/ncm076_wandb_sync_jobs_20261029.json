@@ -1,0 +1,20 @@
+{
+  "experiment_id": "NCM-076",
+  "manifest_sha256": "f17357c84e1358824a04a0423419be149e0736caad6d1e14c689530f556f2136",
+  "policy": "Each standard-QoS CPU mirror runs after successful completion of its paired NCM-075 segment and append-only mirrors every newly available registered source artifact.",
+  "released": true,
+  "scheduler_jobs": [
+    {"afterok": 9205349, "target_temporal_epoch": 7, "sync_job": 9205515},
+    {"afterok": 9205350, "target_temporal_epoch": 12, "sync_job": 9205516},
+    {"afterok": 9205351, "target_temporal_epoch": 17, "sync_job": 9205517},
+    {"afterok": 9205352, "target_temporal_epoch": 22, "sync_job": 9205518},
+    {"afterok": 9205353, "target_temporal_epoch": 27, "sync_job": 9205519},
+    {"afterok": 9205354, "target_temporal_epoch": 32, "sync_job": 9205520},
+    {"afterok": 9205355, "target_temporal_epoch": 37, "sync_job": 9205521},
+    {"afterok": 9205356, "target_temporal_epoch": 42, "sync_job": 9205522},
+    {"afterok": 9205357, "target_temporal_epoch": 47, "sync_job": 9205523},
+    {"afterok": 9205358, "target_temporal_epoch": 50, "sync_job": 9205524}
+  ],
+  "test_opened": false,
+  "training_or_generation": false
+}

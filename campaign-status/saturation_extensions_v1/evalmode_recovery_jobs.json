@@ -1,0 +1,11 @@
+{
+  "experiment_id": "NCM-069",
+  "job_id": "9202943",
+  "depends_on": "9202668",
+  "replaced_pending_job": "9202673",
+  "replaced_experiment": "NCM-059",
+  "old_updates_completed": 0,
+  "change": "NCM/bridge/VQ eval during generation; quarantine old dropout-active saturation history",
+  "optimization_change": false,
+  "manifest_sha256": "9314708827660e3e9329e179c46498c84516913bc66de06a0f77a89b4a56d40b"
+}

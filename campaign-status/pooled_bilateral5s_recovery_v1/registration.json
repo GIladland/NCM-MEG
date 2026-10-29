@@ -1,0 +1,44 @@
+{
+  "campaign": "pooled_bilateral5s_cross_attention_recovery_v1",
+  "contract_sha256": "d085fd8ee33b979a13e201d90fca507372daef51b70d315c49f17aaf82837a25",
+  "failed_lineage": {
+    "NCM-077": "audit passed but asset view omitted two unchanged label arrays",
+    "NCM-078": "infrastructure failure before model loading, W&B, generation, or optimization; job 9206697 ran 33 seconds",
+    "NCM-079": "job 9206698 canceled with zero runtime",
+    "NCM-080": "job 9206699 canceled with zero runtime",
+    "NCM-081": "job 9206700 canceled with zero runtime",
+    "NCM-082-controller": "job 9206701 canceled with zero runtime"
+  },
+  "manifest_sha256": {
+    "NCM-083": "4fe3618f31837304ff60754939aa8084facbd087f426ef9330bcdf75396e431a",
+    "NCM-084": "1f3b6bd4bb49b34be2c860046c756235c682e1428396117659e7dbe2823ded57",
+    "NCM-085": "4503eb0e138dcfd5b82561f725376d77b108891a218fefe892aa6e0183d76dc5",
+    "NCM-086": "bea27c93b34d6088faa0932ce94d8707936712fa985ee2ff32d1f6909c825439",
+    "NCM-087": "e7e12b384e140d4d30f6177593d9c92505143c30fbe42ced09b70b61a597980d"
+  },
+  "operational_change_only": "Copy the fixed embedding-position and ADA teacher-label lookup arrays into the audited long-context view; ADA is not a generation input.",
+  "permutation_selection": "Eligible only if matched strict content F1 exceeds both circular and shuffled; select eligible epochs by strongest-control margin, then matched F1, then earliest epoch.",
+  "qos": "standard only; no priority",
+  "schedule": "Two-epoch pilot first; exact continuation to epoch50/update70750 only after that endpoint exists; fresh cosine horizon60000 with 0.1 floor.",
+  "released": true,
+  "scheduler_acceleration": {
+    "NCM-084": "standard-QoS interactive partition, 30 minutes, 3 CPUs, 24GB host RAM; scientific two-update smoke budget unchanged"
+  },
+  "scheduler_jobs": [
+    {"experiment_id": "NCM-084", "job_id": 9206721, "afterok": null},
+    {"experiment_id": "NCM-085", "job_id": 9206722, "afterok": 9206721},
+    {"experiment_id": "NCM-086", "job_id": 9206723, "afterok": 9206722},
+    {"experiment_id": "NCM-087", "job_id": 9206724, "afterok": 9206723},
+    {"experiment_id": "NCM-088-registration-controller", "job_id": 9206725, "afterok": 9206724}
+  ],
+  "stage_chain": [
+    "NCM-083 recovered complete asset audit",
+    "NCM-084 two-update smoke",
+    "NCM-085 independent four-row fitted gate",
+    "NCM-086 independent 32-row fitted gate",
+    "NCM-087 independent two-epoch pilot",
+    "NCM-088 exact NCM-087 continuation through epoch50"
+  ],
+  "test_lock_state": "LOCKED_UNAVAILABLE",
+  "user_authorization": "Try pooled conditioning with five seconds of MEG prefix and suffix, a 60k schedule, no more than50 epochs, expediting if needed."
+}

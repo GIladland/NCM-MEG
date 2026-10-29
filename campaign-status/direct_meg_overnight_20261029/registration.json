@@ -1,0 +1,57 @@
+{
+  "registered_at": "2026-10-29T00:50:00+02:00",
+  "request": "Have a few direct-MEG runs by 2026-10-30 without priority QoS.",
+  "scientific_change": false,
+  "qos": "standard",
+  "partition_fallback": {
+    "partition": "interactive",
+    "qos": "standard",
+    "eligible_node": "htc-g011",
+    "excluded_node": "htc-g010",
+    "observed_at_registration": "htc-g011 has four unallocated RTX8000 48GB GPUs, over300GB unreserved RAM, and15 unallocated CPUs",
+    "time_limits_after_move": {
+      "NCM-062": "02:30:00",
+      "NCM-065": "02:30:00",
+      "NCM-055": "02:00:00"
+    },
+    "raw_hardware_note": "NCM-055's original registered training script permits generic GPUs; the prior modern-GPU filter was scheduler-only. RTX8000 eligibility changes no scientific input or budget."
+  },
+  "strategy": "Replace the three long pending allocations with 35-minute self-requeue windows on standard QoS. Each restart uses the trainer's existing atomic checkpoint; registered scientific source hashes remain unchanged.",
+  "ncm055_manifest_sha256": "f95208ba1f6991f5b8d85adb18881308ea36b65205bdd3cce0433bd0f2fbc06d",
+  "ncm055_initial_resume_sha256": "57458760ce35d30aa1c939ddde1f948c5d31cde3b0dbea23e06a308ef5e0ea58",
+  "jobs": {
+    "9202847": {
+      "experiment_id": "NCM-062",
+      "role": "temporal-memory direct-MEG capacity4",
+      "memory_before": "64G",
+      "memory_after": "8G per backfill window",
+      "time_limit": "00:35:00 per self-requeue window",
+      "observed_reference": "NCM-061 paired direct-MEG smoke job9202846 batch MaxRSS=3961820K"
+    },
+    "9202850": {
+      "experiment_id": "NCM-065",
+      "role": "pooled-memory direct-MEG capacity4 comparator",
+      "memory_before": "64G",
+      "memory_after": "8G per backfill window",
+      "time_limit": "00:35:00 per self-requeue window",
+      "observed_reference": "NCM-061 paired direct-MEG smoke job9202846 batch MaxRSS=3961820K"
+    },
+    "9203388": {
+      "experiment_id": "NCM-055",
+      "role": "raw-MEG exact 20000-to-22000 continuation",
+      "memory_before": "64G",
+      "memory_after": "24G",
+      "time_limit": "00:35:00 per self-requeue window",
+      "observed_reference": "NCM-055 raw-MEG job9200219 batch MaxRSS=13323992K"
+    }
+  },
+  "invariants": [
+    "No priority QoS.",
+    "The interactive partition is used only with standard QoS.",
+    "No change to model, data, initialization, optimizer, scheduler, RNG, update budget, controls, gate, W&B identity, or checkpoint lineage.",
+    "No final-test or protected-panel access.",
+    "NCM-062 and NCM-065 remain paired and independently resume-safe; requeue windows are infrastructure events, not scientific results.",
+    "NCM-055 remains the exact registered continuation with no duplicate writer."
+  ],
+  "rollback": "If a job cannot allocate or exceeds the reduced host-memory reservation, classify it as infrastructure-incomplete and restore/resubmit the same registered lineage; do not interpret it scientifically."
+}

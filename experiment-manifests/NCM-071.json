@@ -1,0 +1,106 @@
+{
+  "artifact_root": "/Users/gilad/Desktop/Projects/BrainNCM/artifacts/NCM-071",
+  "bootstrap": {
+    "draws": 20000,
+    "seed": 82,
+    "unit": "paired sentence row, descriptive historical diagnostic only"
+  },
+  "completion_gate": {
+    "conditions": [
+      "matched",
+      "circular",
+      "shuffled",
+      "absent",
+      "mean_prediction",
+      "frequency_prior"
+    ],
+    "required": "all precision recall F1, raw and rescaled, every control, per-recording scores, paired intervals, provenance; no selection; all strict scores independently recomputed; paired strict intervals; positive-content count and archived collapse metrics",
+    "rows_per_condition": 425
+  },
+  "controls": [
+    "matched",
+    "circular",
+    "shuffled",
+    "absent",
+    "mean_prediction",
+    "frequency_prior"
+  ],
+  "data_fingerprints": {
+    "groups_sha256": "96370aeeb7972372f037d0b5dbb3112154cef3e171c62d242c56c32634e63ad6",
+    "references_sha256": "5426f9ce5f5a64bcc9b01c3709808dce854b3c0421b1d4a9747adc85d0fa8588"
+  },
+  "data_policy": {
+    "final_test_access": false,
+    "generation_inputs": "Archived MEG-predicted representations and registered negative controls only; legacy generation explicitly used evaluation mode.",
+    "no_calibration_or_selection": true,
+    "no_exact_generation": true,
+    "no_generation": true,
+    "no_training": true,
+    "reference_use": "scoring only"
+  },
+  "evidence_label": "HISTORICALLY_EXPOSED_POSTHOC_METRIC_DIAGNOSTIC",
+  "experiment_id": "NCM-071",
+  "frozen_parameter_groups": [
+    "all scorer parameters; all generation models untouched"
+  ],
+  "launcher": {
+    "execution": "local CPU scoring offline cached weights",
+    "python": "/Users/gilad/opt/anaconda3/envs/meg2sem/bin/python",
+    "scheduler_job_id": null
+  },
+  "metric": {
+    "aggregation": "row-macro precision recall F1; WER corpus pooled; all-word F1 row macro",
+    "also_report_raw": true,
+    "batch_size": 32,
+    "config_sha256": "82ba49810e6441735e696033ac2512ee09da555507b2917ac3865b202d592cc3",
+    "cpu_threads": 4,
+    "device": "cpu",
+    "idf": false,
+    "model_revision": "722cf37b1afa9454edce342e7895e588b6ff1d59",
+    "model_snapshot": "/Users/gilad/.cache/huggingface/hub/models--roberta-large/snapshots/722cf37b1afa9454edce342e7895e588b6ff1d59",
+    "model_type": "roberta-large",
+    "name": "BERTScore",
+    "num_layers": 17,
+    "rescale_with_baseline": true
+  },
+  "optimizer": null,
+  "parent_artifact": {
+    "epoch": 43,
+    "experiment_id": "NCM-050",
+    "generation_manifest_sha256": "4432d65e2db2d09fab31851b38c5757372c91c6776f945b1985067d884f0ce47",
+    "path": "/Users/gilad/Desktop/Projects/BrainNCM/artifacts/NCM-071/input_ncm050_sessions11_12_epoch043.json",
+    "rows": 425,
+    "sha256": "d9e80e5040d33f195fe5e7eabbcf1c5fa7af2dc53de04ab5af10d642dbd46466",
+    "update": 175268
+  },
+  "prerequisites": {
+    "metric_comparator_recipe": "NCM-052 RoBERTa-large layer17 no IDF, English baseline",
+    "parent_generation": "complete all425 rows and all six conditions",
+    "parent_manifest": "NCM-050"
+  },
+  "primary_metric": "Original strict content-word F1 relative to strongest registered control remains primary; BERTScore diagnostic only.",
+  "principal_change": "Add BERTScore and descriptive strict paired intervals to immutable saved epoch43 outputs; no training, generation or checkpoint selection.",
+  "question": "What are BERTScore, WER, all-word F1, strict content metrics and controls for NCM-050 epoch43 on all425 historical Sherlock1 sessions11/12 rows?",
+  "seeds": {
+    "bootstrap_seed": 82,
+    "generation_seed": "unchanged NCM-055 seed82"
+  },
+  "selection_role": "diagnostic_only_never_selects_or_stops",
+  "source": {
+    "path": "/Users/gilad/Desktop/Projects/BrainNCM/scripts/score_ncm050_epoch43_bertscore.py",
+    "sha256": "761ebd4fbfd7cd270957da69fd11b661badba51de32caa7893da563e73136da1"
+  },
+  "stage": "posthoc_metric_diagnostic",
+  "status": "REGISTERED",
+  "strict_definition_sha256": "576e7f52b475b7dbca1267616103ce8dbae5c74db35438628db291775ba3624c",
+  "test_lock_state": "CLOSED",
+  "text_exposure_policy": "All425 Sherlock1 sessions11/12 rows historically exposed; target text used only for frozen metric scoring.",
+  "trainable_parameter_groups": [],
+  "wandb": {
+    "group": "NCM-071-posthoc-metric",
+    "logging": "registered identity; local manifest-bound JSON artifacts",
+    "project": "Principled_BrainNCM",
+    "run_id": "ncm071-epoch43-sessions11-12-bertscore",
+    "run_name": "NCM-071 legacy epoch43 sessions11/12 BERTScore all controls"
+  }
+}

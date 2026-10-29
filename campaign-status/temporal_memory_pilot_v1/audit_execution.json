@@ -1,0 +1,8 @@
+{
+  "experiment_id": "NCM-060",
+  "original_pending_job": "9202845",
+  "scientific_change": false,
+  "action": "Run the same lightweight train-only asset audit directly; no optimizer, model loading, generation or validation inference. Release smoke dependency only after READY passes.",
+  "status": "PASSED",
+  "smoke_job_released": "9202846"
+}

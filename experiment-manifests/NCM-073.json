@@ -1,0 +1,117 @@
+{
+  "schema": "brainncm_experiment_v1",
+  "experiment_id": "NCM-073",
+  "stage": "posthoc_metric_diagnostic",
+  "status": "REGISTERED",
+  "question": "How do immutable NCM-055 raw-MEG epochs 24 and 26 compare on the identical historical full400 and held94 panels in strict content, hit rate, controls, BERTScore, word metrics, repetition, diversity and deterministic examples?",
+  "baseline": "NCM-055 epoch24/update33960 saved full400 generation pass and its exact held94 subset.",
+  "principal_change": "Apply the frozen NCM-070 diagnostic recipe to compare epoch26/update36790 with epoch24; no training, generation, calibration, checkpoint selection or stopping.",
+  "artifact_root": "/Users/gilad/Desktop/Projects/BrainNCM/artifacts/NCM-073",
+  "selection_role": "diagnostic_only_never_selects_or_stops",
+  "evidence_label": "HISTORICALLY_EXPOSED_DROPOUT_ACTIVE_POSTHOC_METRIC_DIAGNOSTIC",
+  "test_lock_state": "CLOSED",
+  "trainable_parameter_groups": [],
+  "frozen_parameter_groups": [
+    "all BERTScore parameters",
+    "all generation models untouched"
+  ],
+  "controls": [
+    "matched",
+    "circular",
+    "shuffled",
+    "absent",
+    "mean_prediction",
+    "frequency_prior"
+  ],
+  "parent_artifacts": {
+    "full400": {
+      "24": {
+        "path": "/Users/gilad/Desktop/Projects/BrainNCM/artifacts/NCM-073/input_full400_epoch024.json",
+        "sha256": "d92d870d9ad211fa16835e838d5a77d407dd9d2246e962c0f1a8322a70705289",
+        "update": 33960,
+        "generation_manifest_sha256": "f95208ba1f6991f5b8d85adb18881308ea36b65205bdd3cce0433bd0f2fbc06d"
+      },
+      "26": {
+        "path": "/Users/gilad/Desktop/Projects/BrainNCM/artifacts/NCM-073/input_full400_epoch026.json",
+        "sha256": "59dce92227489ee9ba00de1d5f8069932aa9864eb8c44276ee5e4bd092c2b53b",
+        "update": 36790,
+        "generation_manifest_sha256": "f95208ba1f6991f5b8d85adb18881308ea36b65205bdd3cce0433bd0f2fbc06d"
+      }
+    },
+    "held94": {
+      "24": {
+        "path": "/Users/gilad/Desktop/Projects/BrainNCM/artifacts/NCM-073/input_held94_epoch024.json",
+        "sha256": "93d68786ee7def775b7ef54cb1af0f6185bd8d00e893fe8a7d24e9e76305cc73",
+        "update": 33960,
+        "generation_manifest_sha256": "f95208ba1f6991f5b8d85adb18881308ea36b65205bdd3cce0433bd0f2fbc06d"
+      },
+      "26": {
+        "path": "/Users/gilad/Desktop/Projects/BrainNCM/artifacts/NCM-073/input_held94_epoch026.json",
+        "sha256": "b26d7e987c6f3cd5f3c0bb7a1346fe0e9f0d998ed5b8a2ed75f16ab7bdeab6df",
+        "update": 36790,
+        "generation_manifest_sha256": "f95208ba1f6991f5b8d85adb18881308ea36b65205bdd3cce0433bd0f2fbc06d"
+      }
+    }
+  },
+  "data_policy": {
+    "reference_use": "scoring only",
+    "generation_inputs": "Previously generated from raw MEG conformer predictions or registered controls only",
+    "no_exact_generation": true,
+    "no_training": true,
+    "no_generation": true,
+    "no_calibration_or_selection": true,
+    "final_test_access": false
+  },
+  "text_exposure_policy": "All 400 rows and the contained 94-row subset are historically development-exposed; references are scorer-only.",
+  "generation_caveat": "Archived NCM-055 argmax outputs had NCM dropout active. Metrics describe the saved strings but are invalid as deterministic-greedy protocol evidence and cannot establish checkpoint superiority, saturation or baseline promotion.",
+  "primary_metric": "Original strict content-word F1 relative to the strongest registered control remains primary; BERTScore is diagnostic only.",
+  "metric": {
+    "name": "BERTScore",
+    "model_type": "roberta-large",
+    "model_revision": "722cf37b1afa9454edce342e7895e588b6ff1d59",
+    "model_snapshot": "/Users/gilad/.cache/huggingface/hub/models--roberta-large/snapshots/722cf37b1afa9454edce342e7895e588b6ff1d59",
+    "config_sha256": "82ba49810e6441735e696033ac2512ee09da555507b2917ac3865b202d592cc3",
+    "num_layers": 17,
+    "idf": false,
+    "rescale_with_baseline": true,
+    "also_report_raw": true,
+    "aggregation": "row-macro precision recall F1; WER corpus pooled; all-word F1 row macro",
+    "device": "cpu",
+    "batch_size": 32,
+    "cpu_threads": 4
+  },
+  "bootstrap": {
+    "draws": 20000,
+    "seed": 82,
+    "unit": "paired sentence row; descriptive historical diagnostic only"
+  },
+  "completion_gate": {
+    "panels": {
+      "full400": 400,
+      "held94": 94
+    },
+    "required": "Both epochs, all six conditions, raw and rescaled BERTScore, strict/word/control/collapse comparisons, paired epoch intervals, hit transitions and deterministic good/median/bad full400 examples."
+  },
+  "source": {
+    "path": "/Users/gilad/Desktop/Projects/BrainNCM/scripts/compare_ncm055_epochs24_26.py",
+    "sha256": "91dd9405bf0fc3f0fdff38e2ddfd35f8d90c880c09de3776ff71cdd6f960f878"
+  },
+  "strict_definition_sha256": "576e7f52b475b7dbca1267616103ce8dbae5c74db35438628db291775ba3624c",
+  "optimizer": null,
+  "seeds": {
+    "generation_seed": "unchanged NCM-055 seed82; archived dropout-active draws",
+    "bootstrap_seed": 82
+  },
+  "launcher": {
+    "execution": "local CPU scoring with offline cached weights",
+    "scheduler_job_id": null,
+    "python": "/Users/gilad/opt/anaconda3/envs/meg2sem/bin/python"
+  },
+  "wandb": {
+    "project": "Principled_BrainNCM",
+    "group": "NCM-073-posthoc-metric",
+    "run_id": "ncm073-epoch24-vs26-bertscore",
+    "run_name": "NCM-073 NCM-055 epoch24 versus epoch26 full400 plus held94",
+    "logging": "registered identity; local manifest-bound JSON artifacts"
+  }
+}

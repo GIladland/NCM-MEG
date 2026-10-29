@@ -1,0 +1,41 @@
+{
+  "registered_at": "2026-10-29T08:05:00+02:00",
+  "request": "Expedite a few iterations of real temporal MEG while preserving the paired pooled comparator and all gates.",
+  "scientific_change": false,
+  "qos": "standard",
+  "partition": "interactive",
+  "eligible_node": "htc-g011",
+  "excluded_node": "htc-g010",
+  "completed_prerequisites": {
+    "NCM-062": {
+      "job_id": "9203453",
+      "status": "PASSED_FITTED",
+      "update": 5000,
+      "matched_strict_f1": 0.9642857142857143,
+      "worst_control_margin": 0.7142857142857143
+    },
+    "NCM-065": {
+      "job_id": "9203454",
+      "status": "PASSED_FITTED",
+      "update": 5000,
+      "matched_strict_f1": 0.9642857142857143,
+      "worst_control_margin": 0.7142857142857143
+    }
+  },
+  "jobs": {
+    "9202848": "NCM-063 temporal memory capacity32, 10000 updates, prerequisite NCM-062",
+    "9202851": "NCM-066 pooled memory capacity32, 10000 updates, prerequisite NCM-065",
+    "9202849": "NCM-064 temporal memory two complete all-row epochs, prerequisite NCM-063",
+    "9202852": "NCM-067 pooled memory two complete all-row epochs, prerequisite NCM-066",
+    "9202853": "NCM-068 fixed paired comparison, prerequisites NCM-064 and NCM-067"
+  },
+  "invariants": [
+    "No priority QoS.",
+    "No job is released past a failed scientific dependency.",
+    "Capacity32 arms restart independently from the same sealed warm snapshot and fresh optimizer; capacity4 weights are not promoted.",
+    "Temporal and pooled arms retain identical budgets, initialization, losses, controls, seeds, and generation interface except temporal versus pooled MEG memory.",
+    "No model, data, source, checkpoint, optimizer, scheduler, metric, control, threshold, W&B identity, or endpoint changes.",
+    "Historical 400-row pilot remains development-exposed; no prospective final test opens."
+  ],
+  "rollback": "Any allocation failure remains infrastructure-incomplete and resumes or retries the exact registered lineage; it never counts as a scientific gate result."
+}

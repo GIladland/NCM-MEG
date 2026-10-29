@@ -1,0 +1,48 @@
+{
+  "campaign": "temporal_meg_memory_epoch50_v1",
+  "experiment_id": "NCM-075",
+  "manifest_sha256": "fb183fc0d098ce818287004295c1b7d2cc46c849f656f0c3e59c56633a5ae65a",
+  "parent": {
+    "experiment_id": "NCM-064",
+    "epoch": 2,
+    "update": 2830,
+    "resume_sha256": "a45469e0e79674f6ad2e75cdc4b3b31c5e2f24fa021905c6026d6386c9771048"
+  },
+  "preflight": {
+    "status": "PASSED",
+    "completed_at_utc": "2026-10-29T09:53:00Z",
+    "message": "Temporal epoch-50 preflight passed NCM-075"
+  },
+  "scheduler": {
+    "cluster": "htc",
+    "partition": "interactive",
+    "qos": "standard",
+    "time_limit": "04:00:00",
+    "host_memory": "24G",
+    "dependency_policy": "afterok",
+    "initial_submission_state": "held until this record was synced",
+    "release_state": "all ten jobs released; dependency chain active"
+  },
+  "jobs": [
+    {"segment_end_epoch": 7, "job_id": 9205349, "dependency": null},
+    {"segment_end_epoch": 12, "job_id": 9205350, "dependency": "afterok:9205349"},
+    {"segment_end_epoch": 17, "job_id": 9205351, "dependency": "afterok:9205350"},
+    {"segment_end_epoch": 22, "job_id": 9205352, "dependency": "afterok:9205351"},
+    {"segment_end_epoch": 27, "job_id": 9205353, "dependency": "afterok:9205352"},
+    {"segment_end_epoch": 32, "job_id": 9205354, "dependency": "afterok:9205353"},
+    {"segment_end_epoch": 37, "job_id": 9205355, "dependency": "afterok:9205354"},
+    {"segment_end_epoch": 42, "job_id": 9205356, "dependency": "afterok:9205355"},
+    {"segment_end_epoch": 47, "job_id": 9205357, "dependency": "afterok:9205356"},
+    {"segment_end_epoch": 50, "job_id": 9205358, "dependency": "afterok:9205357"}
+  ],
+  "runtime": {
+    "first_job_state": "RUNNING",
+    "first_job_node": "htc-g011",
+    "first_job_start_utc": "2026-10-29T09:56:07Z",
+    "wandb_url": "https://wandb.ai/giladland-university-of-oxford/Principled_BrainNCM/runs/ncm075-temporal-epoch50-s82",
+    "exact_parent_resume_bound": true,
+    "first_post_parent_checkpoint_update": 3000
+  },
+  "test_access": "none",
+  "pooled_arm_extended": false
+}

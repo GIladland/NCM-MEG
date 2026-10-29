@@ -1,0 +1,15 @@
+{
+  "attempt": 2,
+  "experiment_id": "NCM-045",
+  "full_remote_preflight_required_before_submit": true,
+  "launcher": "submit-jobs/evaluate_ncm045_sherlock12_epoch20_devel_recovery2.sbatch",
+  "launcher_sha256": "b0c19891b9c96503b2937479866cccdbf67362652a80d09024afd5a47ef2733a",
+  "manifest_sha256": "4c1a8bb1cff72a64630f0d9f80802e3721824513e44a8e347cba9829d47ecaf9",
+  "prior_jobs": [
+    "9196413",
+    "9196480"
+  ],
+  "reason": "Both 10-minute devel attempts timed out before generations or metrics; avoid repeating full parent hashing inside the allocation.",
+  "scientific_changes": false,
+  "status": "REGISTERED_INFRASTRUCTURE_RECOVERY"
+}

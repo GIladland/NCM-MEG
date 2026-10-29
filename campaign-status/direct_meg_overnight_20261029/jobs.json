@@ -1,0 +1,67 @@
+{
+  "recorded_at": "2026-10-29T01:05:00+02:00",
+  "qos": "standard",
+  "replacement_jobs": {
+    "NCM-062": {
+      "job_id": "9203453",
+      "name": "NCM062_temporal_backfill",
+      "time_limit": "00:35:00",
+      "memory": "8G",
+      "requeue": true,
+      "initial_state": "PENDING/JobHeldUser",
+      "supersedes_pending_job": "9202847",
+      "downstream_job": "9202848"
+    },
+    "NCM-065": {
+      "job_id": "9203454",
+      "name": "NCM065_pooled_backfill",
+      "time_limit": "00:35:00",
+      "memory": "8G",
+      "requeue": true,
+      "initial_state": "PENDING/JobHeldUser",
+      "supersedes_pending_job": "9202850",
+      "downstream_job": "9202851"
+    },
+    "NCM-055": {
+      "job_id": "9203455",
+      "name": "NCM055_raw_backfill",
+      "time_limit": "00:35:00",
+      "memory": "24G",
+      "requeue": true,
+      "initial_state": "PENDING/JobHeldUser",
+      "supersedes_pending_job": "9203388",
+      "downstream_job": "9202665"
+    }
+  },
+  "planned_dependencies": {
+    "9202848": "afterok:9203453",
+    "9202851": "afterok:9203454",
+    "9202665": "afterok:9203455"
+  },
+  "registered_partition_move": {
+    "jobs": ["9203453", "9203454", "9203455"],
+    "partition": "interactive",
+    "qos": "standard",
+    "excluded_node": "htc-g010",
+    "eligible_node": "htc-g011",
+    "restored_time_limits": ["02:30:00", "02:30:00", "02:00:00"]
+  },
+  "live_verification": {
+    "started_utc": "2026-10-28T23:00:21Z",
+    "node": "htc-g011",
+    "gpu": "Quadro RTX 8000",
+    "qos": "standard",
+    "running_jobs": ["9203453", "9203454", "9203455"],
+    "runtime_records": {
+      "NCM-062": "job9203453; temporal; manifest eae4d2d694e184951c46621251385cc50e8d4ec7308c8d63ac221cb8fc33d04b; fresh resume.pt observed 2026-10-28T23:07:15Z",
+      "NCM-065": "job9203454; pooled; manifest c76324f82d0bade4b01aeccbb462eb7f41beb38fa61c106a6456383e504f976e; fresh resume.pt observed 2026-10-28T23:07:15Z",
+      "NCM-055": "job9203455; raw; manifest f95208ba1f6991f5b8d85adb18881308ea36b65205bdd3cce0433bd0f2fbc06d; exact update20000 resume validation passed"
+    },
+    "wandb_runs": {
+      "NCM-062": "https://wandb.ai/giladland-university-of-oxford/Principled_BrainNCM/runs/ncm062-temporal-capacity4-s82",
+      "NCM-065": "https://wandb.ai/giladland-university-of-oxford/Principled_BrainNCM/runs/ncm065-pooled-capacity4-s82",
+      "NCM-055": "https://wandb.ai/giladland-university-of-oxford/Principled_BrainNCM/runs/ncm-055-raw-meg-dual-held-s82"
+    }
+  },
+  "release_condition": "Registration synced; stored jobs verify standard QoS, expected memory/time, requeue=1, and correct wrapper commands; downstream dependencies rebound; old pending duplicates canceled."
+}

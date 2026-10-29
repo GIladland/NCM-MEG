@@ -1,0 +1,58 @@
+{
+  "campaign": "temporal_meg_soft_prefix_epoch50_v1",
+  "registration_date": "2026-10-29",
+  "qos": "standard",
+  "status": "RELEASED_FAIL_CLOSED_CHAIN",
+  "architecture": {
+    "source": "mask-aware temporal conformer sequence",
+    "resampler_tokens": 32,
+    "resampler_dim": 256,
+    "resampler_layers": 2,
+    "conditioning_interface": "384-D NCM soft prefix",
+    "cross_attention": false
+  },
+  "manifests": {
+    "NCM-091": "f4869a715ffc0ff1cc1b92cd767c86d01f996a707cd925ae200e3e602990aaf2",
+    "NCM-092": "22e660959c197487cc0ae21d91b9137c5e859fba4a95779043661def6657c819",
+    "NCM-093": "34a0936eb361a74b462cc650c53aaabe22175c8fa64ed271a21ed45478126b9d",
+    "NCM-094": "12fd7b5d205098a29a4bab77ee4e7e837999443ab91579ef21de53f5bbe6e407"
+  },
+  "source_hashes": {
+    "brainncm/temporal_prefix.py": "ba059370de36081724660af83b88f14e3159e361c0ab10f5a6b059e3aa8efb83",
+    "scripts/train_temporal_prefix.py": "237550900e96e2c3359a32e57d7a06abfe2099f802265254b2b9a9b182923c7f",
+    "scripts/register_temporal_prefix.py": "bb25e64c836ce1c85495dfda8b74f55fc23b6deccb15198fbf647440ad45d99a",
+    "submit-jobs/temporal_prefix.sbatch": "3afeebe3cce1f6343e95ccd28e4ddaf78ff0d220e2f5323d31307f3778c03e53",
+    "experiment-manifests/temporal_meg_soft_prefix_epoch50_v1.contract.md": "0228b7ed64338a43a56553da8bfa603a85fe9442c4776a994384efa16fd8b411"
+  },
+  "jobs": {
+    "NCM-091_smoke": 9207268,
+    "NCM-092_capacity4": 9207269,
+    "NCM-093_capacity32": 9207270,
+    "NCM-094_epoch5": 9207271,
+    "NCM-094_epoch10": 9207272,
+    "NCM-094_epoch15": 9207273,
+    "NCM-094_epoch20": 9207274,
+    "NCM-094_epoch25": 9207275,
+    "NCM-094_epoch30": 9207276,
+    "NCM-094_epoch35": 9207277,
+    "NCM-094_epoch40": 9207278,
+    "NCM-094_epoch45": 9207279,
+    "NCM-094_epoch50": 9207280
+  },
+  "dependency_policy": "afterok from smoke through both fitted gates, then exact full-state five-epoch segments",
+  "gate_policy": "A failed fitted gate exits nonzero and prevents all dependent full training.",
+  "live_smoke": {
+    "job_id": 9207268,
+    "state": "RUNNING",
+    "node": "htc-g011",
+    "gpu": "Quadro RTX 8000",
+    "wandb_url": "https://wandb.ai/giladland-university-of-oxford/Principled_BrainNCM/runs/ncm091-temporal-prefix-smoke-s82",
+    "trainable_parameters": {
+      "conformer": 6882362,
+      "ncm": 88015881,
+      "conditioning": 1750016
+    },
+    "on_node_preflight": "PASSED"
+  },
+  "test_state": "LOCKED_UNAVAILABLE"
+}

@@ -1,0 +1,33 @@
+{
+  "operation": "scheduler-only NCM-055 exact-resume backfill",
+  "scientific_change": false,
+  "active_parent_job": "9200219",
+  "replaced_pending_jobs": [
+    "9200220",
+    "9200221"
+  ],
+  "replacement_jobs": [
+    {
+      "job_id": "9202665",
+      "end_update": 30000,
+      "depends_on": "9200219"
+    },
+    {
+      "job_id": "9202666",
+      "end_update": 40000,
+      "depends_on": "9202665"
+    },
+    {
+      "job_id": "9202667",
+      "end_update": 50000,
+      "depends_on": "9202666"
+    },
+    {
+      "job_id": "9202668",
+      "end_update": 60000,
+      "depends_on": "9202667"
+    }
+  ],
+  "manifest": "experiment-manifests/NCM-055.json",
+  "state": "REPLACEMENTS_RELEASED"
+}

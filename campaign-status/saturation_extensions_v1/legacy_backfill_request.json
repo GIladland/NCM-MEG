@@ -1,0 +1,9 @@
+{
+  "job_id": 9199797,
+  "action": "shorten pending walltime from12h to4h to improve backfill eligibility",
+  "scientific_change": false,
+  "checkpoint": "NCM-050 exact epoch40 resume",
+  "expected_segment": "epochs41-50",
+  "evidence": "previous10epoch segment completed in2h35m47s",
+  "user_authorization": "run both until saturation at least epoch50; expedite what is not"
+}
