@@ -1,0 +1,52 @@
+{
+  "schema": "brainncm_git_publication_v1",
+  "publication_date": "2026-10-29",
+  "status": "PUBLISHED",
+  "repository": {
+    "name": "NCM-MEG",
+    "owner": "GIladland",
+    "url": "https://github.com/GIladland/NCM-MEG",
+    "visibility": "public",
+    "default_branch": "main"
+  },
+  "initial_snapshot": {
+    "commit": "677a85ba4140ee4417a47cacf01d0227c1047cb6",
+    "tracked_files": 355,
+    "tracked_size_mib_approx": 3.5,
+    "tests": {
+      "command": "python -m pytest -q",
+      "passed": 45,
+      "failed": 0
+    },
+    "credential_pattern_scan": "no matches",
+    "tracked_files_over_1_mib": 0
+  },
+  "publication_boundary": {
+    "included": [
+      "source code and tests",
+      "immutable experiment manifests and campaign contracts",
+      "scientific harness and compact experiment registry",
+      "baseline, concern, reproducibility and negative-result documentation",
+      "compact campaign-status receipts"
+    ],
+    "excluded": [
+      "raw or normalized MEG",
+      "model and optimizer checkpoints",
+      "predicted ADA and temporal MEG arrays",
+      "target panels and full generation tables",
+      "downloaded model weights and vendored NCM checkout",
+      "W&B caches and scheduler logs",
+      "prospective final-test material"
+    ]
+  },
+  "working_direct_baseline": {
+    "experiment_id": "NCM-069",
+    "epoch": 44,
+    "panel": "historically exposed full400",
+    "matched_strict_content_f1": 0.015223861442396916,
+    "nonzero_content_rows": 24,
+    "nonzero_content_rate": 0.06,
+    "unique_output_fraction": 0.625,
+    "selection_note": "User-designated development baseline after inspecting the deterministic trajectory; not a preregistered scientific selection."
+  }
+}

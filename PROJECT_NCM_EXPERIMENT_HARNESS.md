@@ -1814,3 +1814,30 @@ preflight passed, the expected Quadro RTX8000 runtime initialized, and trainable
 counts are6,882,362 conformer,88,015,881 base-NCM and1,750,016 temporal-prefix
 parameters. Live smoke run:
 <https://wandb.ai/giladland-university-of-oxford/Principled_BrainNCM/runs/ncm091-temporal-prefix-smoke-s82>.
+
+
+## 2026-10-29 public NCM-MEG code and registry snapshot
+
+At the user's request, initialize and publish the public repository
+<https://github.com/GIladland/NCM-MEG>. The initial audited main-branch snapshot
+is commit `677a85ba4140ee4417a47cacf01d0227c1047cb6`, containing355 files and
+approximately3.5MiB. All45 local tests passed before publication; no tracked
+file exceeds1MiB and the staged credential-pattern scan found no match.
+
+The public boundary contains BrainNCM code/tests, immutable experiment manifests
+and campaign contracts, the complete scientific harness, compact status receipts,
+negative results, reproducibility guidance, and a consolidated baseline/concern
+registry. It excludes all raw/normalized MEG, checkpoints, predicted ADA or
+temporal arrays, target panels, full generation tables, downloaded weights,
+the vendored upstream NCM checkout, W&B caches, scheduler logs and prospective
+final-test material. External assets remain represented by registered hashes and
+lineage paths only.
+
+The snapshot records NCM-069 deterministic epoch44 as the user-designated
+working direct-60k development baseline: strict content F1 .0152238614,
+24/400 nonzero-hit rows and .625 unique-output fraction. Later epochs remain
+preserved rather than selectively deleted; epoch46 has slightly greater macro F1
+but fewer hit rows and worse collapse. This is an explicit post-inspection
+development baseline, not a preregistered selection or scientific pass. The
+machine-readable publication receipt is
+`campaign-status/git_publication_20261029.json`.
