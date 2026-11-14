@@ -1,0 +1,637 @@
+{
+  "source": "artifacts/NCM-186/result.json",
+  "source_sha256": "65eaee98467ffa657f850a57238ebb446a729f3ae76102c98a074b5356f52109",
+  "scope": "25 saved all400 comparison points; includes two same-allocation anchor replays",
+  "new_scoring": false,
+  "rows": [
+    {
+      "point": "direct44",
+      "matched": {
+        "bleu1_corpus": 0.10196078431372549,
+        "rouge1_f1": 0.09026538280484299,
+        "f1_content": 0.015223861442396916
+      },
+      "absent": {
+        "bleu1_corpus": 0.046875,
+        "rouge1_f1": 0.05349980717518487,
+        "f1_content": 0.003371212121212121
+      },
+      "matched_minus_absent": {
+        "bleu1_corpus": 0.05508578431372549,
+        "rouge1_f1": 0.03676557562965812,
+        "f1_content": 0.011852649321184796
+      },
+      "absent_unique_outputs": 1,
+      "absent_most_common": [
+        [
+          "It is not very very very simple as I is my mind",
+          400
+        ]
+      ]
+    },
+    {
+      "point": "lexical30k",
+      "matched": {
+        "bleu1_corpus": 0.09726883520145593,
+        "rouge1_f1": 0.08453850746480943,
+        "f1_content": 0.015225455100455101
+      },
+      "absent": {
+        "bleu1_corpus": 0.076875,
+        "rouge1_f1": 0.08272487918453944,
+        "f1_content": 0.0025378787878787877
+      },
+      "matched_minus_absent": {
+        "bleu1_corpus": 0.020393835201455934,
+        "rouge1_f1": 0.0018136282802699855,
+        "f1_content": 0.012687576312576315
+      },
+      "absent_unique_outputs": 1,
+      "absent_most_common": [
+        [
+          "It is not a very and very very common in my mind",
+          400
+        ]
+      ]
+    },
+    {
+      "point": "temporal_prefix50",
+      "matched": {
+        "bleu1_corpus": 0.0848546947951678,
+        "rouge1_f1": 0.08001613658580765,
+        "f1_content": 0.012350720766161942
+      },
+      "absent": {
+        "bleu1_corpus": 0.076875,
+        "rouge1_f1": 0.08272487918453944,
+        "f1_content": 0.0025378787878787877
+      },
+      "matched_minus_absent": {
+        "bleu1_corpus": 0.007979694795167802,
+        "rouge1_f1": -0.0027087425987317865,
+        "f1_content": 0.009812841978283155
+      },
+      "absent_unique_outputs": 1,
+      "absent_most_common": [
+        [
+          "It is not a very and very very common in my mind",
+          400
+        ]
+      ]
+    },
+    {
+      "point": "lexical60k",
+      "matched": {
+        "bleu1_corpus": 0.09434652844484456,
+        "rouge1_f1": 0.08487764104145999,
+        "f1_content": 0.018283355533355538
+      },
+      "absent": {
+        "bleu1_corpus": 0.046875,
+        "rouge1_f1": 0.05349980717518487,
+        "f1_content": 0.003371212121212121
+      },
+      "matched_minus_absent": {
+        "bleu1_corpus": 0.04747152844484456,
+        "rouge1_f1": 0.03137783386627512,
+        "f1_content": 0.014912143412143418
+      },
+      "absent_unique_outputs": 1,
+      "absent_most_common": [
+        [
+          "It is not very very very simple as I is my mind",
+          400
+        ]
+      ]
+    },
+    {
+      "point": "code60k",
+      "matched": {
+        "bleu1_corpus": 0.09406782349869916,
+        "rouge1_f1": 0.08515404648534249,
+        "f1_content": 0.0155349580974581
+      },
+      "absent": {
+        "bleu1_corpus": 0.046875,
+        "rouge1_f1": 0.05349980717518487,
+        "f1_content": 0.003371212121212121
+      },
+      "matched_minus_absent": {
+        "bleu1_corpus": 0.04719282349869916,
+        "rouge1_f1": 0.031654239310157616,
+        "f1_content": 0.01216374597624598
+      },
+      "absent_unique_outputs": 1,
+      "absent_most_common": [
+        [
+          "It is not very very very simple as I is my mind",
+          400
+        ]
+      ]
+    },
+    {
+      "point": "lexical70k",
+      "matched": {
+        "bleu1_corpus": 0.08184596850461547,
+        "rouge1_f1": 0.07936993154014242,
+        "f1_content": 0.009457282913165268
+      },
+      "absent": {
+        "bleu1_corpus": 0.046875,
+        "rouge1_f1": 0.05349980717518487,
+        "f1_content": 0.003371212121212121
+      },
+      "matched_minus_absent": {
+        "bleu1_corpus": 0.034970968504615466,
+        "rouge1_f1": 0.02587012436495755,
+        "f1_content": 0.006086070791953148
+      },
+      "absent_unique_outputs": 1,
+      "absent_most_common": [
+        [
+          "It is not very very very simple as I is my mind",
+          400
+        ]
+      ]
+    },
+    {
+      "point": "content80k_greedy",
+      "matched": {
+        "bleu1_corpus": 0.0794017809445704,
+        "rouge1_f1": 0.07433034760092477,
+        "f1_content": 0.015239190548014078
+      },
+      "absent": {
+        "bleu1_corpus": 0.046875,
+        "rouge1_f1": 0.05349980717518487,
+        "f1_content": 0.003371212121212121
+      },
+      "matched_minus_absent": {
+        "bleu1_corpus": 0.0325267809445704,
+        "rouge1_f1": 0.020830540425739903,
+        "f1_content": 0.011867978426801958
+      },
+      "absent_unique_outputs": 1,
+      "absent_most_common": [
+        [
+          "It is not very very very simple as I is my mind",
+          400
+        ]
+      ]
+    },
+    {
+      "point": "moth_lexical30k",
+      "matched": {
+        "bleu1_corpus": 0.07899856830769501,
+        "rouge1_f1": 0.07089884318025272,
+        "f1_content": 0.008167207792207792
+      },
+      "absent": {
+        "bleu1_corpus": 0.058333333333333334,
+        "rouge1_f1": 0.06525627498165906,
+        "f1_content": 0.006
+      },
+      "matched_minus_absent": {
+        "bleu1_corpus": 0.02066523497436168,
+        "rouge1_f1": 0.005642568198593656,
+        "f1_content": 0.0021672077922077915
+      },
+      "absent_unique_outputs": 1,
+      "absent_most_common": [
+        [
+          "It is very well and well you very well as you know",
+          400
+        ]
+      ]
+    },
+    {
+      "point": "moth_content_e18",
+      "matched": {
+        "bleu1_corpus": 0.07923206072253289,
+        "rouge1_f1": 0.07068647319060806,
+        "f1_content": 0.008178932178932178
+      },
+      "absent": {
+        "bleu1_corpus": 0.058333333333333334,
+        "rouge1_f1": 0.06597530153548364,
+        "f1_content": 0.006
+      },
+      "matched_minus_absent": {
+        "bleu1_corpus": 0.020898727389199553,
+        "rouge1_f1": 0.004711171655124413,
+        "f1_content": 0.002178932178932178
+      },
+      "absent_unique_outputs": 1,
+      "absent_most_common": [
+        [
+          "It is very well well to you very well as you know",
+          400
+        ]
+      ]
+    },
+    {
+      "point": "margin_e28",
+      "matched": {
+        "bleu1_corpus": 0.08746335968532189,
+        "rouge1_f1": 0.0772154991343938,
+        "f1_content": 0.010589142067083245
+      },
+      "absent": {
+        "bleu1_corpus": 0.046875,
+        "rouge1_f1": 0.05349980717518487,
+        "f1_content": 0.003371212121212121
+      },
+      "matched_minus_absent": {
+        "bleu1_corpus": 0.04058835968532189,
+        "rouge1_f1": 0.023715691959208925,
+        "f1_content": 0.007217929945871124
+      },
+      "absent_unique_outputs": 1,
+      "absent_most_common": [
+        [
+          "It is not very very very simple as I is my mind",
+          400
+        ]
+      ]
+    },
+    {
+      "point": "margin_content_e14",
+      "matched": {
+        "bleu1_corpus": 0.09555137760529638,
+        "rouge1_f1": 0.08530182444379238,
+        "f1_content": 0.00841654179154179
+      },
+      "absent": {
+        "bleu1_corpus": 0.059583333333333335,
+        "rouge1_f1": 0.06706260195492546,
+        "f1_content": 0.0
+      },
+      "matched_minus_absent": {
+        "bleu1_corpus": 0.03596804427196304,
+        "rouge1_f1": 0.01823922248886692,
+        "f1_content": 0.00841654179154179
+      },
+      "absent_unique_outputs": 1,
+      "absent_most_common": [
+        [
+          "It is not not very much much as you to you you",
+          400
+        ]
+      ]
+    },
+    {
+      "point": "decoder_words_e10",
+      "matched": {
+        "bleu1_corpus": 0.06474461180479267,
+        "rouge1_f1": 0.061023791567436925,
+        "f1_content": 0.004558006535947713
+      },
+      "absent": {
+        "bleu1_corpus": 0.101875,
+        "rouge1_f1": 0.10882496786285874,
+        "f1_content": 0.009540501165501163
+      },
+      "matched_minus_absent": {
+        "bleu1_corpus": -0.03713038819520732,
+        "rouge1_f1": -0.04780117629542181,
+        "f1_content": -0.00498249462955345
+      },
+      "absent_unique_outputs": 1,
+      "absent_most_common": [
+        [
+          "It was a very sharp and fierce protesters blew the door open",
+          400
+        ]
+      ]
+    },
+    {
+      "point": "frozen_decoder_e7",
+      "matched": {
+        "bleu1_corpus": 0.07521697203471553,
+        "rouge1_f1": 0.06894599532369088,
+        "f1_content": 0.007306503438082385
+      },
+      "absent": {
+        "bleu1_corpus": 0.03854166666666667,
+        "rouge1_f1": 0.04275375469485694,
+        "f1_content": 0.007089285714285714
+      },
+      "matched_minus_absent": {
+        "bleu1_corpus": 0.03667530536804886,
+        "rouge1_f1": 0.026192240628833935,
+        "f1_content": 0.0002172177237966715
+      },
+      "absent_unique_outputs": 1,
+      "absent_most_common": [
+        [
+          "You think that you have him know have been him to him",
+          400
+        ]
+      ]
+    },
+    {
+      "point": "masked_bn_e3",
+      "matched": {
+        "bleu1_corpus": 0.07390986118888992,
+        "rouge1_f1": 0.06742563917976224,
+        "f1_content": 0.009602443609022557
+      },
+      "absent": {
+        "bleu1_corpus": 0.060625,
+        "rouge1_f1": 0.06785374622528295,
+        "f1_content": 0.01009096459096459
+      },
+      "matched_minus_absent": {
+        "bleu1_corpus": 0.013284861188889927,
+        "rouge1_f1": -0.0004281070455207092,
+        "f1_content": -0.0004885209819420339
+      },
+      "absent_unique_outputs": 1,
+      "absent_most_common": [
+        [
+          "It is not a very simple I said I said my mind",
+          400
+        ]
+      ]
+    },
+    {
+      "point": "lexical80k",
+      "matched": {
+        "bleu1_corpus": 0.08298803579607539,
+        "rouge1_f1": 0.07776050922377652,
+        "f1_content": 0.016766395369336547
+      },
+      "absent": {
+        "bleu1_corpus": 0.046875,
+        "rouge1_f1": 0.05349980717518487,
+        "f1_content": 0.003371212121212121
+      },
+      "matched_minus_absent": {
+        "bleu1_corpus": 0.03611303579607539,
+        "rouge1_f1": 0.024260702048591647,
+        "f1_content": 0.013395183248124427
+      },
+      "absent_unique_outputs": 1,
+      "absent_most_common": [
+        [
+          "It is not very very very simple as I is my mind",
+          400
+        ]
+      ]
+    },
+    {
+      "point": "code80k",
+      "matched": {
+        "bleu1_corpus": 0.08314634988145972,
+        "rouge1_f1": 0.07830356512376371,
+        "f1_content": 0.015348678282501813
+      },
+      "absent": {
+        "bleu1_corpus": 0.046875,
+        "rouge1_f1": 0.05349980717518487,
+        "f1_content": 0.003371212121212121
+      },
+      "matched_minus_absent": {
+        "bleu1_corpus": 0.03627134988145972,
+        "rouge1_f1": 0.024803757948578843,
+        "f1_content": 0.011977466161289693
+      },
+      "absent_unique_outputs": 1,
+      "absent_most_common": [
+        [
+          "It is not very very very simple as I is my mind",
+          400
+        ]
+      ]
+    },
+    {
+      "point": "coarse_code60k",
+      "matched": {
+        "bleu1_corpus": 0.08482096474235824,
+        "rouge1_f1": 0.08156929592838486,
+        "f1_content": 0.01758387445887446
+      },
+      "absent": {
+        "bleu1_corpus": 0.07104166666666667,
+        "rouge1_f1": 0.07805282594201234,
+        "f1_content": 0.0028452380952380956
+      },
+      "matched_minus_absent": {
+        "bleu1_corpus": 0.013779298075691573,
+        "rouge1_f1": 0.0035164699863725196,
+        "f1_content": 0.014738636363636363
+      },
+      "absent_unique_outputs": 1,
+      "absent_most_common": [
+        [
+          "It is not a very but very common thing to my mind",
+          400
+        ]
+      ]
+    },
+    {
+      "point": "coarse_lexical60k",
+      "matched": {
+        "bleu1_corpus": 0.09567787815255534,
+        "rouge1_f1": 0.08723335690748991,
+        "f1_content": 0.023220598845598843
+      },
+      "absent": {
+        "bleu1_corpus": 0.12363636363636364,
+        "rouge1_f1": 0.1275088659723371,
+        "f1_content": 0.006052308802308802
+      },
+      "matched_minus_absent": {
+        "bleu1_corpus": -0.027958485483808304,
+        "rouge1_f1": -0.040275509064847184,
+        "f1_content": 0.01716829004329004
+      },
+      "absent_unique_outputs": 1,
+      "absent_most_common": [
+        [
+          "It was a very sharp and fierce he opened open the.",
+          400
+        ]
+      ]
+    },
+    {
+      "point": "coarse_anchor_code60k",
+      "matched": {
+        "bleu1_corpus": 0.09406782349869916,
+        "rouge1_f1": 0.08515404648534249,
+        "f1_content": 0.0155349580974581
+      },
+      "absent": {
+        "bleu1_corpus": 0.046875,
+        "rouge1_f1": 0.05349980717518487,
+        "f1_content": 0.003371212121212121
+      },
+      "matched_minus_absent": {
+        "bleu1_corpus": 0.04719282349869916,
+        "rouge1_f1": 0.031654239310157616,
+        "f1_content": 0.01216374597624598
+      },
+      "absent_unique_outputs": 1,
+      "absent_most_common": [
+        [
+          "It is not very very very simple as I is my mind",
+          400
+        ]
+      ]
+    },
+    {
+      "point": "coarse_anchor_lexical60k",
+      "matched": {
+        "bleu1_corpus": 0.09434652844484456,
+        "rouge1_f1": 0.08487764104145999,
+        "f1_content": 0.018283355533355538
+      },
+      "absent": {
+        "bleu1_corpus": 0.046875,
+        "rouge1_f1": 0.05349980717518487,
+        "f1_content": 0.003371212121212121
+      },
+      "matched_minus_absent": {
+        "bleu1_corpus": 0.04747152844484456,
+        "rouge1_f1": 0.03137783386627512,
+        "f1_content": 0.014912143412143418
+      },
+      "absent_unique_outputs": 1,
+      "absent_most_common": [
+        [
+          "It is not very very very simple as I is my mind",
+          400
+        ]
+      ]
+    },
+    {
+      "point": "conditional_code12",
+      "matched": {
+        "bleu1_corpus": 0.09408873306818398,
+        "rouge1_f1": 0.08420134982441795,
+        "f1_content": 0.020220598845598844
+      },
+      "absent": {
+        "bleu1_corpus": 0.12363636363636364,
+        "rouge1_f1": 0.1275088659723371,
+        "f1_content": 0.006052308802308802
+      },
+      "matched_minus_absent": {
+        "bleu1_corpus": -0.02954763056817966,
+        "rouge1_f1": -0.04330751614791915,
+        "f1_content": 0.014168290043290042
+      },
+      "absent_unique_outputs": 1,
+      "absent_most_common": [
+        [
+          "It was a very sharp and fierce he opened open the.",
+          400
+        ]
+      ]
+    },
+    {
+      "point": "coarse_guidance14",
+      "matched": {
+        "bleu1_corpus": 0.09010112123850555,
+        "rouge1_f1": 0.08332409206522291,
+        "f1_content": 0.02165313852813853
+      },
+      "absent": {
+        "bleu1_corpus": 0.12363636363636364,
+        "rouge1_f1": 0.1275088659723371,
+        "f1_content": 0.006052308802308802
+      },
+      "matched_minus_absent": {
+        "bleu1_corpus": -0.03353524239785809,
+        "rouge1_f1": -0.044184773907114186,
+        "f1_content": 0.015600829725829726
+      },
+      "absent_unique_outputs": 1,
+      "absent_most_common": [
+        [
+          "It was a very sharp and fierce he opened open the.",
+          400
+        ]
+      ]
+    },
+    {
+      "point": "idf_lexical12",
+      "matched": {
+        "bleu1_corpus": 0.09248968039456723,
+        "rouge1_f1": 0.08606091904612595,
+        "f1_content": 0.021309884559884557
+      },
+      "absent": {
+        "bleu1_corpus": 0.12363636363636364,
+        "rouge1_f1": 0.1275088659723371,
+        "f1_content": 0.006052308802308802
+      },
+      "matched_minus_absent": {
+        "bleu1_corpus": -0.03114668324179641,
+        "rouge1_f1": -0.04144794692621115,
+        "f1_content": 0.015257575757575755
+      },
+      "absent_unique_outputs": 1,
+      "absent_most_common": [
+        [
+          "It was a very sharp and fierce he opened open the.",
+          400
+        ]
+      ]
+    },
+    {
+      "point": "lexical20",
+      "matched": {
+        "bleu1_corpus": 0.09063627170824955,
+        "rouge1_f1": 0.08344785724985272,
+        "f1_content": 0.02112238455988456
+      },
+      "absent": {
+        "bleu1_corpus": 0.12363636363636364,
+        "rouge1_f1": 0.1275088659723371,
+        "f1_content": 0.006052308802308802
+      },
+      "matched_minus_absent": {
+        "bleu1_corpus": -0.033000091928114095,
+        "rouge1_f1": -0.04406100872248438,
+        "f1_content": 0.015070075757575758
+      },
+      "absent_unique_outputs": 1,
+      "absent_most_common": [
+        [
+          "It was a very sharp and fierce he opened open the.",
+          400
+        ]
+      ]
+    },
+    {
+      "point": "idf_lexical20",
+      "matched": {
+        "bleu1_corpus": 0.09300735523254415,
+        "rouge1_f1": 0.08764487697354323,
+        "f1_content": 0.02096960678210678
+      },
+      "absent": {
+        "bleu1_corpus": 0.12363636363636364,
+        "rouge1_f1": 0.1275088659723371,
+        "f1_content": 0.006052308802308802
+      },
+      "matched_minus_absent": {
+        "bleu1_corpus": -0.03062900840381949,
+        "rouge1_f1": -0.03986398899879387,
+        "f1_content": 0.014917297979797978
+      },
+      "absent_unique_outputs": 1,
+      "absent_most_common": [
+        [
+          "It was a very sharp and fierce he opened open the.",
+          400
+        ]
+      ]
+    }
+  ],
+  "absent_wins_bleu1": 7,
+  "absent_wins_rouge1": 9,
+  "absent_wins_both": 7,
+  "interpretation_boundary": "Historical400 inherited-training-contaminated development diagnostics; no clean generalization claim."
+}

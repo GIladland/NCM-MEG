@@ -1,0 +1,10 @@
+{
+  "authorization": "User prioritized getting a few clean NCM-204 epochs through this night and requested GPU navigation.",
+  "reason": "Avoid the fast-only forecast delay at each stage transition and prevent an unrelated legacy job from taking the next direct-lineage slot before the first full segment.",
+  "hardware_changes": {"pending_jobs": [9274875, 9274876, 9274877, 9274878, 9274879, 9274880, 9274881, 9274882, 9274883, 9274884, 9274885, 9274886, 9274887, 9274888, 9274889, 9274890, 9274891, 9274892, 9274893, 9274894, 9274895, 9274896, 9274897, 9274898, 9274899, 9274900], "new_partition": "interactive,short", "gpu_pool": "Original compatible40/48/80/94GB pool, htc-g010 excluded; modern GPUs remain eligible."},
+  "resource_pacing_change": {"job_id": 9224146, "old_barrier": 9274874, "new_barrier": 9274878, "meaning": "Legacy combined continuation waits until clean direct's first5000 full updates or its gate-stopped chain finishes."},
+  "graph_argument": "The longer resource barrier adds comparability to the already verified width4 graph; hardware eligibility does not remove any dependency.",
+  "active_jobs_changed": false,
+  "scientific_change": false,
+  "final_test_opened": false
+}

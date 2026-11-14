@@ -1,0 +1,26 @@
+{
+  "observed_at_utc": "2026-11-06T05:10:18Z",
+  "authorization": "User requested full training and verification that initialization has no inherited leakage.",
+  "audit": {
+    "status": "PASSED",
+    "experiment_id": "NCM-204",
+    "manifest_sha256": "cccb0893045769433b2ccf46f0fecfee9b3e188703b12f2a6c09b364215c3cea",
+    "train_rows": 11315,
+    "development_rows": 400,
+    "local_fitted_initialization_ancestors": [],
+    "released_weight_sha256": {
+      "generator.pt": "f152f390253de886e46303654f01b9e7a2586e609ba3d6b5e86d5969903b1fd4",
+      "tokenizer.pt": "1f806ddaf8e023d1933e95efeabcaaf99f795576c0a05045f1a0f9389ab34fa7"
+    },
+    "row_group_and_canonical_recording_overlap": 0,
+    "raw_signal_values_read_by_audit": false,
+    "normalization_training_recordings": 105,
+    "public_pretraining_text_exposure": "UNKNOWN",
+    "final_test_opened": false
+  },
+  "kernel_build_check": "VALID clean-direct fresh-XSum kernel; no fitted-parent loading",
+  "initialization_route": "Released generator/VQ only; fresh seed82 conformer and bridge; NCM203 capacity weights never promoted.",
+  "capacity_observation": {"experiment": "NCM-203", "latest_update": 5775, "registered_endpoint": 10000, "completed_gate": false},
+  "scientific_manifest_or_scheduler_changed": false,
+  "early_transition_amendment": "Awaiting explicit user choice; existing registered relay remains active."
+}

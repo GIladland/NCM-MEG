@@ -1,0 +1,394 @@
+{
+  "status": "PRIORITY_DISPATCH_COMPLETED",
+  "at_utc": "2026-11-11T17:00:38.553433+00:00",
+  "user_authorization": "User2026-11-11: priority now to non-ADA runs; cosine later.",
+  "deferred_zero_runtime_GPU_job": 9342930,
+  "unused_CPU_controller": 9342947,
+  "before_GPU_job": "JobId=9342930 JobName=PNT_T5O768_s82_full_40000_a1 UserId=glandau(7962) GroupId=internal(1001) MCS_label=N/A Priority=1685 Nice=0 Account=engs-pnpl QOS=standard JobState=PENDING Reason=Priority Dependency=(null) Requeue=1 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=08:00:00 TimeMin=N/A SubmitTime=2026-11-11T16:31:22 EligibleTime=2026-11-11T16:31:30 AccrueTime=2026-11-11T16:31:30 StartTime=2026-11-21T05:50:00 EndTime=2026-11-21T13:50:00 Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-11T17:00:20 Partition=short,interactive AllocNode:Sid=htc-c005:4139113 ReqNodeList=(null) ExcNodeList=htc-g010 NodeList=(null) SchedNodeList=htc-g012 NumNodes=1 NumCPUs=4 NumTasks=1 CPUs/Task=4 ReqB:S:C:T=0:0:*:* TRES=cpu=4,mem=32G,node=1,billing=4,gres/gpu=1 Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=4 MinMemoryNode=32G MinTmpDiskNode=0 Features=gpu_mem:40GB|gpu_mem:48GB|gpu_mem:80GB|gpu_mem:94GB&os:redhat9&os_version:9.4&os_flavour:AlmaLinux DelayBoot=00:00:00 OverSubscribe=YES Contiguous=0 Licenses=(null) Network=(null) Command=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/principled_model.sbatch WorkDir=/data/engs-pnpl/glandau/BrainNCM StdErr=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/PNT_T5O768_s82_full_40000_a1-9342930.err StdIn=/dev/null StdOut=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/PNT_T5O768_s82_full_40000_a1-9342930.out Power= TresPerNode=gpu:1 NtasksPerTRES:0",
+  "before_CPU_controller": "JobId=9342947 JobName=NAD_adopt_T5O768 UserId=glandau(7962) GroupId=internal(1001) MCS_label=N/A Priority=1683 Nice=0 Account=engs-pnpl QOS=standard JobState=PENDING Reason=Dependency Dependency=afterany:9342930(unfulfilled) Requeue=1 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=00:10:00 TimeMin=N/A SubmitTime=2026-11-11T16:36:57 EligibleTime=Unknown AccrueTime=Unknown StartTime=Unknown EndTime=Unknown Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-11T16:36:57 Partition=short AllocNode:Sid=arc-login02:3674221 ReqNodeList=(null) ExcNodeList=(null) NodeList=(null) NumNodes=1 NumCPUs=1 NumTasks=1 CPUs/Task=1 ReqB:S:C:T=0:0:*:* TRES=cpu=1,mem=2G,node=1,billing=1 Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=1 MinMemoryNode=2G MinTmpDiskNode=0 Features=cpu&os:redhat9&os_version:9.4&os_flavour:AlmaLinux DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) Network=(null) Command=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/no_ada_dispatch.sbatch WorkDir=/data/engs-pnpl/glandau/BrainNCM StdErr=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NAD_adopt_T5O768-9342947.err StdIn=/dev/null StdOut=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NAD_adopt_T5O768-9342947.out Power= NtasksPerTRES:0",
+  "exact_resubmission_request": {
+    "experiment_id": "NCM-289",
+    "end_update": 40000,
+    "attempt": 1
+  },
+  "previous_committed_update": 35000,
+  "manifest_sha256": "98e45275d27af68f8ffc3ebbfcd93f0a1464e3d347caa997e4babe1ed3a20eb8",
+  "running_model_jobs_interrupted": 0,
+  "scientific_budget_changed": false,
+  "retry_attempt_consumed": false,
+  "confirmation_opened": false,
+  "original_ledger": {
+    "family": "T5O768",
+    "jobs": [
+      {
+        "job_id": 9329376,
+        "experiment_id": "NCM-286",
+        "end_update": 2,
+        "attempt": 1,
+        "command": [
+          "sbatch",
+          "--clusters=htc",
+          "--hold",
+          "--parsable",
+          "--job-name=PNT_T5O768_s82_smoke_2_a1",
+          "--time=00:45:00",
+          "--export=ALL,PNT_MANIFEST=experiment-manifests/NCM-286.json,PNT_END=2",
+          "submit-jobs/principled_model.sbatch"
+        ],
+        "released": true,
+        "global_GPU_jobs_held": [
+          "9329374",
+          "9329370",
+          "9329368",
+          "9329376"
+        ],
+        "controller_job_id": 9329377
+      },
+      {
+        "job_id": 9329765,
+        "experiment_id": "NCM-287",
+        "end_update": 5000,
+        "attempt": 1,
+        "command": [
+          "sbatch",
+          "--clusters=htc",
+          "--hold",
+          "--parsable",
+          "--job-name=PNT_T5O768_s82_capacity4_5000_a1",
+          "--time=08:00:00",
+          "--export=ALL,PNT_MANIFEST=experiment-manifests/NCM-287.json,PNT_END=5000",
+          "submit-jobs/principled_model.sbatch"
+        ],
+        "released": true,
+        "global_GPU_jobs_held": [
+          "9329490",
+          "9329491",
+          "9329768",
+          "9329765"
+        ],
+        "controller_job_id": 9329772
+      },
+      {
+        "job_id": 9330191,
+        "experiment_id": "NCM-288",
+        "end_update": 10000,
+        "attempt": 1,
+        "command": [
+          "sbatch",
+          "--clusters=htc",
+          "--hold",
+          "--parsable",
+          "--job-name=PNT_T5O768_s82_capacity32_10000_a1",
+          "--time=12:00:00",
+          "--export=ALL,PNT_MANIFEST=experiment-manifests/NCM-288.json,PNT_END=10000",
+          "submit-jobs/principled_model.sbatch"
+        ],
+        "released": true,
+        "global_GPU_jobs_held": [
+          "9329768",
+          "9330192",
+          "9330191",
+          "9330190"
+        ],
+        "controller_job_id": 9330194
+      },
+      {
+        "job_id": 9331547,
+        "experiment_id": "NCM-289",
+        "end_update": 5000,
+        "attempt": 1,
+        "command": [
+          "sbatch",
+          "--clusters=htc",
+          "--hold",
+          "--parsable",
+          "--job-name=PNT_T5O768_s82_full_5000_a1",
+          "--time=08:00:00",
+          "--export=ALL,PNT_MANIFEST=experiment-manifests/NCM-289.json,PNT_END=5000",
+          "submit-jobs/principled_model.sbatch"
+        ],
+        "released": true,
+        "global_GPU_jobs_held": [
+          "9330437",
+          "9330190",
+          "9330192",
+          "9331547"
+        ],
+        "controller_job_id": 9331548
+      },
+      {
+        "job_id": 9337612,
+        "experiment_id": "NCM-289",
+        "end_update": 10000,
+        "attempt": 1,
+        "command": [
+          "sbatch",
+          "--clusters=htc",
+          "--hold",
+          "--parsable",
+          "--job-name=PNT_T5O768_s82_full_10000_a1",
+          "--time=08:00:00",
+          "--export=ALL,PNT_MANIFEST=experiment-manifests/NCM-289.json,PNT_END=10000",
+          "submit-jobs/principled_model.sbatch"
+        ],
+        "released": true,
+        "global_GPU_jobs_held": [
+          "9335543",
+          "9335373",
+          "9335372",
+          "9337612"
+        ],
+        "controller_job_id": 9337613
+      },
+      {
+        "job_id": 9338555,
+        "experiment_id": "NCM-289",
+        "end_update": 15000,
+        "attempt": 1,
+        "command": [
+          "sbatch",
+          "--clusters=htc",
+          "--hold",
+          "--parsable",
+          "--job-name=PNT_T5O768_s82_full_15000_a1",
+          "--time=08:00:00",
+          "--export=ALL,PNT_MANIFEST=experiment-manifests/NCM-289.json,PNT_END=15000",
+          "submit-jobs/principled_model.sbatch"
+        ],
+        "released": true,
+        "global_GPU_jobs_held": [
+          "9337768",
+          "9338376",
+          "9338468",
+          "9338555"
+        ],
+        "controller_job_id": 9338556
+      },
+      {
+        "job_id": 9339150,
+        "experiment_id": "NCM-289",
+        "end_update": 20000,
+        "attempt": 1,
+        "command": [
+          "sbatch",
+          "--clusters=htc",
+          "--hold",
+          "--parsable",
+          "--job-name=PNT_T5O768_s82_full_20000_a1",
+          "--time=08:00:00",
+          "--export=ALL,PNT_MANIFEST=experiment-manifests/NCM-289.json,PNT_END=20000",
+          "submit-jobs/principled_model.sbatch"
+        ],
+        "released": true,
+        "global_GPU_jobs_held": [
+          "9339071",
+          "9339070",
+          "9339012",
+          "9339150"
+        ],
+        "controller_job_id": 9339151
+      },
+      {
+        "job_id": 9339695,
+        "experiment_id": "NCM-289",
+        "end_update": 25000,
+        "attempt": 1,
+        "command": [
+          "sbatch",
+          "--clusters=htc",
+          "--hold",
+          "--parsable",
+          "--job-name=PNT_T5O768_s82_full_25000_a1",
+          "--time=08:00:00",
+          "--export=ALL,PNT_MANIFEST=experiment-manifests/NCM-289.json,PNT_END=25000",
+          "submit-jobs/principled_model.sbatch"
+        ],
+        "released": true,
+        "global_GPU_jobs_held": [
+          "9339671",
+          "9339071",
+          "9339070",
+          "9339695"
+        ],
+        "controller_job_id": 9339696
+      },
+      {
+        "job_id": 9340051,
+        "experiment_id": "NCM-289",
+        "end_update": 30000,
+        "attempt": 1,
+        "command": [
+          "sbatch",
+          "--clusters=htc",
+          "--hold",
+          "--parsable",
+          "--job-name=PNT_T5O768_s82_full_30000_a1",
+          "--time=08:00:00",
+          "--export=ALL,PNT_MANIFEST=experiment-manifests/NCM-289.json,PNT_END=30000",
+          "submit-jobs/principled_model.sbatch"
+        ],
+        "released": true,
+        "global_GPU_jobs_held": [
+          "9339736",
+          "9339737",
+          "9339671",
+          "9340051"
+        ],
+        "controller_job_id": 9340052
+      },
+      {
+        "job_id": 9340535,
+        "experiment_id": "NCM-289",
+        "end_update": 35000,
+        "attempt": 1,
+        "command": [
+          "sbatch",
+          "--clusters=htc",
+          "--hold",
+          "--parsable",
+          "--job-name=PNT_T5O768_s82_full_35000_a1",
+          "--time=08:00:00",
+          "--export=ALL,PNT_MANIFEST=experiment-manifests/NCM-289.json,PNT_END=35000",
+          "submit-jobs/principled_model.sbatch"
+        ],
+        "released": true,
+        "global_GPU_jobs_held": [
+          "9340250",
+          "9340234",
+          "9340121",
+          "9340535"
+        ],
+        "controller_job_id": 9340536
+      },
+      {
+        "job_id": 9342930,
+        "experiment_id": "NCM-289",
+        "end_update": 40000,
+        "attempt": 1,
+        "command": [
+          "sbatch",
+          "--clusters=htc",
+          "--hold",
+          "--parsable",
+          "--job-name=PNT_T5O768_s82_full_40000_a1",
+          "--time=08:00:00",
+          "--export=ALL,PNT_MANIFEST=experiment-manifests/NCM-289.json,PNT_END=40000",
+          "submit-jobs/principled_model.sbatch"
+        ],
+        "released": true,
+        "global_GPU_jobs_held": [
+          "9341940",
+          "9341594",
+          "9342401",
+          "9342930"
+        ],
+        "controller_job_id": 9342947,
+        "original_controller_job_id": 9342931,
+        "administratively_deferred_before_start": "/data/engs-pnpl/glandau/BrainNCM/campaign-status/no_ada_20261111/priority_deferral_20261111.json"
+      }
+    ],
+    "events": [
+      {
+        "job_id": 9329376,
+        "experiment_id": "NCM-286",
+        "state": "COMPLETED",
+        "exitcode": "0:0",
+        "record_status": "PASSED",
+        "at_utc": "2026-11-10T09:45:21.691210+00:00"
+      },
+      {
+        "job_id": 9329765,
+        "experiment_id": "NCM-287",
+        "state": "COMPLETED",
+        "exitcode": "0:0",
+        "record_status": "PASSED",
+        "at_utc": "2026-11-10T10:08:37.842329+00:00"
+      },
+      {
+        "job_id": 9330191,
+        "experiment_id": "NCM-288",
+        "state": "COMPLETED",
+        "exitcode": "0:0",
+        "record_status": "PASSED",
+        "at_utc": "2026-11-10T11:18:13.919445+00:00"
+      },
+      {
+        "job_id": 9331547,
+        "experiment_id": "NCM-289",
+        "state": "COMPLETED",
+        "exitcode": "0:0",
+        "record_status": "SEGMENT_COMPLETE",
+        "at_utc": "2026-11-10T19:27:08.271144+00:00"
+      },
+      {
+        "job_id": 9337612,
+        "experiment_id": "NCM-289",
+        "state": "COMPLETED",
+        "exitcode": "0:0",
+        "record_status": "SEGMENT_COMPLETE",
+        "at_utc": "2026-11-10T23:44:46.810812+00:00"
+      },
+      {
+        "job_id": 9338555,
+        "experiment_id": "NCM-289",
+        "state": "COMPLETED",
+        "exitcode": "0:0",
+        "record_status": "SEGMENT_COMPLETE",
+        "at_utc": "2026-11-11T04:12:40.833699+00:00"
+      },
+      {
+        "job_id": 9339150,
+        "experiment_id": "NCM-289",
+        "state": "COMPLETED",
+        "exitcode": "0:0",
+        "record_status": "SEGMENT_COMPLETE",
+        "at_utc": "2026-11-11T06:30:12.772026+00:00"
+      },
+      {
+        "job_id": 9339695,
+        "experiment_id": "NCM-289",
+        "state": "COMPLETED",
+        "exitcode": "0:0",
+        "record_status": "SEGMENT_COMPLETE",
+        "at_utc": "2026-11-11T08:51:58.205931+00:00"
+      },
+      {
+        "job_id": 9340051,
+        "experiment_id": "NCM-289",
+        "state": "COMPLETED",
+        "exitcode": "0:0",
+        "record_status": "SEGMENT_COMPLETE",
+        "at_utc": "2026-11-11T11:07:07.086969+00:00"
+      },
+      {
+        "job_id": 9340535,
+        "experiment_id": "NCM-289",
+        "state": "COMPLETED",
+        "exitcode": "0:0",
+        "record_status": "SEGMENT_COMPLETE",
+        "at_utc": "2026-11-11T16:31:22.196317+00:00"
+      },
+      {
+        "job_id": 9342930,
+        "experiment_id": "NCM-289",
+        "state": "ADMINISTRATIVE_ZERO_RUNTIME_DEFERRAL",
+        "exitcode": null,
+        "at_utc": "2026-11-11T17:00:38.553433+00:00",
+        "exact_request_preserved": {
+          "experiment_id": "NCM-289",
+          "end_update": 40000,
+          "attempt": 1
+        }
+      }
+    ],
+    "status": "READY_FOR_GLOBAL_SLOT",
+    "operational_routing_amendment": "/data/engs-pnpl/glandau/BrainNCM/campaign-status/no_ada_20261111/routing_adoption.json",
+    "processed_job_id": 9342930,
+    "next_request": {
+      "experiment_id": "NCM-289",
+      "end_update": 40000,
+      "attempt": 1
+    },
+    "ready_at_utc": "2026-11-11T17:00:41.039708+00:00"
+  }
+}

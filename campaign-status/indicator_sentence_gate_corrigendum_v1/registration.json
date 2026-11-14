@@ -1,0 +1,79 @@
+{
+  "capacity32_controller_job": 9218729,
+  "capacity32_gate": {
+    "matched_strict_f1_min": 0.5,
+    "matched_vs_within_recording_permutation_margin_min": 0.25
+  },
+  "capacity32_job": 9211657,
+  "capacity32_watcher_job": 9218454,
+  "capacity4_assessment": {
+    "absent_route_role": "dataset-prior diagnostic; non-blocking for fitted promotion",
+    "assessed_utc": "2026-10-31T07:47:09.972654+00:00",
+    "classification": "user-corrected fitted sentence-identification gate",
+    "corrected_gate_passed": true,
+    "corrected_thresholds": {
+      "matched_strict_f1_min": 0.8,
+      "matched_vs_within_recording_permutation_margin_min": 0.5
+    },
+    "diagnostic_absent_f1": 0.5,
+    "experiment_id": "NCM-118",
+    "manifest_sha256": "89bb8f384ea5b9511e3c07201d4ca9da70d830900f041a58ea1ab985333874ab",
+    "matched_f1": 0.9642857142857143,
+    "matched_vs_sentence_permutation_margin": 0.9642857142857143,
+    "original_registered_status": "COMPLETED_FAILED_GATE",
+    "permutation_mode": "within_recording",
+    "scores": {
+      "absent": 0.5,
+      "circular": 0.0,
+      "frequency_prior": 0.29305555555555557,
+      "matched": 0.9642857142857143,
+      "mean_prediction": 0.0,
+      "shuffled": 0.0
+    },
+    "strongest_sentence_permutation_f1": 0.0,
+    "updates_completed": 5000,
+    "user_authorization": "2026-10-31: indicator learned the intended dataset identity; check fast capacity32 and run the full Sherlock+MOTH experiment"
+  },
+  "capacity4_marker": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-118/PASSED_FITTED.json",
+  "capacity4_wandb_update": {
+    "updated": true,
+    "values": {
+      "gate/capacity4_absent_dataset_prior_f1": 0.5,
+      "gate/capacity4_circular_f1": 0.0,
+      "gate/capacity4_margin_vs_within_recording_permutation": 0.9642857142857143,
+      "gate/capacity4_sentence_gate_f1_content": 0.9642857142857143,
+      "gate/capacity4_sentence_gate_status": "PASSED_FITTED",
+      "gate/capacity4_shuffled_f1": 0.0
+    }
+  },
+  "classification": "user-directed outcome-aware scientific gate corrigendum",
+  "contract_sha256": "3d9843f5d7a3f6b1407c9c4ee1a8360015959cb8b3794127ff8588e4360b8414",
+  "controller_source_sha256": "ba5d0145a586107e9597beafbc95ca25bc8d8163563a016fa58757994ebe9440",
+  "full_first_job": 9211658,
+  "registered_utc": "2026-10-31T07:48:23.296376+00:00",
+  "released": true,
+  "released_utc": "2026-10-31T07:48:23.758947+00:00",
+  "scientific_change": "for dataset-indicator fitted gates only, absent-MEG with indicator is a reported dataset-prior diagnostic; promotion uses matched versus the strongest within-recording circular/shuffled MEG control",
+  "states_after": {
+    "9211657": "JobId=9211657 JobName=NCM119_indicator_capacity32 UserId=glandau(7962) GroupId=internal(1001) MCS_label=N/A Priority=1714 Nice=0 Account=engs-pnpl QOS=standard JobState=PENDING Reason=None Dependency=(null) Requeue=1 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=12:00:00 TimeMin=N/A SubmitTime=2026-10-30T09:59:11 EligibleTime=Unknown AccrueTime=Unknown StartTime=Unknown EndTime=Unknown Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-10-31T07:34:24 Partition=short AllocNode:Sid=arc-login01:2624379 ReqNodeList=(null) ExcNodeList=htc-g010 NodeList=(null) NumNodes=1 NumCPUs=4 NumTasks=1 CPUs/Task=4 ReqB:S:C:T=0:0:*:* TRES=cpu=4,mem=24G,node=1,billing=4,gres/gpu=1 Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=4 MinMemoryNode=24G MinTmpDiskNode=0 Features=gpu_gen:Ampere|gpu_gen:Hopper|gpu_gen:Lovelace DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) Network=(null) Command=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/dataset_indicator.sbatch WorkDir=/data/engs-pnpl/glandau/BrainNCM StdErr=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM119_indicator_capacity32-9211657.err StdIn=/dev/null StdOut=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM119_indicator_capacity32-9211657.out Power= TresPerNode=gpu:1 NtasksPerTRES:0",
+    "9211658": "JobId=9211658 JobName=NCM120_indicator_5000 UserId=glandau(7962) GroupId=internal(1001) MCS_label=N/A Priority=0 Nice=0 Account=engs-pnpl QOS=standard JobState=PENDING Reason=JobHeldUser Dependency=afterok:9211657(unfulfilled) Requeue=1 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=12:00:00 TimeMin=N/A SubmitTime=2026-10-30T09:59:11 EligibleTime=Unknown AccrueTime=Unknown StartTime=Unknown EndTime=Unknown Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-10-30T09:59:11 Partition=short AllocNode:Sid=arc-login01:2624379 ReqNodeList=(null) ExcNodeList=htc-g010 NodeList=(null) NumNodes=1 NumCPUs=4 NumTasks=1 CPUs/Task=4 ReqB:S:C:T=0:0:*:* TRES=cpu=4,mem=24G,node=1,billing=4,gres/gpu=1 Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=4 MinMemoryNode=24G MinTmpDiskNode=0 Features=gpu_gen:Ampere|gpu_gen:Hopper|gpu_gen:Lovelace DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) Network=(null) Command=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/dataset_indicator.sbatch WorkDir=/data/engs-pnpl/glandau/BrainNCM StdErr=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM120_indicator_5000-9211658.err StdIn=/dev/null StdOut=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM120_indicator_5000-9211658.out Power= TresPerNode=gpu:1 NtasksPerTRES:0",
+    "9218454": "JobId=9218454 JobName=NCM119_capacity32_watch UserId=glandau(7962) GroupId=internal(1001) MCS_label=N/A Priority=1714 Nice=0 Account=engs-pnpl QOS=standard JobState=PENDING Reason=Dependency Dependency=afterany:9211657(unfulfilled) Requeue=1 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=00:20:00 TimeMin=N/A SubmitTime=2026-10-31T05:00:55 EligibleTime=Unknown AccrueTime=Unknown StartTime=Unknown EndTime=Unknown Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-10-31T05:00:55 Partition=short,interactive AllocNode:Sid=arc-login02:102011 ReqNodeList=(null) ExcNodeList=(null) NodeList=(null) NumNodes=1 NumCPUs=2 NumTasks=1 CPUs/Task=2 ReqB:S:C:T=0:0:*:* TRES=cpu=2,mem=4G,node=1,billing=2 Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=2 MinMemoryNode=4G MinTmpDiskNode=0 Features=cpu&os:redhat9&os_version:9.4&os_flavour:AlmaLinux DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) Network=(null) Command=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/recover_moth_capacity32_timeout.sbatch WorkDir=/data/engs-pnpl/glandau/BrainNCM StdErr=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM119_capacity32_watch-9218454.err StdIn=/dev/null StdOut=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM119_capacity32_watch-9218454.out Power= NtasksPerTRES:0",
+    "9218729": "JobId=9218729 JobName=NCM119_sentence_gate UserId=glandau(7962) GroupId=internal(1001) MCS_label=N/A Priority=1714 Nice=0 Account=engs-pnpl QOS=standard JobState=PENDING Reason=Dependency Dependency=afterany:9218454(unfulfilled) Requeue=1 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=00:20:00 TimeMin=N/A SubmitTime=2026-10-31T07:48:23 EligibleTime=Unknown AccrueTime=Unknown StartTime=Unknown EndTime=Unknown Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-10-31T07:48:23 Partition=short,interactive AllocNode:Sid=arc-login01:810362 ReqNodeList=(null) ExcNodeList=(null) NodeList=(null) NumNodes=1 NumCPUs=2 NumTasks=1 CPUs/Task=2 ReqB:S:C:T=0:0:*:* TRES=cpu=2,mem=4G,node=1,billing=2 Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=2 MinMemoryNode=4G MinTmpDiskNode=0 Features=cpu&os:redhat9&os_version:9.4&os_flavour:AlmaLinux DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) Network=(null) Command=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/promote_indicator_sentence_gate.sbatch WorkDir=/data/engs-pnpl/glandau/BrainNCM StdErr=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM119_sentence_gate-9218729.err StdIn=/dev/null StdOut=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM119_sentence_gate-9218729.out Power= NtasksPerTRES:0"
+  },
+  "states_before": {
+    "9211657": "JobId=9211657 JobName=NCM119_indicator_capacity32 UserId=glandau(7962) GroupId=internal(1001) MCS_label=N/A Priority=0 Nice=0 Account=engs-pnpl QOS=standard JobState=PENDING Reason=JobHeldUser Dependency=(null) Requeue=1 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=12:00:00 TimeMin=N/A SubmitTime=2026-10-30T09:59:11 EligibleTime=2026-10-31T05:51:06 AccrueTime=Unknown StartTime=Unknown EndTime=Unknown Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-10-31T07:34:24 Partition=short AllocNode:Sid=arc-login01:2624379 ReqNodeList=(null) ExcNodeList=htc-g010 NodeList=(null) NumNodes=1 NumCPUs=4 NumTasks=1 CPUs/Task=4 ReqB:S:C:T=0:0:*:* TRES=cpu=4,mem=24G,node=1,billing=4,gres/gpu=1 Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=4 MinMemoryNode=24G MinTmpDiskNode=0 Features=gpu_gen:Ampere|gpu_gen:Hopper|gpu_gen:Lovelace DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) Network=(null) Command=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/dataset_indicator.sbatch WorkDir=/data/engs-pnpl/glandau/BrainNCM StdErr=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM119_indicator_capacity32-9211657.err StdIn=/dev/null StdOut=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM119_indicator_capacity32-9211657.out Power= TresPerNode=gpu:1 NtasksPerTRES:0",
+    "9211658": "JobId=9211658 JobName=NCM120_indicator_5000 UserId=glandau(7962) GroupId=internal(1001) MCS_label=N/A Priority=0 Nice=0 Account=engs-pnpl QOS=standard JobState=PENDING Reason=JobHeldUser Dependency=afterok:9211657(unfulfilled) Requeue=1 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=12:00:00 TimeMin=N/A SubmitTime=2026-10-30T09:59:11 EligibleTime=Unknown AccrueTime=Unknown StartTime=Unknown EndTime=Unknown Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-10-30T09:59:11 Partition=short AllocNode:Sid=arc-login01:2624379 ReqNodeList=(null) ExcNodeList=htc-g010 NodeList=(null) NumNodes=1 NumCPUs=4 NumTasks=1 CPUs/Task=4 ReqB:S:C:T=0:0:*:* TRES=cpu=4,mem=24G,node=1,billing=4,gres/gpu=1 Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=4 MinMemoryNode=24G MinTmpDiskNode=0 Features=gpu_gen:Ampere|gpu_gen:Hopper|gpu_gen:Lovelace DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) Network=(null) Command=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/dataset_indicator.sbatch WorkDir=/data/engs-pnpl/glandau/BrainNCM StdErr=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM120_indicator_5000-9211658.err StdIn=/dev/null StdOut=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM120_indicator_5000-9211658.out Power= TresPerNode=gpu:1 NtasksPerTRES:0",
+    "9218454": "JobId=9218454 JobName=NCM119_capacity32_watch UserId=glandau(7962) GroupId=internal(1001) MCS_label=N/A Priority=0 Nice=0 Account=engs-pnpl QOS=standard JobState=PENDING Reason=JobHeldUser Dependency=afterany:9211657(unfulfilled) Requeue=1 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=00:20:00 TimeMin=N/A SubmitTime=2026-10-31T05:00:55 EligibleTime=Unknown AccrueTime=Unknown StartTime=Unknown EndTime=Unknown Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-10-31T05:00:55 Partition=short,interactive AllocNode:Sid=arc-login02:102011 ReqNodeList=(null) ExcNodeList=(null) NodeList=(null) NumNodes=1 NumCPUs=2 NumTasks=1 CPUs/Task=2 ReqB:S:C:T=0:0:*:* TRES=cpu=2,mem=4G,node=1,billing=2 Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=2 MinMemoryNode=4G MinTmpDiskNode=0 Features=cpu&os:redhat9&os_version:9.4&os_flavour:AlmaLinux DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) Network=(null) Command=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/recover_moth_capacity32_timeout.sbatch WorkDir=/data/engs-pnpl/glandau/BrainNCM StdErr=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM119_capacity32_watch-9218454.err StdIn=/dev/null StdOut=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM119_capacity32_watch-9218454.out Power= NtasksPerTRES:0"
+  },
+  "unchanged": [
+    "data",
+    "initialization",
+    "models",
+    "optimizer",
+    "seeds",
+    "budgets",
+    "full-run endpoint",
+    "all generated controls",
+    "W&B identity"
+  ]
+}

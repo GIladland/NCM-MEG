@@ -1,0 +1,150 @@
+{
+  "observed_at_utc": "2026-11-05T06:53:09.173728+00:00",
+  "new_arms": {
+    "NCM-189": {
+      "endpoint_status": "SMOKE_PASSED",
+      "updates_completed": 2,
+      "latest_fitted": {
+        "file": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-189/eval_000002.json",
+        "update": 2,
+        "content_f1": {
+          "absent": 0.0,
+          "circular": 0.0,
+          "frequency_prior": 0.25,
+          "matched": 0.0,
+          "mean_prediction": 0.0,
+          "shuffled": 0.0
+        },
+        "all_word_f1": {
+          "absent": 0.09090909090909091,
+          "circular": 0.11931263858093126,
+          "frequency_prior": 0.18181818181818182,
+          "matched": 0.09030303030303032,
+          "mean_prediction": 0.09030303030303032,
+          "shuffled": 0.10818181818181818
+        },
+        "margin": -0.25
+      }
+    },
+    "NCM-190": {
+      "endpoint_status": null,
+      "updates_completed": null,
+      "latest_fitted": {
+        "file": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-190/eval_000500.json",
+        "update": 500,
+        "content_f1": {
+          "absent": 0.23846153846153847,
+          "circular": 0.0,
+          "frequency_prior": 0.25,
+          "matched": 1.0,
+          "mean_prediction": 0.25,
+          "shuffled": 0.0
+        },
+        "all_word_f1": {
+          "absent": 0.25287356321839083,
+          "circular": 0.065,
+          "frequency_prior": 0.18181818181818182,
+          "matched": 1.0,
+          "mean_prediction": 0.275,
+          "shuffled": 0.0
+        },
+        "margin": 0.75
+      }
+    },
+    "NCM-193": {
+      "endpoint_status": "SMOKE_PASSED",
+      "updates_completed": 2,
+      "latest_fitted": {
+        "file": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-193/eval_000002.json",
+        "update": 2,
+        "content_f1": {
+          "absent": 0.0,
+          "circular": 0.0,
+          "frequency_prior": 0.25,
+          "matched": 0.0,
+          "mean_prediction": 0.0,
+          "shuffled": 0.0
+        },
+        "all_word_f1": {
+          "absent": 0.09090909090909091,
+          "circular": 0.11931263858093126,
+          "frequency_prior": 0.18181818181818182,
+          "matched": 0.09030303030303032,
+          "mean_prediction": 0.09030303030303032,
+          "shuffled": 0.10818181818181818
+        },
+        "margin": -0.25
+      }
+    },
+    "NCM-194": {
+      "endpoint_status": null,
+      "updates_completed": null
+    },
+    "NCM-197": {
+      "endpoint_status": "SMOKE_PASSED",
+      "updates_completed": 2,
+      "latest_fitted": {
+        "file": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-197/eval_000002.json",
+        "update": 2,
+        "content_f1": {
+          "absent": 0.0,
+          "circular": 0.03333333333333333,
+          "frequency_prior": 0.25,
+          "matched": 0.03571428571428571,
+          "mean_prediction": 0.03571428571428571,
+          "shuffled": 0.0
+        },
+        "all_word_f1": {
+          "absent": 0.09090909090909091,
+          "circular": 0.0975,
+          "frequency_prior": 0.18181818181818182,
+          "matched": 0.12060606060606062,
+          "mean_prediction": 0.12060606060606062,
+          "shuffled": 0.08592803030303031
+        },
+        "margin": -0.2142857142857143
+      }
+    },
+    "NCM-198": {
+      "endpoint_status": null,
+      "updates_completed": null
+    }
+  },
+  "legacy_endpoints": {
+    "NCM-145": {
+      "source": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-145/held_full_400.json",
+      "epoch": 43,
+      "update": 60000,
+      "f1_all_words": 0.07365541942176305,
+      "f1_content": 0.010323430654313008,
+      "WER": 1.0530082162735224,
+      "unique_outputs": 228,
+      "adjacent_repeat_fraction": 0.44,
+      "inherited_training_contaminated": true
+    },
+    "NCM-149": {
+      "source": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-149/held_full_400.json",
+      "epoch": 43,
+      "update": 60000,
+      "f1_all_words": 0.07593050473612294,
+      "f1_content": 0.013303046218487396,
+      "WER": 1.1357010336602174,
+      "unique_outputs": 259,
+      "adjacent_repeat_fraction": 0.5,
+      "inherited_training_contaminated": true
+    },
+    "NCM-135": {
+      "source": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-135/held_full_400_epoch_032.json",
+      "epoch": 32,
+      "update": 45280,
+      "f1_all_words": 0.0759988659735476,
+      "f1_content": 0.011344932844932846,
+      "WER": 1.056718791412669,
+      "unique_outputs": 241,
+      "adjacent_repeat_fraction": 0.405,
+      "inherited_training_contaminated": true
+    }
+  },
+  "final_test_opened": false,
+  "observer_accounting": "9264738|COMPLETED|0:0\n9265477|COMPLETED|0:0\n"
+}

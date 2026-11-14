@@ -1,0 +1,324 @@
+{
+  "panel": "Identical ordered400 development references and groups, verified for every column",
+  "results": {
+    "clean_epoch32": {
+      "epoch": 32,
+      "update": 45280,
+      "scores": {
+        "absent": {
+          "content_f1": 0.0007142857142857144,
+          "all_word_f1": 0.05876528370412257,
+          "content_uplift": 0.013786886724386724,
+          "all_word_uplift": 0.018043581181726928
+        },
+        "circular": {
+          "content_f1": 0.005057234432234432,
+          "all_word_f1": 0.06299059522395546,
+          "content_uplift": 0.009443938006438005,
+          "all_word_uplift": 0.013818269661894034
+        },
+        "frequency_prior": {
+          "content_f1": 0.04134955322455322,
+          "all_word_f1": 0.028031966786223737,
+          "content_uplift": -0.026848380785880782,
+          "all_word_uplift": 0.04877689809962576
+        },
+        "matched": {
+          "content_f1": 0.014501172438672438,
+          "all_word_f1": 0.0768088648858495,
+          "content_uplift": 0,
+          "all_word_uplift": 0
+        },
+        "mean_prediction": {
+          "content_f1": 0.0013392857142857145,
+          "all_word_f1": 0.08262147394616592,
+          "content_uplift": 0.013161886724386724,
+          "all_word_uplift": -0.005812609060316429
+        },
+        "shuffled": {
+          "content_f1": 0.010261904761904764,
+          "all_word_f1": 0.06724544969565267,
+          "content_uplift": 0.004239267676767675,
+          "all_word_uplift": 0.009563415190196822
+        },
+        "duration_matched": {
+          "content_f1": 0.012428446553446557,
+          "all_word_f1": 0.0688793311084516,
+          "content_uplift": 0.0020727258852258814,
+          "all_word_uplift": 0.007929533777397899
+        }
+      },
+      "matched_secondary": {
+        "all_word_macro_f1": 0.0768088648858495,
+        "deletions": 572,
+        "insertions": 421,
+        "reference_words": 3773,
+        "substitutions": 3049,
+        "wer": 1.0712960508878877
+      },
+      "matched_collapse": {
+        "adjacent_repeat_row_fraction": 0.33,
+        "effective_modes": 120.93384470502318,
+        "empty_fraction": 0,
+        "rows": 400,
+        "top100_fraction": 0.7,
+        "top10_fraction": 0.34,
+        "top1_fraction": 0.115,
+        "top5_fraction": 0.2625,
+        "unique_output_fraction": 0.55,
+        "unique_outputs": 220
+      },
+      "output_diagnostics": {
+        "adjacent_repeat_row_rate": 0.33,
+        "empty_rate": 0,
+        "exact_match_rows": 0,
+        "mean_output_words": 9.06,
+        "rows": 400,
+        "unique_output_fraction": 0.55
+      },
+      "primary_margin": -0.026848380785880782,
+      "manifest_sha256": "31804f0b2c7f106d3d7dfd67aaf106e4751ddb751eba6822967e6fa3d5543752"
+    },
+    "original_epoch32": {
+      "epoch": 32,
+      "update": 45280,
+      "scores": {
+        "absent": {
+          "content_f1": 0.006770021645021646,
+          "all_word_f1": 0.0794095305595845,
+          "content_uplift": 0.0033381895881895865,
+          "all_word_uplift": 0.008812666072430628
+        },
+        "circular": {
+          "content_f1": 0.002329059829059829,
+          "all_word_f1": 0.06483551009462303,
+          "content_uplift": 0.007779151404151403,
+          "all_word_uplift": 0.023386686537392093
+        },
+        "frequency_prior": {
+          "content_f1": 0.04134955322455322,
+          "all_word_f1": 0.028031966786223737,
+          "content_uplift": -0.031241341991341987,
+          "all_word_uplift": 0.060190229845791386
+        },
+        "matched": {
+          "content_f1": 0.010108211233211232,
+          "all_word_f1": 0.08822219663201512,
+          "content_uplift": 0,
+          "all_word_uplift": 0
+        },
+        "mean_prediction": {
+          "content_f1": 0.0034381868131868132,
+          "all_word_f1": 0.06519871384664526,
+          "content_uplift": 0.006670024420024419,
+          "all_word_uplift": 0.023023482785369864
+        },
+        "shuffled": {
+          "content_f1": 0.005964466089466088,
+          "all_word_f1": 0.06436605623638653,
+          "content_uplift": 0.004143745143745144,
+          "all_word_uplift": 0.023856140395628597
+        },
+        "duration_matched": {
+          "content_f1": 0.005835497835497836,
+          "all_word_f1": 0.0726598332542464,
+          "content_uplift": 0.004272713397713396,
+          "all_word_uplift": 0.015562363377768729
+        }
+      },
+      "matched_secondary": {
+        "all_word_macro_f1": 0.08822219663201512,
+        "deletions": 503,
+        "insertions": 458,
+        "reference_words": 3773,
+        "substitutions": 3085,
+        "wer": 1.072356215213358
+      },
+      "matched_collapse": {
+        "adjacent_repeat_row_fraction": 0.4425,
+        "effective_modes": 342.3125634215993,
+        "empty_fraction": 0,
+        "rows": 400,
+        "top100_fraction": 0.33,
+        "top10_fraction": 0.095,
+        "top1_fraction": 0.02,
+        "top5_fraction": 0.0675,
+        "unique_output_fraction": 0.92,
+        "unique_outputs": 368
+      },
+      "output_diagnostics": {
+        "adjacent_repeat_row_rate": 0.4425,
+        "empty_rate": 0,
+        "exact_match_rows": 0,
+        "mean_output_words": 9.3175,
+        "rows": 400,
+        "unique_output_fraction": 0.92
+      },
+      "primary_margin": -0.031241341991341987,
+      "manifest_sha256": "f95208ba1f6991f5b8d85adb18881308ea36b65205bdd3cce0433bd0f2fbc06d"
+    },
+    "original_60000": {
+      "epoch": 43,
+      "update": 60000,
+      "scores": {
+        "absent": {
+          "content_f1": 0.005545024420024419,
+          "all_word_f1": 0.07974998534724169,
+          "content_uplift": 0.006466630591630591,
+          "all_word_uplift": 0.007086356419094705
+        },
+        "circular": {
+          "content_f1": 0.0014545454545454545,
+          "all_word_f1": 0.07312446916335967,
+          "content_uplift": 0.010557109557109555,
+          "all_word_uplift": 0.013711872602976724
+        },
+        "frequency_prior": {
+          "content_f1": 0.04134955322455322,
+          "all_word_f1": 0.028031966786223737,
+          "content_uplift": -0.02933789821289821,
+          "all_word_uplift": 0.05880437498011266
+        },
+        "matched": {
+          "content_f1": 0.01201165501165501,
+          "all_word_f1": 0.0868363417663364,
+          "content_uplift": 0,
+          "all_word_uplift": 0
+        },
+        "mean_prediction": {
+          "content_f1": 0.006317460317460317,
+          "all_word_f1": 0.07213771917692517,
+          "content_uplift": 0.005694194694194693,
+          "all_word_uplift": 0.014698622589411223
+        },
+        "shuffled": {
+          "content_f1": 0.004876352813852814,
+          "all_word_f1": 0.05977607716373127,
+          "content_uplift": 0.007135302197802196,
+          "all_word_uplift": 0.027060264602605126
+        },
+        "duration_matched": {
+          "content_f1": 0.0051007603507603515,
+          "all_word_f1": 0.06952394505441235,
+          "content_uplift": 0.006910894660894658,
+          "all_word_uplift": 0.01731239671192404
+        }
+      },
+      "matched_secondary": {
+        "all_word_macro_f1": 0.0868363417663364,
+        "deletions": 455,
+        "insertions": 592,
+        "reference_words": 3773,
+        "substitutions": 3146,
+        "wer": 1.111317254174397
+      },
+      "matched_collapse": {
+        "adjacent_repeat_row_fraction": 0.4675,
+        "effective_modes": 344.4508916597231,
+        "empty_fraction": 0,
+        "rows": 400,
+        "top100_fraction": 0.3175,
+        "top10_fraction": 0.0925,
+        "top1_fraction": 0.03,
+        "top5_fraction": 0.07,
+        "unique_output_fraction": 0.9325,
+        "unique_outputs": 373
+      },
+      "output_diagnostics": {
+        "adjacent_repeat_row_rate": 0.4675,
+        "empty_rate": 0,
+        "exact_match_rows": 0,
+        "mean_output_words": 9.7775,
+        "rows": 400,
+        "unique_output_fraction": 0.9325
+      },
+      "primary_margin": -0.02933789821289821,
+      "manifest_sha256": "f95208ba1f6991f5b8d85adb18881308ea36b65205bdd3cce0433bd0f2fbc06d"
+    },
+    "corrected_direct44": {
+      "epoch": 44,
+      "update": 62260,
+      "scores": {
+        "absent": {
+          "content_f1": 0.003371212121212121,
+          "all_word_f1": 0.05286764722986703,
+          "content_uplift": 0.011852649321184796,
+          "all_word_uplift": 0.03687942212085399
+        },
+        "circular": {
+          "content_f1": 0.00201010101010101,
+          "all_word_f1": 0.06795681022691352,
+          "content_uplift": 0.013213760432295905,
+          "all_word_uplift": 0.0217902591238075
+        },
+        "frequency_prior": {
+          "content_f1": 0.04134955322455322,
+          "all_word_f1": 0.028031966786223737,
+          "content_uplift": -0.026125691782156304,
+          "all_word_uplift": 0.06171510256449728
+        },
+        "matched": {
+          "content_f1": 0.015223861442396916,
+          "all_word_f1": 0.08974706935072102,
+          "content_uplift": 0,
+          "all_word_uplift": 0
+        },
+        "mean_prediction": {
+          "content_f1": 0.011504148629148631,
+          "all_word_f1": 0.06899849058155572,
+          "content_uplift": 0.0037197128132482847,
+          "all_word_uplift": 0.020748578769165305
+        },
+        "shuffled": {
+          "content_f1": 0.006540674603174605,
+          "all_word_f1": 0.06399575026833819,
+          "content_uplift": 0.008683186839222312,
+          "all_word_uplift": 0.02575131908238283
+        },
+        "duration_matched": {
+          "content_f1": 0.00613095238095238,
+          "all_word_f1": 0.07032040758768182,
+          "content_uplift": 0.009092909061444537,
+          "all_word_uplift": 0.0194266617630392
+        }
+      },
+      "matched_secondary": {
+        "all_word_macro_f1": 0.08974706935072102,
+        "deletions": 470,
+        "insertions": 522,
+        "reference_words": 3773,
+        "substitutions": 3118,
+        "wer": 1.0893188444208852
+      },
+      "matched_collapse": {
+        "adjacent_repeat_row_fraction": 0.4125,
+        "effective_modes": 168.187197432887,
+        "empty_fraction": 0,
+        "rows": 400,
+        "top100_fraction": 0.625,
+        "top10_fraction": 0.2375,
+        "top1_fraction": 0.0725,
+        "top5_fraction": 0.1825,
+        "unique_output_fraction": 0.625,
+        "unique_outputs": 250
+      },
+      "output_diagnostics": {
+        "adjacent_repeat_row_rate": 0.4125,
+        "empty_rate": 0,
+        "exact_match_rows": 0,
+        "mean_output_words": 9.5675,
+        "rows": 400,
+        "unique_output_fraction": 0.625
+      },
+      "primary_margin": -0.026125691782156304,
+      "manifest_sha256": "9314708827660e3e9329e179c46498c84516913bc66de06a0f77a89b4a56d40b"
+    }
+  },
+  "caveats": [
+    "NCM055 early and60000 archives had active inference dropout.",
+    "NCM069 epoch44 corrects generation mode but retains inherited NCM034 contamination.",
+    "NCM204 bridge/NCM learning rates are10x the original; comparisons are descriptive, not a leakage-only ablation."
+  ],
+  "new_generations": 0,
+  "final_test_opened": false
+}

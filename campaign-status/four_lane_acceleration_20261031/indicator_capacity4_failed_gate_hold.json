@@ -1,0 +1,21 @@
+{
+  "classification": "completed negative fitted-capacity gate and downstream safety hold",
+  "experiment_id": "NCM-118",
+  "gate_job": 9217356,
+  "gate_status": "COMPLETED_FAILED_GATE",
+  "held_jobs": [
+    9211657,
+    9211658,
+    9218454
+  ],
+  "manifest_sha256": "89bb8f384ea5b9511e3c07201d4ca9da70d830900f041a58ea1ab985333874ab",
+  "matched_strict_f1": 0.9642857142857143,
+  "registered_utc": "2026-10-31T07:35:23Z",
+  "scientific_change": false,
+  "success_gate": {
+    "matched_strict_f1_min": 0.8,
+    "worst_control_margin_min": 0.5
+  },
+  "worst_control_margin": 0.4642857142857143,
+  "reason": "capacity-4 completed below the registered worst-control margin; Slurm afterok reflected process completion rather than the scientific gate, so downstream jobs were reversibly held before starting"
+}

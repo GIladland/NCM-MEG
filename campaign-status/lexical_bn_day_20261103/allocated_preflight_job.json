@@ -1,0 +1,8 @@
+{
+  "data_preflight_sha256": "1d3072b507dfeaf936312832bf2184170c9408738e81cbb9c2a924db0ec00041",
+  "gpu_count": 0,
+  "initial_job_state": "JobId=9243339 JobName=NCM_day_bn_preflight_cpu UserId=glandau(7962) GroupId=internal(1001) MCS_label=N/A Priority=0 Nice=0 Account=engs-pnpl QOS=standard JobState=PENDING Reason=JobHeldUser Dependency=(null) Requeue=1 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=00:15:00 TimeMin=N/A SubmitTime=2026-11-03T07:02:14 EligibleTime=Unknown AccrueTime=Unknown StartTime=Unknown EndTime=Unknown Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-03T07:02:14 Partition=short AllocNode:Sid=arc-login01:641999 ReqNodeList=(null) ExcNodeList=(null) NodeList=(null) NumNodes=1 NumCPUs=4 NumTasks=1 CPUs/Task=4 ReqB:S:C:T=0:0:*:* TRES=cpu=4,mem=8G,node=1,billing=4 Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=4 MinMemoryNode=8G MinTmpDiskNode=0 Features=cpu&os:redhat9&os_version:9.4&os_flavour:AlmaLinux DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) Network=(null) Command=(null) WorkDir=/data/engs-pnpl/glandau/BrainNCM StdErr=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM_day_bn_preflight_cpu-9243339.err StdIn=/dev/null StdOut=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM_day_bn_preflight_cpu-9243339.out Power= NtasksPerTRES:0\n",
+  "job_id": 9243339,
+  "released": true,
+  "source_sha256": "9f7f7e535028a9466b06d995169635278194cb263e47b97303ecd48bb66064be"
+}

@@ -1,0 +1,131 @@
+{
+  "status": "REGISTERED_THREE_FRESH_LINEAGES_BEFORE_GPU_LAUNCH",
+  "registered_at_utc": "2026-11-04T23:33:01.881029+00:00",
+  "arms": {
+    "clean_content": {
+      "experiments": [
+        "NCM-189",
+        "NCM-190",
+        "NCM-191",
+        "NCM-192"
+      ],
+      "baseline": "NCM124 recipe with contaminated initialization removed; historical numbers are descriptive only.",
+      "principal_change": "Released-XSum initialization, fresh bridge and conformer, purged training text: new adaptation reference, no inherited local fitted weights.",
+      "objective": {
+        "strict_word_weight": 0.2,
+        "all_word_weight": 0.0,
+        "margin_weight": 0.0,
+        "margin_nll_gap": 0.2
+      }
+    },
+    "balanced_words": {
+      "experiments": [
+        "NCM-193",
+        "NCM-194",
+        "NCM-195",
+        "NCM-196"
+      ],
+      "baseline": "NCM192 clean content reference",
+      "principal_change": "Add weight.10 balanced all-word presence supervision to the same strict-word/code/semantic objective.",
+      "objective": {
+        "strict_word_weight": 0.2,
+        "all_word_weight": 0.1,
+        "margin_weight": 0.0,
+        "margin_nll_gap": 0.2
+      }
+    },
+    "balanced_margin": {
+      "experiments": [
+        "NCM-197",
+        "NCM-198",
+        "NCM-199",
+        "NCM-200"
+      ],
+      "baseline": "NCM196 balanced all/strict-word arm",
+      "principal_change": "Add weight.10 teacher-forced correct-versus-shifted-MEG NLL margin with fixed.20 gap; same dual-word objective.",
+      "objective": {
+        "strict_word_weight": 0.2,
+        "all_word_weight": 0.1,
+        "margin_weight": 0.1,
+        "margin_nll_gap": 0.2
+      }
+    }
+  },
+  "manifest_sha256": {
+    "189": "9bea7777980849f96830bc2b7f588c14d22c2910c6fb13a7d4d1a55c7976661e",
+    "190": "797afafe3dd574e09764072f1eecf541c70f56c44fd322cb36f7a6b4cd1ed46d",
+    "191": "2c495caad8d7835214d18f24eb5254753de2631b820cde8c209c6af22e14189e",
+    "192": "279d93894b458708aa4387eccdf9ba52f7db568310e980469119cce7b21fe4ff",
+    "193": "ffbe89e93d5de293edabc0baca9e46a09d75229de4da9583b2c1a9368948d51d",
+    "194": "25a34c6550276b8f7d45aa7de0c4c8d152275746dbe9f598e4d2fa518f9d8ec2",
+    "195": "e63c40ed75b323ae84245ea290656ede3d14a94e694cc946f94baa5057f260a6",
+    "196": "47bbb2cffef3672a6a0c707357e84aa10b5b945ad11d9ff35570988f61356427",
+    "197": "0a9d83913884627e0db0fe4c013dfcabb33f94aefb786d5663e93f2548c5de89",
+    "198": "6d66885a00f1787b103d54c99f8b04d137c3609ce8127bd121058dbb263b7ce3",
+    "199": "5317c300b1e19680dddab72da22099b2290588434973c82e352fe17b57675530",
+    "200": "7caba672d21d4fcad5176695328ff99755cdf784e09d35a3700bdb7cc035c554"
+  },
+  "contract_sha256": "35a33772c4b7a4ae7a55ac332b7e10d2d0856c7e92672e7233097636c9621570",
+  "audit_result": {
+    "capacity32": [
+      2134,
+      2672,
+      3516,
+      2785,
+      7921,
+      9793,
+      9874,
+      1044,
+      6106,
+      3346,
+      4984,
+      5993,
+      3060,
+      3020,
+      3422,
+      3291,
+      4800,
+      2039,
+      3741,
+      8006,
+      8148,
+      2970,
+      4189,
+      7158,
+      5439,
+      5599,
+      7019,
+      2900,
+      4402,
+      9006,
+      8479,
+      4707
+    ],
+    "capacity4": [
+      2134,
+      2672,
+      3516,
+      2785
+    ],
+    "current_recording_overlap": [],
+    "current_row_overlap": 0,
+    "development_rows": 400,
+    "experiment_id": "NCM-188",
+    "final_test_opened": false,
+    "historical400_development_exposed": true,
+    "initialization": "Released XSum generator/VQ only, fresh bridge/conformer/heads; no local fitted ancestor.",
+    "manifest_sha256": "46e28e3de68176a6e36d5b03e656c203286e4c0aff2611df6c825031c6352bd6",
+    "new_generations": 0,
+    "normalization": "Unchanged105 original training recordings only; held groups excluded; source preparation hashed.",
+    "optimizer_updates": 0,
+    "public_pretraining_sherlock_exposure": "UNKNOWN; not a verified all-pretraining text exclusion claim",
+    "remaining_exact_or_strong_text_overlap": 0,
+    "removed_by_reason": {},
+    "removed_training_rows": 0,
+    "source_train_rows": 11315,
+    "status": "PASSED",
+    "train_recordings": 105,
+    "train_rows": 11315
+  },
+  "final_test_opened": false
+}

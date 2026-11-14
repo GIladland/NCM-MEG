@@ -1,0 +1,19 @@
+{
+  "campaign": "principled_no_ada_v1",
+  "authorized": "User2026-11-11 requests priority temporal/pooled/combined runs with complete ADA guidance removal.",
+  "families": {
+    "NAD_COMBINED": "Same current O768,16 pooled1536-derived tokens plus8 ordered8x192-derived tokens,384 decoder width; remove only ADA losses. Keep strict auxiliary .2.",
+    "NAD_POOLED": "Same current DIRECT,16 pooled1536-derived tokens,384 decoder width; remove only ADA losses. No strict auxiliary, as in DIRECT.",
+    "NAD_TEMPORAL": "Only8 ordered8x192 bins through the O768 side MLP,384 decoder width. Pooled attention/output modules unused and frozen. No strict auxiliary. This is a new route ablation, not old32-token temporal resampling/cross-attention."
+  },
+  "ADA": "Zero cosine and zero contrastive terms; raw-MEG/text-only data loader never opens ADA arrays. No fitted MEG/bridge/NCM ancestor; released XSum VQ/generator only. ADA-dimensional projection in pooled/combined is retained as an unconstrained latent for an exact architecture comparison.",
+  "data": "Reuse NCM261 audited fresh training-only normalization,11092 training/278 validation,104 training recordings; isolated345 retrospective confirmation stays closed. Audit fingerprints, canonical identities/windows and normalization ancestry again at worker start. Metadata hashes may cover existing opaque ADA artifact files, but no ADA array values enter a loader, objective, generation or selection.",
+  "training": "End-to-end generation gradients through bridge and fresh Conformer. Released VQ/codebooks frozen. Same optimizer, LR60000 cosine horizon/.1 floor,10percent null dropout,greedy decoding,all200 code positions. Separate seed82/83 restarts at every gate.",
+  "budgets": {"smoke": 2, "capacity4": 5000, "capacity32": 10000, "full_epochs": 60, "full_updates": 83220, "segment_updates": 5000},
+  "gates": "Unchanged smoke replay/nonzero group gradients, fitted4 F1>=.8 margin>=.5 and fitted32 F1>=.5 margin>=.25 for both native/coarse12 profiles. Failed gates preserved, downstream seed blocked; other seed still assessed. Only one infrastructure retry for registered scheduler states.",
+  "evaluation": "Native every complete validation278 epoch; coarse12 on even epochs10-60. All7 controls, per-recording results, strict/all-word M/S/uplift, raw+normalized whole-sentence concentration, generated/recovered vocabulary, all9-level absolute/control NLL and fixed training32 eval probe. ADA telemetry terms explicitly zero; no target-ADA diagnostics.",
+  "selection": "Same frozen epoch_selection_validation278_v1.json across both seeds, full60 budget, no test-driven selection. Generated strict-content F1 vs strongest control is primary.",
+  "comparison_limits": "COMBINED vs O768 and POOLED vs DIRECT isolate ADA-loss removal within each architecture. COMBINED vs POOLED also differs in strict auxiliary and token layout; not a pure temporal contrast. TEMPORAL has no exact guided counterpart in the current trials. Fixed varsity benchmarks remain exposed descriptive comparisons only.",
+  "scheduling": "At most4 total BrainNCM GPU jobs including existing trials; at most1 noADA GPU job. First available boundary slot reserved for noADA; other3 rotate existing arms without interruption. New gates across all3 seed82 architectures before full stages, then exact5000-update round robin; seed83 preserved. Timing target must be revised for added work, no Friday guarantee.",
+  "protected_data": "No confirmation or final test opened automatically. Public pretraining text exposure UNKNOWN. No target-derived generation or retrieval."
+}

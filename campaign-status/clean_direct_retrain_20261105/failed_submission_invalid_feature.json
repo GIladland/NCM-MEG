@@ -1,0 +1,150 @@
+{
+  "submitted_at_utc": "2026-11-05T07:26:53.457775+00:00",
+  "operator_sha256": "d4c96015b2e7acf1798baad134abf562c7aed72427eab251301c36e52b0c4bbf",
+  "registration_sha256": "470c4b8ef21cd100ebe8a99a93152c56c52f0e8fdff99a01b4208e769f575427",
+  "anchor_job": 9265421,
+  "anchor_audit": {
+    "raw": "JobId=9265421 JobName=NCM192_joint_60000_a2 UserId=glandau(7962) GroupId=internal(1001) MCS_label=N/A Priority=1748 Nice=0 Account=engs-pnpl QOS=standard JobState=PENDING Reason=Dependency Dependency=afterany:9265420(unfulfilled) Requeue=1 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=06:00:00 TimeMin=N/A SubmitTime=2026-11-04T23:37:30 EligibleTime=Unknown AccrueTime=Unknown StartTime=Unknown EndTime=Unknown Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-04T23:37:30 Partition=interactive,short AllocNode:Sid=arc-login02:738769 ReqNodeList=(null) ExcNodeList=htc-g010 NodeList=(null) NumNodes=1 NumCPUs=4 NumTasks=1 CPUs/Task=4 ReqB:S:C:T=0:0:*:* TRES=cpu=4,mem=32G,node=1,billing=4,gres/gpu=1 Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=4 MinMemoryNode=32G MinTmpDiskNode=0 Features=gpu_mem:40GB|gpu_mem:48GB|gpu_mem:80GB|gpu_mem:94GB&os:redhat9&os_version:9.4&os_flavour:AlmaLinux DelayBoot=00:00:00 OverSubscribe=YES Contiguous=0 Licenses=(null) Network=(null) Command=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/joint_lexical.sbatch WorkDir=/data/engs-pnpl/glandau/BrainNCM StdErr=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM192_joint_60000_a2-9265421.err StdIn=/dev/null StdOut=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM192_joint_60000_a2-9265421.out Power= TresPerNode=gpu:1 NtasksPerTRES:0",
+    "JobId": "9265421",
+    "JobName": "NCM192_joint_60000_a2",
+    "UserId": "glandau(7962)",
+    "GroupId": "internal(1001)",
+    "MCS_label": "N/A",
+    "Priority": "1748",
+    "Nice": "0",
+    "Account": "engs-pnpl",
+    "QOS": "standard",
+    "JobState": "PENDING",
+    "Reason": "Dependency",
+    "Dependency": "afterany:9265420(unfulfilled)",
+    "Requeue": "1",
+    "Restarts": "0",
+    "BatchFlag": "1",
+    "Reboot": "0",
+    "ExitCode": "0:0",
+    "RunTime": "00:00:00",
+    "TimeLimit": "06:00:00",
+    "TimeMin": "N/A",
+    "SubmitTime": "2026-11-04T23:37:30",
+    "EligibleTime": "Unknown",
+    "AccrueTime": "Unknown",
+    "StartTime": "Unknown",
+    "EndTime": "Unknown",
+    "Deadline": "N/A",
+    "SuspendTime": "None",
+    "SecsPreSuspend": "0",
+    "LastSchedEval": "2026-11-04T23:37:30",
+    "Partition": "interactive,short",
+    "AllocNode:Sid": "arc-login02:738769",
+    "ReqNodeList": "(null)",
+    "ExcNodeList": "htc-g010",
+    "NodeList": "(null)",
+    "NumNodes": "1",
+    "NumCPUs": "4",
+    "NumTasks": "1",
+    "CPUs/Task": "4",
+    "ReqB:S:C:T": "0:0:*:*",
+    "TRES": "cpu=4,mem=32G,node=1,billing=4,gres/gpu=1",
+    "Socks/Node": "*",
+    "NtasksPerN:B:S:C": "0:0:*:*",
+    "CoreSpec": "*",
+    "MinCPUsNode": "4",
+    "MinMemoryNode": "32G",
+    "MinTmpDiskNode": "0",
+    "Features": "gpu_mem:40GB|gpu_mem:48GB|gpu_mem:80GB|gpu_mem:94GB&os:redhat9&os_version:9.4&os_flavour:AlmaLinux",
+    "DelayBoot": "00:00:00",
+    "OverSubscribe": "YES",
+    "Contiguous": "0",
+    "Licenses": "(null)",
+    "Network": "(null)",
+    "Command": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/joint_lexical.sbatch",
+    "WorkDir": "/data/engs-pnpl/glandau/BrainNCM",
+    "StdErr": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM192_joint_60000_a2-9265421.err",
+    "StdIn": "/dev/null",
+    "StdOut": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM192_joint_60000_a2-9265421.out",
+    "TresPerNode": "gpu:1"
+  },
+  "resource_policy": "Strict serial continuation of the existing NCM192 lane; no increase in GPU graph width.",
+  "preflight": "VALID clean-direct fresh-XSum kernel; no fitted-parent loading",
+  "plan": [
+    {
+      "experiment": "NCM-201",
+      "end_update": 2,
+      "wall": "00:30:00"
+    },
+    {
+      "experiment": "NCM-202",
+      "end_update": 5000,
+      "wall": "08:00:00"
+    },
+    {
+      "experiment": "NCM-203",
+      "end_update": 10000,
+      "wall": "12:00:00"
+    },
+    {
+      "experiment": "NCM-204",
+      "end_update": 5000,
+      "wall": "06:00:00"
+    },
+    {
+      "experiment": "NCM-204",
+      "end_update": 10000,
+      "wall": "06:00:00"
+    },
+    {
+      "experiment": "NCM-204",
+      "end_update": 15000,
+      "wall": "06:00:00"
+    },
+    {
+      "experiment": "NCM-204",
+      "end_update": 20000,
+      "wall": "06:00:00"
+    },
+    {
+      "experiment": "NCM-204",
+      "end_update": 25000,
+      "wall": "06:00:00"
+    },
+    {
+      "experiment": "NCM-204",
+      "end_update": 30000,
+      "wall": "06:00:00"
+    },
+    {
+      "experiment": "NCM-204",
+      "end_update": 35000,
+      "wall": "06:00:00"
+    },
+    {
+      "experiment": "NCM-204",
+      "end_update": 40000,
+      "wall": "06:00:00"
+    },
+    {
+      "experiment": "NCM-204",
+      "end_update": 45000,
+      "wall": "06:00:00"
+    },
+    {
+      "experiment": "NCM-204",
+      "end_update": 50000,
+      "wall": "06:00:00"
+    },
+    {
+      "experiment": "NCM-204",
+      "end_update": 55000,
+      "wall": "06:00:00"
+    },
+    {
+      "experiment": "NCM-204",
+      "end_update": 60000,
+      "wall": "06:00:00"
+    }
+  ],
+  "jobs": [],
+  "released": false,
+  "final_test_opened": false,
+  "operator_failure": "CalledProcessError(1, ['sbatch', '--clusters=htc', '--parsable', '--hold', '--time=00:30:00', '--job-name=NCM201_clean_2_a1', '--export=ALL,NCM_CLEAN_DIRECT_ID=NCM-201,NCM_CLEAN_DIRECT_END=2', '--dependency=afterany:9265421', 'submit-jobs/clean_direct.sbatch'])"
+}

@@ -1,0 +1,134 @@
+{
+  "experiment_id": "NCM-229",
+  "status": "REGISTERED",
+  "registration_date": "2026-11-08T00:09:03.640427+00:00",
+  "user_authorization": "2026-11-08 user requests BERTScore uplift for new epoch80 and main candidates.",
+  "stage": "posthoc_frozen_metric_diagnostic",
+  "principal_change": "Score saved outputs only with unchanged RoBERTa-large/layer17/no-IDF recipe.",
+  "trainable_parameter_groups": [],
+  "optimizer_updates": 0,
+  "new_generations": 0,
+  "primary_metric": "Strict content relative to registered generative controls remains primary; BERTScore is diagnostic.",
+  "panels": {
+    "NCM-192 epoch23 update32545": {
+      "path": "artifacts/NCM-192/held_full_400_epoch_023.json",
+      "sha256": "b9040e68939f152c217c17a7653b9b4aaee66c26e30484903876c22894109926",
+      "generation_manifest_sha256": "279d93894b458708aa4387eccdf9ba52f7db568310e980469119cce7b21fe4ff",
+      "update": 32545,
+      "epoch": 23,
+      "rows": 400
+    },
+    "NCM-192 epoch30 update42450": {
+      "path": "artifacts/NCM-192/held_full_400_epoch_030.json",
+      "sha256": "5391201f16536ee0d5f2a1a53ab83bd16f4bfa6c457c195a602e48ae67af0aa7",
+      "generation_manifest_sha256": "279d93894b458708aa4387eccdf9ba52f7db568310e980469119cce7b21fe4ff",
+      "update": 42450,
+      "epoch": 30,
+      "rows": 400
+    },
+    "NCM-192 epoch31 update43865": {
+      "path": "artifacts/NCM-192/held_full_400_epoch_031.json",
+      "sha256": "80bcd042bc3af69bf81957aebd6d18e8daf9e1c7263e37675642d0472e10d318",
+      "generation_manifest_sha256": "279d93894b458708aa4387eccdf9ba52f7db568310e980469119cce7b21fe4ff",
+      "update": 43865,
+      "epoch": 31,
+      "rows": 400
+    },
+    "NCM-205 epoch43 update60845": {
+      "path": "artifacts/NCM-205/held_full_400_epoch_043.json",
+      "sha256": "ba174e262ab6e5a565c335ca698eca9b9c1e1b0a12555b0bd20ca719c5e41745",
+      "generation_manifest_sha256": "bda380cc12cb814591e4cb6539e7c46234a7377b42048c30bf73928568080f87",
+      "update": 60845,
+      "epoch": 43,
+      "rows": 400
+    },
+    "NCM-206 coarse decoding at parent update60000": {
+      "path": "artifacts/NCM-206/validation400.json",
+      "sha256": "51f2f3b8725545cd75f9481b76fe4f475d55c16d3080ef01c55c76fd4661bda1",
+      "generation_manifest_sha256": "6fab831b26e3864b8122b2e30be27a2373cc913e396f09aee9e0b832b7308b95",
+      "update": 60000,
+      "epoch": null,
+      "rows": 400
+    },
+    "NCM-226 epoch72 update101880": {
+      "path": "artifacts/NCM-226/held_full_400_epoch_072.json",
+      "sha256": "b8d0a42d0c6436f808089a873dffc842ed211ea9aaeaf23ba02fa0a934cadac9",
+      "generation_manifest_sha256": "cd8b0c0da105e14c088c52383733d9b11294d2d4bec1b9c7ea75f688bdf28f92",
+      "update": 101880,
+      "epoch": 72,
+      "rows": 400
+    },
+    "NCM-226 epoch80 update113200": {
+      "path": "artifacts/NCM-226/held_full_400.json",
+      "sha256": "c61d95a58eaa750a7418b9e8f13acdcb222e1d19b3ee28f8a4455c87cabaffea",
+      "generation_manifest_sha256": "cd8b0c0da105e14c088c52383733d9b11294d2d4bec1b9c7ea75f688bdf28f92",
+      "update": 113200,
+      "epoch": 80,
+      "rows": 400
+    },
+    "NCM-192 update60000": {
+      "path": "artifacts/NCM-192/held_full_400.json",
+      "sha256": "8c17d3ba8f5b40ec8c7ad75565d832ef7e1f938504074a9feec1f017b39f5027",
+      "generation_manifest_sha256": "279d93894b458708aa4387eccdf9ba52f7db568310e980469119cce7b21fe4ff",
+      "update": 60000,
+      "epoch": 43,
+      "rows": 400
+    }
+  },
+  "data_fingerprints": {
+    "targets": "0a6a45251fd8eee9218dbaed6082f49a91c27ca0004f0152da911cb060756009",
+    "groups": "6e6745315edd0c624c2d68582e3e386423c225e1b00e88adbf172c03a722af7f"
+  },
+  "controls": [
+    "matched",
+    "shuffled",
+    "circular",
+    "absent",
+    "mean_prediction",
+    "frequency_prior",
+    "duration_matched"
+  ],
+  "frequency_prior_role": "lexical_reference_only",
+  "metric": {
+    "name": "BERTScore",
+    "model_type": "roberta-large",
+    "num_layers": 17,
+    "idf": false,
+    "lang": "en",
+    "model_revision": "722cf37b1afa9454edce342e7895e588b6ff1d59",
+    "config_sha256": "82ba49810e6441735e696033ac2512ee09da555507b2917ac3865b202d592cc3",
+    "model_snapshot": "/home/glandau/.cache/huggingface/hub/models--roberta-large/snapshots/722cf37b1afa9454edce342e7895e588b6ff1d59",
+    "rescale_with_baseline": true,
+    "report": [
+      "raw_F1",
+      "rescaled_F1",
+      "matched_minus_each_control"
+    ],
+    "batch_size": 32,
+    "cpu_threads": 4,
+    "device": "cpu",
+    "network": "OFFLINE"
+  },
+  "sources": {
+    "scripts/score_clean_candidates_bertscore.py": "caec75e34b5c745d32243717f721f3c5e053ea673a3da93e02ee0e748142658a",
+    "brainncm/frozen_text_metrics.py": "7b93dd75d0c29331b6e0a10d19abb9184475cc3dcaa75f79eb6210e211058622",
+    "brainncm/strict_content_words.py": "576e7f52b475b7dbca1267616103ce8dbae5c74db35438628db291775ba3624c",
+    "brainncm/collapse_diagnostics.py": "ed1bf507f58ac50b426b063b8762a0a523b230229b4a7c0dc603c1faf19ab081"
+  },
+  "fixed_inputs": {
+    "artifacts/NCM-172/result.json": "2fea8d6b1a1cd5517d2ce811d9b1830a62025ad5afecf9c048a7aafd5f290dab"
+  },
+  "completion_gate": "Every registered400-row panel and all seven conditions, finite row scores and identical scorer.",
+  "resources": {
+    "cpus": 4,
+    "memory_GiB": 12,
+    "wall_hours": 4,
+    "gpus": 0
+  },
+  "wandb": {
+    "entry_role": "no_new_run_scorer_only"
+  },
+  "artifact_root": "artifacts/NCM-229",
+  "test_lock_state": "CLOSED",
+  "final_test_opened": false
+}

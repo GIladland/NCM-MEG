@@ -1,0 +1,216 @@
+{
+  "schema": "brainncm_experiment_v1",
+  "experiment_id": "NCM-170",
+  "stage": "bounded-scorer-only-frozen71-recovery-tracker",
+  "registration_date": "2026-11-03T07:37:14.964044+00:00",
+  "status": "REGISTERED",
+  "user_authorization": "User asks to improve all current runs and identify/fix persistent71 failures.",
+  "question": "Which registered runs recover actual strict content on the frozen71, consistently over distinct updates, without new failures among the329?",
+  "principal_change": "Read-only scoring/observability only; no scientific recipe, model, generation, selection or sampler change.",
+  "sources": {
+    "scripts/monitor_persistent_content_rescue.py": "7af9283c2f9b89df083da59863351e7eba6d4d73ae30a880b85262eae2e6382b",
+    "brainncm/strict_content_words.py": "576e7f52b475b7dbca1267616103ce8dbae5c74db35438628db291775ba3624c",
+    "brainncm/wandb_validation_contract.py": "32338e7b6b7305a45c101abac580d78dabf66fabb6e624ee66ee4a6c15a4f352"
+  },
+  "frozen_inputs": {
+    "artifacts/NCM-138/result.json": "fed62e6d2e13a75dfaf05e897c8e9fdc6840646f5f7c54bde5269bddc3d1634f",
+    "artifacts/NCM-138/inputs/held_full_400_epoch_044.json": "1c002b55f8dcba9d2e759fcaaaf40c22d59b427a275c5db6c58f59fff70c68c2"
+  },
+  "arms": {
+    "content_greedy": {
+      "sources": [
+        {
+          "experiment_id": "NCM-124",
+          "manifest_sha256": "7851c6689a1d0e3c67a1089a57245b401c556231f544f8f8cb8c3af43b9624de",
+          "patterns": [
+            "held_full_400_epoch_*.json",
+            "held_full_400.json"
+          ]
+        },
+        {
+          "experiment_id": "NCM-160",
+          "manifest_sha256": "de6abdc93deda65e3e51bb673f4536502942b8281b1cf0f518f3ce4093138332",
+          "patterns": [
+            "held_full_400_epoch_*.json",
+            "held_full_400.json"
+          ]
+        }
+      ]
+    },
+    "lexical_rank": {
+      "sources": [
+        {
+          "experiment_id": "NCM-137",
+          "manifest_sha256": "1e2d0caf0fe29b961770f3ce73c43dbe2ad5b07832756487f7d46a9760f7048b",
+          "patterns": [
+            "update_*/validation400.json"
+          ]
+        },
+        {
+          "experiment_id": "NCM-162",
+          "manifest_sha256": "af7745cd01bfef0b3c697290ecc050b1310a3f5474e95c18c2875e4c0415944e",
+          "patterns": [
+            "update_*/validation400.json"
+          ]
+        }
+      ]
+    },
+    "code_control": {
+      "sources": [
+        {
+          "experiment_id": "NCM-136",
+          "manifest_sha256": "8b529895e69af0033f9c7b4eb3946e73d2c3334428b192b1fdb055f6bfed5092",
+          "patterns": [
+            "update_*/validation400.json"
+          ]
+        },
+        {
+          "experiment_id": "NCM-161",
+          "manifest_sha256": "4d9b0d9a2d9657f289d0e1043394832be4a872a2b3fb313c3684e38561d2de20",
+          "patterns": [
+            "update_*/validation400.json"
+          ]
+        }
+      ]
+    },
+    "direct_margin": {
+      "sources": [
+        {
+          "experiment_id": "NCM-131",
+          "manifest_sha256": "f6fb2d37b1435e1f35afe563cbf938c03a46b2ab9c47d3d536eff7cc75740fc5",
+          "patterns": [
+            "held_full_400_epoch_*.json",
+            "held_full_400.json"
+          ]
+        }
+      ]
+    },
+    "margin_content": {
+      "sources": [
+        {
+          "experiment_id": "NCM-135",
+          "manifest_sha256": "3396e25899c0378fe31ddeed8c251c4db84fe5940ad753df4c6930695c226556",
+          "patterns": [
+            "held_full_400_epoch_*.json",
+            "held_full_400.json"
+          ]
+        }
+      ]
+    },
+    "decoder_words_trainable": {
+      "sources": [
+        {
+          "experiment_id": "NCM-145",
+          "manifest_sha256": "8d82698ed242ea6e8614933158dfef3af157c969dc82d8e10fdf9411a794d112",
+          "patterns": [
+            "held_full_400_epoch_*.json",
+            "held_full_400.json"
+          ]
+        }
+      ]
+    },
+    "decoder_words_frozen": {
+      "sources": [
+        {
+          "experiment_id": "NCM-149",
+          "manifest_sha256": "022ceb50b8eb17c905e1fa04bc14be9266722a3e092e49428637addc7cd6d462",
+          "patterns": [
+            "held_full_400_epoch_*.json",
+            "held_full_400.json"
+          ]
+        }
+      ]
+    },
+    "moth_content": {
+      "sources": [
+        {
+          "experiment_id": "NCM-154",
+          "manifest_sha256": "43f57c262be085ff26425252e4413aff7071c4972d905e273cb3a2d5e5ac8d7c",
+          "patterns": [
+            "held_full_400_epoch_*.json",
+            "held_full_400.json"
+          ]
+        }
+      ]
+    },
+    "moth_lexical_rank": {
+      "sources": [
+        {
+          "experiment_id": "NCM-156",
+          "manifest_sha256": "8664f6ce13773da177c69f4dbbbcd9aee7d4538d5e164fe6bc0d17c0ddabbe9c",
+          "patterns": [
+            "update_*/validation400.json"
+          ]
+        }
+      ]
+    },
+    "masked_bn_content": {
+      "sources": [
+        {
+          "experiment_id": "NCM-166",
+          "manifest_sha256": "46d1ef2b742b75c2b750b48070ae46b8b3ae7c0a66419fcfff50fd3ee7989936",
+          "patterns": [
+            "held_full_400_epoch_*.json",
+            "held_full_400.json"
+          ]
+        }
+      ]
+    },
+    "masked_bn_lexical_rank": {
+      "sources": [
+        {
+          "experiment_id": "NCM-168",
+          "manifest_sha256": "635a0b5e48029b0ad390c32dbf5230229c9b4c2b23e6884c46608e94acbf62ae",
+          "patterns": [
+            "update_*/validation400.json"
+          ]
+        }
+      ]
+    },
+    "plain_moth_completed": {
+      "sources": [
+        {
+          "experiment_id": "NCM-116",
+          "manifest_sha256": "b9e0f8a9466515d7ec96d256f726f5db50fb11e6ac21dc2fd5bb7051cae58894",
+          "patterns": [
+            "held_full_400_epoch_*.json",
+            "held_full_400.json"
+          ]
+        }
+      ]
+    },
+    "indicator_moth_completed": {
+      "sources": [
+        {
+          "experiment_id": "NCM-120",
+          "manifest_sha256": "c6c1f9037f6285362b258b230ece8de2ab69c0a5aec025cb3a5c09b44c0e14dd",
+          "patterns": [
+            "held_full_400_epoch_*.json",
+            "held_full_400.json"
+          ]
+        }
+      ]
+    }
+  },
+  "artifact_root": "/Users/gilad/Desktop/Projects/BrainNCM/artifacts/NCM-170",
+  "completion_gate": "Each observation uses complete400-row/all6-control panels with exact frozen row and scientific-manifest identities; retain71/complement/control counts, examples and all updates.",
+  "primary_metric": "Whole400 generated strict content F1 versus strongest control remains primary;71 is evaluation-only.",
+  "selection_rule": "No training weights, prompts, target-based candidate selection or tuning from the71; do not call a diverse zero-content output a recovery.",
+  "optimizer": {
+    "optimizer_updates": 0
+  },
+  "trainable_parameters": [],
+  "no_exact_generation": true,
+  "test_lock_state": "LOCKED_UNAVAILABLE",
+  "final_test_opened": false,
+  "wandb": {
+    "entry_role": "disabled",
+    "reason": "No new entry/history; existing primary400 curves unchanged."
+  },
+  "bounded_monitoring": {
+    "windows": 8,
+    "iterations_per_window": 6,
+    "interval_seconds": 600,
+    "gpu_count": 0
+  }
+}

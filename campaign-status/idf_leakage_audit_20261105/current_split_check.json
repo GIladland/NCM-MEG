@@ -1,0 +1,17 @@
+{
+  "source": "read-only remote metadata.npz/train_indices.npy/validation_indices.npy and registered NCM-020 inventory comparison",
+  "reproducer": "check_parent_boundary.py",
+  "current_train_rows": 11315,
+  "historical_rows": 400,
+  "current_index_intersection": 0,
+  "current_recording_intersection": [],
+  "current_exact_text_overlap_rows": 0,
+  "parent_train_rows": 32602,
+  "parent_training_exact_text_overlap_rows": 306,
+  "parent_training_recording_overlap": {
+    "0:6:Sherlock8:1": 306
+  },
+  "final_test_opened": false,
+  "new_generations": 0,
+  "optimizer_updates": 0
+}

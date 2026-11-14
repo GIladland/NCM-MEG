@@ -1,0 +1,1330 @@
+{
+  "observed_at_utc": "2026-11-14T09:27:33.290547+00:00",
+  "cohort_targets_and_groups_sha256": "fbe2b30ae8da2fd59c7fb955a1eb9c4a2099999b08a4457b529922845601871b",
+  "scope": "Existing validation278 saved seed82 free generations only; no new inference, no confirmation/final data.",
+  "native_summary": {
+    "n": 181,
+    "content_range": [
+      0,
+      0.02041250116789685
+    ],
+    "allword_range": [
+      0.057902128226384096,
+      0.0996551751253043
+    ],
+    "sum_range": [
+      0.06447071950720559,
+      0.11277771313349988
+    ],
+    "sum_mean": 0.09066366089628533,
+    "sum_SD": 0.009564629608057564,
+    "allword_to_content_ratio_range": [
+      3.823843214741354,
+      199.54569720768083
+    ],
+    "pearson": 0.23658772490210886,
+    "linear_R_squared": 0.05597375157435594
+  },
+  "native_epoch10_plus_summary": {
+    "n": 112,
+    "content_range": [
+      0.0007993605115907274,
+      0.02041250116789685
+    ],
+    "allword_range": [
+      0.06850703721277561,
+      0.0948438999522003
+    ],
+    "sum_range": [
+      0.07462293502367252,
+      0.1073125849236782
+    ],
+    "sum_mean": 0.09212784398776258,
+    "sum_SD": 0.008122394560392428,
+    "allword_to_content_ratio_range": [
+      3.823843214741354,
+      95.23739160072223
+    ],
+    "pearson": 0.23291705232205506,
+    "linear_R_squared": 0.05425035326239493
+  },
+  "per_run": {
+    "O768": {
+      "all_epochs": {
+        "n": 49,
+        "content_range": [
+          0.00042319085907744394,
+          0.01859966572196788
+        ],
+        "allword_range": [
+          0.057902128226384096,
+          0.09211890222503022
+        ],
+        "sum_range": [
+          0.06447071950720559,
+          0.10700452426514274
+        ],
+        "sum_mean": 0.08931649389554613,
+        "sum_SD": 0.008501671276359573,
+        "allword_to_content_ratio_range": [
+          4.247530826563922,
+          199.54569720768083
+        ],
+        "pearson": 0.11886755148007612,
+        "linear_R_squared": 0.014129494794868547
+      },
+      "epoch10_plus": {
+        "n": 40,
+        "content_range": [
+          0.0011036625245258338,
+          0.01859966572196788
+        ],
+        "allword_range": [
+          0.06850703721277561,
+          0.09211890222503022
+        ],
+        "sum_range": [
+          0.07709326956985384,
+          0.10598185784892973
+        ],
+        "sum_mean": 0.08948053844957324,
+        "sum_SD": 0.0077889337317393155,
+        "allword_to_content_ratio_range": [
+          4.247530826563922,
+          74.01640032005692
+        ],
+        "pearson": 0.17341482280302145,
+        "linear_R_squared": 0.03007270076780333
+      },
+      "max_content": {
+        "family": "O768",
+        "experiment": "NCM-265",
+        "profile": "native",
+        "epoch": 11,
+        "update": 15257,
+        "content": 0.01859966572196788,
+        "allword": 0.07900265351784287,
+        "content_shuffled": 0.010600091355487038,
+        "allword_shuffled": 0.06447781667135345,
+        "top1": 0.24100719424460432,
+        "top10": 0.697841726618705,
+        "unique": 63,
+        "effective": 22.099221894614757,
+        "correct_tokens": 14,
+        "correct_types": 5,
+        "hit_rows": 14
+      },
+      "max_allword": {
+        "family": "O768",
+        "experiment": "NCM-265",
+        "profile": "native",
+        "epoch": 22,
+        "update": 30514,
+        "content": 0.013574674725753863,
+        "allword": 0.09211890222503022,
+        "content_shuffled": 0.004679373384409355,
+        "allword_shuffled": 0.06045813868421334,
+        "top1": 0.22661870503597123,
+        "top10": 0.44244604316546765,
+        "unique": 126,
+        "effective": 57.66880748453305,
+        "correct_tokens": 13,
+        "correct_types": 6,
+        "hit_rows": 11
+      },
+      "max_sum": {
+        "family": "O768",
+        "experiment": "NCM-265",
+        "profile": "native",
+        "epoch": 9,
+        "update": 12483,
+        "content": 0.015162415522127751,
+        "allword": 0.09184210874301499,
+        "content_shuffled": 0.009301130524152107,
+        "allword_shuffled": 0.07644800172383441,
+        "top1": 0.23381294964028776,
+        "top10": 0.7769784172661871,
+        "unique": 35,
+        "effective": 16.132827964202193,
+        "correct_tokens": 12,
+        "correct_types": 4,
+        "hit_rows": 12
+      }
+    },
+    "O3072": {
+      "all_epochs": {
+        "n": 28,
+        "content_range": [
+          0.001553302812295618,
+          0.01740062495458179
+        ],
+        "allword_range": [
+          0.07285800717404575,
+          0.0985091280016054
+        ],
+        "sum_range": [
+          0.07441130998634136,
+          0.11277771313349988
+        ],
+        "sum_mean": 0.09318182565365697,
+        "sum_SD": 0.008704140375119749,
+        "allword_to_content_ratio_range": [
+          5.09643108905766,
+          46.905218092259354
+        ],
+        "pearson": 0.38713744140747136,
+        "linear_R_squared": 0.1498753985395233
+      },
+      "epoch10_plus": {
+        "n": 19,
+        "content_range": [
+          0.002458033573141487,
+          0.01740062495458179
+        ],
+        "allword_range": [
+          0.07651197349294724,
+          0.0941205236350746
+        ],
+        "sum_range": [
+          0.07952881812804935,
+          0.10654350146734805
+        ],
+        "sum_mean": 0.09205335990450408,
+        "sum_SD": 0.007702505063365946,
+        "allword_to_content_ratio_range": [
+          5.122969821224374,
+          32.35812313602178
+        ],
+        "pearson": 0.44628649015986516,
+        "linear_R_squared": 0.19917163129921142
+      },
+      "max_content": {
+        "family": "O3072",
+        "experiment": "NCM-273",
+        "profile": "native",
+        "epoch": 10,
+        "update": 13870,
+        "content": 0.01740062495458179,
+        "allword": 0.08914287651276626,
+        "content_shuffled": 0.010220395112481444,
+        "allword_shuffled": 0.07506357681639265,
+        "top1": 0.1366906474820144,
+        "top10": 0.7589928057553957,
+        "unique": 36,
+        "effective": 18.892800662883854,
+        "correct_tokens": 13,
+        "correct_types": 3,
+        "hit_rows": 13
+      },
+      "max_allword": {
+        "family": "O3072",
+        "experiment": "NCM-273",
+        "profile": "native",
+        "epoch": 8,
+        "update": 11096,
+        "content": 0.014268585131894483,
+        "allword": 0.0985091280016054,
+        "content_shuffled": 0.009500970652049788,
+        "allword_shuffled": 0.07565601377018943,
+        "top1": 0.27697841726618705,
+        "top10": 0.8381294964028777,
+        "unique": 29,
+        "effective": 12.532423868744043,
+        "correct_tokens": 10,
+        "correct_types": 4,
+        "hit_rows": 10
+      },
+      "max_sum": {
+        "family": "O3072",
+        "experiment": "NCM-273",
+        "profile": "native",
+        "epoch": 8,
+        "update": 11096,
+        "content": 0.014268585131894483,
+        "allword": 0.0985091280016054,
+        "content_shuffled": 0.009500970652049788,
+        "allword_shuffled": 0.07565601377018943,
+        "top1": 0.27697841726618705,
+        "top10": 0.8381294964028777,
+        "unique": 29,
+        "effective": 12.532423868744043,
+        "correct_tokens": 10,
+        "correct_types": 4,
+        "hit_rows": 10
+      }
+    },
+    "DIRECT": {
+      "all_epochs": {
+        "n": 28,
+        "content_range": [
+          0.0007993605115907274,
+          0.02041250116789685
+        ],
+        "allword_range": [
+          0.06434527473653702,
+          0.0948438999522003
+        ],
+        "sum_range": [
+          0.06904920390089783,
+          0.10473892099830048
+        ],
+        "sum_mean": 0.08846138454875715,
+        "sum_SD": 0.008236567006923368,
+        "allword_to_content_ratio_range": [
+          3.823843214741354,
+          95.23739160072223
+        ],
+        "pearson": 0.09830389139603755,
+        "linear_R_squared": 0.009663655063603947
+      },
+      "epoch10_plus": {
+        "n": 19,
+        "content_range": [
+          0.0007993605115907274,
+          0.02041250116789685
+        ],
+        "allword_range": [
+          0.0689687767767257,
+          0.0948438999522003
+        ],
+        "sum_range": [
+          0.07692837058411049,
+          0.10473892099830048
+        ],
+        "sum_mean": 0.09142605561811976,
+        "sum_SD": 0.007373639207355631,
+        "allword_to_content_ratio_range": [
+          3.823843214741354,
+          95.23739160072223
+        ],
+        "pearson": -0.07524052222213082,
+        "linear_R_squared": 0.005661136184258961
+      },
+      "max_content": {
+        "family": "DIRECT",
+        "experiment": "NCM-281",
+        "profile": "native",
+        "epoch": 17,
+        "update": 23579,
+        "content": 0.02041250116789685,
+        "allword": 0.07805420408676234,
+        "content_shuffled": 0.007962201667237639,
+        "allword_shuffled": 0.06008047047194628,
+        "top1": 0.11510791366906475,
+        "top10": 0.5827338129496403,
+        "unique": 75,
+        "effective": 35.26374773121809,
+        "correct_tokens": 16,
+        "correct_types": 5,
+        "hit_rows": 14
+      },
+      "max_allword": {
+        "family": "DIRECT",
+        "experiment": "NCM-281",
+        "profile": "native",
+        "epoch": 12,
+        "update": 16644,
+        "content": 0.009895021046100183,
+        "allword": 0.0948438999522003,
+        "content_shuffled": 0.006434852118305356,
+        "allword_shuffled": 0.07421590185405214,
+        "top1": 0.2517985611510791,
+        "top10": 0.7014388489208633,
+        "unique": 52,
+        "effective": 21.301924352261402,
+        "correct_tokens": 8,
+        "correct_types": 4,
+        "hit_rows": 8
+      },
+      "max_sum": {
+        "family": "DIRECT",
+        "experiment": "NCM-281",
+        "profile": "native",
+        "epoch": 12,
+        "update": 16644,
+        "content": 0.009895021046100183,
+        "allword": 0.0948438999522003,
+        "content_shuffled": 0.006434852118305356,
+        "allword_shuffled": 0.07421590185405214,
+        "top1": 0.2517985611510791,
+        "top10": 0.7014388489208633,
+        "unique": 52,
+        "effective": 21.301924352261402,
+        "correct_tokens": 8,
+        "correct_types": 4,
+        "hit_rows": 8
+      }
+    },
+    "T5": {
+      "all_epochs": {
+        "n": 35,
+        "content_range": [
+          0.0007993605115907274,
+          0.018486249961070105
+        ],
+        "allword_range": [
+          0.06887789870537402,
+          0.09195077447201426
+        ],
+        "sum_range": [
+          0.06967725921696474,
+          0.1073125849236782
+        ],
+        "sum_mean": 0.09182993154780801,
+        "sum_SD": 0.010012103099189325,
+        "allword_to_content_ratio_range": [
+          4.651050145865559,
+          86.1662512804229
+        ],
+        "pearson": 0.7540953359649145,
+        "linear_R_squared": 0.5686597757240373
+      },
+      "epoch10_plus": {
+        "n": 26,
+        "content_range": [
+          0.0028715489147143826,
+          0.018486249961070105
+        ],
+        "allword_range": [
+          0.07175138610895813,
+          0.09195077447201426
+        ],
+        "sum_range": [
+          0.07462293502367252,
+          0.1073125849236782
+        ],
+        "sum_mean": 0.09511058555774181,
+        "sum_SD": 0.00795370371847079,
+        "allword_to_content_ratio_range": [
+          4.651050145865559,
+          24.986997693575717
+        ],
+        "pearson": 0.6416748270818158,
+        "linear_R_squared": 0.4117465837104782
+      },
+      "max_content": {
+        "family": "T5",
+        "experiment": "NCM-289",
+        "profile": "native",
+        "epoch": 32,
+        "update": 44384,
+        "content": 0.018486249961070105,
+        "allword": 0.0859804755779423,
+        "content_shuffled": 0.012096037455749687,
+        "allword_shuffled": 0.07309357225528426,
+        "top1": 0.03237410071942446,
+        "top10": 0.1618705035971223,
+        "unique": 194,
+        "effective": 164.60417719417336,
+        "correct_tokens": 19,
+        "correct_types": 9,
+        "hit_rows": 16
+      },
+      "max_allword": {
+        "family": "T5",
+        "experiment": "NCM-289",
+        "profile": "native",
+        "epoch": 34,
+        "update": 47158,
+        "content": 0.013786892563870981,
+        "allword": 0.09195077447201426,
+        "content_shuffled": 0.0078794107571086,
+        "allword_shuffled": 0.0736495670932606,
+        "top1": 0.05755395683453238,
+        "top10": 0.18345323741007194,
+        "unique": 196,
+        "effective": 159.3121759897974,
+        "correct_tokens": 16,
+        "correct_types": 9,
+        "hit_rows": 14
+      },
+      "max_sum": {
+        "family": "T5",
+        "experiment": "NCM-289",
+        "profile": "native",
+        "epoch": 24,
+        "update": 33288,
+        "content": 0.018483654634733768,
+        "allword": 0.08882893028894444,
+        "content_shuffled": 0.013260819915496174,
+        "allword_shuffled": 0.06775364168978844,
+        "top1": 0.03597122302158273,
+        "top10": 0.22302158273381295,
+        "unique": 168,
+        "effective": 131.20530572315087,
+        "correct_tokens": 21,
+        "correct_types": 11,
+        "hit_rows": 20
+      }
+    },
+    "noADA_combined": {
+      "all_epochs": {
+        "n": 17,
+        "content_range": [
+          0.0010277492291880783,
+          0.017569473832698544
+        ],
+        "allword_range": [
+          0.07226483749956708,
+          0.09783389570379503
+        ],
+        "sum_range": [
+          0.07778880993001433,
+          0.10867563514347668
+        ],
+        "sum_mean": 0.09531050964351473,
+        "sum_SD": 0.010337731441288748,
+        "allword_to_content_ratio_range": [
+          5.133967130036878,
+          81.6359070326383
+        ],
+        "pearson": 0.3353988044677751,
+        "linear_R_squared": 0.11249235803841283
+      },
+      "epoch10_plus": {
+        "n": 8,
+        "content_range": [
+          0.0012535426204490954,
+          0.015984355372844584
+        ],
+        "allword_range": [
+          0.08006983679168514,
+          0.09395579048433247
+        ],
+        "sum_range": [
+          0.08672993757647425,
+          0.10648576650351713
+        ],
+        "sum_mean": 0.09751410865191734,
+        "sum_SD": 0.007106571601874972,
+        "allword_to_content_ratio_range": [
+          5.133967130036878,
+          68.18786498491954
+        ],
+        "pearson": 0.12987404989520981,
+        "linear_R_squared": 0.01686726883618345
+      },
+      "max_content": {
+        "family": "noADA_combined",
+        "experiment": "NCM-298",
+        "profile": "native",
+        "epoch": 7,
+        "update": 9709,
+        "content": 0.017569473832698544,
+        "allword": 0.09034212784862704,
+        "content_shuffled": 0.01213886034029919,
+        "allword_shuffled": 0.0675769786809905,
+        "top1": 0.3129496402877698,
+        "top10": 0.8741007194244604,
+        "unique": 20,
+        "effective": 10.291157191398199,
+        "correct_tokens": 12,
+        "correct_types": 4,
+        "hit_rows": 12
+      },
+      "max_allword": {
+        "family": "noADA_combined",
+        "experiment": "NCM-298",
+        "profile": "native",
+        "epoch": 8,
+        "update": 11096,
+        "content": 0.006409417920209289,
+        "allword": 0.09783389570379503,
+        "content_shuffled": 0.011059723649651706,
+        "allword_shuffled": 0.08119715174122295,
+        "top1": 0.17266187050359713,
+        "top10": 0.7553956834532374,
+        "unique": 30,
+        "effective": 17.73959553392817,
+        "correct_tokens": 6,
+        "correct_types": 2,
+        "hit_rows": 6
+      },
+      "max_sum": {
+        "family": "noADA_combined",
+        "experiment": "NCM-298",
+        "profile": "native",
+        "epoch": 9,
+        "update": 12483,
+        "content": 0.017428914011647825,
+        "allword": 0.09124672113182886,
+        "content_shuffled": 0.010574657157390973,
+        "allword_shuffled": 0.07262769733525853,
+        "top1": 0.1906474820143885,
+        "top10": 0.7985611510791367,
+        "unique": 27,
+        "effective": 15.578260650372362,
+        "correct_tokens": 14,
+        "correct_types": 3,
+        "hit_rows": 12
+      }
+    },
+    "noADA_pooled": {
+      "all_epochs": {
+        "n": 8,
+        "content_range": [
+          0,
+          0.00461085676913015
+        ],
+        "allword_range": [
+          0.06958845633603616,
+          0.09028989172749845
+        ],
+        "sum_range": [
+          0.07220903719402709,
+          0.09028989172749845
+        ],
+        "sum_mean": 0.08132028623024543,
+        "sum_SD": 0.006139441760651531,
+        "allword_to_content_ratio_range": [
+          17.678478623539558,
+          117.52198160767945
+        ],
+        "pearson": -0.49308084387131956,
+        "linear_R_squared": 0.24312871859285262
+      },
+      "epoch10_plus": null,
+      "max_content": {
+        "family": "noADA_pooled",
+        "experiment": "NCM-306",
+        "profile": "native",
+        "epoch": 4,
+        "update": 5548,
+        "content": 0.00461085676913015,
+        "allword": 0.08151293282927002,
+        "content_shuffled": 0.0019270298047276463,
+        "allword_shuffled": 0.07070577631284272,
+        "top1": 0.4460431654676259,
+        "top10": 0.9928057553956835,
+        "unique": 11,
+        "effective": 5.6236284583696925,
+        "correct_tokens": 5,
+        "correct_types": 5,
+        "hit_rows": 5
+      },
+      "max_allword": {
+        "family": "noADA_pooled",
+        "experiment": "NCM-306",
+        "profile": "native",
+        "epoch": 8,
+        "update": 11096,
+        "content": 0,
+        "allword": 0.09028989172749845,
+        "content_shuffled": 0.0019270298047276463,
+        "allword_shuffled": 0.07212635452260818,
+        "top1": 0.3345323741007194,
+        "top10": 0.8453237410071942,
+        "unique": 23,
+        "effective": 11.498654001300935,
+        "correct_tokens": 0,
+        "correct_types": 0,
+        "hit_rows": 0
+      },
+      "max_sum": {
+        "family": "noADA_pooled",
+        "experiment": "NCM-306",
+        "profile": "native",
+        "epoch": 8,
+        "update": 11096,
+        "content": 0,
+        "allword": 0.09028989172749845,
+        "content_shuffled": 0.0019270298047276463,
+        "allword_shuffled": 0.07212635452260818,
+        "top1": 0.3345323741007194,
+        "top10": 0.8453237410071942,
+        "unique": 23,
+        "effective": 11.498654001300935,
+        "correct_tokens": 0,
+        "correct_types": 0,
+        "hit_rows": 0
+      }
+    },
+    "noADA_temporal": {
+      "all_epochs": {
+        "n": 7,
+        "content_range": [
+          0.0011678968513500888,
+          0.018784972022382093
+        ],
+        "allword_range": [
+          0.06495080951498503,
+          0.0996551751253043
+        ],
+        "sum_range": [
+          0.06957568104633138,
+          0.10453880919392522
+        ],
+        "sum_mean": 0.08985185887127746,
+        "sum_SD": 0.011053583530075897,
+        "allword_to_content_ratio_range": [
+          4.565023417089381,
+          71.78485429190485
+        ],
+        "pearson": -0.02979631688146837,
+        "linear_R_squared": 0.000887820499700877
+      },
+      "epoch10_plus": null,
+      "max_content": {
+        "family": "noADA_temporal",
+        "experiment": "NCM-314",
+        "profile": "native",
+        "epoch": 5,
+        "update": 6935,
+        "content": 0.018784972022382093,
+        "allword": 0.08575383717154313,
+        "content_shuffled": 0.013714742491720909,
+        "allword_shuffled": 0.06992425953215302,
+        "top1": 0.22661870503597123,
+        "top10": 0.9064748201438849,
+        "unique": 26,
+        "effective": 10.960263157982402,
+        "correct_tokens": 12,
+        "correct_types": 4,
+        "hit_rows": 12
+      },
+      "max_allword": {
+        "family": "noADA_temporal",
+        "experiment": "NCM-314",
+        "profile": "native",
+        "epoch": 2,
+        "update": 2774,
+        "content": 0.002338129496402878,
+        "allword": 0.0996551751253043,
+        "content_shuffled": 0,
+        "allword_shuffled": 0.08086804152397237,
+        "top1": 0.49640287769784175,
+        "top10": 0.9676258992805755,
+        "unique": 15,
+        "effective": 6.078920109827965,
+        "correct_tokens": 3,
+        "correct_types": 2,
+        "hit_rows": 2
+      },
+      "max_sum": {
+        "family": "noADA_temporal",
+        "experiment": "NCM-314",
+        "profile": "native",
+        "epoch": 5,
+        "update": 6935,
+        "content": 0.018784972022382093,
+        "allword": 0.08575383717154313,
+        "content_shuffled": 0.013714742491720909,
+        "allword_shuffled": 0.06992425953215302,
+        "top1": 0.22661870503597123,
+        "top10": 0.9064748201438849,
+        "unique": 26,
+        "effective": 10.960263157982402,
+        "correct_tokens": 12,
+        "correct_types": 4,
+        "hit_rows": 12
+      }
+    },
+    "contrastive_only": {
+      "all_epochs": {
+        "n": 9,
+        "content_range": [
+          0.0008992805755395684,
+          0.011224866260837484
+        ],
+        "allword_range": [
+          0.06883827484811911,
+          0.09702828069279135
+        ],
+        "sum_range": [
+          0.06973755542365867,
+          0.10825314695362884
+        ],
+        "sum_mean": 0.09263921840270584,
+        "sum_SD": 0.010320311662484958,
+        "allword_to_content_ratio_range": [
+          8.644047816526243,
+          76.54816163110844
+        ],
+        "pearson": 0.6746256491624157,
+        "linear_R_squared": 0.45511976650781083
+      },
+      "epoch10_plus": null,
+      "max_content": {
+        "family": "contrastive_only",
+        "experiment": "NCM-322",
+        "profile": "native",
+        "epoch": 8,
+        "update": 11096,
+        "content": 0.011224866260837484,
+        "allword": 0.09702828069279135,
+        "content_shuffled": 0.006563320771953866,
+        "allword_shuffled": 0.07708696395192431,
+        "top1": 0.2589928057553957,
+        "top10": 0.7086330935251799,
+        "unique": 51,
+        "effective": 21.225842229900355,
+        "correct_tokens": 9,
+        "correct_types": 5,
+        "hit_rows": 9
+      },
+      "max_allword": {
+        "family": "contrastive_only",
+        "experiment": "NCM-322",
+        "profile": "native",
+        "epoch": 8,
+        "update": 11096,
+        "content": 0.011224866260837484,
+        "allword": 0.09702828069279135,
+        "content_shuffled": 0.006563320771953866,
+        "allword_shuffled": 0.07708696395192431,
+        "top1": 0.2589928057553957,
+        "top10": 0.7086330935251799,
+        "unique": 51,
+        "effective": 21.225842229900355,
+        "correct_tokens": 9,
+        "correct_types": 5,
+        "hit_rows": 9
+      },
+      "max_sum": {
+        "family": "contrastive_only",
+        "experiment": "NCM-322",
+        "profile": "native",
+        "epoch": 8,
+        "update": 11096,
+        "content": 0.011224866260837484,
+        "allword": 0.09702828069279135,
+        "content_shuffled": 0.006563320771953866,
+        "allword_shuffled": 0.07708696395192431,
+        "top1": 0.2589928057553957,
+        "top10": 0.7086330935251799,
+        "unique": 51,
+        "effective": 21.225842229900355,
+        "correct_tokens": 9,
+        "correct_types": 5,
+        "hit_rows": 9
+      }
+    }
+  },
+  "native_pareto_frontier": [
+    {
+      "family": "noADA_temporal",
+      "experiment": "NCM-314",
+      "profile": "native",
+      "epoch": 2,
+      "update": 2774,
+      "content": 0.002338129496402878,
+      "allword": 0.0996551751253043,
+      "content_shuffled": 0,
+      "allword_shuffled": 0.08086804152397237,
+      "top1": 0.49640287769784175,
+      "top10": 0.9676258992805755,
+      "unique": 15,
+      "effective": 6.078920109827965,
+      "correct_tokens": 3,
+      "correct_types": 2,
+      "hit_rows": 2
+    },
+    {
+      "family": "O3072",
+      "experiment": "NCM-273",
+      "profile": "native",
+      "epoch": 8,
+      "update": 11096,
+      "content": 0.014268585131894483,
+      "allword": 0.0985091280016054,
+      "content_shuffled": 0.009500970652049788,
+      "allword_shuffled": 0.07565601377018943,
+      "top1": 0.27697841726618705,
+      "top10": 0.8381294964028777,
+      "unique": 29,
+      "effective": 12.532423868744043,
+      "correct_tokens": 10,
+      "correct_types": 4,
+      "hit_rows": 10
+    },
+    {
+      "family": "O768",
+      "experiment": "NCM-265",
+      "profile": "native",
+      "epoch": 9,
+      "update": 12483,
+      "content": 0.015162415522127751,
+      "allword": 0.09184210874301499,
+      "content_shuffled": 0.009301130524152107,
+      "allword_shuffled": 0.07644800172383441,
+      "top1": 0.23381294964028776,
+      "top10": 0.7769784172661871,
+      "unique": 35,
+      "effective": 16.132827964202193,
+      "correct_tokens": 12,
+      "correct_types": 4,
+      "hit_rows": 12
+    },
+    {
+      "family": "noADA_combined",
+      "experiment": "NCM-298",
+      "profile": "native",
+      "epoch": 9,
+      "update": 12483,
+      "content": 0.017428914011647825,
+      "allword": 0.09124672113182886,
+      "content_shuffled": 0.010574657157390973,
+      "allword_shuffled": 0.07262769733525853,
+      "top1": 0.1906474820143885,
+      "top10": 0.7985611510791367,
+      "unique": 27,
+      "effective": 15.578260650372362,
+      "correct_tokens": 14,
+      "correct_types": 3,
+      "hit_rows": 12
+    },
+    {
+      "family": "noADA_combined",
+      "experiment": "NCM-298",
+      "profile": "native",
+      "epoch": 7,
+      "update": 9709,
+      "content": 0.017569473832698544,
+      "allword": 0.09034212784862704,
+      "content_shuffled": 0.01213886034029919,
+      "allword_shuffled": 0.0675769786809905,
+      "top1": 0.3129496402877698,
+      "top10": 0.8741007194244604,
+      "unique": 20,
+      "effective": 10.291157191398199,
+      "correct_tokens": 12,
+      "correct_types": 4,
+      "hit_rows": 12
+    },
+    {
+      "family": "T5",
+      "experiment": "NCM-289",
+      "profile": "native",
+      "epoch": 24,
+      "update": 33288,
+      "content": 0.018483654634733768,
+      "allword": 0.08882893028894444,
+      "content_shuffled": 0.013260819915496174,
+      "allword_shuffled": 0.06775364168978844,
+      "top1": 0.03597122302158273,
+      "top10": 0.22302158273381295,
+      "unique": 168,
+      "effective": 131.20530572315087,
+      "correct_tokens": 21,
+      "correct_types": 11,
+      "hit_rows": 20
+    },
+    {
+      "family": "T5",
+      "experiment": "NCM-289",
+      "profile": "native",
+      "epoch": 32,
+      "update": 44384,
+      "content": 0.018486249961070105,
+      "allword": 0.0859804755779423,
+      "content_shuffled": 0.012096037455749687,
+      "allword_shuffled": 0.07309357225528426,
+      "top1": 0.03237410071942446,
+      "top10": 0.1618705035971223,
+      "unique": 194,
+      "effective": 164.60417719417336,
+      "correct_tokens": 19,
+      "correct_types": 9,
+      "hit_rows": 16
+    },
+    {
+      "family": "noADA_temporal",
+      "experiment": "NCM-314",
+      "profile": "native",
+      "epoch": 5,
+      "update": 6935,
+      "content": 0.018784972022382093,
+      "allword": 0.08575383717154313,
+      "content_shuffled": 0.013714742491720909,
+      "allword_shuffled": 0.06992425953215302,
+      "top1": 0.22661870503597123,
+      "top10": 0.9064748201438849,
+      "unique": 26,
+      "effective": 10.960263157982402,
+      "correct_tokens": 12,
+      "correct_types": 4,
+      "hit_rows": 12
+    },
+    {
+      "family": "DIRECT",
+      "experiment": "NCM-281",
+      "profile": "native",
+      "epoch": 17,
+      "update": 23579,
+      "content": 0.02041250116789685,
+      "allword": 0.07805420408676234,
+      "content_shuffled": 0.007962201667237639,
+      "allword_shuffled": 0.06008047047194628,
+      "top1": 0.11510791366906475,
+      "top10": 0.5827338129496403,
+      "unique": 75,
+      "effective": 35.26374773121809,
+      "correct_tokens": 16,
+      "correct_types": 5,
+      "hit_rows": 14
+    }
+  ],
+  "latest_by_run": {
+    "O768": {
+      "family": "O768",
+      "experiment": "NCM-265",
+      "profile": "native",
+      "epoch": 49,
+      "update": 67963,
+      "content": 0.001581152660289351,
+      "allword": 0.07671763637001623,
+      "content_shuffled": 0.0022382094324540367,
+      "allword_shuffled": 0.0684436450723248,
+      "top1": 0.17625899280575538,
+      "top10": 0.37050359712230213,
+      "unique": 160,
+      "effective": 85.30471285610297,
+      "correct_tokens": 2,
+      "correct_types": 2,
+      "hit_rows": 2
+    },
+    "O3072": {
+      "family": "O3072",
+      "experiment": "NCM-273",
+      "profile": "native",
+      "epoch": 28,
+      "update": 38836,
+      "content": 0.010339420771075447,
+      "allword": 0.08177905493873706,
+      "content_shuffled": 0.005624072170834761,
+      "allword_shuffled": 0.06361283373971195,
+      "top1": 0.22302158273381295,
+      "top10": 0.5215827338129496,
+      "unique": 119,
+      "effective": 45.8454820122498,
+      "correct_tokens": 10,
+      "correct_types": 3,
+      "hit_rows": 9
+    },
+    "DIRECT": {
+      "family": "DIRECT",
+      "experiment": "NCM-281",
+      "profile": "native",
+      "epoch": 28,
+      "update": 38836,
+      "content": 0.012845517791560956,
+      "allword": 0.08653443105462857,
+      "content_shuffled": 0.008992805755395685,
+      "allword_shuffled": 0.06174725603994389,
+      "top1": 0.26258992805755393,
+      "top10": 0.5107913669064749,
+      "unique": 114,
+      "effective": 43.25946411107752,
+      "correct_tokens": 14,
+      "correct_types": 6,
+      "hit_rows": 12
+    },
+    "T5": {
+      "family": "T5",
+      "experiment": "NCM-289",
+      "profile": "native",
+      "epoch": 35,
+      "update": 48545,
+      "content": 0.01281312612247864,
+      "allword": 0.08581298009058029,
+      "content_shuffled": 0.009078451524494692,
+      "allword_shuffled": 0.06526878769115584,
+      "top1": 0.0539568345323741,
+      "top10": 0.18705035971223022,
+      "unique": 193,
+      "effective": 157.89496152153473,
+      "correct_tokens": 15,
+      "correct_types": 7,
+      "hit_rows": 13
+    },
+    "noADA_combined": {
+      "family": "noADA_combined",
+      "experiment": "NCM-298",
+      "profile": "native",
+      "epoch": 17,
+      "update": 23579,
+      "content": 0.012901367217913979,
+      "allword": 0.08707019652507403,
+      "content_shuffled": 0.008981386319515818,
+      "allword_shuffled": 0.07138939456235041,
+      "top1": 0.24100719424460432,
+      "top10": 0.841726618705036,
+      "unique": 31,
+      "effective": 12.300545571464435,
+      "correct_tokens": 11,
+      "correct_types": 4,
+      "hit_rows": 11
+    },
+    "noADA_pooled": {
+      "family": "noADA_pooled",
+      "experiment": "NCM-306",
+      "profile": "native",
+      "epoch": 8,
+      "update": 11096,
+      "content": 0,
+      "allword": 0.09028989172749845,
+      "content_shuffled": 0.0019270298047276463,
+      "allword_shuffled": 0.07212635452260818,
+      "top1": 0.3345323741007194,
+      "top10": 0.8453237410071942,
+      "unique": 23,
+      "effective": 11.498654001300935,
+      "correct_tokens": 0,
+      "correct_types": 0,
+      "hit_rows": 0
+    },
+    "noADA_temporal": {
+      "family": "noADA_temporal",
+      "experiment": "NCM-314",
+      "profile": "native",
+      "epoch": 7,
+      "update": 9709,
+      "content": 0.002012675573826653,
+      "allword": 0.08761245766130642,
+      "content_shuffled": 0.0014388489208633094,
+      "allword_shuffled": 0.06785755465508929,
+      "top1": 0.2733812949640288,
+      "top10": 0.8165467625899281,
+      "unique": 31,
+      "effective": 13.333730503586777,
+      "correct_tokens": 3,
+      "correct_types": 3,
+      "hit_rows": 3
+    },
+    "contrastive_only": {
+      "family": "contrastive_only",
+      "experiment": "NCM-322",
+      "profile": "native",
+      "epoch": 9,
+      "update": 12483,
+      "content": 0.007142857142857144,
+      "allword": 0.0899355218419642,
+      "content_shuffled": 0.004464999429028206,
+      "allword_shuffled": 0.07115249604533146,
+      "top1": 0.2517985611510791,
+      "top10": 0.7805755395683454,
+      "unique": 46,
+      "effective": 17.875161584362058,
+      "correct_tokens": 6,
+      "correct_types": 3,
+      "hit_rows": 6
+    }
+  },
+  "coarse12_summary": {
+    "n": 44,
+    "content_range": [
+      0.0015533028122956178,
+      0.020063509631854954
+    ],
+    "allword_range": [
+      0.07208958935137465,
+      0.09104508006860844
+    ],
+    "sum_range": [
+      0.08164836539973326,
+      0.1064536439119354
+    ],
+    "sum_mean": 0.09364205060892174,
+    "sum_SD": 0.006764028640469164,
+    "allword_to_content_ratio_range": [
+      4.154503173078413,
+      51.56435818787039
+    ],
+    "pearson": 0.27670920751548855,
+    "linear_R_squared": 0.0765679855238497
+  },
+  "within_run_centered_correlation": 0.2901596095520605,
+  "consecutive_native_epochs_improving_both": 59,
+  "consecutive_examples": [
+    {
+      "from": {
+        "family": "noADA_combined",
+        "experiment": "NCM-298",
+        "profile": "native",
+        "epoch": 5,
+        "update": 6935,
+        "content": 0.005523972430447251,
+        "allword": 0.07226483749956708,
+        "content_shuffled": 0.004436450839328537,
+        "allword_shuffled": 0.06876193561453647,
+        "top1": 0.2517985611510791,
+        "top10": 0.8453237410071942,
+        "unique": 28,
+        "effective": 12.908526331788664,
+        "correct_tokens": 6,
+        "correct_types": 5,
+        "hit_rows": 6
+      },
+      "to": {
+        "family": "noADA_combined",
+        "experiment": "NCM-298",
+        "profile": "native",
+        "epoch": 6,
+        "update": 8322,
+        "content": 0.009489112007097619,
+        "allword": 0.0950976579329208,
+        "content_shuffled": 0.005763960260363138,
+        "allword_shuffled": 0.07108010863787835,
+        "top1": 0.38848920863309355,
+        "top10": 0.8561151079136691,
+        "unique": 26,
+        "effective": 9.94378604841938,
+        "correct_tokens": 9,
+        "correct_types": 5,
+        "hit_rows": 9
+      }
+    },
+    {
+      "from": {
+        "family": "T5",
+        "experiment": "NCM-289",
+        "profile": "native",
+        "epoch": 20,
+        "update": 27740,
+        "content": 0.0028715489147143826,
+        "allword": 0.07175138610895813,
+        "content_shuffled": 0.005124471851090557,
+        "allword_shuffled": 0.06197026328258875,
+        "top1": 0.15467625899280577,
+        "top10": 0.5683453237410072,
+        "unique": 77,
+        "effective": 36.09898995813457,
+        "correct_tokens": 4,
+        "correct_types": 4,
+        "hit_rows": 4
+      },
+      "to": {
+        "family": "T5",
+        "experiment": "NCM-289",
+        "profile": "native",
+        "epoch": 21,
+        "update": 29127,
+        "content": 0.014623106709437648,
+        "allword": 0.08277510129802877,
+        "content_shuffled": 0.003026150508164897,
+        "allword_shuffled": 0.0623820238604321,
+        "top1": 0.03237410071942446,
+        "top10": 0.24100719424460432,
+        "unique": 136,
+        "effective": 105.48611871476523,
+        "correct_tokens": 17,
+        "correct_types": 9,
+        "hit_rows": 15
+      }
+    },
+    {
+      "from": {
+        "family": "contrastive_only",
+        "experiment": "NCM-322",
+        "profile": "native",
+        "epoch": 1,
+        "update": 1387,
+        "content": 0.0008992805755395684,
+        "allword": 0.06883827484811911,
+        "content_shuffled": 0,
+        "allword_shuffled": 0.0561920631035804,
+        "top1": 0.3237410071942446,
+        "top10": 0.9136690647482014,
+        "unique": 21,
+        "effective": 8.701505611879307,
+        "correct_tokens": 1,
+        "correct_types": 1,
+        "hit_rows": 1
+      },
+      "to": {
+        "family": "contrastive_only",
+        "experiment": "NCM-322",
+        "profile": "native",
+        "epoch": 2,
+        "update": 2774,
+        "content": 0.001528776978417266,
+        "allword": 0.09027211350052286,
+        "content_shuffled": 0.0010277492291880781,
+        "allword_shuffled": 0.07538791998943295,
+        "top1": 0.34172661870503596,
+        "top10": 0.8561151079136691,
+        "unique": 21,
+        "effective": 10.893450548437546,
+        "correct_tokens": 3,
+        "correct_types": 2,
+        "hit_rows": 3
+      }
+    },
+    {
+      "from": {
+        "family": "noADA_temporal",
+        "experiment": "NCM-314",
+        "profile": "native",
+        "epoch": 4,
+        "update": 5548,
+        "content": 0.0032973621103117505,
+        "allword": 0.08050506956434307,
+        "content_shuffled": 0.0008992805755395684,
+        "allword_shuffled": 0.06731575840047611,
+        "top1": 0.2517985611510791,
+        "top10": 0.9244604316546763,
+        "unique": 19,
+        "effective": 10.299810408905293,
+        "correct_tokens": 2,
+        "correct_types": 2,
+        "hit_rows": 2
+      },
+      "to": {
+        "family": "noADA_temporal",
+        "experiment": "NCM-314",
+        "profile": "native",
+        "epoch": 5,
+        "update": 6935,
+        "content": 0.018784972022382093,
+        "allword": 0.08575383717154313,
+        "content_shuffled": 0.013714742491720909,
+        "allword_shuffled": 0.06992425953215302,
+        "top1": 0.22661870503597123,
+        "top10": 0.9064748201438849,
+        "unique": 26,
+        "effective": 10.960263157982402,
+        "correct_tokens": 12,
+        "correct_types": 4,
+        "hit_rows": 12
+      }
+    }
+  ],
+  "frozen_T5_e34": {
+    "family": "T5",
+    "experiment": "NCM-289",
+    "profile": "native",
+    "epoch": 34,
+    "update": 47158,
+    "content": 0.013786892563870981,
+    "allword": 0.09195077447201426,
+    "content_shuffled": 0.0078794107571086,
+    "allword_shuffled": 0.0736495670932606,
+    "top1": 0.05755395683453238,
+    "top10": 0.18345323741007194,
+    "unique": 196,
+    "effective": 159.3121759897974,
+    "correct_tokens": 16,
+    "correct_types": 9,
+    "hit_rows": 14
+  },
+  "native_NCM_points_above_both_T5_absolutes": [
+    {
+      "family": "O3072",
+      "experiment": "NCM-273",
+      "profile": "native",
+      "epoch": 8,
+      "update": 11096,
+      "content": 0.014268585131894483,
+      "allword": 0.0985091280016054,
+      "content_shuffled": 0.009500970652049788,
+      "allword_shuffled": 0.07565601377018943,
+      "top1": 0.27697841726618705,
+      "top10": 0.8381294964028777,
+      "unique": 29,
+      "effective": 12.532423868744043,
+      "correct_tokens": 10,
+      "correct_types": 4,
+      "hit_rows": 10
+    }
+  ]
+}

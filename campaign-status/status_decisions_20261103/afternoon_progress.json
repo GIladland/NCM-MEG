@@ -1,0 +1,113 @@
+{
+  "observed_at_utc": "2026-11-03T14:06:12.458101+00:00",
+  "checked_at_utc": "2026-11-03T14:11:02.698578+00:00",
+  "gpu_lanes_running": {
+    "MOTH_content": 9238279,
+    "content_continuation_to70000": 9243377,
+    "frozen_decoder_capacity32": 9241049,
+    "margin_to30000": 9224133
+  },
+  "tracker_complete_panels": 157,
+  "tracker_alerts": [],
+  "tracker_state_sha256": "e4cdba189e4d2f17e9b8f54d1f30fba02dd91623218ce679479c57ed3f94b6d3",
+  "latest_full400": {
+    "code_control": {
+      "update": 60000,
+      "epoch": null,
+      "f1_content": 0.0155349580974581,
+      "rows_hit": 19,
+      "words_hit": 23,
+      "different_words_hit": 13,
+      "frozen71_content_hits": 0
+    },
+    "content_greedy": {
+      "update": 67920,
+      "epoch": 48,
+      "f1_content": 0.012104166666666668,
+      "rows_hit": 13,
+      "words_hit": 16,
+      "different_words_hit": 10,
+      "frozen71_content_hits": 0
+    },
+    "direct_margin": {
+      "update": 26885,
+      "epoch": 19,
+      "f1_content": 0.009970238095238095,
+      "rows_hit": 12,
+      "words_hit": 14,
+      "different_words_hit": 9,
+      "frozen71_content_hits": 0
+    },
+    "indicator_moth_completed": {
+      "update": 60000,
+      "epoch": 35,
+      "f1_content": 0.007813186813186815,
+      "rows_hit": 9,
+      "words_hit": 10,
+      "different_words_hit": 6,
+      "frozen71_content_hits": 0
+    },
+    "lexical_rank": {
+      "update": 60000,
+      "epoch": null,
+      "f1_content": 0.018283355533355538,
+      "rows_hit": 23,
+      "words_hit": 27,
+      "different_words_hit": 15,
+      "frozen71_content_hits": 0
+    },
+    "margin_content": {
+      "update": 19810,
+      "epoch": 14,
+      "f1_content": 0.00841654179154179,
+      "rows_hit": 12,
+      "words_hit": 14,
+      "different_words_hit": 9,
+      "frozen71_content_hits": 0
+    },
+    "moth_content": {
+      "update": 1746,
+      "epoch": 1,
+      "f1_content": 0.01337920412920413,
+      "rows_hit": 19,
+      "words_hit": 19,
+      "different_words_hit": 7,
+      "frozen71_content_hits": 0
+    },
+    "plain_moth_completed": {
+      "update": 60000,
+      "epoch": 35,
+      "f1_content": 0.010527326839826838,
+      "rows_hit": 14,
+      "words_hit": 14,
+      "different_words_hit": 6,
+      "frozen71_content_hits": 0
+    }
+  },
+  "new_passes": {
+    "NCM144_capacity32_trainable_decoder": {
+      "f1": 0.8980425824175825,
+      "margin": 0.8326903998779,
+      "updates": 10000
+    },
+    "NCM153_capacity32_MOTH_content": {
+      "f1": 0.9472582972582975,
+      "margin": 0.8780122655122657,
+      "updates": 10000
+    },
+    "NCM164_capacity4_masked_BN": {
+      "f1": 1.0,
+      "margin": 0.75,
+      "updates": 5000
+    }
+  },
+  "next_steps": [
+    "Complete70000 and unchanged paired code/lexical ranking before judging continuation; preserve80000 endpoint",
+    "Finish frozen-decoder10000 gate and masked-BN10000 gate; full runs only on registered passes and independent initialization",
+    "Continue MOTH+content full budget; evaluate complete epochs and fixed30000/60000 paired ranking",
+    "Track71 actual content recovery and329 regressions; whole400 primary endpoint unchanged"
+  ],
+  "scientific_changes": false,
+  "new_jobs_launched": 0,
+  "final_test_opened": false
+}

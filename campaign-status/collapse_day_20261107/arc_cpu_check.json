@@ -1,0 +1,14 @@
+{
+  "status": "PASSED",
+  "torch_version": "2.5.1+cu124",
+  "synthetic_inputs_only": true,
+  "equal_per_level_gradient_share": true,
+  "baseline_reduction_identical": true,
+  "coarse_margin_ignores_later_labels": true,
+  "dropped_prefix_excluded": true,
+  "all32_rows_all3_arms_and_both_word_heads_gradients": true,
+  "generated_runtimes_compile": true,
+  "scientific_optimizer_updates": 0,
+  "real_data_generations": 0,
+  "final_test_opened": false
+}

@@ -1,0 +1,9 @@
+{
+  "reason": "Exact MEG2SEM Figure7 source located before inference: use original per-row channel shuffle, extreme circular shifts and inclusive Fourier-bin masking rather than later ELF global shuffle/SOS filters.",
+  "old_manifest_sha256": "6ca7c4a3d59cc90652227b4bfc98ac04f39ec6f516e06c0d16bdf9ae749f2f8f",
+  "new_scientific_inference": 0,
+  "new_generations": 0,
+  "optimizer_updates": 0,
+  "jobs_submitted": 0,
+  "timestamp_utc": "2026-11-10 17:16:26.648877+00:00"
+}

@@ -1,0 +1,53 @@
+{
+  "observed_at_utc": "2026-11-04T07:37:52.657292+00:00",
+  "jobs": [
+    {
+      "JobId": "9256217",
+      "JobName": "NCM178_coarse_followups",
+      "JobState": "PENDING",
+      "Reason": "Dependency",
+      "Dependency": "afterok:9224145(unfulfilled)",
+      "RunTime": "00:00:00",
+      "TimeLimit": "03:00:00",
+      "TRES": "cpu=4,mem=24G,node=1,billing=4,gres/gpu=1"
+    },
+    {
+      "JobId": "9256218",
+      "JobName": "NCM178_infra_retry_only",
+      "JobState": "PENDING",
+      "Reason": "Dependency",
+      "Dependency": "afterany:9256217(unfulfilled)",
+      "RunTime": "00:00:00",
+      "TimeLimit": "03:00:00",
+      "TRES": "cpu=4,mem=24G,node=1,billing=4,gres/gpu=1"
+    },
+    {
+      "JobId": "9256219",
+      "JobName": "NCM180_181_comparison",
+      "JobState": "PENDING",
+      "Reason": "Dependency",
+      "Dependency": "afterany:9256218(unfulfilled)",
+      "RunTime": "00:00:00",
+      "TimeLimit": "04:00:00",
+      "TRES": "cpu=4,mem=24G,node=1,billing=4"
+    },
+    {
+      "JobId": "9256220",
+      "JobName": "NCM_observe_bundle_00",
+      "JobState": "RUNNING",
+      "Reason": "None",
+      "Dependency": "(null)",
+      "RunTime": "00:00:30",
+      "TimeLimit": "01:10:00",
+      "TRES": "cpu=1,mem=8G,node=1,billing=1"
+    }
+  ],
+  "active_gpu_allocations": [
+    "9243387|NCM166_15000|gpu:1",
+    "9237804|NCM149_30000|gpu:1",
+    "9224145|NCM131u060000|gpu:1"
+  ],
+  "campaign_gpu_cap": 4,
+  "dependency_recovery_registered": true,
+  "final_test_opened": false
+}

@@ -1,0 +1,27 @@
+{
+  "status": "PRELAUNCH_OPERATIONAL_SOURCE_CORRECTION",
+  "failure": "The shared graph helper raced scheduler job 9308213 and raised KeyError before creating a receipt or submitting any job.",
+  "change": "Use one read-only scheduler inventory snapshot, tolerate only jobs that disappear before scontrol inspection, and compute the identical dependency antichain locally before and after held submission.",
+  "old_submitter_sha256": "44bdfda42315aca4251fedf30c3e117238eda84df9c3d26a0eaf2a4c7d005cb1",
+  "new_submitter_sha256": "0200d11ecb6a7eda0ff47128bc472b1d2fd97fffaa6a3dc165fac25be9972267",
+  "initial_manifest_sha256": {
+    "NCM-251": "a3ce10b8e94d86c6eafbd9cdd90d39ae7ffafbcd00354e264e525a5628fca469",
+    "NCM-252": "ed5af3164a9c77d551bfdb233b2170b1f1fbec41c30bd9a72cf1c795a5d7e0a0",
+    "NCM-253": "34b76ab903cea6ae2449738751ab961f3a73a5d0dbf2659578ecd1a818716b17",
+    "NCM-254": "d81ccb8c01c28f889e0484db4995b237d7e5f66b466082b725d6bb246899da79",
+    "NCM-255": "cdb815ca7fcf9f9b1ef9a228c9e361c01c4ddd5e2de6cea2a661507888199d16",
+    "NCM-256": "55704febad5974891b8339023fabd1ae0b92897ac13cbeb8afdd77e2f8defb69"
+  },
+  "corrected_manifest_sha256": {
+    "NCM-251": "1d9f521019d91fba760055180348008a54ee697af76960bde0e137b53866ea40",
+    "NCM-252": "ddb85f7c12d96548afbe7dab767f30db17a002ee273ed78d6adfb2142736c177",
+    "NCM-253": "652bc951d40b53838b48ae997666e719bc208315c29dc5585239f4c6b79a6063",
+    "NCM-254": "55c0ec2cf3be332fa2636ba8d30549907d43f5310d076977e9151f5f31d67020",
+    "NCM-255": "4aa751a658b30d70858d688e7eb76de3d97ddcfaf70d039a86405bf62684ea31",
+    "NCM-256": "f525e9d6f96343d8c2d0dd4d98d16c08b7562a91474d4f1bcb7f059db6a95e59"
+  },
+  "jobs_submitted_before_correction": 0,
+  "receipt_created_before_correction": false,
+  "scientific_model_data_controls_budgets_unchanged": true,
+  "final_test_opened": false
+}

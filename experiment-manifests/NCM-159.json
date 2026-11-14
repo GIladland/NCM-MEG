@@ -1,0 +1,108 @@
+{
+  "artifact_root": "/Users/gilad/Desktop/Projects/BrainNCM/artifacts/NCM-159",
+  "bootstrap": {
+    "draws": 20000,
+    "seed": 82,
+    "unit": "paired sentence row; descriptive historically exposed diagnostic only"
+  },
+  "completion_gate": {
+    "all_six_conditions_required": true,
+    "panels": 2,
+    "per_recording_operands": true,
+    "raw_and_rescaled_bertscore": true,
+    "rows_per_panel": 400
+  },
+  "controls": [
+    "matched",
+    "circular",
+    "shuffled",
+    "absent",
+    "mean_prediction",
+    "frequency_prior"
+  ],
+  "data_fingerprints": {
+    "groups": "6e6745315edd0c624c2d68582e3e386423c225e1b00e88adbf172c03a722af7f",
+    "targets": "0a6a45251fd8eee9218dbaed6082f49a91c27ca0004f0152da911cb060756009"
+  },
+  "experiment_id": "NCM-159",
+  "metric": {
+    "aggregation": "row-macro precision recall F1",
+    "also_report_raw": true,
+    "batch_size": 32,
+    "config_sha256": "82ba49810e6441735e696033ac2512ee09da555507b2917ac3865b202d592cc3",
+    "cpu_threads": 4,
+    "device": "cpu",
+    "idf": false,
+    "model_revision": "722cf37b1afa9454edce342e7895e588b6ff1d59",
+    "model_snapshot": "/Users/gilad/.cache/huggingface/hub/models--roberta-large/snapshots/722cf37b1afa9454edce342e7895e588b6ff1d59",
+    "model_type": "roberta-large",
+    "name": "BERTScore",
+    "num_layers": 17,
+    "rescale_with_baseline": true
+  },
+  "optimizer": null,
+  "parents": {
+    "lexical60k": {
+      "path": "/Users/gilad/Desktop/Projects/BrainNCM/artifacts/NCM-137/update_060000/validation400.json",
+      "sha256": "3ca781e26894955e0d14eb8556cdcfd92924923458e6543392fdf5b0c367fdcf",
+      "update": 60000,
+      "generation_manifest_sha256": "1e2d0caf0fe29b961770f3ce73c43dbe2ad5b07832756487f7d46a9760f7048b"
+    },
+    "code_control60k": {
+      "path": "/Users/gilad/Desktop/Projects/BrainNCM/artifacts/NCM-136/update_060000/validation400.json",
+      "sha256": "d2651184f32a4acff33af275a74d41e80d9da201d6ceb44aada91ca6ac10187d",
+      "update": 60000,
+      "generation_manifest_sha256": "8b529895e69af0033f9c7b4eb3946e73d2c3334428b192b1fdb055f6bfed5092"
+    }
+  },
+  "primary_metric": "Strict content F1 relative to strongest registered control remains primary; semantic/overlap diagnostics do not promote a pass.",
+  "principal_change": "Frozen scoring only; no generation, fitting, calibration or model selection.",
+  "question": "What is the fixed lexical60k semantic uplift over all controls, matched direct44, lexical30k and same-parent code-only60k?",
+  "registration_date": "2026-11-03T06:45:35.850576+00:00",
+  "source": {
+    "path": "/Users/gilad/Desktop/Projects/BrainNCM/scripts/score_lexical60_semantics.py",
+    "sha256": "6f6faaee932fff7023c2adb85f11b09f9d2cc3a995071529920e64e5cc4be0bd"
+  },
+  "stage": "posthoc_frozen_metric_diagnostic",
+  "status": "REGISTERED",
+  "strict_definition_sha256": "576e7f52b475b7dbca1267616103ce8dbae5c74db35438628db291775ba3624c",
+  "test_lock_state": "CLOSED",
+  "text_exposure_policy": "All400 development-exposed; references are scorer-only; protected panels closed.",
+  "trainable_parameter_groups": [],
+  "user_authorization": "User requests BERTScore uplift for lexical60k and autonomous day planning.",
+  "wandb": {
+    "entry_role": "disabled",
+    "reason": "Offline scorer-only; existing137/136 entries only."
+  },
+  "upstream_source_sha256": "238ba416b32e6648c60c03454bd30854c3853cc472685a160a0adb87992829e8",
+  "historical_comparators": {
+    "direct44": {
+      "input": {
+        "path": "/Users/gilad/Desktop/Projects/BrainNCM/artifacts/NCM-089/input_ncm069_full400_epoch044.json",
+        "sha256": "1c002b55f8dcba9d2e759fcaaaf40c22d59b427a275c5db6c58f59fff70c68c2"
+      },
+      "row_scores": {
+        "path": "/Users/gilad/Desktop/Projects/BrainNCM/artifacts/NCM-089/row_scores.json",
+        "sha256": "bebc893be43c38441f8c343fe1dd96d588e94533676e5c13bd8f58aa291188d0"
+      },
+      "result": {
+        "path": "/Users/gilad/Desktop/Projects/BrainNCM/artifacts/NCM-089/result.json",
+        "sha256": "357fa7c1752ec9bbf8cebc67d7ff2ed9851b394f81b04ed70a686f96dc51a988"
+      }
+    },
+    "lexical30k": {
+      "input": {
+        "path": "/Users/gilad/Desktop/Projects/BrainNCM/artifacts/NCM-150/content_lexical_30k_input.json",
+        "sha256": "fec744167e53fa6c55517d67075f00b2ccb4cf242aab04f9e78fa5199b4293d6"
+      },
+      "row_scores": {
+        "path": "/Users/gilad/Desktop/Projects/BrainNCM/artifacts/NCM-150/content_lexical_30k_row_scores.json",
+        "sha256": "9de5b6412f2d0ceec070ad3fadf39fa0ce8cb69c76fa1f5b71755534adf5179d"
+      },
+      "result": {
+        "path": "/Users/gilad/Desktop/Projects/BrainNCM/artifacts/NCM-150/result.json",
+        "sha256": "4eed6cd7c1ca13365d7fc936e6ddbacf3d4472d2f781324007a991e283133675"
+      }
+    }
+  }
+}

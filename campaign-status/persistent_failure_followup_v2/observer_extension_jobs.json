@@ -1,0 +1,67 @@
+{
+  "experiment_id": "NCM-170",
+  "manifest_sha256": "28545d0ab0791c1a044c1eda1ebab6c6f9468eddd8848bf18f299e788fae0aed",
+  "submitter_sha256": "6a911291a7fb9c9ec020eb8a1c0c26a5da7ea92eb5bdcb499dd0a2787773f255",
+  "jobs": [
+    {
+      "job_id": 9245902,
+      "dependency": "afterany:9243543",
+      "window": 0,
+      "held_resource_audit": "JobId=9245902 JobName=NCM170_followup_00 UserId=glandau(7962) GroupId=internal(1001) MCS_label=N/A Priority=0 Nice=0 Account=engs-pnpl QOS=standard JobState=PENDING Reason=JobHeldUser Dependency=afterany:9243543(unfulfilled) Requeue=1 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=01:00:00 TimeMin=N/A SubmitTime=2026-11-03T15:10:20 EligibleTime=Unknown AccrueTime=Unknown StartTime=Unknown EndTime=Unknown Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-03T15:10:20 Partition=short,interactive AllocNode:Sid=arc-login01:1507081 ReqNodeList=(null) ExcNodeList=htc-g010 NodeList=(null) NumNodes=1 NumCPUs=1 NumTasks=1 CPUs/Task=1 ReqB:S:C:T=0:0:*:* TRES=cpu=1,mem=8G,node=1,billing=1 Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=1 MinMemoryNode=8G MinTmpDiskNode=0 Features=cpu&os:redhat9&os_version:9.4&os_flavour:AlmaLinux DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) Network=(null) Command=(null) WorkDir=/data/engs-pnpl/glandau/BrainNCM StdErr=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM170_followup_00-9245902.err StdIn=/dev/null StdOut=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM170_followup_00-9245902.out Power= NtasksPerTRES:0",
+      "released": true
+    },
+    {
+      "job_id": 9245903,
+      "dependency": "afterany:9245902",
+      "window": 1,
+      "held_resource_audit": "JobId=9245903 JobName=NCM170_followup_01 UserId=glandau(7962) GroupId=internal(1001) MCS_label=N/A Priority=0 Nice=0 Account=engs-pnpl QOS=standard JobState=PENDING Reason=JobHeldUser Dependency=afterany:9245902(unfulfilled) Requeue=1 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=01:00:00 TimeMin=N/A SubmitTime=2026-11-03T15:10:20 EligibleTime=Unknown AccrueTime=Unknown StartTime=Unknown EndTime=Unknown Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-03T15:10:20 Partition=short,interactive AllocNode:Sid=arc-login01:1507081 ReqNodeList=(null) ExcNodeList=htc-g010 NodeList=(null) NumNodes=1 NumCPUs=1 NumTasks=1 CPUs/Task=1 ReqB:S:C:T=0:0:*:* TRES=cpu=1,mem=8G,node=1,billing=1 Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=1 MinMemoryNode=8G MinTmpDiskNode=0 Features=cpu&os:redhat9&os_version:9.4&os_flavour:AlmaLinux DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) Network=(null) Command=(null) WorkDir=/data/engs-pnpl/glandau/BrainNCM StdErr=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM170_followup_01-9245903.err StdIn=/dev/null StdOut=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM170_followup_01-9245903.out Power= NtasksPerTRES:0",
+      "released": true
+    },
+    {
+      "job_id": 9245904,
+      "dependency": "afterany:9245903",
+      "window": 2,
+      "held_resource_audit": "JobId=9245904 JobName=NCM170_followup_02 UserId=glandau(7962) GroupId=internal(1001) MCS_label=N/A Priority=0 Nice=0 Account=engs-pnpl QOS=standard JobState=PENDING Reason=JobHeldUser Dependency=afterany:9245903(unfulfilled) Requeue=1 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=01:00:00 TimeMin=N/A SubmitTime=2026-11-03T15:10:20 EligibleTime=Unknown AccrueTime=Unknown StartTime=Unknown EndTime=Unknown Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-03T15:10:20 Partition=short,interactive AllocNode:Sid=arc-login01:1507081 ReqNodeList=(null) ExcNodeList=htc-g010 NodeList=(null) NumNodes=1 NumCPUs=1 NumTasks=1 CPUs/Task=1 ReqB:S:C:T=0:0:*:* TRES=cpu=1,mem=8G,node=1,billing=1 Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=1 MinMemoryNode=8G MinTmpDiskNode=0 Features=cpu&os:redhat9&os_version:9.4&os_flavour:AlmaLinux DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) Network=(null) Command=(null) WorkDir=/data/engs-pnpl/glandau/BrainNCM StdErr=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM170_followup_02-9245904.err StdIn=/dev/null StdOut=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM170_followup_02-9245904.out Power= NtasksPerTRES:0",
+      "released": true
+    },
+    {
+      "job_id": 9245905,
+      "dependency": "afterany:9245904",
+      "window": 3,
+      "held_resource_audit": "JobId=9245905 JobName=NCM170_followup_03 UserId=glandau(7962) GroupId=internal(1001) MCS_label=N/A Priority=0 Nice=0 Account=engs-pnpl QOS=standard JobState=PENDING Reason=JobHeldUser Dependency=afterany:9245904(unfulfilled) Requeue=1 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=01:00:00 TimeMin=N/A SubmitTime=2026-11-03T15:10:21 EligibleTime=Unknown AccrueTime=Unknown StartTime=Unknown EndTime=Unknown Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-03T15:10:21 Partition=short,interactive AllocNode:Sid=arc-login01:1507081 ReqNodeList=(null) ExcNodeList=htc-g010 NodeList=(null) NumNodes=1 NumCPUs=1 NumTasks=1 CPUs/Task=1 ReqB:S:C:T=0:0:*:* TRES=cpu=1,mem=8G,node=1,billing=1 Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=1 MinMemoryNode=8G MinTmpDiskNode=0 Features=cpu&os:redhat9&os_version:9.4&os_flavour:AlmaLinux DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) Network=(null) Command=(null) WorkDir=/data/engs-pnpl/glandau/BrainNCM StdErr=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM170_followup_03-9245905.err StdIn=/dev/null StdOut=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM170_followup_03-9245905.out Power= NtasksPerTRES:0",
+      "released": true
+    },
+    {
+      "job_id": 9245906,
+      "dependency": "afterany:9245905",
+      "window": 4,
+      "held_resource_audit": "JobId=9245906 JobName=NCM170_followup_04 UserId=glandau(7962) GroupId=internal(1001) MCS_label=N/A Priority=0 Nice=0 Account=engs-pnpl QOS=standard JobState=PENDING Reason=JobHeldUser Dependency=afterany:9245905(unfulfilled) Requeue=1 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=01:00:00 TimeMin=N/A SubmitTime=2026-11-03T15:10:23 EligibleTime=Unknown AccrueTime=Unknown StartTime=Unknown EndTime=Unknown Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-03T15:10:23 Partition=short,interactive AllocNode:Sid=arc-login01:1507081 ReqNodeList=(null) ExcNodeList=htc-g010 NodeList=(null) NumNodes=1 NumCPUs=1 NumTasks=1 CPUs/Task=1 ReqB:S:C:T=0:0:*:* TRES=cpu=1,mem=8G,node=1,billing=1 Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=1 MinMemoryNode=8G MinTmpDiskNode=0 Features=cpu&os:redhat9&os_version:9.4&os_flavour:AlmaLinux DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) Network=(null) Command=(null) WorkDir=/data/engs-pnpl/glandau/BrainNCM StdErr=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM170_followup_04-9245906.err StdIn=/dev/null StdOut=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM170_followup_04-9245906.out Power= NtasksPerTRES:0",
+      "released": true
+    },
+    {
+      "job_id": 9245907,
+      "dependency": "afterany:9245906",
+      "window": 5,
+      "held_resource_audit": "JobId=9245907 JobName=NCM170_followup_05 UserId=glandau(7962) GroupId=internal(1001) MCS_label=N/A Priority=0 Nice=0 Account=engs-pnpl QOS=standard JobState=PENDING Reason=JobHeldUser Dependency=afterany:9245906(unfulfilled) Requeue=1 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=01:00:00 TimeMin=N/A SubmitTime=2026-11-03T15:10:23 EligibleTime=Unknown AccrueTime=Unknown StartTime=Unknown EndTime=Unknown Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-03T15:10:23 Partition=short,interactive AllocNode:Sid=arc-login01:1507081 ReqNodeList=(null) ExcNodeList=htc-g010 NodeList=(null) NumNodes=1 NumCPUs=1 NumTasks=1 CPUs/Task=1 ReqB:S:C:T=0:0:*:* TRES=cpu=1,mem=8G,node=1,billing=1 Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=1 MinMemoryNode=8G MinTmpDiskNode=0 Features=cpu&os:redhat9&os_version:9.4&os_flavour:AlmaLinux DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) Network=(null) Command=(null) WorkDir=/data/engs-pnpl/glandau/BrainNCM StdErr=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM170_followup_05-9245907.err StdIn=/dev/null StdOut=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM170_followup_05-9245907.out Power= NtasksPerTRES:0",
+      "released": true
+    },
+    {
+      "job_id": 9245908,
+      "dependency": "afterany:9245907",
+      "window": 6,
+      "held_resource_audit": "JobId=9245908 JobName=NCM170_followup_06 UserId=glandau(7962) GroupId=internal(1001) MCS_label=N/A Priority=0 Nice=0 Account=engs-pnpl QOS=standard JobState=PENDING Reason=JobHeldUser Dependency=afterany:9245907(unfulfilled) Requeue=1 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=01:00:00 TimeMin=N/A SubmitTime=2026-11-03T15:10:23 EligibleTime=Unknown AccrueTime=Unknown StartTime=Unknown EndTime=Unknown Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-03T15:10:23 Partition=short,interactive AllocNode:Sid=arc-login01:1507081 ReqNodeList=(null) ExcNodeList=htc-g010 NodeList=(null) NumNodes=1 NumCPUs=1 NumTasks=1 CPUs/Task=1 ReqB:S:C:T=0:0:*:* TRES=cpu=1,mem=8G,node=1,billing=1 Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=1 MinMemoryNode=8G MinTmpDiskNode=0 Features=cpu&os:redhat9&os_version:9.4&os_flavour:AlmaLinux DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) Network=(null) Command=(null) WorkDir=/data/engs-pnpl/glandau/BrainNCM StdErr=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM170_followup_06-9245908.err StdIn=/dev/null StdOut=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM170_followup_06-9245908.out Power= NtasksPerTRES:0",
+      "released": true
+    },
+    {
+      "job_id": 9245909,
+      "dependency": "afterany:9245908",
+      "window": 7,
+      "held_resource_audit": "JobId=9245909 JobName=NCM170_followup_07 UserId=glandau(7962) GroupId=internal(1001) MCS_label=N/A Priority=0 Nice=0 Account=engs-pnpl QOS=standard JobState=PENDING Reason=JobHeldUser Dependency=afterany:9245908(unfulfilled) Requeue=1 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=01:00:00 TimeMin=N/A SubmitTime=2026-11-03T15:10:23 EligibleTime=Unknown AccrueTime=Unknown StartTime=Unknown EndTime=Unknown Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-03T15:10:23 Partition=short,interactive AllocNode:Sid=arc-login01:1507081 ReqNodeList=(null) ExcNodeList=htc-g010 NodeList=(null) NumNodes=1 NumCPUs=1 NumTasks=1 CPUs/Task=1 ReqB:S:C:T=0:0:*:* TRES=cpu=1,mem=8G,node=1,billing=1 Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=1 MinMemoryNode=8G MinTmpDiskNode=0 Features=cpu&os:redhat9&os_version:9.4&os_flavour:AlmaLinux DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) Network=(null) Command=(null) WorkDir=/data/engs-pnpl/glandau/BrainNCM StdErr=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM170_followup_07-9245909.err StdIn=/dev/null StdOut=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM170_followup_07-9245909.out Power= NtasksPerTRES:0",
+      "released": true
+    }
+  ],
+  "gpu_count": 0,
+  "new_wandb_entries": 0,
+  "status": "RELEASED",
+  "initial_cache_exists": true
+}

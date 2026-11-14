@@ -11,6 +11,16 @@ caches, or protected test data.
 
 ## Goal
 
+Mandatory: [NO_MEG_LEAK_POLICY.md](NO_MEG_LEAK_POLICY.md). Audit every fitted
+ancestor, canonical recording/window, cached derivative and normalization source
+before launch and at worker start. Current-split exclusion alone is insufficient.
+
+Correction to historical results below: NCM-034 training included306/400
+development sentences. Descendant results on that400-row panel, including
+NCM-069, are inherited training-contaminated development diagnostics, not clean
+generalization evidence.
+Original scores and records remain preserved.
+
 The current route is:
 
 ```text
@@ -44,17 +54,33 @@ Capacity-fitted weights are never promoted into full training.
 
 ## Current working baselines
 
+Snapshot: **2026-11-14**. The current 278-row comparator is **T5 NCM-289,
+native, seed 82, epoch 34/update 47158**, frozen before the no-ADA full-run review.
+No NCM candidate has been promoted as a joint lexical/control/collapse winner
+on that cohort. **NCM-206/update 60000** remains the balanced historical NCM
+“varsity” reference on the older 400 development rows. These panels have
+different populations and must be reported separately.
+
+[CURRENT_BASELINE.md](CURRENT_BASELINE.md) records the exact baseline roles,
+metrics, checkpoint identities, caveats and active candidates. The current
+shared contrastive-only and independent semantic/temporal encoder experiments
+retain 60-epoch full budgets, with at least 30 completed epochs before duration
+review and all independent fitted gates preserved.
+
+## Historical October baseline record
+
 Snapshot: 2026-10-29. All panels below are historically development-exposed;
-none is prospective test evidence.
+none is prospective test evidence. These historical working points are preserved
+for provenance and are superseded by the current baseline note above.
 
 | Working point | Panel | Matched strict F1 | Rows with hits | Circular | Shuffled | Frequency prior | Unique outputs | Interpretation |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
 | NCM-050 epoch 43, legacy predicted-ADA | 425 | .01293 | 32 (7.53%) | .00733 | .00662 | .02679 | 95.76% | Best observed legacy point; no saved epoch-43 checkpoint |
-| **NCM-069 epoch 44, direct raw-MEG** | 400 | **.01522** | **24 (6.00%)** | .00201 | .00654 | .04135 | 62.50% | Current working direct-60k baseline |
+| **NCM-069 epoch 44, direct raw-MEG** | 400 | **.01522** | **24 (6.00%)** | .00201 | .00654 | .04135 | 62.50% | Historical direct-60k working point; contaminated ancestry |
 | NCM-069 epoch 46, direct raw-MEG | 400 | .01571 | 21 (5.25%) | .00664 | .00401 | .04135 | 58.75% | Slightly higher macro F1, but fewer hit rows and worse collapse |
 | NCM-075 epoch 17, temporal cross-attention | 400 | .00445 | 7 (1.75%) | .00662 | .00321 | .04135 | 30.50% | Incomplete trajectory; not a baseline promotion |
 
-Epoch 44 is deliberately retained as the working direct baseline: it has more
+At that date epoch44 was retained as the working direct baseline: it has more
 content-hit rows and a substantially healthier diversity profile than the later
 epoch-46 observation. This is a practical development decision after inspecting
 the trajectory, not a preregistered scientific selection. The binding margin is
@@ -74,7 +100,7 @@ hypotheses.
 - [PROJECT_NCM_EXPERIMENT_HARNESS.md](PROJECT_NCM_EXPERIMENT_HARNESS.md) is the
   binding scientific contract and chronological ledger.
 - [EXPERIMENT_REGISTRY.md](EXPERIMENT_REGISTRY.md) is the compact map of the
-  NCM-001 through NCM-094 campaign families.
+  campaign families through NCM-338, including failed and deferred branches.
 - [`experiment-manifests/`](experiment-manifests/) contains the immutable
   machine-readable registrations and campaign contracts available locally.
 - [`campaign-status/`](campaign-status/) contains small operational receipts and
@@ -88,6 +114,7 @@ scripts/               audit, registration, training, evaluation, and reporting
 submit-jobs/           ARC/HTC Slurm launchers
 tests/                 unit tests for masks, replay, controls, and stage logic
 experiment-manifests/  immutable experiment and campaign registrations
+experiment-plans/      versioned proposals and development comparison policies
 campaign-status/       compact job, lineage, and incumbent receipts
 ```
 

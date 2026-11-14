@@ -1,0 +1,15 @@
+{
+  "status": "REGISTERED_BEFORE_UNUSED_RETRY_CANCELLATION",
+  "registered_at_utc": "2026-11-09T21:44:18Z",
+  "authorization": "2026-11-09: user asks to expedite the F1 autoregressive T5 control for same-metric comparison with NCM.",
+  "operation": "After verifying pooled768 update45000 primary and marker completed cleanly, cancel only its zero-runtime infrastructure retry and release the held T5 smoke onto that resource lane.",
+  "completed_primary": 9303910,
+  "unused_infrastructure_retry": 9303911,
+  "t5_first_job": 9304440,
+  "source": "scripts/activate_expedited_t5.py",
+  "source_sha256": "09cc416df565e02372961491ab3fe2b2c73b7b6e564811614b1d3d00e96eb2c9",
+  "scientific_job_cancelled": false,
+  "scientific_recipe_change": false,
+  "interrupted_jobs": 0,
+  "final_test_opened": false
+}

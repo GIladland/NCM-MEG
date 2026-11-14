@@ -1,0 +1,43 @@
+{
+  "recorded_at_utc": "2026-11-07T00:26:23.992854+00:00",
+  "status": "REGISTERED_QUEUE_RELEASED_AUTOMATIC_TRACKING_ACTIVE",
+  "capacity_recoveries": {
+    "NCM-191": {
+      "job_id": 9291364,
+      "resume_update": 8247,
+      "fixed_target": 10000
+    },
+    "NCM-195": {
+      "job_id": 9291365,
+      "resume_update": 6425,
+      "fixed_target": 10000
+    }
+  },
+  "full_loss_arms": [
+    "NCM-192 strict content",
+    "NCM-196 balanced strict/all words",
+    "NCM-200 balanced words plus MEG margin"
+  ],
+  "full_loss_update_budget_each": 60000,
+  "full_loss_initialization": "Independent released XSum and fresh encoder/bridge/head after each original fitted gate.",
+  "frozen_decoders": {
+    "NCM-206": "clean20460000 coarse code/repetition",
+    "NCM-207": "clean19260000 coarse code/repetition",
+    "NCM-208": "same192 candidate pools plus trained strict-head lexical ranking"
+  },
+  "parent204_capacity32_status": "INCOMPLETE_USER_EARLY_TRANSITION; original user waiver preserved in decoder206 protocol.",
+  "new_loss_gate_waivers": 0,
+  "current_resource_overrides": [
+    "pending_legacy_pacing/execution.json",
+    "clean_first_resource_lane/execution.json"
+  ],
+  "maximum_gpu_antichain": 4,
+  "gpu_segment_and_retry_allocations": 80,
+  "bounded_cpu_observer_windows": 48,
+  "first_observer_job_id": 9291454,
+  "first_observation_utc": "2026-11-07T00:07:11.698457+00:00",
+  "protected_test_opened": false,
+  "public_pretraining_text_exposure": "UNKNOWN",
+  "current_direct_jobs_and_science_changed": false,
+  "new_full_or_frozen_results_available": false
+}

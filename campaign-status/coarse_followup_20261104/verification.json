@@ -1,0 +1,27 @@
+{
+  "verified_at_utc": "2026-11-04T07:36:50.240302+00:00",
+  "status": "PASSED_SOURCE_PARENT_PREFLIGHTS",
+  "commands": [
+    "run_coarse_followups.py --preflight-only"
+  ],
+  "both_responses": "VALID NCM178/179",
+  "scientific_jobs_in_receipt": "jobs.json",
+  "training_only32_replay": "Required on GPU before any development construction; not yet claimed passed.",
+  "unit_tests": {
+    "passed": 4,
+    "files": [
+      "tests/test_coarse_followup.py",
+      "tests/test_coarse_code_branching.py"
+    ]
+  },
+  "python_compilation": "PASS",
+  "sbatch_syntax": "PASS",
+  "git_diff_check": "PASS",
+  "manifest_sha256": {
+    "178": "79ade8b95ac5afb905dc62612763947396658c3f49c05648e0a8dd3d39f3e428",
+    "179": "a612eaea1b2760be46f98d15df87b46964f5d055c96f61040aadbe63484ab97b",
+    "180": "5d4fd18e9308b3576be3404da2e31a77b9021df727834bec374af59e6dc57b7e",
+    "181": "9c8025bd26d526864b39880e22fd2b1a827f24d9076dcc039984064a80e90946"
+  },
+  "final_test_opened": false
+}

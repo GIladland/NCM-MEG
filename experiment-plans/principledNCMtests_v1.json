@@ -1,0 +1,508 @@
+{
+  "schema": "brainncm_campaign_plan_v1",
+  "campaign": "principledNCMtests_v1",
+  "display_name": "PrincipledNCM Trials",
+  "version": 1,
+  "status": "PREPARED_NOT_REGISTERED_NOT_LAUNCHED",
+  "prepared_date_local": "2026-11-10",
+  "intended_start_date_local": "2026-11-11",
+  "timezone": "Europe/London",
+  "authorization": "Prepare a clean plan for the next day; no new training launch, scheduler mutation, cleanup, remote transfer, or confirmation evaluation is authorized by this planning artifact.",
+  "question": "Which clean MEG-conditioned generation setup retains lexical specificity while reducing whole-sentence repetition, and which validation-selected epoch transfers to the locked recording panels?",
+  "benchmark": {
+    "name": "varsity-holdout",
+    "manifest": "experiment-manifests/varsity_holdout_v1.json",
+    "role": "Historical adaptation-disjoint but development-exposed benchmark only; no fitted varsity initializer"
+  },
+  "split": {
+    "source_population_rows_expected": 11903,
+    "training": {
+      "rows_before_new_purge_expected": 11092,
+      "canonical_recordings_before_new_purge_expected": 104,
+      "derivation": "Original11315 training rows minus all223 rows from0:3:Sherlock9:1; repeat the required held-text overlap audit/purge."
+    },
+    "validation": {
+      "groups": {
+        "0:11:Sherlock1:2": 55,
+        "0:3:Sherlock9:1": 223
+      },
+      "rows_expected": 278,
+      "role": "Only checkpoint/architecture/decoding selection population for this campaign"
+    },
+    "confirmation": {
+      "groups": {
+        "0:12:Sherlock1:2": 39,
+        "0:6:Sherlock8:1": 306
+      },
+      "rows_expected": 345,
+      "role": "Locked retrospective recording confirmation after all applicable prerequisites and full model/analysis lock; report39 and306 separately before pooling",
+      "project_exposed": true,
+      "untouched_final_test": false
+    },
+    "excluded_old_confirmation": {
+      "group": "0:11:Sherlock9:1",
+      "rows_expected": 188,
+      "role": "Excluded from fitting and campaign selection; previously opened historical panel"
+    },
+    "recording_identity": "Subject plus book/task plus session plus run plus canonical raw file identity. Equal session numbers across books alone do not imply a shared acquisition.",
+    "eligibility": "Audit upstream selection/frequency/embedding-based eligibility and rebuild every train-derived criterion using the new training split. Preserve all prespecified historical held rows, including OOV/zero-content references; never filter by output performance. Counts are expectations until this audit passes; register any eligibility/count change before fitting.",
+    "fingerprints": {
+      "training_rows": null,
+      "validation_rows": null,
+      "confirmation_opaque_inventory": null,
+      "canonical_raw_identity_inventory": null,
+      "normalization_membership": null,
+      "training_vocabulary": null
+    },
+    "fingerprint_status": "PENDING_NEW_SPLIT_AUDIT_LAUNCH_BLOCKED"
+  },
+  "leakage_contract": {
+    "policy": "NO_MEG_LEAK_POLICY.md",
+    "initializers_allowed": [
+      "Pinned original matching released XSum NCM generator and VQ/tokenizer",
+      "Pinned released T5-small revision df1b051c49625cf57a3d0d8d3863ed4d13564fe4",
+      "Fresh random conformer, bridge/side bridge, null tokens and training-only head at each stage"
+    ],
+    "initializers_forbidden": [
+      "Any existing varsity fitted state",
+      "NCM-034 and every descendant",
+      "Locally fitted ELF or MEG2SEM state",
+      "Capacity-fitted weights promoted into full training",
+      "Fitted normalizer/projector/calibration/retrieval bank with validation or confirmation ancestry"
+    ],
+    "rebuild_from_training_only": [
+      "MEG normalization with explicit canonical recording membership",
+      "Strict-word minimum-document-frequency2 vocabulary and head labels",
+      "Word frequencies and frequency-prior output budget",
+      "Training-mean MEG predictions",
+      "Any negative bank, projector, calibration or sampling weights",
+      "Cached/pooled/projected MEG derivatives and their provenance"
+    ],
+    "provenance_audit": "Check every fitted ancestor, source checkpoint byte hash, canonical path aliases/device-inode identity, full recording/window membership, cache membership, raw preprocessing and normalization sources. Current row disjointness alone is insufficient. Require a machine-readable hash-bound pass before submission and on each worker.",
+    "generation_inputs": "Raw-MEG predictions and registered negative controls only. No target text, exact ADA, target VQ codes, target length/EOS location, retrieved target sentence/embedding, sentence/book/chapter identity or acquisition timestamp enters generation or candidate ranking.",
+    "label_use": "Training targets and teacher-forced validation NLL labels stay in supervised/scoring routes. Teacher inputs never become a free-generation demonstration or capacity generation input.",
+    "training_process_isolation": "Materialize separate training/validation artifacts; omit confirmation signal/label/embedding/prediction/statistic paths from training and selection configuration. Confirmation inventory before lock contains opaque membership IDs, fixed eligibility decisions and hashes only.",
+    "evaluation_integrity": "All inference modules eval mode; restore training modes, RNG and buffers after validation; never update BatchNorm on held MEG. Both hybrid branches move together in controls and share null/dropout decisions.",
+    "hard_case_policy": "The historical persistent71 IDs, references and saved failure outputs never enter training weights, sampling, prompts, selection objectives or retrieval.",
+    "unknown_provenance": "Block launch rather than infer disjointness or quietly choose another initializer.",
+    "public_pretraining_Sherlock_exposure": "UNKNOWN"
+  },
+  "families": [
+    {
+      "id": "O768",
+      "name": "Ordered768 NCM",
+      "role": "Main lexical candidate",
+      "condition_features": {
+        "semantic_predicted_dimensions": 1536,
+        "semantic_tokens": 16,
+        "ordered_bins": 8,
+        "bin_features": 192,
+        "side_hidden": 768,
+        "prefix_latent_dimensions": 384,
+        "active_tokens": 24
+      },
+      "strict_presence_weight": 0.2,
+      "trainable": [
+        "conformer",
+        "semantic bridge",
+        "ordered side bridge and null tokens",
+        "NCM transformer",
+        "training-only strict-word head"
+      ],
+      "frozen": [
+        "released VQ text autoencoder",
+        "codebooks",
+        "GPT-2 tokenizer"
+      ],
+      "decoder_profiles": [
+        "native",
+        "coarse12"
+      ]
+    },
+    {
+      "id": "O3072",
+      "name": "Ordered3072 NCM",
+      "role": "Balanced lexical/collapse challenger",
+      "paired_principal_change": "Only temporal side-bridge hidden width differs fromO768",
+      "condition_features": {
+        "semantic_predicted_dimensions": 1536,
+        "semantic_tokens": 16,
+        "ordered_bins": 8,
+        "bin_features": 192,
+        "side_hidden": 3072,
+        "prefix_latent_dimensions": 384,
+        "active_tokens": 24
+      },
+      "strict_presence_weight": 0.2,
+      "trainable": [
+        "conformer",
+        "semantic bridge",
+        "ordered side bridge and null tokens",
+        "NCM transformer",
+        "training-only strict-word head"
+      ],
+      "frozen": [
+        "released VQ text autoencoder",
+        "codebooks",
+        "GPT-2 tokenizer"
+      ],
+      "decoder_profiles": [
+        "native",
+        "coarse12"
+      ]
+    },
+    {
+      "id": "DIRECT",
+      "name": "Clean direct NCM",
+      "role": "Fresh same-split reference for the NCM-206 recipe",
+      "condition_features": {
+        "semantic_predicted_dimensions": 1536,
+        "semantic_tokens": 16,
+        "active_tokens": 16
+      },
+      "strict_presence_weight": 0,
+      "trainable": [
+        "conformer",
+        "semantic bridge",
+        "NCM transformer"
+      ],
+      "frozen": [
+        "released VQ text autoencoder",
+        "codebooks",
+        "GPT-2 tokenizer",
+        "unused auxiliary head if instantiated"
+      ],
+      "decoder_profiles": [
+        "native",
+        "coarse12"
+      ],
+      "comparison_limit": "DIRECT versus hybrid is a complete-system comparison: temporal conditioning and strict-word supervision differ, so it does not isolate either factor."
+    },
+    {
+      "id": "T5O768",
+      "name": "Ordered768 T5 autoregressive control",
+      "role": "Match O768 MEG feature access and auxiliary supervision while replacing the decoder system",
+      "condition_features": {
+        "semantic_predicted_dimensions": 1536,
+        "semantic_tokens": 16,
+        "ordered_bins": 8,
+        "bin_features": 192,
+        "side_hidden": 768,
+        "memory_dimensions": 512,
+        "active_tokens": 24
+      },
+      "strict_presence_weight": 0.2,
+      "trainable": [
+        "fresh conformer",
+        "fresh semantic bridge",
+        "fresh ordered side bridge and null tokens",
+        "released T5-small",
+        "training-only strict-word head"
+      ],
+      "frozen": [
+        "released tokenizer"
+      ],
+      "decoder_profiles": [
+        "native"
+      ],
+      "implementation_status": "New interface must be implemented and pass its own independent technical/fitted stages; existing16-token T5 experiment remains unchanged.",
+      "comparison_limit": "Compare native O768 greedy with native T5 greedy first. The encoders start identically but train independently; this estimates an end-to-end decoder-system change rather than a fixed-fitted-encoder decoder-only effect. Report trainable/frozen parameter and compute differences."
+    }
+  ],
+  "seeds": {
+    "parameter": [
+      82,
+      83
+    ],
+    "permutation": 82,
+    "bootstrap": 82,
+    "shared_seed_initialization": "Verify identical fresh conformer initial parameters across families for each seed. Use private reproducible head/side initialization streams derived from the parameter seed, rather than a hard-coded seed82 stream for every replica.",
+    "per_seed_fitted_gate_restart": true,
+    "no_best_seed_selection": true
+  },
+  "planned_full_trainings": 8,
+  "planned_evaluated_profiles_per_seed": 7,
+  "planned_evaluated_profiles_total": 14,
+  "released_model_identity": {
+    "xsum_generator_sha256": "f152f390253de886e46303654f01b9e7a2586e609ba3d6b5e86d5969903b1fd4",
+    "xsum_tokenizer_VQ_sha256": "1f806ddaf8e023d1933e95efeabcaaf99f795576c0a05045f1a0f9389ab34fa7",
+    "xsum_config_sha256": "5dee6b7339645a22362f695fbadb27df6e5254db2d3be0bff8516138d95da493",
+    "t5_revision": "df1b051c49625cf57a3d0d8d3863ed4d13564fe4",
+    "t5_assets": {
+      "released_t5_asset_manifest": {
+        "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/t5-small/manifest.json",
+        "required_now": true,
+        "sha256": "9f70024186a4afa4d178f86f66d37410a8fd9cd4db5fdf225a494d5336eadeb1"
+      },
+      "released_t5_config.json": {
+        "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/t5-small/config.json",
+        "required_now": true,
+        "sha256": "530e25060e3a8d5f7b0fcf53bfea9f3601165161f3b1914676e98d97cf07bcf1"
+      },
+      "released_t5_model.safetensors": {
+        "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/t5-small/model.safetensors",
+        "required_now": true,
+        "sha256": "bd944e5f1b3ad9b70dd9d00010a517059e19265671076b8b0a4a58d9491842bc"
+      },
+      "released_t5_spiece.model": {
+        "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/t5-small/spiece.model",
+        "required_now": true,
+        "sha256": "d60acb128cf7b7f2536e8f38a5b18a05535c9e14c7a355904270e15b0945ea86"
+      },
+      "released_t5_tokenizer.json": {
+        "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/t5-small/tokenizer.json",
+        "required_now": true,
+        "sha256": "d2acde0d8d71dd30a711834b07781b9c89feaac33fd332f60507699282740066"
+      },
+      "released_t5_tokenizer_config.json": {
+        "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/t5-small/tokenizer_config.json",
+        "required_now": true,
+        "sha256": "d1e7146101aa96282057f374aa9c3b260fba2109e5990edb1775d6efc70ffa3c"
+      }
+    },
+    "source_manifest_role": "Identity references only; new per-stage manifests must pin actual bytes and source code at launch."
+  },
+  "training": {
+    "optimizer": "AdamW",
+    "batch_size": 8,
+    "drop_last": false,
+    "microbatch_max": 8,
+    "conformer_lr": 0.0001,
+    "bridge_and_head_lr": 0.0003,
+    "NCM_lr": 0.00001,
+    "T5_lr": 0.00001,
+    "weight_decay": 0.01,
+    "gradient_clip_norm": 1,
+    "condition_dropout": 0.1,
+    "semantic_cosine_weight": 3,
+    "semantic_contrastive_weight": 2,
+    "contrastive_temperature": 0.07,
+    "decoder_CE_weight": 1,
+    "strict_presence_weight": "0.2 for both ordered NCM families and ordered T5;0 for DIRECT",
+    "all_word_presence_weight": 0,
+    "MEG_margin_weight": 0,
+    "NCM_CE_reduction": "Original per-position CE, all200 positions including first4 queries; no silent equal-level reweighting",
+    "cosine_horizon_updates": 60000,
+    "minimum_lr_ratio": 0.1,
+    "post_horizon": "Hold the existing floor; no restart or retrospective horizon stretching",
+    "fixed_full_epochs": 60,
+    "expected_updates_per_epoch_before_new_purge": 1387,
+    "expected_full_updates_before_new_purge": 83220,
+    "recompute_budget_after_new_purge": true,
+    "early_stopping": false,
+    "automatic_extension_beyond60": false,
+    "checkpoint_segments": "Exact-state5000-update segments plus the exact final remainder, preserving partial epochs and all optimizer/scheduler/RNG/order/cursor state",
+    "sentence_window": "Original canonical sentence crop with true-length mask; no added prefix/suffix in this campaign",
+    "no_simultaneous_new_science": [
+      "12/12 token allocation",
+      "extra context duration",
+      "MOTH mixing",
+      "masked normalization",
+      "equal-level code CE",
+      "new margin/unlikelihood terms",
+      "new lexical reranking coefficients"
+    ],
+    "length_policy": "Same prespecified sentence population for all families. Audit48 GPT-2 tokens including EOS for NCM and128 T5 tokens without truncation. Fixed inference budgets; never pass target length."
+  },
+  "decoding": {
+    "native_NCM": "Eval-mode greedy, CFG off, one output per row",
+    "native_T5": "Eval-mode greedy, one beam, maximum128 new tokens, no sampling, no target prompt",
+    "coarse12": {
+      "applicable": [
+        "DIRECT",
+        "O768",
+        "O3072"
+      ],
+      "candidates": 12,
+      "CFG_anchors": [
+        0,
+        0.5,
+        1,
+        2
+      ],
+      "single_position_branches": {
+        "positions": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "descending_ranks": [
+          2,
+          3
+        ]
+      },
+      "later_level_CFG": 1,
+      "selector": "0.25*generated-code mean log probability minus1.0*adjacent-repeat fraction; stable original-order ties",
+      "lexical_ranker": false,
+      "reference_access": false,
+      "profile_is_separate_from_native": true
+    },
+    "fairness": "Report native-to-native NCM/T5 first. Coarse12 has a larger inference budget and is a separate best-setup comparison, not a matched-compute decoder claim. Do not enforce uniqueness across evaluation rows.",
+    "hybrid_coarse_integration": "Adapt the input interface explicitly; require32-training-row all-condition proposal/selection reload replay, rank0/native anchors and unchanged first-code branch tests before validation access."
+  },
+  "stage_gates": [
+    {
+      "stage": "assets",
+      "requirement": "New split, upstream eligibility, all derived-data/ancestry audits, fingerprints and closed-confirmation routes pass; no scientific generation."
+    },
+    {
+      "stage": "smoke",
+      "updates": 2,
+      "requirement": "Train-only finite losses, nonzero intended gradients, masks/levels/control routing and identical save/reload generation; independent released initialization."
+    },
+    {
+      "stage": "capacity4",
+      "training_rows": 4,
+      "updates": 5000,
+      "matched_strict_F1_min": 0.8,
+      "strongest_control_margin_min": 0.5,
+      "requirement": "Full registered budget; generated MEG conditions only; fresh restart."
+    },
+    {
+      "stage": "capacity32",
+      "training_rows": 32,
+      "updates": 10000,
+      "matched_strict_F1_min": 0.5,
+      "strongest_control_margin_min": 0.25,
+      "requirement": "All32 rows accumulate each update in microbatches<=8; full budget and replay; fresh restart."
+    },
+    {
+      "stage": "full",
+      "complete_epochs": 60,
+      "requirement": "Independent fresh restart after required gates; preserve every completed validation epoch/control/seed; no capacity weight promotion."
+    },
+    {
+      "stage": "lock_and_confirmation",
+      "requirement": "All applicable registered prerequisites, frozen per-system checkpoints/decoders/control maps/metrics/report and audit receipts before one complete345-row retrospective confirmation evaluation. Failed gates remain failed; no inherited historical waiver."
+    }
+  ],
+  "evaluation": {
+    "validation_panel": "validation278",
+    "native_every_complete_epoch": true,
+    "common_grid": "Every even complete epoch10..60, identical across all compared profiles; coarse12 scored on this grid",
+    "conditions": [
+      "matched MEG",
+      "fixed within-recording circular",
+      "fixed within-recording deranged shuffle",
+      "learned null/absent MEG",
+      "new-training-only mean prediction",
+      "new-training-only frequency lexical reference",
+      "new within-recording duration-near derangement"
+    ],
+    "maps": "Freeze stable canonical acquisition-order maps for the new rows before scoring; no fixed points; identical maps across models/seeds; both hybrid branches reassigned together. Rebuild rather than reuse historical400 maps.",
+    "primary": "Frozen core_lexical_v1 generated row-macro content F1 relative to strongest registered control, including frequency prior",
+    "always_report": "Absolute matched, absolute control and matched-minus-control for content/all-word F1; semantic metrics remain secondary",
+    "collapse": "Most repeated whole sentences/counts and raw plus case/whitespace-normalized top1/top5/top10, repeated-sentence-group row fraction, unique sentences, effective modes, empties; adjacent repeated words secondary",
+    "vocabulary": "Distinct generated words/content words separately from correctly overlapping tokens, distinct credited content types and hit rows; include matched and shuffled counts",
+    "NCM_loss": "Train/validation code CE by every9 levels; all200 positions; matched/control-minus-matched loss gaps with identical earlier teacher codes, per recording and seed; raw and weighted objective components separate",
+    "T5_loss": "Teacher-forced token CE and matched/control gaps, with identical teacher text; no nine-level NCM interpretation or direct absolute-CE comparison to NCM",
+    "inference_state": "Eval mode, no held-statistics fitting, exact checkpoint identity, RNG-neutral validation; all failures/negative controls preserved",
+    "examples": "Deterministic good/middle/bad selection using the frozen reporting rule; references scorer-only",
+    "uncertainty": "Report both seeds and each recording. Two validation and two confirmation recordings do not establish broad recording replication; row-bootstrap intervals are descriptive, not independent recording evidence."
+  },
+  "epoch_selection": {
+    "policy": "experiment-plans/epoch_selection_validation278_v1.json",
+    "policy_sha256": "b235dc20e2fb64f434a5ce20a95de282dd40d927a99d881a8b8cd55af626d9fc",
+    "common_epoch_across_seeds": true,
+    "three_point_window": "t-4,t-2,t; first selectable endpoint14",
+    "formal_choice": "Maximize smoothed matched-minus-strongest-control strict-content margin; preserve negative status and all original scientific gates.",
+    "joint_choice": "Same candidate window must retain>=90percent of each positive best smoothed value for matched content F1, content shuffle uplift, matched all-word F1 and all-word shuffle uplift. Require positive content/all-word uplift in both validation recordings and positive pooled endpoint uplift for each seed.",
+    "collapse_limits": {
+      "normalized_top1_max": 0.15,
+      "normalized_top10_max": 0.4,
+      "empty_max": 0,
+      "apply_to": "Each seed's three-point mean and actual selected endpoint"
+    },
+    "ranking": "Among joint-eligible windows maximize the same primary margin; exact ties lower top10, then lower top1, then earlier epoch.",
+    "no_eligible": "NO_JOINT_CANDIDATE; retain and report formal lexical leader and fixed60 endpoint. Do not relax criteria after viewing confirmation.",
+    "loss_role": "Use per-level NLL and alignment gaps to diagnose MEG use and annotate plateaus. Neither falling train loss nor minimum teacher-forced validation loss replaces generated lexical/collapse selection."
+  },
+  "retention": {
+    "all_metrics_and_generations": true,
+    "candidate_model_snapshots": "Retain all still-eligible common-grid endpoints across both seeds, plus primary leader and fixed60 endpoint. Prune only with proof a candidate cannot become the eventual selection; a current joint leader alone is insufficient.",
+    "full_resume": "Atomic full model/optimizer/scheduler/AMP-if-used/RNG/sampler/order/cursor state; exact lineage resumes only",
+    "storage_before_launch": "Budget worst-case26 model snapshots per seed per training family, or prove safe online pruning. Calculate actual serialized bytes and concurrent atomic-save headroom before launch. Selected inference snapshots do not substitute for full resume state.",
+    "cleanup": "No cleanup is authorized by this plan; protect existing varsity parents, active/queued experiments and every nonweight result."
+  },
+  "observability": {
+    "loss_monitoring_mandatory": true,
+    "loss_monitoring_requested_date_local": "2026-11-10",
+    "training_loss_cadence": "Raw and weighted objective components plus total every50 updates; row/token-weighted complete-epoch means, denominator and all9 NCM level means. Sampled minibatches must not be labeled epoch means.",
+    "development_loss_cadence": "Every complete epoch on all278 rows, all applicable registered MEG conditions, each NCM level and recording; T5 nonpadding token CE. Preserve absolute matched/control values and control-minus-matched gaps. Frequency-prior strings have no conditioning-loss route; mark inapplicable and retain their lexical baseline.",
+    "comparable_training_probe": "Fixed training-only32 rows evaluated every complete epoch in matched eval mode with the same masks/reductions as validation; distinguish this probe from full training means and training-mode/dropout losses.",
+    "loss_reduction_audit": "Pin objective weights, masks, token/level denominators and train/eval mode; reconstruct aggregate NCM CE with original per-position level weights. All200 teacher labels remain supervised labels only.",
+    "loss_report": "Epoch/update/checkpoint-indexed total/components, training and validation curves, eval-probe generalization gap and per-level control gaps beside generated lexical uplift and sentence collapse. Flag nonfinite/missing/diverging/plateau telemetry without automatic budget or selection changes.",
+    "loss_implementation_gate": "Implement and verify before this campaign launches. Preserve active registered sources; do not invent missing historical telemetry or splice fitted trajectories into development histories.",
+    "new_validation_contract_required": true,
+    "namespace": "validation278",
+    "expected_rows": 278,
+    "native_run_id_pattern": "pnt-v1-{family}-native-s{seed}",
+    "coarse_run_id_pattern": "pnt-v1-{family}-coarse12-s{seed}",
+    "stable_entries_across_gates_and_resumes": true,
+    "gate_logging": "Compact gate completion summaries only; never splice fitted trajectories into full validation history.",
+    "coarse_entry_role": "Separate frozen-decoder trajectory on the same checkpoint epoch/update; no extra trained model",
+    "existing_validation400_histories": "Preserved without renaming, padding or replacement",
+    "log_actual_epoch_update_and_model_hash": true
+  },
+  "execution": {
+    "max_simultaneous_campaign_GPUs": 4,
+    "qos": "standard",
+    "CPU_workers_per_GPU_job": 4,
+    "host_memory_GiB_proposed": 32,
+    "excluded_GPU_nodes": [
+      "htc-g010"
+    ],
+    "scheduler_walltime": "Use bounded segments supported by measured runtime; never infer completion time from queue submission.",
+    "infrastructure_retries_per_segment": 1,
+    "retry_states": [
+      "TIMEOUT",
+      "NODE_FAIL",
+      "PREEMPTED",
+      "BOOT_FAIL"
+    ],
+    "retry_guard": "Exact state and manifest/source/gate validation; no automatic scientific/implementation-failure retry, gate bypass or extra updates",
+    "job_release": "Register all scientific stages before submission; submit held, verify own-arm prerequisites and full global GPU dependency graph width<=4, then release. Preserve every current active writer.",
+    "first_day_order": [
+      "Freeze plan and confirm applicable evidence/gates",
+      "Audit and materialize new split and artifacts",
+      "Implement/verify validation278 and matched-feature T5/hybrid-coarse interfaces",
+      "Complete train-only technical/fitted gates independently",
+      "Release full runs only as prerequisites and resources pass"
+    ],
+    "full_training_completion_date": "Unspecified; launch preparation/gates may begin on intended start date, with no claim all8 full runs finish that day.",
+    "automatic_launch": false
+  },
+  "launch_blockers": [
+    "All new split, canonical-recording, upstream eligibility, cache/normalization and complete-ancestor audit fingerprints must pass.",
+    "Implement and verify validation278 loaders/metric contract without changing legacy400 histories or using confirmation paths.",
+    "Implement/test ordered-feature T5 and hybrid coarse12 interfaces with matching feature access and target-free generation.",
+    "Pin exact per-family/per-seed stage manifests, initializations, code, controls, selection policy and storage requirements.",
+    "Pass every required technical/fitted gate; no prior early-transition waiver transfers.",
+    "Prove storage headroom and global standard-QoS GPU resource cap before release."
+  ],
+  "relationship_to_existing_work": {
+    "NCM260": "Separate already-authorized frozen historical loss diagnostic; no new NCM260 result is claimed here. It cannot modify this campaign's confirmation membership or epoch rule after fitting starts.",
+    "ongoing_training": "Unchanged",
+    "prior_proposals": [
+      "experiment-plans/session_validation_retrain_recipe_v1.json",
+      "experiment-plans/epoch_selection_validation278_v1.json"
+    ],
+    "change_policy": "Any scientifically material change requires a new version and registration before affected fitting/confirmation access; retain prior plans and outcomes."
+  },
+  "reference_sha256": {
+    "NO_MEG_LEAK_POLICY.md": "79f4e6e23be45ba77988a34f1f962888ee7a628b1ca794b60120ff019b180183",
+    "experiment-plans/epoch_selection_validation278_v1.json": "b235dc20e2fb64f434a5ce20a95de282dd40d927a99d881a8b8cd55af626d9fc",
+    "experiment-plans/session_validation_retrain_recipe_v1.json": "4aa35c9489d94ed35fcb31b441d163b3233eecbba8c8eee4d17f3878cee3a69a",
+    "experiment-manifests/varsity_holdout_v1.json": "09d3d18fac61f2c6959fd0c740405e6428886dd44688653f095f9d7160905137",
+    "experiment-manifests/varsity_development_benchmarks_v2.json": "5d89178aa2996e3a84a68ec010698a1c27b586eda1f1741d68574d19a6aa686d",
+    "experiment-manifests/NCM-237.json": "113916e537ecaaf1754dc0d5b53b5dc874196e0001d2705ad29d3b83216a82eb",
+    "experiment-manifests/NCM-241.json": "52cb7be6fc30d0e75692aeee7c8a2b77c60103f4365fff45bd3d873d9f2bb423",
+    "experiment-manifests/NCM-250.json": "1cf127c07bc3b4ac14e528e950af786803f184883ae8805d109597c3f09f1d34",
+    "experiment-manifests/NCM-206.json": "6fab831b26e3864b8122b2e30be27a2373cc913e396f09aee9e0b832b7308b95",
+    "experiment-manifests/NCM-260.json": "74217db988c3bb69b19ce7b77c59147ad3716969e9519d3b34448a6d118945c7"
+  },
+  "new_training_jobs_submitted": 0,
+  "confirmation_opened_for_new_campaign": false,
+  "no_new_final_test_access": true
+}

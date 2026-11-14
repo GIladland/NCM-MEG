@@ -1,0 +1,177 @@
+{
+  "observed_at_utc": "2026-11-04T22:45:45.975329+00:00",
+  "runs": {
+    "131": {
+      "source": "artifacts/NCM-131/held_full_400.json",
+      "sha256": "120c9a899571f53fa54b9734ef1c26869a21f5d7874a70d4d8fddef8fdba0397",
+      "epoch": 43,
+      "update": 60000,
+      "f1_content": 0.012976014625471146,
+      "rows_hit": 18,
+      "words_hit": 20,
+      "matched_types": 12,
+      "unique_outputs": 301,
+      "repeat": 0.4575,
+      "best_registered_margin_point": {
+        "epoch": 22,
+        "update": 31130,
+        "f1_content": 0.01559428275972394,
+        "margin": -0.025755270464829283,
+        "source": "artifacts/NCM-131/held_full_400_epoch_022.json"
+      }
+    },
+    "135": {
+      "source": "artifacts/NCM-135/held_full_400_epoch_031.json",
+      "sha256": "1bab24333a743399412b686263c4e47dfafec95d1389401dc50e4335b93a7827",
+      "epoch": 31,
+      "update": 43865,
+      "f1_content": 0.010008803696303694,
+      "rows_hit": 13,
+      "words_hit": 15,
+      "matched_types": 9,
+      "unique_outputs": 253,
+      "repeat": 0.415,
+      "best_registered_margin_point": {
+        "epoch": 21,
+        "update": 29715,
+        "f1_content": 0.014123196248196246,
+        "margin": -0.027226356976356975,
+        "source": "artifacts/NCM-135/held_full_400_epoch_021.json"
+      }
+    },
+    "145": {
+      "source": "artifacts/NCM-145/held_full_400_epoch_035.json",
+      "sha256": "621a7b7c4379cfe1483387562874baa384639362fba65e590681a0638a95dd7b",
+      "epoch": 35,
+      "update": 49525,
+      "f1_content": 0.00575,
+      "rows_hit": 5,
+      "words_hit": 5,
+      "matched_types": 3,
+      "unique_outputs": 121,
+      "repeat": 0.52,
+      "best_registered_margin_point": {
+        "epoch": 34,
+        "update": 48110,
+        "f1_content": 0.013053968906910083,
+        "margin": -0.02829558431764314,
+        "source": "artifacts/NCM-145/held_full_400_epoch_034.json"
+      }
+    },
+    "149": {
+      "source": "artifacts/NCM-149/held_full_400_epoch_035.json",
+      "sha256": "c30c4a86f86a9e87f097f2df432b13113ae4e1b9341b7d872aa9a882cf7fbfdd",
+      "epoch": 35,
+      "update": 49525,
+      "f1_content": 0.0030438311688311694,
+      "rows_hit": 4,
+      "words_hit": 4,
+      "matched_types": 3,
+      "unique_outputs": 115,
+      "repeat": 0.7675,
+      "best_registered_margin_point": {
+        "epoch": 34,
+        "update": 48110,
+        "f1_content": 0.014715744631185808,
+        "margin": -0.026633808593367413,
+        "source": "artifacts/NCM-149/held_full_400_epoch_034.json"
+      }
+    },
+    "154": {
+      "source": "artifacts/NCM-154/held_full_400.json",
+      "sha256": "592d159ffe30ffbd0bef84e7a68902ecf957051e6e4e03dee4ed9751828d3c0d",
+      "epoch": 35,
+      "update": 60000,
+      "f1_content": 0.006878357753357754,
+      "rows_hit": 8,
+      "words_hit": 8,
+      "matched_types": 5,
+      "unique_outputs": 55,
+      "repeat": 0.505,
+      "best_registered_margin_point": {
+        "epoch": 11,
+        "update": 19206,
+        "f1_content": 0.015641233766233765,
+        "margin": -0.025708319458319456,
+        "source": "artifacts/NCM-154/held_full_400_epoch_011.json"
+      }
+    },
+    "156": {
+      "source": "artifacts/NCM-156/update_060000/validation400.json",
+      "sha256": "4dee449794277f830c1644fe4c503ef54b5af70089fc23f2ddd0efe6df9c5bfb",
+      "epoch": null,
+      "update": 60000,
+      "f1_content": 0.009298687423687424,
+      "rows_hit": 12,
+      "words_hit": 12,
+      "matched_types": 6,
+      "unique_outputs": 73,
+      "repeat": 0.35,
+      "best_registered_margin_point": {
+        "epoch": null,
+        "update": 60000,
+        "f1_content": 0.009298687423687424,
+        "margin": -0.032050865800865795,
+        "source": "artifacts/NCM-156/update_060000/validation400.json"
+      }
+    },
+    "166": {
+      "source": "artifacts/NCM-166/held_full_400_epoch_021.json",
+      "sha256": "13ab52dcc22b454ae564d1591a4bd0dba9534ec731a4f3007b38b160af1bf140",
+      "epoch": 21,
+      "update": 29715,
+      "f1_content": 0.0047997835497835505,
+      "rows_hit": 5,
+      "words_hit": 5,
+      "matched_types": 4,
+      "unique_outputs": 151,
+      "repeat": 0.4,
+      "best_registered_margin_point": {
+        "epoch": 4,
+        "update": 5660,
+        "f1_content": 0.011650062656641607,
+        "margin": -0.029699490567911616,
+        "source": "artifacts/NCM-166/held_full_400_epoch_004.json"
+      }
+    },
+    "167": {
+      "source": "artifacts/NCM-167/update_030000/validation400.json",
+      "sha256": "12c00f6b596114c3facbea1bc564073f6979a47e142a3a5354fdb1b9f658aa97",
+      "epoch": null,
+      "update": 30000,
+      "f1_content": 0.013710497835497833,
+      "rows_hit": 16,
+      "words_hit": 19,
+      "matched_types": 8,
+      "unique_outputs": 186,
+      "repeat": 0.2825,
+      "best_registered_margin_point": {
+        "epoch": null,
+        "update": 30000,
+        "f1_content": 0.013710497835497833,
+        "margin": -0.027639055389055388,
+        "source": "artifacts/NCM-167/update_030000/validation400.json"
+      }
+    },
+    "168": {
+      "source": "artifacts/NCM-168/update_030000/validation400.json",
+      "sha256": "2efeb630676c65a9b8a3149af3ddfaf0387a9cf9c9acb7e4eddfc8732fee2197",
+      "epoch": null,
+      "update": 30000,
+      "f1_content": 0.017445697577276528,
+      "rows_hit": 19,
+      "words_hit": 25,
+      "matched_types": 8,
+      "unique_outputs": 202,
+      "repeat": 0.4125,
+      "best_registered_margin_point": {
+        "epoch": null,
+        "update": 30000,
+        "f1_content": 0.017445697577276528,
+        "margin": -0.023903855647276692,
+        "source": "artifacts/NCM-168/update_030000/validation400.json"
+      }
+    }
+  },
+  "final_test_opened": false
+}

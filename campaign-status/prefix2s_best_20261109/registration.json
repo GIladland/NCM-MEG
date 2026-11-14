@@ -1,0 +1,23 @@
+{
+  "contract_sha256": "66a7ce613e499bbaa50b39f7ccd309ccb0b809a466411477b9471446396534e2",
+  "experiments": [
+    "NCM-251",
+    "NCM-252",
+    "NCM-253",
+    "NCM-254",
+    "NCM-255",
+    "NCM-256"
+  ],
+  "final_test_opened": false,
+  "manifest_sha256": {
+    "NCM-251": "1d9f521019d91fba760055180348008a54ee697af76960bde0e137b53866ea40",
+    "NCM-252": "ddb85f7c12d96548afbe7dab767f30db17a002ee273ed78d6adfb2142736c177",
+    "NCM-253": "652bc951d40b53838b48ae997666e719bc208315c29dc5585239f4c6b79a6063",
+    "NCM-254": "55c0ec2cf3be332fa2636ba8d30549907d43f5310d076977e9151f5f31d67020",
+    "NCM-255": "4aa751a658b30d70858d688e7eb76de3d97ddcfaf70d039a86405bf62684ea31",
+    "NCM-256": "f525e9d6f96343d8c2d0dd4d98d16c08b7562a91474d4f1bcb7f059db6a95e59"
+  },
+  "persistent71_role": "Frozen scorer-only subgroup from NCM-138; never training, weighting, calibration, retrieval, prompting or model selection.",
+  "registered_at_utc": "2026-11-09T10:44:29.345932+00:00",
+  "status": "REGISTERED_BEFORE_ASSET_PREPARATION_OR_FITTING"
+}

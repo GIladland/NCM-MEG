@@ -1,0 +1,24 @@
+{
+  "recorded_at_utc": "2026-11-05T07:27:40Z",
+  "status": "PRELAUNCH_OPERATIONAL_CORRECTION",
+  "reason": "The first sbatch call was rejected before job allocation because the new launcher used os_flavour=AlmaLinux instead of ARC's valid os_flavour:AlmaLinux feature syntax.",
+  "scientific_jobs_created": 0,
+  "optimizer_updates": 0,
+  "generations": 0,
+  "scientific_change": false,
+  "old_launcher_sha256": "0ef9587fa86b5fc5ef928e6a673894e66b6f64c05665537492cb9fadfa27bb8a",
+  "new_launcher_sha256": "961cf338a585afe8e4849d4ccb606e3ef4545b90d10bdaf01c104dd0446c7dcf",
+  "old_manifest_sha256": {
+    "NCM-201": "7e78b987a0476b0a781c0408febedff0d6b26526dae51b9d58636c038090b6a8",
+    "NCM-202": "6ee3f714b88ee812ba4ac960379c65dea78c1fc0544ccdbfd595fda522f08b50",
+    "NCM-203": "eb5abd425fdd4fa0a372a7baf943cc90603ba71c7c693422ab5414c827fc0ff9",
+    "NCM-204": "7f39705a8874a95ad73b35f93ef9615c9812e1df7d2c6cb7a6adbcc3d0506ea4"
+  },
+  "new_manifest_sha256": {
+    "NCM-201": "6615bcb847f7b9cf169533f3dc43fcc5b89ccd6a6494e9dfe928dd3606f3ce3d",
+    "NCM-202": "b734ecbbd41448124471e67dfadbcc36cbf7ec00b3961904a1c1aa032c6c1195",
+    "NCM-203": "5684a860a8cb6159b6fdf367f98a6c93d65c203030258812bfedba772c88b5b1",
+    "NCM-204": "cccb0893045769433b2ccf46f0fecfee9b3e188703b12f2a6c09b364215c3cea"
+  },
+  "final_test_opened": false
+}

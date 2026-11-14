@@ -1,0 +1,63 @@
+{
+  "schema": "brainncm_prospective_development_epoch_selection_v1",
+  "status": "SPECIFIED_FOR_TOMORROW_REQUIRES_HASH_BINDING_IN_NEW_RUN_MANIFESTS",
+  "authorization": "User2026-11-09 requests a good held-validation criterion for tomorrow alongside the varsity per-level matched/shuffled loss diagnostic.",
+  "selection_data": {
+    "groups": ["0:11:Sherlock1:2", "0:3:Sherlock9:1"],
+    "expected_rows": 278,
+    "unit_of_generalization": "book-specific canonical recording",
+    "row_aggregation": "Preserve frozen row-macro core_lexical_v1 and all-word F1 definitions; also report each recording separately.",
+    "forbidden_for_selection": ["Sherlock1/session12/run2", "Sherlock8/session6/run1", "old188 confirmation panel", "any protected/final panel"],
+    "exposure": "Validation is deliberately inspected. The345-row later confirmation is retrospective/project-exposed and cannot establish an untouched final test."
+  },
+  "optimization_budget": {"fixed_complete_epochs": 60, "automatic_extension": false, "keep_early_checkpoints": true},
+  "evaluation_schedule": {
+    "native": "All278 rows/all registered controls after every completed epoch",
+    "coarse_and_common_selection_grid": [10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,54,56,58,60],
+    "T5_common_selection_grid": "Same even-epoch grid; keep complete native trajectory as well",
+    "seeds": [82,83],
+    "same_epoch_for_both_seeds": true,
+    "select_decoder_on_its_own_outputs": true
+  },
+  "window_definitions": {
+    "ending_at_epoch_t": ["t-4", "t-2", "t"],
+    "first_selectable_epoch": 14,
+    "completion": "All3 evaluations, all278 rows, both seeds and every registered control must exist; infrastructure gaps cannot be treated as zero or skipped selectively.",
+    "primary_score": "For each control, mean its strict-content F1 across both seeds and the3 scheduled checkpoints; subtract the maximum control mean from the corresponding matched mean. Keep the frequency-prior lexical reference in this maximum. Report each seed and actual checkpoint separately.",
+    "other_metrics": "Mean each metric across the same3 checkpoints and seeds; do not concatenate generations from checkpoints into a synthetic output panel."
+  },
+  "formal_primary_selection": {
+    "rule": "Maximize the window primary score; ties within1e-12 favor greater matched strict-content F1, then earlier endpoint epoch.",
+    "interpretation": "A least-negative primary margin remains a negative result; selection does not waive any gate or promote test access."
+  },
+  "practical_joint_candidate": {
+    "purpose": "Choose a useful lexical/collapse compromise alongside the mandatory primary selection, with the rule fixed before tomorrow's fitting.",
+    "lexical_retention": "For each architecture/decoder, candidate windows must retain at least90percent of each positive best-window value for four quantities: matched content F1, content matched-minus-shuffled uplift, matched all-word F1 and all-word matched-minus-shuffled uplift. All four are measured on the same candidate window. If either best uplift is nonpositive, there is no joint candidate.",
+    "cross_recording_consistency": "Content and all-word matched-minus-shuffled window uplift must be positive in each of the2 validation recordings after averaging seeds. Each seed must also have positive pooled content and all-word shuffle uplift at the actual selected endpoint.",
+    "whole_sentence_screen": {
+      "normalization": "casefold plus collapse whitespace; preserve punctuation and all raw-string metrics alongside",
+      "top1_fraction_max": 0.15,
+      "top10_fraction_max": 0.4,
+      "empties_fraction_max": 0,
+      "application": "Each seed must meet the bounds both on its3-evaluation window mean and at the actual endpoint. These are practical development limits, not a claim that remaining sentence repetition is solved.",
+      "additional_required_reporting": ["top5 share", "fraction of rows in repeated-sentence groups", "most common sentences/counts", "unique outputs", "effective modes", "adjacent repeated-word rows", "generated vocabulary", "correctly recovered content tokens/types/hit rows"]
+    },
+    "ranking": "Within eligible windows maximize the same window primary score; exact ties favor lower normalized top10, then lower top1, then earlier endpoint. Do not trade a measurable primary loss for a teacher-forced-loss gain.",
+    "no_eligible_window": "Report NO_JOINT_CANDIDATE and retain the formal primary-selected checkpoint and fixed60 endpoint. Do not loosen thresholds after seeing confirmation outcomes."
+  },
+  "NCM_loss_role": {
+    "log": "Unweighted code CE by9 levels, position-weighted total CE, and each control-minus-matched NLL, per recording and seed in eval mode. Training component losses remain separate from validation code CE.",
+    "what_positive_gap_means": "Correctly aligned MEG helps that level conditional on the same earlier teacher codes. It does not by itself establish free-generation attribution.",
+    "selection_use": "Mechanism and optimization diagnostic; neither training loss nor minimum teacher-forced validation loss replaces generated content/control performance and collapse.",
+    "plateau_annotation": "After5 consecutive complete common-grid evaluations without a new matched validation code-CE improvement of at least0.1percent relative to the prior best, flag LOSS_PLATEAU. Continue the predeclared60-epoch comparison; do not automatically extend for falling training loss alone.",
+    "forbid_coarse_only_gate": "A positive first-level gap is not required: useful MEG dependence may occur at later levels. Retain every level even when effects are zero/negative."
+  },
+  "retention_and_lock": {
+    "retain": "Every completed epoch's generations, loss rows and controls; immutable model snapshots for every still-eligible common-grid window endpoint across both seeds, plus the formal primary leader, exact full optimization resume and fixed60 endpoint. A current joint leader can become ineligible when later lexical best values increase, so retaining only that leader is insufficient. Prune an older candidate only when fixed screen failure, irreversible retention-floor failure or demonstrated dominance proves it cannot be the eventual selection. Require storage for the worst-case26 endpoint snapshots per seed before launch; selected model snapshots are inference artifacts, not exact-resume substitutes.",
+    "technical_integrity": "RNG-neutral validation, exact resume, complete lineage audit and same-checkpoint all-condition replay remain required.",
+    "before_confirmation": "Freeze each predeclared system's selected epoch/weights, decoder, metrics, maps and report. Open all345 rows/all systems/seeds together only at the authorized registered confirmation stage, with all gates/prerequisites satisfied. Report39/306 separately and pooled; no confirmation-driven winner selection or tuning."
+  },
+  "current_runs_changed": false,
+  "training_jobs_launched": 0,
+  "new_formal_gate": false
+}

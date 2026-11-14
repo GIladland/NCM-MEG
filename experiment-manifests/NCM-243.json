@@ -1,0 +1,125 @@
+{
+  "experiment_id": "NCM-243",
+  "registered_at_utc": "2026-11-08T10:28:39.326135+00:00",
+  "authorization": "User2026-11-08 requests the corpus-level permutation over all400 rows.",
+  "stage": "posthoc_frozen_statistical_diagnostic",
+  "candidate": "NCM-206 parent60000,42complete epochs partway43",
+  "principal_change": "Allow every one of the400 fixed generated sentences to pair with every one of the400 references under the null.",
+  "trainable_parameter_groups": [],
+  "optimizer_updates": 0,
+  "new_generations": 0,
+  "generation_lineage_audit": {
+    "status": "PASSED",
+    "experiment_id": "NCM-204",
+    "manifest_sha256": "31804f0b2c7f106d3d7dfd67aaf106e4751ddb751eba6822967e6fa3d5543752",
+    "train_rows": 11315,
+    "development_rows": 400,
+    "normalization_training_recordings": 105,
+    "row_group_and_canonical_recording_overlap": 0,
+    "foreign_fitted_initializers": [],
+    "public_pretraining_text_exposure": "UNKNOWN",
+    "final_test_opened": false,
+    "distinct_training_raw_paths": 105,
+    "distinct_development_raw_paths": 3
+  },
+  "fixed_inputs": {
+    "artifacts/NCM-206/validation400.json": "51f2f3b8725545cd75f9481b76fe4f475d55c16d3080ef01c55c76fd4661bda1",
+    "artifacts/NCM-229/NCM-206_coarse_decoding_at_parent_update60000_rows.json": "c621ef572027610a46f46d988d7850608fb092a88ca021b409645850f910e2ec",
+    "artifacts/NCM-229/scorer_seal.json": "104de4497bc322bdf88571ab818f38666051e8b58cfbcbfe606cda7cda527c3a",
+    "artifacts/NCM-242/result.json": "40f13089351dff180d32c6668955fd069cb0631cd4afad4d206770ef6c9cc970",
+    "artifacts/NCM-242/replay_checks.json": "c6ca7e777233e38487aa3e1f9a5085b083dcff9dfa1df96d62821c271a13b874",
+    "artifacts/NCM-242/within_recording_pair_matrices.npz": "f0f856c852b99e0a308e9bed7fd73f4864ddf5e97551135b38a5e12a7fd506ab",
+    "experiment-manifests/NCM-206.json": "6fab831b26e3864b8122b2e30be27a2373cc913e396f09aee9e0b832b7308b95",
+    "experiment-manifests/NCM-229.json": "87de27f5e868e58aaac93595f20dd5f141d0d3d925be8aa1ba4cfd78f4f75495",
+    "experiment-manifests/NCM-242.json": "882d246025676fdf356090b53e563896e2cee8a8ec53c87c11f4548d05706c6a",
+    "experiment-manifests/varsity_development_benchmarks_v1.json": "14d83beb8d9d1a2f1221a63aed71b5728d2dc2fc864cc550121fc5cbf3619e26"
+  },
+  "sources": {
+    "scripts/ncm206_global_permutation.py": "ab739755d7969a13419bbefabd54a14dc6dfa99e89e8a0d2055e4ca401bf8fd4",
+    "scripts/check_permutation_diagnostic.py": "5f6b732cec6d807026d1ace6a27d7ba61d119c86cd4091d0e685c9e2b086dedf",
+    "brainncm/permutation_diagnostic.py": "5fed00332adff2d70ee5ee052c47e428c225b4cdee8f75c4c7b30759ee9d42a9",
+    "brainncm/frozen_text_metrics.py": "7b93dd75d0c29331b6e0a10d19abb9184475cc3dcaa75f79eb6210e211058622",
+    "brainncm/generation_diagnostics.py": "9d024a1475193a33c2a9bfd04b4d951507803a9fe6ed6d37ac9e30bdf0a65fe4",
+    "scripts/clean_contender_support.py": "868ff133a2a098bdfcd316ae9840602977dab31dd6f766cd56a34b094d3fdfbf",
+    "scripts/validate_no_meg_leak.py": "5940eecb3aeea797e48e72ccc2e4c5efc1067f4777dbc8214442fa82d8e8c554",
+    "scripts/validate_clean_direct.py": "cfd06246ea65d1784dd314935f53dd55f4ab81bd8ea35a9f27631394fcda39cc",
+    "scripts/validate_joint_lexical.py": "713ab6a6e197b5c56c8d98282441f1eb4ca7c8192a3595a33f9b5a6080a81bbb",
+    "scripts/submit_joint_lexical.py": "4fe32de9b3827366a8e379edd445ae22278eb9bb141bd49c5d4ca06315e6ffba",
+    "submit-jobs/ncm206_global_permutation.sbatch": "7c93c5c30687323975d4b5e041a511cd7c8be23154c5a2757892a39992200336"
+  },
+  "external_metric_sources_and_weights": {
+    "/data/engs-pnpl/glandau/conda/envs/meg2sem/lib/python3.10/site-packages/bert_score/utils.py": "e6126c5697aaa8f075fd30cdf907c38f8892668d20c086d5cd56995216438798",
+    "/data/engs-pnpl/glandau/conda/envs/meg2sem/lib/python3.10/site-packages/bert_score/scorer.py": "80c3682b8e0b426a48a8c74bbab10ae065132272e0fc294e977fc9d51df90abc",
+    "/data/engs-pnpl/glandau/conda/envs/meg2sem/lib/python3.10/site-packages/bert_score/rescale_baseline/en/roberta-large.tsv": "08e2248310d0c25d8e22ef65e0a6be15060269f1a9084e560c258f09a9e122ae",
+    "/home/glandau/.cache/huggingface/hub/models--roberta-large/snapshots/722cf37b1afa9454edce342e7895e588b6ff1d59/config.json": "82ba49810e6441735e696033ac2512ee09da555507b2917ac3865b202d592cc3",
+    "/home/glandau/.cache/huggingface/hub/models--roberta-large/snapshots/722cf37b1afa9454edce342e7895e588b6ff1d59/model.safetensors": "047c85f0b96269cd62e6f732644f067004eebd95af5b5d35965ae2528f13bf38",
+    "/home/glandau/.cache/huggingface/hub/models--roberta-large/snapshots/722cf37b1afa9454edce342e7895e588b6ff1d59/merges.txt": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5",
+    "/home/glandau/.cache/huggingface/hub/models--roberta-large/snapshots/722cf37b1afa9454edce342e7895e588b6ff1d59/vocab.json": "9e7f63c2d15d666b52e21d250d2e513b87c9b713cfa6987a82ed89e5e6e50655",
+    "/home/glandau/.cache/huggingface/hub/models--roberta-large/snapshots/722cf37b1afa9454edce342e7895e588b6ff1d59/tokenizer.json": "847bbeab6174d66a88898f729d52fa8d355fafe1bea101cf960dd404581df70e",
+    "/home/glandau/.cache/huggingface/hub/models--roberta-large/snapshots/722cf37b1afa9454edce342e7895e588b6ff1d59/tokenizer_config.json": "994f46754c5bf4014f1aa92d34b1374319c3a6b3f702105cd5b742beaecd18ce"
+  },
+  "metrics": {
+    "wer": "Pooled substitutions+deletions+insertions / total reference words; frozen word regex; lower better.",
+    "bertscore_f1": {
+      "name": "BERTScore",
+      "model_type": "roberta-large",
+      "num_layers": 17,
+      "idf": false,
+      "lang": "en",
+      "model_revision": "722cf37b1afa9454edce342e7895e588b6ff1d59",
+      "config_sha256": "82ba49810e6441735e696033ac2512ee09da555507b2917ac3865b202d592cc3",
+      "model_snapshot": "/home/glandau/.cache/huggingface/hub/models--roberta-large/snapshots/722cf37b1afa9454edce342e7895e588b6ff1d59",
+      "rescale_with_baseline": true,
+      "report": [
+        "raw_F1",
+        "rescaled_F1",
+        "matched_minus_each_control"
+      ],
+      "batch_size": 64,
+      "cpu_threads": 4,
+      "device": "cpu",
+      "network": "OFFLINE",
+      "report_primary_scale": "raw_F1; rescaled values descriptive only"
+    },
+    "rouge1_f1": "Mean per-row unigram multiset F1, lowercased alphanumeric tokens, no stemming; identical frozen ROUGE1 definition."
+  },
+  "null": {
+    "name": "unrestricted_all400_shuffle",
+    "draws": 100000,
+    "seed": 84,
+    "method": "Uniform unrestricted permutations of the complete400-output vector; fixed points allowed; each draw scores all400 rows.",
+    "exchangeability_assumption": "All400 row labels are exchangeable under the corpus-level null. This intentionally does not preserve recording/story identity, temporal order, or duration.",
+    "recording_sizes": [
+      55,
+      39,
+      306
+    ],
+    "expected_same_recording_assignment_fraction": 0.6136375,
+    "expected_cross_recording_assignment_fraction": 0.38636250000000005
+  },
+  "test": {
+    "alternative": "One-sided: lower pooled WER, higher row-mean raw BERTScoreF1, and higher row-mean ROUGE1F1 than globally permuted pairing.",
+    "monte_carlo_p": "(inclusive extreme count+1)/(100000+1)",
+    "tie_tolerance": 1e-12,
+    "multiplicity": "Holm across the three prespecified metrics.",
+    "alpha": 0.05,
+    "same_maps_across_metrics": true,
+    "analytic_null_mean_check": "For each complete400x400 pair-score matrix, compare the MonteCarlo mean with the exact uniform-permutation expectation."
+  },
+  "reporting": "Observed corpus score, global-null mean, beneficial uplift, null95% range labelled notCI, raw and Holm3 p, plus the earlier within-recording and duration-stratified results for context.",
+  "interpretation": "EXPLORATORY_POST_SELECTION_DEVELOPMENT. This answers corpus-level pairing uplift but can include recording/story/duration differences. It does not correct candidate selection, prove independent recording generalization, repair collapse, replace strict content, or promote the model.",
+  "resources": {
+    "cpus": 4,
+    "memory_GiB": 12,
+    "gpus": 0,
+    "wall_hours": 2,
+    "network": "OFFLINE"
+  },
+  "artifact_root": "artifacts/NCM-243",
+  "wandb": {
+    "entry_role": "no_new_run_scorer_only"
+  },
+  "completion_gate": "Complete all160000 pair scores, replay observed scores, run100000 all400 permutations with seed84, verify analytic null means, preserve full null and all outcomes.",
+  "final_test_opened": false,
+  "public_pretraining_text_exposure": "UNKNOWN"
+}

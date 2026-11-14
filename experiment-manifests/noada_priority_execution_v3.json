@@ -1,0 +1,37 @@
+{
+  "registered_at_utc": "2026-11-12T13:06:04.433881+00:00",
+  "user_authorization": "2026-11-12: expedite and start the no-ADA runs",
+  "allowed_training_seeds": [
+    82
+  ],
+  "deferred_training_seeds": [
+    83
+  ],
+  "paused_families": [
+    "T5O768",
+    "O3072"
+  ],
+  "paused_O3072_request_resumable": true,
+  "maximum_GPU_jobs": 4,
+  "maximum_fully_noADA_GPU_jobs": 3,
+  "fully_noADA_priority": [
+    "NAD_COMBINED",
+    "NAD_POOLED",
+    "NAD_TEMPORAL"
+  ],
+  "contrastive_only_immediate_priority": false,
+  "scientific_manifests_sources_budgets_gates_controls_changed": false,
+  "confirmation_automation": false,
+  "confirmation_opened": false,
+  "final_test_access": false,
+  "sources": {
+    "scripts/dispatch_noada_priority_v3.py": "2c05d49a9f365563dcb48b8767eba0d4533bd6b6d569fa6cafa4d01b70a3e0eb",
+    "scripts/activate_noada_priority_v3.py": "20622832071fc3399f51e284c7a0f222346f9f8dc4ec73caa8a92919f6c8e8b5",
+    "submit-jobs/noada_priority_v3.sbatch": "d76c04f714e226bf9e853dad0e610f2dd6ef4cf2c61876664f3041dd267a06ab",
+    "tests/test_noada_priority_v3.py": "f782b06e1390dcea67b2bb6db100246944a73d480d7f7f72ebf22f8600bdc6a4",
+    "scripts/dispatch_ada_priority.py": "b2d8eee75ff9969cbbb5cc88917e348a00bdced6803814d2c06d1dc9be169016",
+    "scripts/dispatch_seed82_focus.py": "1262bff6de0e48fea732ee6134eefa5cbab1acc76d2b6359f07edca526e905ba",
+    "scripts/dispatch_ada_ablation_v2.py": "7fb751573682d1f010cc7b8107129fd142769b78ad75d2685b405ec2625e2beb",
+    "scripts/dispatch_no_ada.py": "a306301a00feb6b811fbefa5f37cfc036c2f9e190ef2113b53aae26553463d0f"
+  }
+}

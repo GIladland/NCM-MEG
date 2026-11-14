@@ -1,0 +1,29 @@
+{
+  "registered_at_utc": "2026-11-03T23:35:25.353660+00:00",
+  "user_authorization": "Spend the night trying to resolve71 failures, including broad/qualitative outcomes, and decide current contender winners.",
+  "manifest_sha256": {
+    "172": "a1e0e902ee6a932284ecedb95132eb7c4f347e7797e6ef6f9ff22adf2c0b2912",
+    "173": "e80cf1718d5bd8518005702a7b41699569bcbf720a58912ecdf7ba0144019527",
+    "174": "c1578c80f6d51939d71b7541d3a2ac58a4257d53bf8d0bb31547f94bf7845ef2",
+    "175": "5dd9442ef85145979d3cb41248eeb6f50f4664b83a90840987e1f49f6fba88ca",
+    "176": "9cc53150b99558cbb5787aeaf093cfb0611a0f9fa65d4de142416163aea84c00"
+  },
+  "sources": {
+    "scripts/submit_coarse_branch_night.py": "34823665d5e668fdc8ef52f0a981d0b9cccf95046969a3d2517ac31328ffd864",
+    "submit-jobs/coarse_branch.sbatch": "1a09ff223c023f035874906057e90b47e1464f6040f47bfee8f9c36720352264",
+    "submit-jobs/coarse_contender_metrics.sbatch": "fd039080b095cace54b6f271c33a2f7f85a684c8f869b8a68a8464bf0759eae8",
+    "scripts/overnight_coarse_branch.py": "9b027a14147ea5cadd69ed73d426a8af61327d8347a220a04e621a6538f6bcc5",
+    "brainncm/coarse_code_branching.py": "29928d2828f1dd7416e92753bcc808ed7b353daddaae0153a7cf80d716e7ec1c"
+  },
+  "principal_intervention": "Eight deterministic rank2/3 alternatives at one of the first four coarse code decisions; all four existingCFG proposals retained; remaining levels unchangedCFG1; frozen lexical60k parent.",
+  "science_gate": "Original all-condition32 training replay and rank0/original4 invariants before any new400-row generation; no optimizer or71-derived prompts/weights.",
+  "gpu_protocol": "Two serial bounded2.5h GPU nodes on one existing lane at a completed segment boundary. Second skips unless first endedTIMEOUT/NODE_FAIL/PREEMPTED/BOOT_FAIL. Every future lane node waits directly on second; at most4 campaignGPUs. All own scientific dependencies retained.",
+  "observation_handoff": "Temporarily hold pending shared-lane and observation jobs; stop CPU observation bundle only; update exact-recovery extra dependencies and metric IDs under existing controller lock; restart remaining bounded observation windows. Active scientific writers untouched.",
+  "completion_gate": "Both paired12-proposal outcomes and same-allocation4 anchors retained, all6 controls/400 rows; NCM176 scores all20 fixed panels/all7 controls and400/71/329; no missing/negative selection.",
+  "gpu_count_concurrent_additional": 0,
+  "new_training_updates": 0,
+  "new_wandb_entries": "Exactly one real400-row decode entry each174 and175; no scorer or smoke entry.",
+  "protected_tests": "CLOSED",
+  "final_test_opened": false,
+  "predecessor_edge": "afterok on live shared-lane predecessor, rewired by existing exact-recovery supervisor before start; afterany only for prescribed retry/skip and all later direct barriers"
+}

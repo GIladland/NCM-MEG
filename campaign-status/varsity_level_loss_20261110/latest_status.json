@@ -1,0 +1,46 @@
+{
+  "observed_at_utc": "2026-11-10 00:28:51 UTC",
+  "experiment_id": "NCM-260",
+  "status": "PREFLIGHT_PASSED_DIAGNOSTICS_QUEUED",
+  "numerical_preflight": {
+    "job_id": 9320963,
+    "state": "COMPLETED",
+    "exit_code": "0:0",
+    "elapsed": "00:01:56",
+    "allocated_tests_passed": 3,
+    "resources": "1 CPU,4 GiB,5 min",
+    "local_tests_passed": 3,
+    "login_environment_failure": "libcurand mapping restriction; tests moved to allocated CPU"
+  },
+  "diagnostic_jobs": [
+    {
+      "job_id": 9320956,
+      "model": "NCM206_exact_parent60000",
+      "state": "PENDING",
+      "reason": "Priority"
+    },
+    {
+      "job_id": 9320957,
+      "model": "NCM192_retained60000",
+      "state": "PENDING",
+      "reason": "Priority"
+    },
+    {
+      "job_id": 9320958,
+      "model": "NCM205_retained_epoch60",
+      "state": "PENDING",
+      "reason": "Priority"
+    },
+    {
+      "job_id": 9320959,
+      "model": "ordered768_retained60000",
+      "state": "PENDING",
+      "reason": "Dependency",
+      "additional_endpoint_dependency": 9303863
+    }
+  ],
+  "numerical_results_available": false,
+  "new_GPU_jobs": 0,
+  "current_training_changed": false,
+  "epoch_selection_policy": "experiment-plans/epoch_selection_validation278_v1.json"
+}

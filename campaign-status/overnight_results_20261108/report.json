@@ -1,0 +1,1522 @@
+{
+  "population": "same400 development-exposed rows",
+  "final_test_opened": false,
+  "points": {
+    "NCM-205": {
+      "update": 84900,
+      "epoch": 60,
+      "panel_sha256": "064a7cbd5c4418339d880124b75b227c2ae9df733e22303539ec638f1a56820f",
+      "scores": {
+        "absent": {
+          "bleu1_sentence": 0.0621866289816006,
+          "rouge1_precision": 0.06750000000000002,
+          "rouge1_recall": 0.08794666795837464,
+          "rouge1_f1": 0.07362504412219635,
+          "f1_words": 0.07356004650637499,
+          "f1_content": 0.009492243867243868,
+          "rows": 400,
+          "bleu1_corpus": 0.06729166666666667,
+          "rows_hit": 14,
+          "words_hit": 14,
+          "different_words_hit": 2,
+          "wer": 1.3055923668168565,
+          "generated_words": 4800,
+          "reference_words": 3773,
+          "collapse": {
+            "rows": 400,
+            "unique_outputs": 1,
+            "unique_output_fraction": 0.0025,
+            "effective_modes": 1,
+            "top1_fraction": 1,
+            "top5_fraction": 1,
+            "top10_fraction": 1,
+            "top100_fraction": 1,
+            "adjacent_repeat_row_fraction": 1,
+            "empty_fraction": 0,
+            "most_common": [
+              [
+                "It is very very well and a very best said my lawyer",
+                400
+              ]
+            ]
+          },
+          "distinct_generated_words": 10,
+          "distinct_generated_content_words": 3,
+          "correct_content_overlap_counts": {
+            "said": 13,
+            "best": 1
+          },
+          "correct_all_word_tokens": 323,
+          "distinct_correct_all_word_types": 9,
+          "matched_minus_this_control": {
+            "f1_content": 0.003868978243978246,
+            "f1_words": -0.004801964754067037
+          }
+        },
+        "circular": {
+          "bleu1_sentence": 0.04758058117644454,
+          "rouge1_precision": 0.06536752483627475,
+          "rouge1_recall": 0.06297329634374912,
+          "rouge1_f1": 0.05988736809002706,
+          "f1_words": 0.06014401997033576,
+          "f1_content": 0.004111111111111111,
+          "rows": 400,
+          "bleu1_corpus": 0.06348380445509581,
+          "rows_hit": 4,
+          "words_hit": 4,
+          "different_words_hit": 4,
+          "wer": 1.152928703949112,
+          "generated_words": 3545,
+          "reference_words": 3773,
+          "collapse": {
+            "rows": 400,
+            "unique_outputs": 232,
+            "unique_output_fraction": 0.58,
+            "effective_modes": 109.86312780454207,
+            "top1_fraction": 0.1925,
+            "top5_fraction": 0.29,
+            "top10_fraction": 0.34,
+            "top100_fraction": 0.67,
+            "adjacent_repeat_row_fraction": 0.2675,
+            "empty_fraction": 0,
+            "most_common": [
+              [
+                "That is very clear",
+                77
+              ],
+              [
+                "I will do nothing nothing",
+                16
+              ],
+              [
+                "That is very said Holmes",
+                8
+              ],
+              [
+                "That is a very strong and very case to my common lawyer",
+                8
+              ],
+              [
+                "There was one word word",
+                7
+              ],
+              [
+                "I will do nothing with me",
+                5
+              ],
+              [
+                "It is very clear Holmes",
+                5
+              ],
+              [
+                "There was no word word",
+                4
+              ],
+              [
+                "I could not think it I'll do it at my mind",
+                3
+              ],
+              [
+                "I will do nothing for Watson",
+                3
+              ]
+            ]
+          },
+          "distinct_generated_words": 385,
+          "distinct_generated_content_words": 313,
+          "correct_content_overlap_counts": {
+            "clear": 1,
+            "opened": 1,
+            "door": 1,
+            "see": 1
+          },
+          "correct_all_word_tokens": 240,
+          "distinct_correct_all_word_types": 33,
+          "matched_minus_this_control": {
+            "f1_content": 0.009250111000111003,
+            "f1_words": 0.008614061781972188
+          }
+        },
+        "frequency_prior": {
+          "bleu1_sentence": 0.015272332277490065,
+          "rouge1_precision": 0.0475,
+          "rouge1_recall": 0.022114995706907482,
+          "rouge1_f1": 0.0293356711958492,
+          "f1_words": 0.028031966786223737,
+          "f1_content": 0.04134955322455322,
+          "rows": 400,
+          "bleu1_corpus": 0.011410696988832595,
+          "rows_hit": 64,
+          "words_hit": 71,
+          "different_words_hit": 4,
+          "wer": 0.9893983567452955,
+          "generated_words": 1600,
+          "reference_words": 3773,
+          "collapse": {
+            "rows": 400,
+            "unique_outputs": 1,
+            "unique_output_fraction": 0.0025,
+            "effective_modes": 1,
+            "top1_fraction": 1,
+            "top5_fraction": 1,
+            "top10_fraction": 1,
+            "top100_fraction": 1,
+            "adjacent_repeat_row_fraction": 0,
+            "empty_fraction": 0,
+            "most_common": [
+              [
+                "holmes said one man",
+                400
+              ]
+            ]
+          },
+          "distinct_generated_words": 4,
+          "distinct_generated_content_words": 4,
+          "correct_content_overlap_counts": {
+            "holmes": 28,
+            "said": 13,
+            "one": 13,
+            "man": 17
+          },
+          "correct_all_word_tokens": 71,
+          "distinct_correct_all_word_types": 4,
+          "matched_minus_this_control": {
+            "f1_content": -0.027988331113331107,
+            "f1_words": 0.04072611496608421
+          }
+        },
+        "matched": {
+          "bleu1_sentence": 0.058941577498031285,
+          "rouge1_precision": 0.07403534312909307,
+          "rouge1_recall": 0.06671025939359916,
+          "rouge1_f1": 0.06842152082883794,
+          "f1_words": 0.06875808175230795,
+          "f1_content": 0.013361222111222114,
+          "rows": 400,
+          "bleu1_corpus": 0.07379992267904888,
+          "rows_hit": 21,
+          "words_hit": 21,
+          "different_words_hit": 12,
+          "wer": 1.064139941690962,
+          "generated_words": 3545,
+          "reference_words": 3773,
+          "collapse": {
+            "rows": 400,
+            "unique_outputs": 232,
+            "unique_output_fraction": 0.58,
+            "effective_modes": 109.86312780454199,
+            "top1_fraction": 0.1925,
+            "top5_fraction": 0.29,
+            "top10_fraction": 0.34,
+            "top100_fraction": 0.67,
+            "adjacent_repeat_row_fraction": 0.2675,
+            "empty_fraction": 0,
+            "most_common": [
+              [
+                "That is very clear",
+                77
+              ],
+              [
+                "I will do nothing nothing",
+                16
+              ],
+              [
+                "That is very said Holmes",
+                8
+              ],
+              [
+                "That is a very strong and very case to my common lawyer",
+                8
+              ],
+              [
+                "There was one word word",
+                7
+              ],
+              [
+                "I will do nothing with me",
+                5
+              ],
+              [
+                "It is very clear Holmes",
+                5
+              ],
+              [
+                "There was no word word",
+                4
+              ],
+              [
+                "I could not think it I'll do it at my mind",
+                3
+              ],
+              [
+                "I will do nothing for Watson",
+                3
+              ]
+            ]
+          },
+          "distinct_generated_words": 385,
+          "distinct_generated_content_words": 313,
+          "correct_content_overlap_counts": {
+            "said": 4,
+            "handed": 1,
+            "one": 2,
+            "sherlock": 1,
+            "holmes": 4,
+            "watson": 1,
+            "door": 2,
+            "feet": 1,
+            "end": 2,
+            "thin": 1,
+            "way": 1,
+            "doubt": 1
+          },
+          "correct_all_word_tokens": 279,
+          "distinct_correct_all_word_types": 40,
+          "matched_minus_this_control": {
+            "f1_content": 0,
+            "f1_words": 0
+          }
+        },
+        "mean_prediction": {
+          "bleu1_sentence": 0.03551778088103589,
+          "rouge1_precision": 0.0383333333333334,
+          "rouge1_recall": 0.05285760159173472,
+          "rouge1_f1": 0.04272635970627437,
+          "f1_words": 0.04282242364813005,
+          "f1_content": 0,
+          "rows": 400,
+          "bleu1_corpus": 0.03833333333333333,
+          "rows_hit": 0,
+          "words_hit": 0,
+          "different_words_hit": 0,
+          "wer": 1.3236151603498543,
+          "generated_words": 4800,
+          "reference_words": 3773,
+          "collapse": {
+            "rows": 400,
+            "unique_outputs": 1,
+            "unique_output_fraction": 0.0025,
+            "effective_modes": 1,
+            "top1_fraction": 1,
+            "top5_fraction": 1,
+            "top10_fraction": 1,
+            "top100_fraction": 1,
+            "adjacent_repeat_row_fraction": 1,
+            "empty_fraction": 0,
+            "most_common": [
+              [
+                "That is not very strong very much much much to my client",
+                400
+              ]
+            ]
+          },
+          "distinct_generated_words": 9,
+          "distinct_generated_content_words": 2,
+          "correct_content_overlap_counts": {},
+          "correct_all_word_tokens": 184,
+          "distinct_correct_all_word_types": 7,
+          "matched_minus_this_control": {
+            "f1_content": 0.013361222111222114,
+            "f1_words": 0.025935658104177903
+          }
+        },
+        "shuffled": {
+          "bleu1_sentence": 0.049252692881250705,
+          "rouge1_precision": 0.06642091588966584,
+          "rouge1_recall": 0.06794356616250966,
+          "rouge1_f1": 0.0624631426257374,
+          "f1_words": 0.06242995904530991,
+          "f1_content": 0.004706709956709957,
+          "rows": 400,
+          "bleu1_corpus": 0.06612896297405814,
+          "rows_hit": 7,
+          "words_hit": 7,
+          "different_words_hit": 6,
+          "wer": 1.1794328120858733,
+          "generated_words": 3545,
+          "reference_words": 3773,
+          "collapse": {
+            "rows": 400,
+            "unique_outputs": 232,
+            "unique_output_fraction": 0.58,
+            "effective_modes": 109.86312780454207,
+            "top1_fraction": 0.1925,
+            "top5_fraction": 0.29,
+            "top10_fraction": 0.34,
+            "top100_fraction": 0.67,
+            "adjacent_repeat_row_fraction": 0.2675,
+            "empty_fraction": 0,
+            "most_common": [
+              [
+                "That is very clear",
+                77
+              ],
+              [
+                "I will do nothing nothing",
+                16
+              ],
+              [
+                "That is very said Holmes",
+                8
+              ],
+              [
+                "That is a very strong and very case to my common lawyer",
+                8
+              ],
+              [
+                "There was one word word",
+                7
+              ],
+              [
+                "I will do nothing with me",
+                5
+              ],
+              [
+                "It is very clear Holmes",
+                5
+              ],
+              [
+                "There was no word word",
+                4
+              ],
+              [
+                "I'll see now",
+                3
+              ],
+              [
+                "It was very well",
+                3
+              ]
+            ]
+          },
+          "distinct_generated_words": 385,
+          "distinct_generated_content_words": 313,
+          "correct_content_overlap_counts": {
+            "said": 2,
+            "holmes": 1,
+            "door": 1,
+            "best": 1,
+            "way": 1,
+            "hand": 1
+          },
+          "correct_all_word_tokens": 250,
+          "distinct_correct_all_word_types": 36,
+          "matched_minus_this_control": {
+            "f1_content": 0.008654512154512156,
+            "f1_words": 0.006328122706998042
+          }
+        },
+        "duration_matched": {
+          "bleu1_sentence": 0.0535669937413128,
+          "rouge1_precision": 0.06801651820401815,
+          "rouge1_recall": 0.061399583281355696,
+          "rouge1_f1": 0.06300667038669283,
+          "f1_words": 0.06219608124898518,
+          "f1_content": 0.009916361416361416,
+          "rows": 400,
+          "bleu1_corpus": 0.06798057393733177,
+          "rows_hit": 10,
+          "words_hit": 11,
+          "different_words_hit": 9,
+          "wer": 1.0665253114232707,
+          "generated_words": 3545,
+          "reference_words": 3773,
+          "collapse": {
+            "rows": 400,
+            "unique_outputs": 232,
+            "unique_output_fraction": 0.58,
+            "effective_modes": 109.86312780454217,
+            "top1_fraction": 0.1925,
+            "top5_fraction": 0.29,
+            "top10_fraction": 0.34,
+            "top100_fraction": 0.67,
+            "adjacent_repeat_row_fraction": 0.2675,
+            "empty_fraction": 0,
+            "most_common": [
+              [
+                "That is very clear",
+                77
+              ],
+              [
+                "I will do nothing nothing",
+                16
+              ],
+              [
+                "That is very said Holmes",
+                8
+              ],
+              [
+                "That is a very strong and very case to my common lawyer",
+                8
+              ],
+              [
+                "There was one word word",
+                7
+              ],
+              [
+                "It is very clear Holmes",
+                5
+              ],
+              [
+                "I will do nothing with me",
+                5
+              ],
+              [
+                "There was no word word",
+                4
+              ],
+              [
+                "I will do nothing for Watson",
+                3
+              ],
+              [
+                "I could not think it I'll do it at my mind",
+                3
+              ]
+            ]
+          },
+          "distinct_generated_words": 385,
+          "distinct_generated_content_words": 313,
+          "correct_content_overlap_counts": {
+            "watson": 1,
+            "clear": 1,
+            "holmes": 3,
+            "said": 1,
+            "see": 1,
+            "end": 1,
+            "way": 1,
+            "left": 1,
+            "hand": 1
+          },
+          "correct_all_word_tokens": 257,
+          "distinct_correct_all_word_types": 37,
+          "matched_minus_this_control": {
+            "f1_content": 0.0034448606948606977,
+            "f1_words": 0.006562000503322771
+          }
+        }
+      }
+    },
+    "NCM-226": {
+      "update": 113200,
+      "epoch": 80,
+      "panel_sha256": "c61d95a58eaa750a7418b9e8f13acdcb222e1d19b3ee28f8a4455c87cabaffea",
+      "scores": {
+        "absent": {
+          "bleu1_sentence": 0.07346650735717632,
+          "rouge1_precision": 0.0802083333333333,
+          "rouge1_recall": 0.102679054895483,
+          "rouge1_f1": 0.08682919915330674,
+          "f1_words": 0.08677992733401974,
+          "f1_content": 0.00351984126984127,
+          "rows": 400,
+          "bleu1_corpus": 0.08,
+          "rows_hit": 5,
+          "words_hit": 5,
+          "different_words_hit": 2,
+          "wer": 1.299761463026769,
+          "generated_words": 4800,
+          "reference_words": 3773,
+          "collapse": {
+            "rows": 400,
+            "unique_outputs": 1,
+            "unique_output_fraction": 0.0025,
+            "effective_modes": 1,
+            "top1_fraction": 1,
+            "top5_fraction": 1,
+            "top10_fraction": 1,
+            "top100_fraction": 1,
+            "adjacent_repeat_row_fraction": 0,
+            "empty_fraction": 0,
+            "most_common": [
+              [
+                "It is a very and very difficult point to my common lawyer",
+                400
+              ]
+            ]
+          },
+          "distinct_generated_words": 11,
+          "distinct_generated_content_words": 4,
+          "correct_content_overlap_counts": {
+            "point": 4,
+            "difficult": 1
+          },
+          "correct_all_word_tokens": 384,
+          "distinct_correct_all_word_types": 9,
+          "matched_minus_this_control": {
+            "f1_content": 0.012715818903318903,
+            "f1_words": -0.017169461485534054
+          }
+        },
+        "circular": {
+          "bleu1_sentence": 0.05236259873321445,
+          "rouge1_precision": 0.0716379349816849,
+          "rouge1_recall": 0.06797423947956067,
+          "rouge1_f1": 0.06568897229866892,
+          "f1_words": 0.06470768940140136,
+          "f1_content": 0.0051313131313131324,
+          "rows": 400,
+          "bleu1_corpus": 0.0680820065106136,
+          "rows_hit": 6,
+          "words_hit": 6,
+          "different_words_hit": 6,
+          "wer": 1.1574344023323615,
+          "generated_words": 3657,
+          "reference_words": 3773,
+          "collapse": {
+            "rows": 400,
+            "unique_outputs": 243,
+            "unique_output_fraction": 0.6075,
+            "effective_modes": 140.89553747842174,
+            "top1_fraction": 0.1225,
+            "top5_fraction": 0.2325,
+            "top10_fraction": 0.305,
+            "top100_fraction": 0.6425,
+            "adjacent_repeat_row_fraction": 0.2975,
+            "empty_fraction": 0,
+            "most_common": [
+              [
+                "That is very clear",
+                49
+              ],
+              [
+                "It is very clear Holmes",
+                13
+              ],
+              [
+                "I will do nothing nothing",
+                12
+              ],
+              [
+                "It is very clear",
+                10
+              ],
+              [
+                "I can say nothing nothing",
+                9
+              ],
+              [
+                "There was no word word",
+                7
+              ],
+              [
+                "I will do nothing for you then",
+                6
+              ],
+              [
+                "I will do nothing with me",
+                6
+              ],
+              [
+                "You can you tell you and tell the door will tell you",
+                5
+              ],
+              [
+                "It is clear said Holmes",
+                5
+              ]
+            ]
+          },
+          "distinct_generated_words": 384,
+          "distinct_generated_content_words": 303,
+          "correct_content_overlap_counts": {
+            "clear": 1,
+            "watson": 1,
+            "holmes": 1,
+            "mind": 1,
+            "way": 1,
+            "man": 1
+          },
+          "correct_all_word_tokens": 257,
+          "distinct_correct_all_word_types": 38,
+          "matched_minus_this_control": {
+            "f1_content": 0.01110434704184704,
+            "f1_words": 0.0049027764470843255
+          }
+        },
+        "frequency_prior": {
+          "bleu1_sentence": 0.015272332277490065,
+          "rouge1_precision": 0.0475,
+          "rouge1_recall": 0.022114995706907482,
+          "rouge1_f1": 0.0293356711958492,
+          "f1_words": 0.028031966786223737,
+          "f1_content": 0.04134955322455322,
+          "rows": 400,
+          "bleu1_corpus": 0.011410696988832595,
+          "rows_hit": 64,
+          "words_hit": 71,
+          "different_words_hit": 4,
+          "wer": 0.9893983567452955,
+          "generated_words": 1600,
+          "reference_words": 3773,
+          "collapse": {
+            "rows": 400,
+            "unique_outputs": 1,
+            "unique_output_fraction": 0.0025,
+            "effective_modes": 1,
+            "top1_fraction": 1,
+            "top5_fraction": 1,
+            "top10_fraction": 1,
+            "top100_fraction": 1,
+            "adjacent_repeat_row_fraction": 0,
+            "empty_fraction": 0,
+            "most_common": [
+              [
+                "holmes said one man",
+                400
+              ]
+            ]
+          },
+          "distinct_generated_words": 4,
+          "distinct_generated_content_words": 4,
+          "correct_content_overlap_counts": {
+            "holmes": 28,
+            "said": 13,
+            "one": 13,
+            "man": 17
+          },
+          "correct_all_word_tokens": 71,
+          "distinct_correct_all_word_types": 4,
+          "matched_minus_this_control": {
+            "f1_content": -0.025113893051393048,
+            "f1_words": 0.041578499062261944
+          }
+        },
+        "matched": {
+          "bleu1_sentence": 0.060344525809627785,
+          "rouge1_precision": 0.0741287358474858,
+          "rouge1_recall": 0.06886623000322692,
+          "rouge1_f1": 0.06973355126939626,
+          "f1_words": 0.06961046584848568,
+          "f1_content": 0.016235660173160173,
+          "rows": 400,
+          "bleu1_corpus": 0.07443985925868644,
+          "rows_hit": 19,
+          "words_hit": 22,
+          "different_words_hit": 13,
+          "wer": 1.0755367081897693,
+          "generated_words": 3657,
+          "reference_words": 3773,
+          "collapse": {
+            "rows": 400,
+            "unique_outputs": 243,
+            "unique_output_fraction": 0.6075,
+            "effective_modes": 140.89553747842174,
+            "top1_fraction": 0.1225,
+            "top5_fraction": 0.2325,
+            "top10_fraction": 0.305,
+            "top100_fraction": 0.6425,
+            "adjacent_repeat_row_fraction": 0.2975,
+            "empty_fraction": 0,
+            "most_common": [
+              [
+                "That is very clear",
+                49
+              ],
+              [
+                "It is very clear Holmes",
+                13
+              ],
+              [
+                "I will do nothing nothing",
+                12
+              ],
+              [
+                "It is very clear",
+                10
+              ],
+              [
+                "I can say nothing nothing",
+                9
+              ],
+              [
+                "There was no word word",
+                7
+              ],
+              [
+                "I will do nothing for you then",
+                6
+              ],
+              [
+                "I will do nothing with me",
+                6
+              ],
+              [
+                "You can you tell you and tell the door will tell you",
+                5
+              ],
+              [
+                "It is clear said Holmes",
+                5
+              ]
+            ]
+          },
+          "distinct_generated_words": 384,
+          "distinct_generated_content_words": 303,
+          "correct_content_overlap_counts": {
+            "handed": 1,
+            "one": 3,
+            "sherlock": 1,
+            "holmes": 5,
+            "said": 3,
+            "tell": 1,
+            "gave": 1,
+            "say": 1,
+            "know": 1,
+            "end": 2,
+            "four": 1,
+            "chapter": 1,
+            "thin": 1
+          },
+          "correct_all_word_tokens": 281,
+          "distinct_correct_all_word_types": 44,
+          "matched_minus_this_control": {
+            "f1_content": 0,
+            "f1_words": 0
+          }
+        },
+        "mean_prediction": {
+          "bleu1_sentence": 0.06089113975495955,
+          "rouge1_precision": 0.06909090909090917,
+          "rouge1_recall": 0.08214832766777423,
+          "rouge1_f1": 0.07214851109714852,
+          "f1_words": 0.07175066233593608,
+          "f1_content": 0,
+          "rows": 400,
+          "bleu1_corpus": 0.06863636363636363,
+          "rows_hit": 0,
+          "words_hit": 0,
+          "different_words_hit": 0,
+          "wer": 1.2348263980917042,
+          "generated_words": 4400,
+          "reference_words": 3773,
+          "collapse": {
+            "rows": 400,
+            "unique_outputs": 1,
+            "unique_output_fraction": 0.0025,
+            "effective_modes": 1,
+            "top1_fraction": 1,
+            "top5_fraction": 1,
+            "top10_fraction": 1,
+            "top100_fraction": 1,
+            "adjacent_repeat_row_fraction": 0,
+            "empty_fraction": 0,
+            "most_common": [
+              [
+                "That is a very strong and very have I have my.",
+                400
+              ]
+            ]
+          },
+          "distinct_generated_words": 9,
+          "distinct_generated_content_words": 1,
+          "correct_content_overlap_counts": {},
+          "correct_all_word_tokens": 302,
+          "distinct_correct_all_word_types": 8,
+          "matched_minus_this_control": {
+            "f1_content": 0.016235660173160173,
+            "f1_words": -0.0021401964874503965
+          }
+        },
+        "shuffled": {
+          "bleu1_sentence": 0.05165719775336179,
+          "rouge1_precision": 0.07169965451215445,
+          "rouge1_recall": 0.07077147772677954,
+          "rouge1_f1": 0.06640719338474063,
+          "f1_words": 0.0661572545814971,
+          "f1_content": 0.00318452380952381,
+          "rows": 400,
+          "bleu1_corpus": 0.0696714696976318,
+          "rows_hit": 5,
+          "words_hit": 5,
+          "different_words_hit": 5,
+          "wer": 1.1818181818181819,
+          "generated_words": 3657,
+          "reference_words": 3773,
+          "collapse": {
+            "rows": 400,
+            "unique_outputs": 243,
+            "unique_output_fraction": 0.6075,
+            "effective_modes": 140.89553747842174,
+            "top1_fraction": 0.1225,
+            "top5_fraction": 0.2325,
+            "top10_fraction": 0.305,
+            "top100_fraction": 0.6425,
+            "adjacent_repeat_row_fraction": 0.2975,
+            "empty_fraction": 0,
+            "most_common": [
+              [
+                "That is very clear",
+                49
+              ],
+              [
+                "It is very clear Holmes",
+                13
+              ],
+              [
+                "I will do nothing nothing",
+                12
+              ],
+              [
+                "It is very clear",
+                10
+              ],
+              [
+                "I can say nothing nothing",
+                9
+              ],
+              [
+                "There was no word word",
+                7
+              ],
+              [
+                "I will do nothing for you then",
+                6
+              ],
+              [
+                "I will do nothing with me",
+                6
+              ],
+              [
+                "It is clear said Holmes",
+                5
+              ],
+              [
+                "You can you tell you and tell the door will tell you",
+                5
+              ]
+            ]
+          },
+          "distinct_generated_words": 384,
+          "distinct_generated_content_words": 303,
+          "correct_content_overlap_counts": {
+            "said": 1,
+            "door": 1,
+            "answered": 1,
+            "know": 1,
+            "see": 1
+          },
+          "correct_all_word_tokens": 263,
+          "distinct_correct_all_word_types": 38,
+          "matched_minus_this_control": {
+            "f1_content": 0.013051136363636362,
+            "f1_words": 0.0034532112669885817
+          }
+        },
+        "duration_matched": {
+          "bleu1_sentence": 0.060693230058193465,
+          "rouge1_precision": 0.07569107975357967,
+          "rouge1_recall": 0.07045453527380768,
+          "rouge1_f1": 0.07128317270933185,
+          "f1_words": 0.06993746490137027,
+          "f1_content": 0.012147005772005772,
+          "rows": 400,
+          "bleu1_corpus": 0.07576441191453495,
+          "rows_hit": 12,
+          "words_hit": 13,
+          "different_words_hit": 10,
+          "wer": 1.0816326530612246,
+          "generated_words": 3657,
+          "reference_words": 3773,
+          "collapse": {
+            "rows": 400,
+            "unique_outputs": 243,
+            "unique_output_fraction": 0.6075,
+            "effective_modes": 140.89553747842174,
+            "top1_fraction": 0.1225,
+            "top5_fraction": 0.2325,
+            "top10_fraction": 0.305,
+            "top100_fraction": 0.6425,
+            "adjacent_repeat_row_fraction": 0.2975,
+            "empty_fraction": 0,
+            "most_common": [
+              [
+                "That is very clear",
+                49
+              ],
+              [
+                "It is very clear Holmes",
+                13
+              ],
+              [
+                "I will do nothing nothing",
+                12
+              ],
+              [
+                "It is very clear",
+                10
+              ],
+              [
+                "I can say nothing nothing",
+                9
+              ],
+              [
+                "There was no word word",
+                7
+              ],
+              [
+                "I will do nothing with me",
+                6
+              ],
+              [
+                "I will do nothing for you then",
+                6
+              ],
+              [
+                "It is clear said Holmes",
+                5
+              ],
+              [
+                "You can you tell you and tell the door will tell you",
+                5
+              ]
+            ]
+          },
+          "distinct_generated_words": 384,
+          "distinct_generated_content_words": 303,
+          "correct_content_overlap_counts": {
+            "holmes": 4,
+            "clear": 1,
+            "said": 1,
+            "end": 1,
+            "feet": 1,
+            "say": 1,
+            "answered": 1,
+            "young": 1,
+            "left": 1,
+            "face": 1
+          },
+          "correct_all_word_tokens": 286,
+          "distinct_correct_all_word_types": 39,
+          "matched_minus_this_control": {
+            "f1_content": 0.0040886544011544,
+            "f1_words": -0.00032699905288459397
+          }
+        }
+      }
+    },
+    "NCM-192": {
+      "update": 60000,
+      "epoch": 43,
+      "panel_sha256": "8c17d3ba8f5b40ec8c7ad75565d832ef7e1f938504074a9feec1f017b39f5027",
+      "scores": {
+        "absent": {
+          "bleu1_sentence": 0.07284150735717632,
+          "rouge1_precision": 0.0795833333333333,
+          "rouge1_recall": 0.10184653325046136,
+          "rouge1_f1": 0.08613764605332046,
+          "f1_words": 0.08607755172321097,
+          "f1_content": 0.001875,
+          "rows": 400,
+          "bleu1_corpus": 0.079375,
+          "rows_hit": 2,
+          "words_hit": 2,
+          "different_words_hit": 1,
+          "wer": 1.3010866684336073,
+          "generated_words": 4800,
+          "reference_words": 3773,
+          "collapse": {
+            "rows": 400,
+            "unique_outputs": 1,
+            "unique_output_fraction": 0.0025,
+            "effective_modes": 1,
+            "top1_fraction": 1,
+            "top5_fraction": 1,
+            "top10_fraction": 1,
+            "top100_fraction": 1,
+            "adjacent_repeat_row_fraction": 1,
+            "empty_fraction": 0,
+            "most_common": [
+              [
+                "It is a very and very very clear message to my lawyer",
+                400
+              ]
+            ]
+          },
+          "distinct_generated_words": 10,
+          "distinct_generated_content_words": 3,
+          "correct_content_overlap_counts": {
+            "clear": 2
+          },
+          "correct_all_word_tokens": 381,
+          "distinct_correct_all_word_types": 8,
+          "matched_minus_this_control": {
+            "f1_content": 0.015470293595293593,
+            "f1_words": -0.01237329493021165
+          }
+        },
+        "circular": {
+          "bleu1_sentence": 0.053402558817866236,
+          "rouge1_precision": 0.07346181453350567,
+          "rouge1_recall": 0.0694368523418446,
+          "rouge1_f1": 0.06689651773287769,
+          "f1_words": 0.06676236335239977,
+          "f1_content": 0.007249694749694749,
+          "rows": 400,
+          "bleu1_corpus": 0.06807186186296627,
+          "rows_hit": 7,
+          "words_hit": 7,
+          "different_words_hit": 5,
+          "wer": 1.152928703949112,
+          "generated_words": 3641,
+          "reference_words": 3773,
+          "collapse": {
+            "rows": 400,
+            "unique_outputs": 224,
+            "unique_output_fraction": 0.56,
+            "effective_modes": 112.73539622015063,
+            "top1_fraction": 0.165,
+            "top5_fraction": 0.275,
+            "top10_fraction": 0.34,
+            "top100_fraction": 0.69,
+            "adjacent_repeat_row_fraction": 0.29,
+            "empty_fraction": 0,
+            "most_common": [
+              [
+                "It is very clear",
+                66
+              ],
+              [
+                "It is clear said Holmes",
+                20
+              ],
+              [
+                "That is very clear",
+                9
+              ],
+              [
+                "I'll see now",
+                8
+              ],
+              [
+                "That is a very strong and very common to my common lawyer",
+                7
+              ],
+              [
+                "I will say nothing",
+                7
+              ],
+              [
+                "That is a very clear clear man",
+                5
+              ],
+              [
+                "That is not very clear clear",
+                5
+              ],
+              [
+                "There was no other link between us and leaving the door open",
+                5
+              ],
+              [
+                "It was a very strong weapon as as I would would wish him",
+                4
+              ]
+            ]
+          },
+          "distinct_generated_words": 375,
+          "distinct_generated_content_words": 302,
+          "correct_content_overlap_counts": {
+            "mind": 1,
+            "clear": 1,
+            "see": 2,
+            "said": 2,
+            "open": 1
+          },
+          "correct_all_word_tokens": 257,
+          "distinct_correct_all_word_types": 33,
+          "matched_minus_this_control": {
+            "f1_content": 0.010095598845598845,
+            "f1_words": 0.0069418934405995475
+          }
+        },
+        "frequency_prior": {
+          "bleu1_sentence": 0.015272332277490065,
+          "rouge1_precision": 0.0475,
+          "rouge1_recall": 0.022114995706907482,
+          "rouge1_f1": 0.0293356711958492,
+          "f1_words": 0.028031966786223737,
+          "f1_content": 0.04134955322455322,
+          "rows": 400,
+          "bleu1_corpus": 0.011410696988832595,
+          "rows_hit": 64,
+          "words_hit": 71,
+          "different_words_hit": 4,
+          "wer": 0.9893983567452955,
+          "generated_words": 1600,
+          "reference_words": 3773,
+          "collapse": {
+            "rows": 400,
+            "unique_outputs": 1,
+            "unique_output_fraction": 0.0025,
+            "effective_modes": 1,
+            "top1_fraction": 1,
+            "top5_fraction": 1,
+            "top10_fraction": 1,
+            "top100_fraction": 1,
+            "adjacent_repeat_row_fraction": 0,
+            "empty_fraction": 0,
+            "most_common": [
+              [
+                "holmes said one man",
+                400
+              ]
+            ]
+          },
+          "distinct_generated_words": 4,
+          "distinct_generated_content_words": 4,
+          "correct_content_overlap_counts": {
+            "holmes": 28,
+            "said": 13,
+            "one": 13,
+            "man": 17
+          },
+          "correct_all_word_tokens": 71,
+          "distinct_correct_all_word_types": 4,
+          "matched_minus_this_control": {
+            "f1_content": -0.024004259629259627,
+            "f1_words": 0.04567229000677558
+          }
+        },
+        "matched": {
+          "bleu1_sentence": 0.06272080362860807,
+          "rouge1_precision": 0.08122420859369382,
+          "rouge1_recall": 0.07334820636020319,
+          "rouge1_f1": 0.07511618430767582,
+          "f1_words": 0.07370425679299931,
+          "f1_content": 0.017345293595293593,
+          "rows": 400,
+          "bleu1_corpus": 0.07442876725094756,
+          "rows_hit": 19,
+          "words_hit": 20,
+          "different_words_hit": 10,
+          "wer": 1.0728862973760933,
+          "generated_words": 3641,
+          "reference_words": 3773,
+          "collapse": {
+            "rows": 400,
+            "unique_outputs": 224,
+            "unique_output_fraction": 0.56,
+            "effective_modes": 112.73539622015073,
+            "top1_fraction": 0.165,
+            "top5_fraction": 0.275,
+            "top10_fraction": 0.34,
+            "top100_fraction": 0.69,
+            "adjacent_repeat_row_fraction": 0.29,
+            "empty_fraction": 0,
+            "most_common": [
+              [
+                "It is very clear",
+                66
+              ],
+              [
+                "It is clear said Holmes",
+                20
+              ],
+              [
+                "That is very clear",
+                9
+              ],
+              [
+                "I'll see now",
+                8
+              ],
+              [
+                "That is a very strong and very common to my common lawyer",
+                7
+              ],
+              [
+                "I will say nothing",
+                7
+              ],
+              [
+                "That is a very clear clear man",
+                5
+              ],
+              [
+                "That is not very clear clear",
+                5
+              ],
+              [
+                "There was no other link between us and leaving the door open",
+                5
+              ],
+              [
+                "It was a very strong weapon as as I would would wish him",
+                4
+              ]
+            ]
+          },
+          "distinct_generated_words": 375,
+          "distinct_generated_content_words": 302,
+          "correct_content_overlap_counts": {
+            "said": 3,
+            "watson": 1,
+            "clear": 1,
+            "holmes": 4,
+            "tell": 1,
+            "door": 4,
+            "see": 1,
+            "say": 1,
+            "end": 2,
+            "open": 2
+          },
+          "correct_all_word_tokens": 281,
+          "distinct_correct_all_word_types": 32,
+          "matched_minus_this_control": {
+            "f1_content": 0,
+            "f1_words": 0
+          }
+        },
+        "mean_prediction": {
+          "bleu1_sentence": 0.06276979150046862,
+          "rouge1_precision": 0.06791666666666657,
+          "rouge1_recall": 0.08919647013203529,
+          "rouge1_f1": 0.0744136688203695,
+          "f1_words": 0.07433217250514834,
+          "f1_content": 0.0008333333333333334,
+          "rows": 400,
+          "bleu1_corpus": 0.06770833333333333,
+          "rows_hit": 1,
+          "words_hit": 1,
+          "different_words_hit": 1,
+          "wer": 1.3058574078982241,
+          "generated_words": 4800,
+          "reference_words": 3773,
+          "collapse": {
+            "rows": 400,
+            "unique_outputs": 1,
+            "unique_output_fraction": 0.0025,
+            "effective_modes": 1,
+            "top1_fraction": 1,
+            "top5_fraction": 1,
+            "top10_fraction": 1,
+            "top100_fraction": 1,
+            "adjacent_repeat_row_fraction": 0,
+            "empty_fraction": 0,
+            "most_common": [
+              [
+                "It is not strong and very difficult common to my honest lawyer",
+                400
+              ]
+            ]
+          },
+          "distinct_generated_words": 12,
+          "distinct_generated_content_words": 5,
+          "correct_content_overlap_counts": {
+            "difficult": 1
+          },
+          "correct_all_word_tokens": 325,
+          "distinct_correct_all_word_types": 8,
+          "matched_minus_this_control": {
+            "f1_content": 0.01651196026196026,
+            "f1_words": -0.000627915712149027
+          }
+        },
+        "shuffled": {
+          "bleu1_sentence": 0.0516168057134129,
+          "rouge1_precision": 0.07475712339131448,
+          "rouge1_recall": 0.07229406661450004,
+          "rouge1_f1": 0.06762802831552647,
+          "f1_words": 0.06765809993531108,
+          "f1_content": 0.005368742368742368,
+          "rows": 400,
+          "bleu1_corpus": 0.07204492773045457,
+          "rows_hit": 8,
+          "words_hit": 9,
+          "different_words_hit": 6,
+          "wer": 1.1871190034455341,
+          "generated_words": 3641,
+          "reference_words": 3773,
+          "collapse": {
+            "rows": 400,
+            "unique_outputs": 224,
+            "unique_output_fraction": 0.56,
+            "effective_modes": 112.73539622015085,
+            "top1_fraction": 0.165,
+            "top5_fraction": 0.275,
+            "top10_fraction": 0.34,
+            "top100_fraction": 0.69,
+            "adjacent_repeat_row_fraction": 0.29,
+            "empty_fraction": 0,
+            "most_common": [
+              [
+                "It is very clear",
+                66
+              ],
+              [
+                "It is clear said Holmes",
+                20
+              ],
+              [
+                "That is very clear",
+                9
+              ],
+              [
+                "I'll see now",
+                8
+              ],
+              [
+                "I will say nothing",
+                7
+              ],
+              [
+                "That is a very strong and very common to my common lawyer",
+                7
+              ],
+              [
+                "That is not very clear clear",
+                5
+              ],
+              [
+                "There was no other link between us and leaving the door open",
+                5
+              ],
+              [
+                "That is a very clear clear man",
+                5
+              ],
+              [
+                "It was a very strong weapon as as I would would wish him",
+                4
+              ]
+            ]
+          },
+          "distinct_generated_words": 375,
+          "distinct_generated_content_words": 302,
+          "correct_content_overlap_counts": {
+            "said": 3,
+            "singular": 1,
+            "clear": 1,
+            "open": 1,
+            "man": 2,
+            "see": 1
+          },
+          "correct_all_word_tokens": 272,
+          "distinct_correct_all_word_types": 31,
+          "matched_minus_this_control": {
+            "f1_content": 0.011976551226551224,
+            "f1_words": 0.006046156857688237
+          }
+        },
+        "duration_matched": {
+          "bleu1_sentence": 0.05724356310176051,
+          "rouge1_precision": 0.07335896313653657,
+          "rouge1_recall": 0.06662456158392686,
+          "rouge1_f1": 0.06793821002018793,
+          "f1_words": 0.06715385371756272,
+          "f1_content": 0.00804532967032967,
+          "rows": 400,
+          "bleu1_corpus": 0.07204492773045457,
+          "rows_hit": 11,
+          "words_hit": 12,
+          "different_words_hit": 8,
+          "wer": 1.080572488735754,
+          "generated_words": 3641,
+          "reference_words": 3773,
+          "collapse": {
+            "rows": 400,
+            "unique_outputs": 224,
+            "unique_output_fraction": 0.56,
+            "effective_modes": 112.73539622015085,
+            "top1_fraction": 0.165,
+            "top5_fraction": 0.275,
+            "top10_fraction": 0.34,
+            "top100_fraction": 0.69,
+            "adjacent_repeat_row_fraction": 0.29,
+            "empty_fraction": 0,
+            "most_common": [
+              [
+                "It is very clear",
+                66
+              ],
+              [
+                "It is clear said Holmes",
+                20
+              ],
+              [
+                "That is very clear",
+                9
+              ],
+              [
+                "I'll see now",
+                8
+              ],
+              [
+                "That is a very strong and very common to my common lawyer",
+                7
+              ],
+              [
+                "I will say nothing",
+                7
+              ],
+              [
+                "That is a very clear clear man",
+                5
+              ],
+              [
+                "That is not very clear clear",
+                5
+              ],
+              [
+                "There was no other link between us and leaving the door open",
+                5
+              ],
+              [
+                "You can do nothing for Watson",
+                4
+              ]
+            ]
+          },
+          "distinct_generated_words": 375,
+          "distinct_generated_content_words": 302,
+          "correct_content_overlap_counts": {
+            "watson": 1,
+            "man": 1,
+            "feet": 1,
+            "holmes": 4,
+            "said": 2,
+            "thin": 1,
+            "door": 1,
+            "hand": 1
+          },
+          "correct_all_word_tokens": 272,
+          "distinct_correct_all_word_types": 36,
+          "matched_minus_this_control": {
+            "f1_content": 0.009299963924963923,
+            "f1_words": 0.006550403075436598
+          }
+        }
+      }
+    }
+  },
+  "decoder_status": {
+    "observed_at_utc": "2026-11-08T00:02:51.902984+00:00",
+    "jobs": {
+      "9296471": {
+        "state": "FAILED",
+        "exit_code": "1:0"
+      },
+      "9296472": {
+        "state": "COMPLETED",
+        "exit_code": "0:0"
+      }
+    },
+    "experiments": {
+      "NCM-227": {
+        "status": "NO_COMPLETE_RESULT_YET"
+      },
+      "NCM-228": {
+        "status": "NO_COMPLETE_RESULT_YET"
+      }
+    },
+    "final_test_opened": false,
+    "gates": {
+      "TRAIN_ONLY_REPLAY_PASSED.json": false,
+      "NATIVE_GREEDY_PASSED.json": false,
+      "ORIGINAL12_REPLAY_PASSED.json": false,
+      "COMPLETED.json": false
+    },
+    "comparison_exists": false
+  }
+}

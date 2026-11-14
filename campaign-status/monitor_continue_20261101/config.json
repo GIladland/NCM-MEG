@@ -1,0 +1,121 @@
+{
+  "arms": {
+    "content_words": {
+      "run_id": "ncm124-content-word-auxiliary-s82",
+      "segments": [
+        [
+          "NCM-124",
+          "held_full_400_epoch_*.json"
+        ]
+      ]
+    },
+    "indicator_moth": {
+      "run_id": "ncm120-sherlock-moth-indicator-s82",
+      "segments": [
+        [
+          "NCM-120",
+          "held_full_400_epoch_*.json"
+        ]
+      ]
+    },
+    "margin": {
+      "legacy_keys": true,
+      "run_id": "ncm099-meg_margin-full20-s82",
+      "segments": [
+        [
+          "NCM-099",
+          "held_full400_epoch_*.json"
+        ],
+        [
+          "NCM-126",
+          "held_full400_epoch_*.json"
+        ]
+      ]
+    },
+    "plain_moth": {
+      "run_id": "ncm116-sherlock-moth-interleaved-s82",
+      "segments": [
+        [
+          "NCM-116",
+          "held_full_400_epoch_*.json"
+        ]
+      ]
+    },
+    "soft_prefix_margin": {
+      "run_id": "ncm131-soft-prefix-margin-s82",
+      "segments": [
+        [
+          "NCM-131",
+          "held_full_400_epoch_*.json"
+        ]
+      ]
+    },
+    "soft_prefix_margin_content": {
+      "run_id": "ncm135-soft-prefix-margin-content-s82",
+      "segments": [
+        [
+          "NCM-135",
+          "held_full_400_epoch_*.json"
+        ]
+      ]
+    }
+  },
+  "gpu_count": 0,
+  "interval_seconds": 600,
+  "job_ids": [
+    9211653,
+    9211654,
+    9211668,
+    9211669,
+    9216602,
+    9216603,
+    9216604,
+    9216605,
+    9216606,
+    9216607,
+    9216608,
+    9216610,
+    9216611,
+    9216612,
+    9216613,
+    9216614,
+    9219378,
+    9219379,
+    9224116,
+    9224117,
+    9224118,
+    9224119,
+    9224120,
+    9224121,
+    9224122,
+    9224123,
+    9224124,
+    9224125,
+    9224126,
+    9224127,
+    9224128,
+    9224129,
+    9224130,
+    9224131,
+    9224132,
+    9224133,
+    9224134,
+    9224135,
+    9224136,
+    9224137,
+    9224138,
+    9224139,
+    9224140,
+    9224141,
+    9224142,
+    9224143,
+    9224144,
+    9224145,
+    9224146,
+    9224151
+  ],
+  "mutations_allowed": false,
+  "observations": 60,
+  "registered_at_utc": "2026-11-01T14:16:34.556830+00:00",
+  "scope": "registered current campaign and next loss pair only"
+}

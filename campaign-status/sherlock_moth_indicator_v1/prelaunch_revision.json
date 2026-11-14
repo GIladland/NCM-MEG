@@ -1,0 +1,26 @@
+{
+  "original_manifest_copies": "campaign-status/sherlock_moth_indicator_v1/prelaunch/",
+  "original_manifests": {
+    "NCM-113": "efb1c0bf03c091107c45b6b32ff90c2da477a5c071c99c16cf7262a9168d6d38",
+    "NCM-114": "2de4299107b1e1a004b4e8f325cce0348a42a7f19bf6bf3241bf5c4aa4961733",
+    "NCM-115": "26a5add26f8fa2db2659387b41a1a3fc61a9e39aa408116165e0937e431c7b98",
+    "NCM-116": "a42a25d32cc2b6e14e4ac83de3560a64a392982d650311a0e1901fdefeccdd99",
+    "NCM-117": "5066ecb9611f43e451bd15212874db0da813f632fa870cf5ffa495cb4bccff58",
+    "NCM-118": "5f52a0ffe74077a9a24a0ad70855f51663434c565460bf5f949c24a81a55a263",
+    "NCM-119": "ef6253b4f38c79c4dbf835572e0d455d40974f29b2de2e865f7dd98b3412977e",
+    "NCM-120": "4b05a9568a5770f2a230ed3fa2bcdc33381f1a13546a8404164596bb3db57c41"
+  },
+  "reason": "Add missing inherited text-overlap audit reporting metadata and enforce it at preflight; no scientific setting changes.",
+  "revised_manifests": {
+    "NCM-113": "41b33a8417395d17815f0eee70a27d114e70d73b7dc65367ac1d58f5906e682a",
+    "NCM-114": "6c105f562d67087104819e0fac833f034ace9ba9cdf55ef7c5ee4f2b67dabe76",
+    "NCM-115": "debb8e92b964ea8bf69733d7f270f137203ee7b7dd5ab1baa3ae837826905e36",
+    "NCM-116": "b9e0f8a9466515d7ec96d256f726f5db50fb11e6ac21dc2fd5bb7051cae58894",
+    "NCM-117": "9340be9a9afb66bd92b5aa04d15566796f61ce220a6a312f3da4ab0d8f3ad876",
+    "NCM-118": "89bb8f384ea5b9511e3c07201d4ca9da70d830900f041a58ea1ab985333874ab",
+    "NCM-119": "65f999152de8e2aab0d421babd759c57bbb3a5315d40b56a495e9960dce9ec4c",
+    "NCM-120": "c6c1f9037f6285362b258b230ece8de2ab69c0a5aec025cb3a5c09b44c0e14dd"
+  },
+  "source_data_parent_preflight": "PASSED_ALL_EIGHT",
+  "zero_runtime_and_no_artifacts_verified": true
+}

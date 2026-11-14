@@ -1,0 +1,43 @@
+{
+  "schema": "brainncm_experiment_v1",
+  "experiment_id": "NCM-181",
+  "registration_date": "2026-11-04T07:25:51.687229+00:00",
+  "status": "REGISTERED",
+  "stage": "scorer-only-coarse-followup-coverage",
+  "principal_change": "Availability diagnostic for original12 versus14 and the two actual selectors; never reference-based selection.",
+  "user_authorization": "User authorizes pursuing coarse-code experiments and preventing collapse, continuing the proposed experiment line.",
+  "sources": {
+    "scripts/score_coarse_followup_coverage.py": "e2fbf0fa3b7c60aa5c8845da7a0c4e17b90e7652f4dacb1ef2acded5f915961a",
+    "brainncm/strict_content_words.py": "576e7f52b475b7dbca1267616103ce8dbae5c74db35438628db291775ba3624c"
+  },
+  "fixed_inputs": {
+    "experiment-manifests/NCM-178.json": "79ade8b95ac5afb905dc62612763947396658c3f49c05648e0a8dd3d39f3e428",
+    "experiment-manifests/NCM-179.json": "a612eaea1b2760be46f98d15df87b46964f5d055c96f61040aadbe63484ab97b",
+    "artifacts/NCM-138/result.json": "fed62e6d2e13a75dfaf05e897c8e9fdc6840646f5f7c54bde5269bddc3d1634f"
+  },
+  "driver_sha256": "a76674f57cccff52e17b4fa9564d11e53c69811d67a567069e7f0edc577daddc",
+  "data_fingerprints": {
+    "targets": "0a6a45251fd8eee9218dbaed6082f49a91c27ca0004f0152da911cb060756009",
+    "groups": "6e6745315edd0c624c2d68582e3e386423c225e1b00e88adbf172c03a722af7f"
+  },
+  "controls": [
+    "matched",
+    "circular",
+    "shuffled",
+    "absent",
+    "mean_prediction",
+    "frequency_prior"
+  ],
+  "primary_metric": "Actual selected strict contentF1 unchanged; availability is diagnostic only.",
+  "completion_gate": "Complete original paired marker/checksum/replay, both actual outputs/all14 candidates/all conditions and400/71/329.",
+  "trainable_parameters": [],
+  "optimizer": null,
+  "wandb": {
+    "entry_role": "disabled",
+    "reason": "No scorer/smoke entry."
+  },
+  "artifact_root": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-181",
+  "final_test_opened": false,
+  "no_exact_generation": true,
+  "test_lock_state": "LOCKED_UNAVAILABLE"
+}

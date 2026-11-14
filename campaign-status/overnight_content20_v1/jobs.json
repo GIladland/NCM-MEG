@@ -1,0 +1,191 @@
+{
+  "authorized_optimizer_updates": 129906,
+  "campaign": "overnight_content20_v1",
+  "jobs": [
+    {
+      "afterok": null,
+      "arm": "meg_margin",
+      "experiment_id": "NCM-096",
+      "job_id": 9209406,
+      "stage": "smoke",
+      "target_epoch": null
+    },
+    {
+      "afterok": 9209406,
+      "arm": "meg_margin",
+      "experiment_id": "NCM-097",
+      "job_id": 9209407,
+      "stage": "capacity4",
+      "target_epoch": null
+    },
+    {
+      "afterok": 9209407,
+      "arm": "meg_margin",
+      "experiment_id": "NCM-098",
+      "job_id": 9209408,
+      "stage": "capacity32",
+      "target_epoch": null
+    },
+    {
+      "afterok": 9209408,
+      "arm": "meg_margin",
+      "experiment_id": "NCM-099",
+      "job_id": 9209409,
+      "stage": "full20",
+      "target_epoch": 5
+    },
+    {
+      "afterok": 9209409,
+      "arm": "meg_margin",
+      "experiment_id": "NCM-099",
+      "job_id": 9209410,
+      "stage": "full20",
+      "target_epoch": 10
+    },
+    {
+      "afterok": 9209410,
+      "arm": "meg_margin",
+      "experiment_id": "NCM-099",
+      "job_id": 9209411,
+      "stage": "full20",
+      "target_epoch": 15
+    },
+    {
+      "afterok": 9209411,
+      "arm": "meg_margin",
+      "experiment_id": "NCM-099",
+      "job_id": 9209412,
+      "stage": "full20",
+      "target_epoch": 20
+    },
+    {
+      "afterok": null,
+      "arm": "prefix10_only",
+      "experiment_id": "NCM-100",
+      "job_id": 9209413,
+      "stage": "smoke",
+      "target_epoch": null
+    },
+    {
+      "afterok": 9209413,
+      "arm": "prefix10_only",
+      "experiment_id": "NCM-101",
+      "job_id": 9209414,
+      "stage": "capacity4",
+      "target_epoch": null
+    },
+    {
+      "afterok": 9209414,
+      "arm": "prefix10_only",
+      "experiment_id": "NCM-102",
+      "job_id": 9209415,
+      "stage": "capacity32",
+      "target_epoch": null
+    },
+    {
+      "afterok": 9209415,
+      "arm": "prefix10_only",
+      "experiment_id": "NCM-103",
+      "job_id": 9209416,
+      "stage": "full20",
+      "target_epoch": 5
+    },
+    {
+      "afterok": 9209416,
+      "arm": "prefix10_only",
+      "experiment_id": "NCM-103",
+      "job_id": 9209417,
+      "stage": "full20",
+      "target_epoch": 10
+    },
+    {
+      "afterok": 9209417,
+      "arm": "prefix10_only",
+      "experiment_id": "NCM-103",
+      "job_id": 9209418,
+      "stage": "full20",
+      "target_epoch": 15
+    },
+    {
+      "afterok": 9209418,
+      "arm": "prefix10_only",
+      "experiment_id": "NCM-103",
+      "job_id": 9209419,
+      "stage": "full20",
+      "target_epoch": 20
+    },
+    {
+      "afterok": 9209419,
+      "arm": "suffix10_only",
+      "experiment_id": "NCM-104",
+      "job_id": 9209420,
+      "stage": "smoke",
+      "target_epoch": null
+    },
+    {
+      "afterok": 9209420,
+      "arm": "suffix10_only",
+      "experiment_id": "NCM-105",
+      "job_id": 9209421,
+      "stage": "capacity4",
+      "target_epoch": null
+    },
+    {
+      "afterok": 9209421,
+      "arm": "suffix10_only",
+      "experiment_id": "NCM-106",
+      "job_id": 9209422,
+      "stage": "capacity32",
+      "target_epoch": null
+    },
+    {
+      "afterok": 9209422,
+      "arm": "suffix10_only",
+      "experiment_id": "NCM-107",
+      "job_id": 9209423,
+      "stage": "full20",
+      "target_epoch": 5
+    },
+    {
+      "afterok": 9209423,
+      "arm": "suffix10_only",
+      "experiment_id": "NCM-107",
+      "job_id": 9209424,
+      "stage": "full20",
+      "target_epoch": 10
+    },
+    {
+      "afterok": 9209424,
+      "arm": "suffix10_only",
+      "experiment_id": "NCM-107",
+      "job_id": 9209425,
+      "stage": "full20",
+      "target_epoch": 15
+    },
+    {
+      "afterok": 9209425,
+      "arm": "suffix10_only",
+      "experiment_id": "NCM-107",
+      "job_id": 9209426,
+      "stage": "full20",
+      "target_epoch": 20
+    }
+  ],
+  "manifests": {
+    "NCM-096": "3470ae0cc720c1418b49c30f2da52bdde704ac5d5fc51dab6b1f4a779b8c8b11",
+    "NCM-097": "75f42930b41bb4a7f007fc341c40e199e32517327f07d52392206f93b20bcea3",
+    "NCM-098": "5b1eb12eb5c560108004035b1e2892b9fa08d7720cc52816f8628d5371de1c1a",
+    "NCM-099": "36da979b0eb6b9758c5dd46414bfd1ecfcc24e6e89948973a990b6307c675377",
+    "NCM-100": "22738f92e38115daebeb7102358e317fca0437e80922777c9f01add99d55fd1d",
+    "NCM-101": "fbd47ef2350a258edb5991153a8c0813658212af76f0613ab7a633e95cd4b466",
+    "NCM-102": "dfb865bbaea80cfd481a1bed72c336b7d1f1d53b1c49b3797105589b5f520dbb",
+    "NCM-103": "150cbb0059d7c794176fa11cffead59e5210c3cb09fb4f1136ce25438dc788b7",
+    "NCM-104": "40d5480da8246f3fe4c2d328d55e1902bfeff8f8d39ef91f981934f01bcc0565",
+    "NCM-105": "0b0b3030c7503d28d71f203bf67815c4c6f8957aa03e19fcc35ddc8d654865d2",
+    "NCM-106": "239648fccd2f4b166f07818f099aef3628794c27e6e501ba9f6f9f59ee704a13",
+    "NCM-107": "8fdf97ec4c29b7cd248c99dc94f73aace6705c48d5da29d665b580366347a73d"
+  },
+  "maximum_new_concurrent_gpu_jobs": 2,
+  "qos": "standard",
+  "released": true
+}

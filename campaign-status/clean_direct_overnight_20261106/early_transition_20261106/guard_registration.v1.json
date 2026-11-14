@@ -1,0 +1,63 @@
+{
+  "registered_at_utc": "2026-11-05T22:34:37.459391+00:00",
+  "authorization": "User: add no MEG leaks to harness and everywhere; ensure NCM-204 advances overnight; navigate GPUs.",
+  "scientific_change": false,
+  "final_test_opened": false,
+  "manifest_sha256": {
+    "NCM-201": "6615bcb847f7b9cf169533f3dc43fcc5b89ccd6a6494e9dfe928dd3606f3ce3d",
+    "NCM-202": "b734ecbbd41448124471e67dfadbcc36cbf7ec00b3961904a1c1aa032c6c1195",
+    "NCM-203": "5684a860a8cb6159b6fdf367f98a6c93d65c203030258812bfedba772c88b5b1",
+    "NCM-204": "cccb0893045769433b2ccf46f0fecfee9b3e188703b12f2a6c09b364215c3cea"
+  },
+  "execution_source_sha256": {
+    "NO_MEG_LEAK_POLICY.md": "79f4e6e23be45ba77988a34f1f962888ee7a628b1ca794b60120ff019b180183",
+    "scripts/validate_no_meg_leak.py": "5940eecb3aeea797e48e72ccc2e4c5efc1067f4777dbc8214442fa82d8e8c554",
+    "scripts/run_clean_direct_guarded.py": "c4bf9f75d2ac964a7659fde7b0997ca4ee5f7129d1cba985a62e6e552b127466",
+    "submit-jobs/clean_direct_guarded.sbatch": "5a614608286ebe8a492a6bfbf55bb761310bcc7432768efdfc174176864b8d94",
+    "scripts/expedite_clean_direct_overnight.py": "721f9a604a02dd92b13f3fa16549c23fa094e2dab6aabb37bfa0647f4ce98cf0",
+    "brainncm/checkpoint_cadence.py": "1df571be53be33156d7a2c3392f25ea374f37d57e45966b9c58405b94437cf6f",
+    "brainncm/checkpoint_io.py": "6b0e1243e19b4362d3382a383dc6f923688d54901207f543803b17987dacaec7",
+    "scripts/supervise_registered_overnight.py": "5531596e38c1c72be2b9e3f4498a67095ac565262ae3a509cb6b6904fd8aad03",
+    "scripts/submit_joint_lexical.py": "4fe32de9b3827366a8e379edd445ae22278eb9bb141bd49c5d4ca06315e6ffba"
+  },
+  "scope": "Preserve immutable science; wrap additional leakage preflight and proven capacity checkpoint cadence; resume exact NCM202 state on fast standard-QoS GPU.",
+  "retired_running_job": 9269564,
+  "retired_pending_jobs": [
+    9269565,
+    9269566,
+    9269567,
+    9269568,
+    9269569,
+    9269570,
+    9269571,
+    9269572,
+    9269573,
+    9269574,
+    9269575,
+    9269576,
+    9269577,
+    9269578,
+    9269579,
+    9269580,
+    9269581,
+    9269582,
+    9269583,
+    9269584,
+    9269585,
+    9269586,
+    9269587,
+    9269588,
+    9269589,
+    9269590,
+    9269591
+  ],
+  "capacity_cadence": "250 updates, all original evaluation points, post-evaluation saves and endpoint; GPU RNG-neutrality proof required.",
+  "hardware": "short partition, Ampere/Hopper/Lovelace; 12h allocations, original 4 CPUs/32GiB/1 GPU.",
+  "retry_policy": "NCM202 migration consumes remaining attempt; NCM203 and each NCM204 segment retain one infrastructure-only retry/skip.",
+  "legacy_pacing": {
+    "9224146": "after new NCM202 allocation",
+    "9226395": "after terminal legacy masked/ranking job9243401"
+  },
+  "campaign_gpu_cap": 4,
+  "success_goal": "At least two complete NCM204 development epochs overnight, conditional on original fitted gates passing and scheduler capacity."
+}

@@ -1,0 +1,91 @@
+{
+  "recorded_at_utc": "2026-11-04T23:47:44.694782+00:00",
+  "status": "THREE_LINEAGES_REGISTERED_AND_RELEASED_WAITING_CLUSTER_PRIORITY",
+  "science_arms": {
+    "clean_content_reference": {
+      "full_id": "NCM-192",
+      "gates": [
+        "NCM-189",
+        "NCM-190",
+        "NCM-191"
+      ]
+    },
+    "balanced_all_and_content": {
+      "full_id": "NCM-196",
+      "gates": [
+        "NCM-193",
+        "NCM-194",
+        "NCM-195"
+      ]
+    },
+    "balanced_plus_meg_margin": {
+      "full_id": "NCM-200",
+      "gates": [
+        "NCM-197",
+        "NCM-198",
+        "NCM-199"
+      ]
+    }
+  },
+  "audit": {
+    "id": "NCM-188",
+    "job_id": 9265165,
+    "status": "PASSED",
+    "train_rows": 11315,
+    "validation_rows": 400,
+    "local_fitted_ancestor_used": false,
+    "public_pretraining_text_exposure": "UNKNOWN"
+  },
+  "model_sources": "Original released XSum generator/VQ and fresh conformer/bridge/heads; no NCM034 descendants.",
+  "gates": {
+    "smoke_updates": 2,
+    "capacity4_updates": 5000,
+    "capacity32_updates": 10000,
+    "full_updates": 60000,
+    "stage_restarts_independent": true,
+    "waivers": false
+  },
+  "validation": "Complete400 every completed full-training epoch; both F1s/control uplifts, counts/types, WER and all collapse operands. Same-checkpoint joint flags, no cross-epoch mixing.",
+  "wandb": {
+    "gate_entries": 0,
+    "one_full_entry_per_arm": true,
+    "full_entries_created_yet": false
+  },
+  "execution": {
+    "submitted_gpu_allocations": 90,
+    "primary_allocations": 45,
+    "conditional_infrastructure_retry_or_skip_allocations": 45,
+    "new_serial_gpu_lanes": 1,
+    "campaign_gpu_cap": 4,
+    "gpu_graph_width_before": 3,
+    "gpu_graph_width_held": 4,
+    "first_job": 9265335,
+    "last_job": 9265425,
+    "first_status": "PENDING Priority",
+    "existing_models_or_budgets_modified": false
+  },
+  "observer": {
+    "job_id": 9265477,
+    "status": "RUNNING",
+    "hours_max": 6,
+    "first_snapshot_alerts": 0,
+    "scientific_or_wandb_writes": false
+  },
+  "verification": {
+    "new_objective_CPU_tests_passed": 5,
+    "manifest_identity_checks": 12,
+    "kernel_build": "PASS",
+    "Python_compile": "PASS",
+    "shell_syntax": "PASS",
+    "git_diff_check": "PASS"
+  },
+  "final_test_opened": false,
+  "results_claimed": false,
+  "file_sha256": {
+    "PROJECT_NCM_EXPERIMENT_HARNESS.md": "0d95880ea221851cf09b7a59a3b0e7b5a9cd7f242d11ed8bf57ef0e4c1184f29",
+    "EXPERIMENT_REGISTRY.md": "0b4d87e95f99b00d43b913aed1f5b686fea9959760ddcbc1dfa0217b6ab523af",
+    "experiment-manifests/joint_lexical_v1.contract.json": "35a33772c4b7a4ae7a55ac332b7e10d2d0856c7e92672e7233097636c9621570",
+    "scripts/run_joint_lexical.py": "b6f9c892f64537f39420da90e54aa7c2123cfb7735b609492a0b15d22a88f7dc",
+    "brainncm/joint_lexical_objective.py": "c7ae675d6c9782fd0153c9e42b1cbda92beae7896f68427e97b9b92fb881dd3a"
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "raw_asset_audit": {
+    "path": "/data/engs-pnpl/glandau/elf-cache/pbd001_simple_sentence_meg2sem_20261018/audit.json",
+    "required_now": true,
+    "sha256": "44004812655eace435660a9c5740c71a60dd1e75ebc6adfe77483b149196ddcf"
+  },
+  "raw_metadata": {
+    "path": "/data/engs-pnpl/glandau/elf-cache/pbd001_simple_sentence_meg2sem_20261018/metadata.npz",
+    "required_now": true,
+    "sha256": "ec857fb37236c60b1502fcd74ff9a571b85548432ec0fc13e81432ee811b9daa"
+  },
+  "raw_signals_manifest": {
+    "path": "/data/engs-pnpl/glandau/elf-cache/pbd001_simple_sentence_meg2sem_20261018/signals.json",
+    "required_now": true,
+    "sha256": "f468cf391250d9b797505d0357c55b9c8f5d06423e87b2ea39fce2b4b7c9f8be"
+  },
+  "raw_train_indices": {
+    "path": "/data/engs-pnpl/glandau/elf-cache/pbd001_simple_sentence_meg2sem_20261018/train_indices.npy",
+    "required_now": true,
+    "sha256": "9e7f1a533144244a044a5ea265427b46e16ba2dc645d5a2bc69d5c0fe8def36b"
+  },
+  "raw_validation_indices": {
+    "path": "/data/engs-pnpl/glandau/elf-cache/pbd001_simple_sentence_meg2sem_20261018/validation_indices.npy",
+    "required_now": true,
+    "sha256": "8532e9df02c862af231adac067f729dd4ec5c489ab0ec1972bb944e7d8581beb"
+  },
+  "xsum_manifest": {
+    "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/xsum/manifest.json",
+    "required_now": true,
+    "sha256": "3289533d75e6422343ac03b0ca5222e00194e2371f62b49d8b3248029d47717a"
+  },
+  "released_xsum_config.yaml": {
+    "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/xsum/config.yaml",
+    "sha256": "5dee6b7339645a22362f695fbadb27df6e5254db2d3be0bff8516138d95da493"
+  },
+  "released_xsum_generator.pt": {
+    "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/xsum/generator.pt",
+    "sha256": "f152f390253de886e46303654f01b9e7a2586e609ba3d6b5e86d5969903b1fd4"
+  },
+  "released_xsum_gpt2_config.json": {
+    "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/xsum/gpt2/config.json",
+    "sha256": "0daed7749b4f02b8f76240d5444551d7b08712dab4d0adb8239c56ba823bb7b4"
+  },
+  "released_xsum_gpt2_merges.txt": {
+    "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/xsum/gpt2/merges.txt",
+    "sha256": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5"
+  },
+  "released_xsum_gpt2_tokenizer.json": {
+    "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/xsum/gpt2/tokenizer.json",
+    "sha256": "8414cab924d8b9b33013f0d221c5862f365ee9be39c5c2bfae8a5a9e970478a6"
+  },
+  "released_xsum_gpt2_tokenizer_config.json": {
+    "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/xsum/gpt2/tokenizer_config.json",
+    "sha256": "5e04eb606e3a1583530a42e36c2a6b6615c86f34fe77e44d9ddeb43ff940931f"
+  },
+  "released_xsum_gpt2_vocab.json": {
+    "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/xsum/gpt2/vocab.json",
+    "sha256": "196139668be63f3b5d6574427317ae82f612a97c5d1cdaf36ed2256dbf636783"
+  },
+  "released_xsum_tokenizer.pt": {
+    "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/xsum/tokenizer.pt",
+    "sha256": "1f806ddaf8e023d1933e95efeabcaaf99f795576c0a05045f1a0f9389ab34fa7"
+  },
+  "normalization_preparation_source": {
+    "path": "/data/engs-pnpl/glandau/BrainDiffusion/ELF/scripts/prepare_sherlock_simple_sentence_meg2sem.py",
+    "sha256": "9b0ea290d5ba523121e3d24e9ff4fc06c2ae0064487bb790a9e1ecb2d0127975"
+  },
+  "embeddings_ada.npy": {
+    "path": "/data/engs-pnpl/glandau/elf-cache/pbd001_simple_sentence_meg2sem_20261018/embeddings_ada.npy",
+    "sha256": "233a2ef316b480b1fef040aea72051a6af3d1faa88fa59c1ae3c666b92ab1a94"
+  },
+  "embedding_positions.npy": {
+    "path": "/data/engs-pnpl/glandau/elf-cache/pbd001_simple_sentence_meg2sem_20261018/embedding_positions.npy",
+    "sha256": "b5f1b246babbb7401218610db9e596a90627f32c7cf5185fe546a565172c83cd"
+  },
+  "upstream_inventory": {
+    "path": "/data/engs-pnpl/glandau/elf-cache/sherlock_simple_sentences_20261018/sherlock_simple_sentences.jsonl",
+    "sha256": "bd1d28620f715825564251e91fe7d10ab0f63e694348759b25077fa38ce0625d"
+  },
+  "upstream_brainmosaic_sherlock_chunks.py": {
+    "path": "/data/engs-pnpl/glandau/BrainDiffusion/ELF/scripts/brainmosaic_sherlock_chunks.py",
+    "sha256": "55f3bce1e1417f6ac24c9888752f6c1b016fe6a3890cee889b636f0a8ae452cd"
+  },
+  "upstream_export_event_sentence_embeddings.py": {
+    "path": "/data/engs-pnpl/glandau/BrainDiffusion/ELF/scripts/export_event_sentence_embeddings.py",
+    "sha256": "226473116c4379765297e91a1b081c034e1c47aa81051d750e9a4433b347cfea"
+  },
+  "upstream_prepare_sherlock_meg2sem_ada.py": {
+    "path": "/data/engs-pnpl/glandau/BrainDiffusion/ELF/scripts/prepare_sherlock_meg2sem_ada.py",
+    "sha256": "5beba813aa0666c234e5e6d1c9bf64f0a2d342d5dac98ca523c94f95a1f2038f"
+  },
+  "upstream_prepare_sherlock_simple_sva_inventory.py": {
+    "path": "/data/engs-pnpl/glandau/BrainDiffusion/ELF/scripts/prepare_sherlock_simple_sva_inventory.py",
+    "sha256": "237a0d03ae2c452776674e9fc6e7b2df1222cc5b9d1bc3398a1c2ab5fd7dd697"
+  },
+  "released_t5_config.json": {
+    "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/t5-small/config.json",
+    "sha256": "530e25060e3a8d5f7b0fcf53bfea9f3601165161f3b1914676e98d97cf07bcf1"
+  },
+  "released_t5_tokenizer_config.json": {
+    "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/t5-small/tokenizer_config.json",
+    "sha256": "d1e7146101aa96282057f374aa9c3b260fba2109e5990edb1775d6efc70ffa3c"
+  },
+  "released_t5_tokenizer.json": {
+    "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/t5-small/tokenizer.json",
+    "sha256": "d2acde0d8d71dd30a711834b07781b9c89feaac33fd332f60507699282740066"
+  },
+  "released_t5_spiece.model": {
+    "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/t5-small/spiece.model",
+    "sha256": "d60acb128cf7b7f2536e8f38a5b18a05535c9e14c7a355904270e15b0945ea86"
+  },
+  "released_t5_model.safetensors": {
+    "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/t5-small/model.safetensors",
+    "sha256": "bd944e5f1b3ad9b70dd9d00010a517059e19265671076b8b0a4a58d9491842bc"
+  },
+  "released_t5_manifest.json": {
+    "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/t5-small/manifest.json",
+    "sha256": "9f70024186a4afa4d178f86f66d37410a8fd9cd4db5fdf225a494d5336eadeb1"
+  }
+}

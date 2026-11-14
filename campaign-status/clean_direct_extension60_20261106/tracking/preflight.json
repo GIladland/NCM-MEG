@@ -1,0 +1,15 @@
+{
+  "observed_at_utc": "2026-11-06T17:11:52.371855+00:00",
+  "saved_cursor": null,
+  "runtime": null,
+  "accounting": "9288728|PENDING|0:0|00:00:00\n9288729|PENDING|0:0|00:00:00\n9288730|PENDING|0:0|00:00:00\n9288731|PENDING|0:0|00:00:00\n9288732|PENDING|0:0|00:00:00\n9288733|PENDING|0:0|00:00:00\n9288734|PENDING|0:0|00:00:00\n9288735|PENDING|0:0|00:00:00\n9288736|PENDING|0:0|00:00:00\n9288737|PENDING|0:0|00:00:00\n",
+  "completed_validation_epochs": 0,
+  "latest": null,
+  "result": null,
+  "endpoint_complete": false,
+  "protocol_status": "USER_AUTHORIZED_EARLY_FULL_TRAINING_CAPACITY32_INCOMPLETE; exact continuation to60 epochs",
+  "new_generations": 0,
+  "optimizer_updates_performed_by_observer": 0,
+  "scheduler_mutations": 0,
+  "final_test_opened": false
+}

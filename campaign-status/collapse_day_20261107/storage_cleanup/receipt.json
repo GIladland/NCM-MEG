@@ -1,0 +1,185 @@
+{
+  "registered_at_utc": "2026-11-07T07:55:16.000634+00:00",
+  "authorization": "Existing user instruction: clean all checkpoints other than our baselines; binding harness2026-10-30 cleanup policy",
+  "scope": "/data/engs-pnpl/glandau/BrainNCM/artifacts",
+  "queue": "9185442|ncm011_full_pipe|PENDING\n9177673|pbd056_textelf|PENDING\n9177580_[0-2]|pbd055_eval|PENDING\n9177581|pbd055_report|PENDING\n9288734|NCM205_ext80000_a1|RUNNING\n9291374|NCM192_clean_15000_primary|RUNNING\n9291366|NCM199_clean_10000_primary|RUNNING\n9243401|NCM168_rank60000|PENDING\n9243399|NCM166_60000|PENDING\n9209426|NCM107_suffix10_only_e20|PENDING\n9209425|NCM107_suffix10_only_e15|PENDING\n9209424|NCM107_suffix10_only_e10|PENDING\n9209423|NCM107_suffix10_only_e5|PENDING\n9209422|NCM106_suffix10_only_capacity32|PENDING\n9209421|NCM105_suffix10_only_capacity4|PENDING\n9209420|NCM104_suffix10_only_smoke|PENDING\n9226395|NCM127_H100_parent_replay|PENDING\n9291502|NCMcont_track_47|PENDING\n9291501|NCMcont_track_46|PENDING\n9291500|NCMcont_track_45|PENDING\n9291499|NCMcont_track_44|PENDING\n9291498|NCMcont_track_43|PENDING\n9291497|NCMcont_track_42|PENDING\n9291496|NCMcont_track_41|PENDING\n9291495|NCMcont_track_40|PENDING\n9291494|NCMcont_track_39|PENDING\n9291493|NCMcont_track_38|PENDING\n9291492|NCMcont_track_37|PENDING\n9291491|NCMcont_track_36|PENDING\n9291490|NCMcont_track_35|PENDING\n9291489|NCMcont_track_34|PENDING\n9291488|NCMcont_track_33|PENDING\n9291487|NCMcont_track_32|PENDING\n9291486|NCMcont_track_31|PENDING\n9291485|NCMcont_track_30|PENDING\n9291484|NCMcont_track_29|PENDING\n9291483|NCMcont_track_28|PENDING\n9291482|NCMcont_track_27|PENDING\n9291481|NCMcont_track_26|PENDING\n9291480|NCMcont_track_25|PENDING\n9291479|NCMcont_track_24|PENDING\n9291478|NCMcont_track_23|PENDING\n9291477|NCMcont_track_22|PENDING\n9291475|NCMcont_track_21|PENDING\n9291474|NCMcont_track_20|PENDING\n9291473|NCMcont_track_19|PENDING\n9291472|NCMcont_track_18|PENDING\n9291471|NCMcont_track_17|PENDING\n9291470|NCMcont_track_16|PENDING\n9291469|NCMcont_track_15|PENDING\n9291468|NCMcont_track_14|PENDING\n9291467|NCMcont_track_13|PENDING\n9291466|NCMcont_track_12|PENDING\n9291465|NCMcont_track_11|PENDING\n9291464|NCMcont_track_10|PENDING\n9291463|NCMcont_track_9|PENDING\n9288761|NCM205_track_23|PENDING\n9288760|NCM205_track_22|PENDING\n9288759|NCM205_track_21|PENDING\n9288758|NCM205_track_20|PENDING\n9288757|NCM205_track_19|PENDING\n9288756|NCM205_track_18|PENDING\n9288755|NCM205_track_17|PENDING\n9288754|NCM205_track_16|PENDING\n9288753|NCM205_track_15|PENDING\n9288752|NCM205_track_14|PENDING\n9288751|NCM205_track_13|PENDING\n9288750|NCM205_track_12|PENDING\n9288749|NCM205_track_11|PENDING\n9288748|NCM205_track_10|PENDING\n9288747|NCM205_track_9|PENDING\n9288746|NCM205_track_8|PENDING\n9288745|NCM205_track_7|PENDING\n9288744|NCM205_track_6|PENDING\n9288743|NCM205_track_5|RUNNING\n9291462|NCMcont_track_8|RUNNING\n9291446|NCM207_clean_60000_retry|PENDING\n9291445|NCM207_clean_60000_primary|PENDING\n9291444|NCM200_clean_60000_retry|PENDING\n9291443|NCM200_clean_60000_primary|PENDING\n9291442|NCM200_clean_55000_retry|PENDING\n9291441|NCM200_clean_55000_primary|PENDING\n9291440|NCM200_clean_50000_retry|PENDING\n9291439|NCM200_clean_50000_primary|PENDING\n9291438|NCM200_clean_45000_retry|PENDING\n9291437|NCM200_clean_45000_primary|PENDING\n9291436|NCM200_clean_40000_retry|PENDING\n9291435|NCM200_clean_40000_primary|PENDING\n9291434|NCM200_clean_35000_retry|PENDING\n9291433|NCM200_clean_35000_primary|PENDING\n9291432|NCM200_clean_30000_retry|PENDING\n9291431|NCM200_clean_30000_primary|PENDING\n9291430|NCM200_clean_25000_retry|PENDING\n9291429|NCM200_clean_25000_primary|PENDING\n9291428|NCM200_clean_20000_retry|PENDING\n9291427|NCM200_clean_20000_primary|PENDING\n9291423|NCM200_clean_15000_retry|PENDING\n9291422|NCM200_clean_15000_primary|PENDING\n9291421|NCM200_clean_10000_retry|PENDING\n9291420|NCM200_clean_10000_primary|PENDING\n9291419|NCM200_clean_5000_retry|PENDING\n9291418|NCM200_clean_5000_primary|PENDING\n9291417|NCM196_clean_60000_retry|PENDING\n9291416|NCM196_clean_60000_primary|PENDING\n9291415|NCM196_clean_55000_retry|PENDING\n9291414|NCM196_clean_55000_primary|PENDING\n9291413|NCM196_clean_50000_retry|PENDING\n9291412|NCM196_clean_50000_primary|PENDING\n9291411|NCM196_clean_45000_retry|PENDING\n9291410|NCM196_clean_45000_primary|PENDING\n9291409|NCM196_clean_40000_retry|PENDING\n9291408|NCM196_clean_40000_primary|PENDING\n9291407|NCM196_clean_35000_retry|PENDING\n9291406|NCM196_clean_35000_primary|PENDING\n9291405|NCM196_clean_30000_retry|PENDING\n9291404|NCM196_clean_30000_primary|PENDING\n9291403|NCM196_clean_25000_retry|PENDING\n9291402|NCM196_clean_25000_primary|PENDING\n9291401|NCM196_clean_20000_retry|PENDING\n9291400|NCM196_clean_20000_primary|PENDING\n9291399|NCM196_clean_15000_retry|PENDING\n9291398|NCM196_clean_15000_primary|PENDING\n9291397|NCM196_clean_10000_retry|PENDING\n9291396|NCM196_clean_10000_primary|PENDING\n9291395|NCM196_clean_5000_retry|PENDING\n9291394|NCM196_clean_5000_primary|PENDING\n9291393|NCM192_clean_60000_retry|PENDING\n9291392|NCM192_clean_60000_primary|PENDING\n9291391|NCM192_clean_55000_retry|PENDING\n9291390|NCM192_clean_55000_primary|PENDING\n9291389|NCM192_clean_50000_retry|PENDING\n9291388|NCM192_clean_50000_primary|PENDING\n9291387|NCM192_clean_45000_retry|PENDING\n9291386|NCM192_clean_45000_primary|PENDING\n9291385|NCM192_clean_40000_retry|PENDING\n9291384|NCM192_clean_40000_primary|PENDING\n9291383|NCM192_clean_35000_retry|PENDING\n9291382|NCM192_clean_35000_primary|PENDING\n9291381|NCM192_clean_30000_retry|PENDING\n9291380|NCM192_clean_30000_primary|PENDING\n9291379|NCM192_clean_25000_retry|PENDING\n9291378|NCM192_clean_25000_primary|PENDING\n9291377|NCM192_clean_20000_retry|PENDING\n9291376|NCM192_clean_20000_primary|PENDING\n9291375|NCM192_clean_15000_retry|PENDING\n9291367|NCM199_clean_10000_retry|PENDING\n9288737|NCM205_ext84900_a2|PENDING\n9288736|NCM205_ext84900_a1|PENDING\n9288735|NCM205_ext80000_a2|PENDING\n9243400|NCM166_seal60000|PENDING\n",
+  "eligible_completed_stages": [
+    "NCM-113",
+    "NCM-114",
+    "NCM-115",
+    "NCM-117",
+    "NCM-119",
+    "NCM-128"
+  ],
+  "preserve_baselines": [
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-069/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-050/epoch_040.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-050/epoch_050.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-050/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-034/epoch_020.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-124/resume.pt"
+  ],
+  "preserve_manifest_weight_paths": [
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-005/best.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-005/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-033/best.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-033/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-034/epoch_005.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-034/epoch_010.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-034/epoch_015.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-034/epoch_020.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-034/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-050/epoch_040.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-050/epoch_050.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-050/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-055/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-064/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-069/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-087/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-099/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-124/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-192/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-204/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/meg_lexical_rerank_v1/update_030000/parent.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/meg_lexical_rerank_v1/update_060000/parent.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/t5-small/model.safetensors",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/temporal_xattn_parent_v1/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/xsum/generator.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/xsum/tokenizer.pt"
+  ],
+  "delete": [
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-113/last.pt",
+      "bytes": 728612629,
+      "mtime_ns": 1793381256258691803,
+      "inode": 9229363911409820775,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-113/resume.pt",
+      "bytes": 1282973380,
+      "mtime_ns": 1793381230127864648,
+      "inode": 9229363911409818630,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-114/last.pt",
+      "bytes": 728612629,
+      "mtime_ns": 1793423727404461664,
+      "inode": 9229363945810649611,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-114/resume.pt",
+      "bytes": 1282973828,
+      "mtime_ns": 1793423693636220658,
+      "inode": 9229363945810638767,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-115/last.pt",
+      "bytes": 728612629,
+      "mtime_ns": 1793463332284928515,
+      "inode": 9229363911467982598,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-115/resume.pt",
+      "bytes": 1282973764,
+      "mtime_ns": 1793463291533582016,
+      "inode": 9229363911467982584,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-117/last.pt",
+      "bytes": 728662096,
+      "mtime_ns": 1793381451581735817,
+      "inode": 9229363911409825373,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-117/resume.pt",
+      "bytes": 1283122124,
+      "mtime_ns": 1793381426990692478,
+      "inode": 9229363911409814537,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-119/last.pt",
+      "bytes": 728662096,
+      "mtime_ns": 1793463426802189762,
+      "inode": 9229363911467982626,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-119/resume.pt",
+      "bytes": 1283122508,
+      "mtime_ns": 1793463374468019669,
+      "inode": 9229363911467982602,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-128/last.pt",
+      "bytes": 735546571,
+      "mtime_ns": 1793554416476157004,
+      "inode": 9229363907141758815,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-128/resume.pt",
+      "bytes": 1289903121,
+      "mtime_ns": 1793554390733325252,
+      "inode": 9229363907141758805,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    }
+  ],
+  "delete_path_bytes": 12083777375,
+  "free_bytes_before": 13360889856,
+  "policy": "Only explicitly inventoried completed fitted-stage model files. Preserve every manifest weight path/inode, all active/queued stages, baselines and every nonweight artifact.",
+  "source_sha256": "ceaea7094dbec5e6fdd607f200b9c4ffdff6c4beb8a762924320c7d378f689cc",
+  "applied": true,
+  "deleted": [
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-113/last.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-113/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-114/last.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-114/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-115/last.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-115/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-117/last.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-117/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-119/last.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-119/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-128/last.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-128/resume.pt"
+  ],
+  "baseline_sha256_before": {
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-069/resume.pt": "c02fbd4ff23c7d27ef12a2dc8b1855f9606e0a665619dc347131b619b682f4b5",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-050/epoch_040.pt": "267b7fa48d90363c7d54e6684ccc205afba01c15f25ed8751e14d3236a1d4d90",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-050/epoch_050.pt": "95a1d28b54a58f54b5702c6c7360edc0dbf0ec77aeb88166bd707b3d9fcba702",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-050/resume.pt": "78c762833f482d95733d5bd2741f1306ba335309e5518a06546a8a921e73c727",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-034/epoch_020.pt": "909f2301b4b93c68fa0126fda3af6f1d3648a9a90ba71bed9e4ea58e26abd820",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-124/resume.pt": "bfe91484ec135b783e2b9fa91a116f6cb101e225d78305174d5d219a29a61786"
+  },
+  "baseline_sha256_after": {
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-069/resume.pt": "c02fbd4ff23c7d27ef12a2dc8b1855f9606e0a665619dc347131b619b682f4b5",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-050/epoch_040.pt": "267b7fa48d90363c7d54e6684ccc205afba01c15f25ed8751e14d3236a1d4d90",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-050/epoch_050.pt": "95a1d28b54a58f54b5702c6c7360edc0dbf0ec77aeb88166bd707b3d9fcba702",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-050/resume.pt": "78c762833f482d95733d5bd2741f1306ba335309e5518a06546a8a921e73c727",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-034/epoch_020.pt": "909f2301b4b93c68fa0126fda3af6f1d3648a9a90ba71bed9e4ea58e26abd820",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-124/resume.pt": "bfe91484ec135b783e2b9fa91a116f6cb101e225d78305174d5d219a29a61786"
+  },
+  "free_bytes_after": 25490685952,
+  "completed_at_utc": "2026-11-07T08:02:25.854607+00:00"
+}

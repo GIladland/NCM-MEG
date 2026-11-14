@@ -1,0 +1,6 @@
+{
+  "initial_update": 0,
+  "serializer_rng_neutral": true,
+  "capacity_weights_promoted": false,
+  "fresh_initialization_every_stage": true
+}

@@ -1,0 +1,26 @@
+{
+  "registered_at_utc": "2026-11-03T15:09:38.859355+00:00",
+  "authorization": "User asks to make sure all is well and progress toward understanding collapse continues.",
+  "classification": "Bounded operational observer continuation only; no scientific recipe or endpoint change",
+  "original_manifest_sha256": "28545d0ab0791c1a044c1eda1ebab6c6f9468eddd8848bf18f299e788fae0aed",
+  "original_manifest_preserved": true,
+  "sources": {
+    "scripts/extend_persistent_recovery_observer.py": "6a911291a7fb9c9ec020eb8a1c0c26a5da7ea92eb5bdcb499dd0a2787773f255",
+    "scripts/monitor_persistent_content_rescue.py": "7af9283c2f9b89df083da59863351e7eba6d4d73ae30a880b85262eae2e6382b",
+    "brainncm/strict_content_words.py": "576e7f52b475b7dbca1267616103ce8dbae5c74db35438628db291775ba3624c",
+    "brainncm/wandb_validation_contract.py": "32338e7b6b7305a45c101abac580d78dabf66fabb6e624ee66ee4a6c15a4f352"
+  },
+  "additional_windows": 8,
+  "iterations_per_window": 6,
+  "interval_seconds": 600,
+  "cpu_per_window": 1,
+  "memory_gb": 8,
+  "gpu_count": 0,
+  "wall_per_window": "01:00:00",
+  "dependency": "afterany original final observer window, then serial afterany chain",
+  "new_wandb_entries": 0,
+  "optimizer_updates": 0,
+  "new_generations": 0,
+  "final_test_opened": false,
+  "completion_gate": "All complete-panel identity, immutable hash, control and frozen71/329 rules remain unchanged; same registered source."
+}

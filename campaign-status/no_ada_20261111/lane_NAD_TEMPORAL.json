@@ -1,0 +1,173 @@
+{
+  "deferred_training_seeds": [
+    83
+  ],
+  "events": [
+    {
+      "at_utc": "2026-11-11T17:24:21.582445+00:00",
+      "exitcode": "0:0",
+      "experiment_id": "NCM-311",
+      "job_id": 9343167,
+      "record_status": "PASSED",
+      "state": "COMPLETED"
+    },
+    {
+      "at_utc": "2026-11-12T02:44:12.908718+00:00",
+      "exitcode": "0:0",
+      "experiment_id": "NCM-312",
+      "job_id": 9345161,
+      "record_status": "PASSED",
+      "state": "COMPLETED"
+    },
+    {
+      "at_utc": "2026-11-12T22:51:12.158602+00:00",
+      "exitcode": "0:0",
+      "experiment_id": "NCM-313",
+      "job_id": 9346863,
+      "record_status": "PASSED",
+      "state": "COMPLETED"
+    },
+    {
+      "at_utc": "2026-11-13T08:35:43.552966+00:00",
+      "exitcode": "0:0",
+      "experiment_id": "NCM-314",
+      "job_id": 9351115,
+      "record_status": "SEGMENT_COMPLETE",
+      "state": "COMPLETED"
+    }
+  ],
+  "family": "NAD_TEMPORAL",
+  "focus_policy": "/data/engs-pnpl/glandau/BrainNCM/experiment-manifests/seed82_focus_execution_v1.json",
+  "jobs": [
+    {
+      "attempt": 1,
+      "command": [
+        "sbatch",
+        "--clusters=htc",
+        "--hold",
+        "--parsable",
+        "--job-name=NAD_NAD_TEMPORAL_s82_smoke_2_a1",
+        "--time=00:45:00",
+        "--export=ALL,PNT_MANIFEST=experiment-manifests/NCM-311.json,PNT_END=2",
+        "submit-jobs/no_ada_model.sbatch"
+      ],
+      "controller_job_id": 9343169,
+      "end_update": 2,
+      "experiment_id": "NCM-311",
+      "global_GPU_jobs_held": [
+        "9341940",
+        "9341594",
+        "9342401",
+        "9343167"
+      ],
+      "job_id": 9343167,
+      "released": true
+    },
+    {
+      "attempt": 1,
+      "command": [
+        "sbatch",
+        "--clusters=htc",
+        "--hold",
+        "--parsable",
+        "--job-name=NAD_NAD_TEMPORAL_s82_capacity4_5000_a1",
+        "--time=08:00:00",
+        "--export=ALL,PNT_MANIFEST=experiment-manifests/NCM-312.json,PNT_END=5000",
+        "submit-jobs/no_ada_model.sbatch"
+      ],
+      "controller_job_id": 9345162,
+      "end_update": 5000,
+      "experiment_id": "NCM-312",
+      "global_GPU_jobs_held": [
+        "9344426",
+        "9344500",
+        "9345147",
+        "9345161"
+      ],
+      "job_id": 9345161,
+      "released": true
+    },
+    {
+      "attempt": 1,
+      "command": [
+        "sbatch",
+        "--clusters=htc",
+        "--hold",
+        "--parsable",
+        "--job-name=NAD_NAD_TEMPORAL_s82_capacity32_10000_a1",
+        "--time=12:00:00",
+        "--export=ALL,PNT_MANIFEST=experiment-manifests/NCM-313.json,PNT_END=10000",
+        "submit-jobs/no_ada_model.sbatch"
+      ],
+      "controller_job_id": 9346865,
+      "end_update": 10000,
+      "experiment_id": "NCM-313",
+      "global_GPU_jobs_held": [
+        "9345580",
+        "9345534",
+        "9346493",
+        "9346863"
+      ],
+      "job_id": 9346863,
+      "released": true
+    },
+    {
+      "attempt": 1,
+      "command": [
+        "sbatch",
+        "--clusters=htc",
+        "--hold",
+        "--parsable",
+        "--job-name=NAD_NAD_TEMPORAL_s82_full_5000_a1",
+        "--time=08:00:00",
+        "--export=ALL,PNT_MANIFEST=experiment-manifests/NCM-314.json,PNT_END=5000",
+        "submit-jobs/no_ada_model.sbatch"
+      ],
+      "controller_job_id": 9351116,
+      "end_update": 5000,
+      "experiment_id": "NCM-314",
+      "global_GPU_jobs_held": [
+        "9347593",
+        "9349650",
+        "9350893",
+        "9351115"
+      ],
+      "job_id": 9351115,
+      "released": true
+    },
+    {
+      "attempt": 1,
+      "command": [
+        "sbatch",
+        "--clusters=htc",
+        "--hold",
+        "--parsable",
+        "--job-name=NAD_NAD_TEMPORAL_s82_full_10000_a1",
+        "--time=08:00:00",
+        "--export=ALL,PNT_MANIFEST=experiment-manifests/NCM-314.json,PNT_END=10000",
+        "submit-jobs/no_ada_model.sbatch"
+      ],
+      "controller_job_id": 9353701,
+      "end_update": 10000,
+      "experiment_id": "NCM-314",
+      "global_GPU_jobs_held": [
+        "9352744",
+        "9352707",
+        "9353647",
+        "9353700"
+      ],
+      "job_id": 9353700,
+      "released": true
+    }
+  ],
+  "next_request": null,
+  "processed_job_id": 9353700,
+  "ready_at_utc": "2026-11-13T08:35:43.552986+00:00",
+  "status": "SEED82_TERMINAL_REPLICATION_DEFERRED",
+  "user_decision_20261113": {
+    "automatic_continuation": false,
+    "preserve_running_job": true,
+    "reason": "Run a few more epochs, inspect lexical/collapse and loss health, then decide.",
+    "review_update": 10000
+  }
+}

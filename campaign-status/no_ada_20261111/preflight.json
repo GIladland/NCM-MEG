@@ -1,0 +1,15 @@
+{
+  "status": "PASSED",
+  "at_utc": "2026-11-11T16:35:28.937233+00:00",
+  "fresh_smoke_manifests_verified": [
+    "NCM-295",
+    "NCM-299",
+    "NCM-303",
+    "NCM-307",
+    "NCM-311",
+    "NCM-315"
+  ],
+  "new_model_updates": 0,
+  "confirmation_opened": false,
+  "tests": "Original PNT runtime/control/identity/selection plus noADA runtime/routing"
+}

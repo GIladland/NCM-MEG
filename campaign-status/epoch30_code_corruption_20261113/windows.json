@@ -1,0 +1,12 @@
+{
+  "1": {
+    "job_id": 9358790,
+    "predecessor": 9358788,
+    "released": true
+  },
+  "2": {
+    "job_id": 9358865,
+    "predecessor": 9358864,
+    "released": true
+  }
+}

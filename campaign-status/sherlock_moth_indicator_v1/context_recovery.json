@@ -1,0 +1,22 @@
+{
+  "checkpoint_sha256": "d2733050bbc7e6f3d3dee1ffc862b0370b31906e317f1c919331e85887c57e3a",
+  "endpoint_epoch": 5,
+  "endpoint_update": 7075,
+  "experiment_id": "NCM-103",
+  "job_id": 9211639,
+  "manifest_sha256": "150cbb0059d7c794176fa11cffead59e5210c3cb09fb4f1136ce25438dc788b7",
+  "new_scientific_budget": false,
+  "next_dependency_rebound": true,
+  "next_job": 9209417,
+  "predecessor_job": 9209416,
+  "qos": "standard",
+  "reason": "TIMEOUT infrastructure interruption",
+  "released": true,
+  "same_wandb_identity": true,
+  "scalar_metadata": {
+    "cursor": 10720,
+    "epoch": 5,
+    "update": 7000
+  },
+  "time_limit": "01:00:00"
+}

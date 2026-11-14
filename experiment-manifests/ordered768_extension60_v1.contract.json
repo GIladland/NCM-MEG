@@ -1,0 +1,18 @@
+{
+  "absolute_endpoint": 84900,
+  "additional_complete_epochs": 18,
+  "additional_updates": 24900,
+  "authorization": "2026-11-09: user asks to keep the promising ordered768 and ordered3072 runs continuing, and says ordered768 should probably go to epoch60.",
+  "completed_epoch_target": 60,
+  "experiment": "NCM-258",
+  "final_test_opened": false,
+  "learning_rate_policy": "Preserve original60000 cosine trajectory; hold minimum ratio0.1 after60000; no restart or retrospective stretching.",
+  "parent": "NCM-237 fixed60000",
+  "parent_complete_epochs": 42,
+  "registered_at_utc": "2026-11-09T18:03:14.495379+00:00",
+  "reporting": "At each complete historical400 epoch lead with matched/shuffled strict-content and all-word F1/uplift, raw and normalized repeated-sentence concentration, top1/top5/top10, shared rows, uniques/modes, repetition, recovered vocabulary and hit rows/tokens/types; compare fixed varsity points separately.",
+  "schema": "ordered768_extension60_v1",
+  "selection": "No early stopping or favorable checkpoint selection; preserve every complete epoch and fixed60-epoch endpoint.",
+  "test_lock_state": "LOCKED_UNAVAILABLE",
+  "updates_per_complete_epoch": 1415
+}

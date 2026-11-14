@@ -1,0 +1,100 @@
+{
+  "artifact_root": "/Users/gilad/Desktop/Projects/BrainNCM/artifacts/NCM-138",
+  "completion_gate": "All8 epochs,400 aligned rows,all6 conditions,per-row persistence,null comparisons and deterministic good/medium/bad examples.",
+  "controls": [
+    "matched",
+    "circular",
+    "shuffled",
+    "absent",
+    "mean_prediction",
+    "frequency_prior"
+  ],
+  "data": {
+    "dropout_active_NCM055_epochs_excluded": true,
+    "epochs": [
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50
+    ],
+    "references": "scorer-only descriptive strata/examples",
+    "role": "development-exposed historical panel",
+    "rows": 400
+  },
+  "definitions": {
+    "caveat": "Eight checkpoints of one run are not independent subjects/recordings. These null distributions do not establish a MEG cause or recording-level replication.",
+    "hit": "Nonzero core_lexical_v1 strict content-word F1.",
+    "hit_stratified_null": "Also preserve recording, reference frequency-prior hit status and strict reference-length bin0/1/2-3/4-7/8+; scorer-only.",
+    "mode_collision": "Exact generated string shared by at least5 of400 rows at that epoch; no reference used.",
+    "null": "5000 seed82 independent within-recording row permutations per epoch, preserving all per-epoch flags; descriptive row-exchangeability only.",
+    "null_or_mean_equal": "Matched output exactly equals that row\u2019s absent or training-mean output.",
+    "persistence": "Count epochs per fixed input row; primary persistent threshold6 of8; also report8 of8.",
+    "repetition": "At least one adjacent casefold-equal whitespace-word pair."
+  },
+  "experiment_id": "NCM-138",
+  "final_test_opened": false,
+  "no_exact_generation": true,
+  "optimizer": {
+    "optimizer_updates": 0
+  },
+  "parents": {
+    "epoch_43": {
+      "path": "/Users/gilad/Desktop/Projects/BrainNCM/artifacts/NCM-138/inputs/held_full_400_epoch_043.json",
+      "sha256": "b491ccd7ac69d9d7b95d2adfb89801b7cf14b3be53998793f0bfb55e0864eced"
+    },
+    "epoch_44": {
+      "path": "/Users/gilad/Desktop/Projects/BrainNCM/artifacts/NCM-138/inputs/held_full_400_epoch_044.json",
+      "sha256": "1c002b55f8dcba9d2e759fcaaaf40c22d59b427a275c5db6c58f59fff70c68c2"
+    },
+    "epoch_45": {
+      "path": "/Users/gilad/Desktop/Projects/BrainNCM/artifacts/NCM-138/inputs/held_full_400_epoch_045.json",
+      "sha256": "09cba3ef0401c8d34cec64b3bcea9d06973f5da138201cc9896887dfb6356baf"
+    },
+    "epoch_46": {
+      "path": "/Users/gilad/Desktop/Projects/BrainNCM/artifacts/NCM-138/inputs/held_full_400_epoch_046.json",
+      "sha256": "6740abb82651efd8b285471224fb3cb3cba51c598506d6a74c97fa10204e7444"
+    },
+    "epoch_47": {
+      "path": "/Users/gilad/Desktop/Projects/BrainNCM/artifacts/NCM-138/inputs/held_full_400_epoch_047.json",
+      "sha256": "c3e5592d045bb582bff77afa37241a0b8fa66da1e06df2563a5641790caf5fd0"
+    },
+    "epoch_48": {
+      "path": "/Users/gilad/Desktop/Projects/BrainNCM/artifacts/NCM-138/inputs/held_full_400_epoch_048.json",
+      "sha256": "18ffb3a95f747cb49d0d84dfbc8acc3c4b04a6dfb175178c253d689613de8b34"
+    },
+    "epoch_49": {
+      "path": "/Users/gilad/Desktop/Projects/BrainNCM/artifacts/NCM-138/inputs/held_full_400_epoch_049.json",
+      "sha256": "5e82d88c3ecb98b7137a3ab71660b3b25afbeaea55d21015ce7450c266ea7118"
+    },
+    "epoch_50": {
+      "path": "/Users/gilad/Desktop/Projects/BrainNCM/artifacts/NCM-138/inputs/held_full_400_epoch_050.json",
+      "sha256": "fd154e850088662a7decf2d52cb72af471634d2510fc8c1ed522957b95509ca8"
+    }
+  },
+  "primary_metric": "Original generated strict F1 minus strongest control unchanged; persistence statistics are descriptive diagnostics.",
+  "principal_change": "Offline longitudinal scoring only; no new model generation, fitting, calibration, sampling weights or checkpoint selection.",
+  "question": "Do fixed input rows repeatedly enter generic exact-output modes or repetition, and do the same generated strings recur across deterministic epochs43-50?",
+  "registration_date": "2026-11-02",
+  "schema": "brainncm_experiment_v1",
+  "selection_rule": "No selection or alteration of the direct baseline or current training; no validation row IDs become training weights.",
+  "sources": {
+    "brainncm/collapse_diagnostics.py": "ed1bf507f58ac50b426b063b8762a0a523b230229b4a7c0dc603c1faf19ab081",
+    "brainncm/strict_content_words.py": "576e7f52b475b7dbca1267616103ce8dbae5c74db35438628db291775ba3624c",
+    "brainncm/wandb_validation_contract.py": "32338e7b6b7305a45c101abac580d78dabf66fabb6e624ee66ee4a6c15a4f352",
+    "experiment-manifests/NCM-069.json": "9314708827660e3e9329e179c46498c84516913bc66de06a0f77a89b4a56d40b",
+    "scripts/diagnose_direct_row_persistence.py": "774bd61263e90d46df274e955263353fa7969292f2b70236492c54c2dd89c592"
+  },
+  "stage": "scorer-only-row-persistence",
+  "status": "REGISTERED",
+  "test_lock_state": "LOCKED_UNAVAILABLE",
+  "trainable_parameters": [],
+  "user_authorization": "User asks whether the same sentences always collapse in the main direct arm and how to improve it.",
+  "wandb": {
+    "entry_role": "disabled",
+    "reason": "Offline analysis; preserve the single existing direct experiment entry."
+  }
+}

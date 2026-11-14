@@ -1,0 +1,12 @@
+{
+  "authorization": "User requested active overnight GPU navigation for NCM-204.",
+  "classification": "Scheduler-only backfill request refinement after fast-pool Priority wait.",
+  "first_capacity_continuation": {"job_id": 9274874, "old_wall": "12:00:00", "new_wall": "04:00:00", "resume_update": 2311, "scientific_endpoint": 5000},
+  "full_segments": {"first_job": 9274877, "last_job": 9274900, "old_wall": "12:00:00", "new_wall": "06:00:00", "reason": "Restore original full-segment wall requests on faster hardware; every endpoint stays fixed."},
+  "capacity32": {"jobs": [9274875, 9274876], "wall": "12:00:00", "endpoint": 10000},
+  "precondition": "Every changed job is still PENDING with zero runtime.",
+  "scientific_change": false,
+  "gate_waiver": false,
+  "retry_policy_changed": false,
+  "final_test_opened": false
+}

@@ -1,0 +1,8 @@
+{
+  "registered_at_utc": "2026-11-03T23:28:59.174141+00:00",
+  "job_id": 9250079,
+  "manifest_sha256": "e80cf1718d5bd8518005702a7b41699569bcbf720a58912ecdf7ba0144019527",
+  "held_resource_audit": "JobId=9250079 JobName=NCM173_contender_metrics UserId=glandau(7962) GroupId=internal(1001) MCS_label=N/A Priority=0 Nice=0 Account=engs-pnpl QOS=standard JobState=PENDING Reason=JobHeldUser Dependency=(null) Requeue=1 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=04:00:00 TimeMin=N/A SubmitTime=2026-11-03T23:28:59 EligibleTime=Unknown AccrueTime=Unknown StartTime=Unknown EndTime=Unknown Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-03T23:28:59 Partition=short,interactive AllocNode:Sid=arc-login02:3258904 ReqNodeList=(null) ExcNodeList=(null) NodeList=(null) NumNodes=1 NumCPUs=4 NumTasks=1 CPUs/Task=4 ReqB:S:C:T=0:0:*:* TRES=cpu=4,mem=24G,node=1,billing=4 Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=4 MinMemoryNode=24G MinTmpDiskNode=0 Features=cpu&os:redhat9&os_version:9.4&os_flavour:AlmaLinux DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) Network=(null) Command=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/contender_metrics.sbatch WorkDir=/data/engs-pnpl/glandau/BrainNCM StdErr=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM173_contender_metrics-9250079.err StdIn=/dev/null StdOut=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM173_contender_metrics-9250079.out Power= NtasksPerTRES:0\n",
+  "gpu_count": 0,
+  "released": true
+}

@@ -1,0 +1,34 @@
+{
+  "checkpoint_reload_identical": true,
+  "endpoint_metrics": {
+    "margin": -0.29305555555555557,
+    "matched": 0.0,
+    "update": 2
+  },
+  "epochs_traversed": 2,
+  "experiment_id": "NCM-117",
+  "first_grad_norms": {
+    "bridge": 2.6869962786195667,
+    "conformer": 66.08553629296962,
+    "ncm": 11.552424947770364
+  },
+  "fixed_endpoint": false,
+  "fixed_endpoint_update": 2,
+  "held_epoch_trajectory": [],
+  "held_rows": 0,
+  "held_selection_role": "diagnostic_only_never_selects_or_stops",
+  "held_subset_rows": 0,
+  "manifest_sha256": "9340be9a9afb66bd92b5aa04d15566796f61ce220a6a312f3da4ab0d8f3ad876",
+  "no_exact_generation": true,
+  "slurm_job_id": "9216453",
+  "stage": "1-mixed-training-smoke",
+  "status": "SMOKE_PASSED",
+  "train_rows": 4,
+  "trainable_parameters": {
+    "bridge": 11825664,
+    "conformer": 6882362,
+    "ncm": 88015881
+  },
+  "updates_completed": 2,
+  "wandb_url": "https://wandb.ai/giladland-university-of-oxford/Principled_BrainNCM/runs/ncm120-sherlock-moth-indicator-s82"
+}

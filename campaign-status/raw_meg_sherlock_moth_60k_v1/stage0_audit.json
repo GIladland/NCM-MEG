@@ -1,0 +1,31 @@
+{
+  "combined_train_rows": 13967,
+  "generation_inputs": "raw-MEG conformer predictions or registered negative controls only",
+  "manifest_sha256": "30258259829f374fd97c5c849fe71cb8927a55d4f77a766a46ec60bc5494c522",
+  "moth_clean_audit_sha256": "b7a0d7195bc80d1044499f2e52b6b71415f538e48a5a3a71e46b5e892886b122",
+  "moth_fraction_natural_union": 0.18987613660771818,
+  "moth_meg_shape": [
+    2652,
+    306,
+    2500
+  ],
+  "moth_source_npz_sha256": "dea3c22031aea7a0e7c10dfbf2216b362f5c56b87e4657a8ef51a0db2d9f0b39",
+  "moth_target_shape": [
+    2652,
+    1536
+  ],
+  "moth_test26_opened": false,
+  "moth_train_rows": 2652,
+  "moth_validation_rows_used": 0,
+  "normalization": "domain-specific existing training-only normalization; held rows excluded",
+  "schema": "raw_meg_sherlock_moth_60k_stage0_v1",
+  "sherlock400_overlap": {
+    "eightgram_rows": 0,
+    "exact_rows": 0
+  },
+  "sherlock_train_rows": 11315,
+  "sherlock_validation_rows": 400,
+  "status": "PASSED",
+  "token_rule": "GPT-2 tokens including EOS <=48",
+  "training_labels": "ADA and target VQ codes are supervised labels only, never generation inputs"
+}

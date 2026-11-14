@@ -1,0 +1,25 @@
+{
+  "status": "PASSED_PENDING_PARENT_60K",
+  "parent_lineage_audit": {
+    "status": "PASSED",
+    "experiment_id": "NCM-204",
+    "manifest_sha256": "31804f0b2c7f106d3d7dfd67aaf106e4751ddb751eba6822967e6fa3d5543752",
+    "train_rows": 11315,
+    "development_rows": 400,
+    "local_fitted_initialization_ancestors": [],
+    "released_weight_sha256": {
+      "generator.pt": "f152f390253de886e46303654f01b9e7a2586e609ba3d6b5e86d5969903b1fd4",
+      "tokenizer.pt": "1f806ddaf8e023d1933e95efeabcaaf99f795576c0a05045f1a0f9389ab34fa7"
+    },
+    "row_group_and_canonical_recording_overlap": 0,
+    "raw_signal_values_read_by_audit": false,
+    "normalization_training_recordings": 105,
+    "public_pretraining_text_exposure": "UNKNOWN",
+    "final_test_opened": false
+  },
+  "kernel_build_passed": true,
+  "observer_build_passed": true,
+  "focused_tests_passed": 31,
+  "future_parent_hash_sealed_before_first_update": true,
+  "final_test_opened": false
+}

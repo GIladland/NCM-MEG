@@ -1,0 +1,25 @@
+{
+  "registered_at_utc": "2026-10-31T22:46:49Z",
+  "classification": "IMPLEMENTATION_FAILURE_BEFORE_GENERATION",
+  "failed_job": {
+    "job_id": 9219719,
+    "failure": "NumPy array comparison used scalar truth evaluation while checking the frozen validation panel.",
+    "scientific_outputs_created": false
+  },
+  "repair": {
+    "array_comparison": "Convert held sentence and group arrays to lists before exact equality checks.",
+    "module_isolation": "Move CFG-only decoding helpers into brainncm/soft_prefix_cfg.py and restore the shared soft-prefix and W&B files to their original registered hashes.",
+    "scientific_change": false,
+    "guidance_grid_changed": false,
+    "parent_checkpoint_changed": false,
+    "wandb_identity_changed": false
+  },
+  "manifest": {
+    "old_sha256": "6f3f446e0fe2d4ca7bc5281c5407bdfb2f72a47b5ba500a1802453adf9302a55",
+    "intermediate_recovery_sha256": "8569897254978128986d3d8bf53f7d9f98540145b2298b711e43cbef98c682c1",
+    "new_sha256": "0659545f841de506bb72eb8483c8f72511784190d771bd91f101bd41f3a92777"
+  },
+  "preserved_failed_artifact_root": "artifacts/NCM-127-failed-job9219719",
+  "retry_job_id": 9222159,
+  "final_test_opened": false
+}

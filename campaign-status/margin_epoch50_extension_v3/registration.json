@@ -1,0 +1,24 @@
+{
+  "additional_updates": 42450,
+  "classification": "user-authorized outcome-aware fixed-budget extension",
+  "fixed_endpoint_epoch": 50,
+  "fixed_endpoint_update": 70750,
+  "one_principal_change": "fixed total budget 20 -> 50 epochs",
+  "parent_epoch": 20,
+  "parent_update": 28300,
+  "pending_registrar_job": 9218422,
+  "pending_registrar_state": "JobId=9218422 JobName=NCM126_margin_extension_register UserId=glandau(7962) GroupId=internal(1001) MCS_label=N/A Priority=1714 Nice=0 Account=engs-pnpl QOS=standard JobState=PENDING Reason=Dependency Dependency=afterany:9209412(unfulfilled) Requeue=1 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=00:20:00 TimeMin=N/A SubmitTime=2026-10-31T04:44:19 EligibleTime=Unknown AccrueTime=Unknown StartTime=Unknown EndTime=Unknown Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-10-31T04:44:19 Partition=short,interactive AllocNode:Sid=arc-login02:96944 ReqNodeList=(null) ExcNodeList=(null) NodeList=(null) NumNodes=1 NumCPUs=2 NumTasks=1 CPUs/Task=2 ReqB:S:C:T=0:0:*:* TRES=cpu=2,mem=4G,node=1,billing=2 Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=2 MinMemoryNode=4G MinTmpDiskNode=0 Features=cpu&os:redhat9&os_version:9.4&os_flavour:AlmaLinux DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) Network=(null) Command=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/register_margin_epoch30_extension.sbatch WorkDir=/data/engs-pnpl/glandau/BrainNCM StdErr=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM126_margin_extension_register-9218422.err StdIn=/dev/null StdOut=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM126_margin_extension_register-9218422.out Power= NtasksPerTRES:0",
+  "protected_panels_opened": false,
+  "registered_utc": "2026-10-31T12:17:54.734656+00:00",
+  "same_wandb_identity": true,
+  "selection_rule": "strongest-control strict-content margin, then matched strict-content F1, then earliest epoch; WER secondary; diversity reported but non-selecting",
+  "source_hashes": {
+    "experiment-manifests/margin_epoch50_extension_v3.contract.md": "98356e100bff61e9fc1c50d30ea98d82811b7f056968bb1e10631c33c4aaecfd",
+    "scripts/margin_epoch30_extension_support.py": "264a51a812c8f64ecd7e86efe13bc3a6a030c662eae7c291743a70f1b6c0d156",
+    "scripts/register_margin_epoch30_extension.py": "a24d44763c44cf0aee034e4a0c8b7cea9c65a015d3cdab90c049303bc4d3ed36",
+    "scripts/train_margin_epoch30_extension.py": "1e8f7a6416a31e8c3b4770e02786c8830b7faab455f37511385d2536d97e2cf2",
+    "submit-jobs/margin_epoch30_extension.sbatch": "577c4bdfbdfc33573ecb94e0fbe11943b287902ba7649c04abb2960cab165d5a",
+    "submit-jobs/register_margin_epoch30_extension.sbatch": "f1593b7bf9e94c2ca935edbbab3aca8977d4d065e6657cb5f76ee4a9137bf533"
+  },
+  "supersedes_pending_extension_endpoint": 44
+}

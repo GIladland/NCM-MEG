@@ -1,0 +1,79 @@
+{
+  "schema": "brainncm_experiment_v1",
+  "experiment_id": "NCM-172",
+  "status": "REGISTERED",
+  "registration_date": "2026-11-03T23:17:29.696462+00:00",
+  "stage": "cached-duration-matched-control",
+  "user_authorization": "User requests overnight collapse investigation and a principled contender comparison.",
+  "principal_change": "One additional deterministic duration-near input derangement; cached model outputs reassigned exactly, no new generation or model change.",
+  "sources": {
+    "scripts/run_duration_matched_control.py": "494b05675a3f51b5e96f0c145c57a15cc39d554b5b13c50f4c2643a3055f9c0a",
+    "brainncm/duration_matched_control.py": "2f9c218345efabb8abc321d0c4e10c50fd104599f69bd4cc6717796067253a0f",
+    "brainncm/strict_content_words.py": "576e7f52b475b7dbca1267616103ce8dbae5c74db35438628db291775ba3624c"
+  },
+  "inputs": {
+    "artifacts/NCM-157/window_metadata.json": "497f0e3db7e840adf1dea5db5415fcc05e809419ac8414030ccf7120b4876715"
+  },
+  "raw_training_inputs": {
+    "signals": {
+      "path": "/data/engs-pnpl/glandau/elf-cache/pbd001_simple_sentence_meg2sem_20261018/signals.json",
+      "required_now": true,
+      "sha256": "f468cf391250d9b797505d0357c55b9c8f5d06423e87b2ea39fce2b4b7c9f8be"
+    },
+    "probe": {
+      "path": "artifacts/NCM-141/probe_selection.json",
+      "sha256": "3c427c79de5fdb21fd5d3dcc3b608e8e57b7d3f157ac4079410a96f573d69983"
+    },
+    "held_metadata": {
+      "path": "artifacts/NCM-157/window_metadata.json",
+      "sha256": "497f0e3db7e840adf1dea5db5415fcc05e809419ac8414030ccf7120b4876715"
+    }
+  },
+  "panels": {
+    "direct44": {
+      "path": "artifacts/NCM-089/input_ncm069_full400_epoch044.json",
+      "sha256": "1c002b55f8dcba9d2e759fcaaaf40c22d59b427a275c5db6c58f59fff70c68c2"
+    },
+    "lexical30k": {
+      "path": "artifacts/NCM-150/content_lexical_30k_input.json",
+      "sha256": "fec744167e53fa6c55517d67075f00b2ccb4cf242aab04f9e78fa5199b4293d6"
+    },
+    "temporal_prefix50": {
+      "path": "artifacts/NCM-150/temporal_prefix_e50_input.json",
+      "sha256": "067b646c664a48e67bd02ee191ae0a46ae32158b905b266688b13352e2c62a9c"
+    },
+    "lexical60k": {
+      "path": "artifacts/NCM-137/update_060000/validation400.json",
+      "sha256": "3ca781e26894955e0d14eb8556cdcfd92924923458e6543392fdf5b0c367fdcf"
+    },
+    "code60k": {
+      "path": "artifacts/NCM-136/update_060000/validation400.json",
+      "sha256": "d2651184f32a4acff33af275a74d41e80d9da201d6ceb44aada91ca6ac10187d"
+    }
+  },
+  "mapping": "Within each recording, sort(duration,originalrow), dynamic-program a minimum sum absolute log-duration cost over contiguous2/3 blocks; each block rotates forward. Cost ties prefer lexicographically smaller block-size sequence. This is not claimed to be unrestricted assignment optimum. Singleton groups forbidden on400; global fallback allowed only for32 training metadata replay.",
+  "controls": [
+    "matched",
+    "circular",
+    "shuffled",
+    "absent",
+    "mean_prediction",
+    "frequency_prior",
+    "duration_matched"
+  ],
+  "primary_metric": "Matched minus additional duration-control strictF1 diagnostic; all original primary metrics/controls remain intact.",
+  "completion_gate": "Original model32-row all-condition reload gate inherited; mapping-only new32-training-metadata serialization replay then complete400-row derangement; all input-bound decisions move together; all original conditions retained.",
+  "plan_amendment": "The earlier plan anticipated new model generation. Source inspection proves controls are already permutations of cached input-bound pools, so routing-only replay is sufficient and no additional model generation is performed.",
+  "trainable_parameters": [],
+  "optimizer": {
+    "optimizer_updates": 0
+  },
+  "artifact_root": "/Users/gilad/Desktop/Projects/BrainNCM/artifacts/NCM-172",
+  "wandb": {
+    "entry_role": "disabled",
+    "reason": "Cached control diagnostic; no smoke entry/history."
+  },
+  "no_exact_generation": true,
+  "test_lock_state": "LOCKED_UNAVAILABLE",
+  "final_test_opened": false
+}

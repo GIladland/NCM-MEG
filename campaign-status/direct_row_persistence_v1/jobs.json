@@ -1,0 +1,32 @@
+{
+  "authorization": "2026-11-02 user asks whether the same direct sentences always collapse and how to improve the main arm",
+  "local_analysis": {
+    "experiment_id": "NCM-138",
+    "status": "COMPLETED_HISTORICAL_DIAGNOSTIC",
+    "manifest_sha256": "6be440b2dd1e10270803d2ab3db96f6dd799c1581bd6f7c662e136b06efb8416",
+    "optimizer_updates": 0,
+    "new_generations": 0,
+    "epochs": [43, 44, 45, 46, 47, 48, 49, 50],
+    "rows": 400,
+    "persistent_mode_rows": 71,
+    "persistent_mode_rows_hit_in_window": 0
+  },
+  "cpu_followup": {
+    "experiment_id": "NCM-139",
+    "jobs": [
+      {"job_id": 9234855, "checkpoint_update": 30000, "dependency": "afterany:9234593"},
+      {"job_id": 9234856, "checkpoint_update": 60000, "dependency": "afterany:9234594"}
+    ],
+    "registered_held_before_release": true,
+    "cpus_per_job": 1,
+    "memory": "4G",
+    "wall_time": "00:30:00",
+    "qos": "standard",
+    "gpu_count": 0,
+    "report_only_after_complete_paired_generation": true,
+    "new_wandb_entries": 0
+  },
+  "verification": {"focused_tests_passed": 4, "wandb_registry_audit": "PASSED", "whitespace_check": "PASSED"},
+  "new_direct_training_recipe_launched": false,
+  "final_test_opened": false
+}

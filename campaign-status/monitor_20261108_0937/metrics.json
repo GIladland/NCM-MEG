@@ -1,0 +1,533 @@
+{
+  "observed_at_utc": "2026-11-08T09:36:56+00:00",
+  "experiment": "NCM-200",
+  "epoch": 13,
+  "update": 18395,
+  "source_sha256": "ea6773127161edea43b7db19323d73e0f2d257fe43ae35f002cc1992dcb7093b",
+  "scores": {
+    "absent": {
+      "bleu1_sentence": 0.0631097210490304,
+      "rouge1_precision": 0.07045454545454546,
+      "rouge1_recall": 0.08493505344414796,
+      "rouge1_f1": 0.07428307149328671,
+      "f1_words": 0.07417962762941842,
+      "f1_content": 0.0,
+      "rows": 400,
+      "bleu1_corpus": 0.07022727272727272,
+      "rows_hit": 0,
+      "words_hit": 0,
+      "different_words_hit": 0,
+      "wer": 1.2287304532202492,
+      "generated_words": 4400,
+      "reference_words": 3773,
+      "collapse": {
+        "rows": 400,
+        "unique_outputs": 1,
+        "unique_output_fraction": 0.0025,
+        "effective_modes": 1.0,
+        "top1_fraction": 1.0,
+        "top5_fraction": 1.0,
+        "top10_fraction": 1.0,
+        "top100_fraction": 1.0,
+        "adjacent_repeat_row_fraction": 0.0,
+        "empty_fraction": 0.0,
+        "most_common": [
+          [
+            "It is very strong and it is my message to my.",
+            400
+          ]
+        ]
+      },
+      "distinct_generated_words": 8,
+      "distinct_generated_content_words": 2,
+      "correct_content_overlap_counts": {},
+      "correct_all_word_tokens": 309,
+      "distinct_correct_all_word_types": 6,
+      "matched_minus_this_control": {
+        "f1_content": 0.003492063492063492,
+        "f1_words": -0.0018468883458053476
+      }
+    },
+    "circular": {
+      "bleu1_sentence": 0.04812625011990886,
+      "rouge1_precision": 0.07270017482517474,
+      "rouge1_recall": 0.06101534585125917,
+      "rouge1_f1": 0.06242121560225131,
+      "f1_words": 0.06215166933281749,
+      "f1_content": 0.0016666666666666666,
+      "rows": 400,
+      "bleu1_corpus": 0.0549025596236494,
+      "rows_hit": 1,
+      "words_hit": 1,
+      "different_words_hit": 1,
+      "wer": 1.0659952292605355,
+      "generated_words": 2863,
+      "reference_words": 3773,
+      "collapse": {
+        "rows": 400,
+        "unique_outputs": 67,
+        "unique_output_fraction": 0.1675,
+        "effective_modes": 8.387498246955,
+        "top1_fraction": 0.625,
+        "top5_fraction": 0.7,
+        "top10_fraction": 0.7675,
+        "top100_fraction": 1.0,
+        "adjacent_repeat_row_fraction": 0.7825,
+        "empty_fraction": 0.0,
+        "most_common": [
+          [
+            " it is very clear clear",
+            250
+          ],
+          [
+            "It is very very well very very",
+            8
+          ],
+          [
+            "It is very clear said Holmes",
+            8
+          ],
+          [
+            "There is no upon on this device.\"",
+            7
+          ],
+          [
+            "It was a saint velvet artistic weed of a savagebled verte of his neck",
+            7
+          ],
+          [
+            "It was a oscilllectesp weed of a savagebledbone of his hair",
+            6
+          ],
+          [
+            "It was a primbralionic deserts of aorical slog salon of his neck neck",
+            6
+          ],
+          [
+            "It was a remarkable remarkable with his remarkable of his throat and lips",
+            5
+          ],
+          [
+            "It is not very deep and very and I is my mind",
+            5
+          ],
+          [
+            "It was a remarkable remarkable with his boots of his throat and lips",
+            5
+          ]
+        ]
+      },
+      "distinct_generated_words": 124,
+      "distinct_generated_content_words": 101,
+      "correct_content_overlap_counts": {
+        "clear": 1
+      },
+      "correct_all_word_tokens": 216,
+      "distinct_correct_all_word_types": 17,
+      "matched_minus_this_control": {
+        "f1_content": 0.0018253968253968255,
+        "f1_words": 0.010181069950795582
+      }
+    },
+    "frequency_prior": {
+      "bleu1_sentence": 0.015272332277490065,
+      "rouge1_precision": 0.0475,
+      "rouge1_recall": 0.022114995706907482,
+      "rouge1_f1": 0.0293356711958492,
+      "f1_words": 0.028031966786223737,
+      "f1_content": 0.04134955322455322,
+      "rows": 400,
+      "bleu1_corpus": 0.011410696988832595,
+      "rows_hit": 64,
+      "words_hit": 71,
+      "different_words_hit": 4,
+      "wer": 0.9893983567452955,
+      "generated_words": 1600,
+      "reference_words": 3773,
+      "collapse": {
+        "rows": 400,
+        "unique_outputs": 1,
+        "unique_output_fraction": 0.0025,
+        "effective_modes": 1.0,
+        "top1_fraction": 1.0,
+        "top5_fraction": 1.0,
+        "top10_fraction": 1.0,
+        "top100_fraction": 1.0,
+        "adjacent_repeat_row_fraction": 0.0,
+        "empty_fraction": 0.0,
+        "most_common": [
+          [
+            "holmes said one man",
+            400
+          ]
+        ]
+      },
+      "distinct_generated_words": 4,
+      "distinct_generated_content_words": 4,
+      "correct_content_overlap_counts": {
+        "holmes": 28,
+        "said": 13,
+        "one": 13,
+        "man": 17
+      },
+      "correct_all_word_tokens": 71,
+      "distinct_correct_all_word_types": 4,
+      "matched_minus_this_control": {
+        "f1_content": -0.03785748973248973,
+        "f1_words": 0.04430077249738933
+      }
+    },
+    "matched": {
+      "bleu1_sentence": 0.060051088763699835,
+      "rouge1_precision": 0.08467807192807184,
+      "rouge1_recall": 0.06576194473311343,
+      "rouge1_f1": 0.07258014115306845,
+      "f1_words": 0.07233273928361307,
+      "f1_content": 0.003492063492063492,
+      "rows": 400,
+      "bleu1_corpus": 0.0688823780463379,
+      "rows_hit": 4,
+      "words_hit": 4,
+      "different_words_hit": 3,
+      "wer": 0.9854227405247813,
+      "generated_words": 2863,
+      "reference_words": 3773,
+      "collapse": {
+        "rows": 400,
+        "unique_outputs": 67,
+        "unique_output_fraction": 0.1675,
+        "effective_modes": 8.387498246955,
+        "top1_fraction": 0.625,
+        "top5_fraction": 0.7,
+        "top10_fraction": 0.7675,
+        "top100_fraction": 1.0,
+        "adjacent_repeat_row_fraction": 0.7825,
+        "empty_fraction": 0.0,
+        "most_common": [
+          [
+            " it is very clear clear",
+            250
+          ],
+          [
+            "It is very very well very very",
+            8
+          ],
+          [
+            "It is very clear said Holmes",
+            8
+          ],
+          [
+            "There is no upon on this device.\"",
+            7
+          ],
+          [
+            "It was a saint velvet artistic weed of a savagebled verte of his neck",
+            7
+          ],
+          [
+            "It was a oscilllectesp weed of a savagebledbone of his hair",
+            6
+          ],
+          [
+            "It was a primbralionic deserts of aorical slog salon of his neck neck",
+            6
+          ],
+          [
+            "It was a remarkable remarkable with his remarkable of his throat and lips",
+            5
+          ],
+          [
+            "It is not very deep and very and I is my mind",
+            5
+          ],
+          [
+            "It was a remarkable remarkable with his boots of his throat and lips",
+            5
+          ]
+        ]
+      },
+      "distinct_generated_words": 124,
+      "distinct_generated_content_words": 101,
+      "correct_content_overlap_counts": {
+        "clear": 2,
+        "dark": 1,
+        "holmes": 1
+      },
+      "correct_all_word_tokens": 271,
+      "distinct_correct_all_word_types": 17,
+      "matched_minus_this_control": {
+        "f1_content": 0.0,
+        "f1_words": 0.0
+      }
+    },
+    "mean_prediction": {
+      "bleu1_sentence": 0.03470790652357014,
+      "rouge1_precision": 0.06549999999999988,
+      "rouge1_recall": 0.04138524746022807,
+      "rouge1_f1": 0.04907568895896727,
+      "f1_words": 0.04878398067790478,
+      "f1_content": 0.0023809523809523807,
+      "rows": 400,
+      "bleu1_corpus": 0.02678621179588323,
+      "rows_hit": 2,
+      "words_hit": 2,
+      "different_words_hit": 1,
+      "wer": 0.9811820832228996,
+      "generated_words": 2000,
+      "reference_words": 3773,
+      "collapse": {
+        "rows": 400,
+        "unique_outputs": 1,
+        "unique_output_fraction": 0.0025,
+        "effective_modes": 1.0,
+        "top1_fraction": 1.0,
+        "top5_fraction": 1.0,
+        "top10_fraction": 1.0,
+        "top100_fraction": 1.0,
+        "adjacent_repeat_row_fraction": 1.0,
+        "empty_fraction": 0.0,
+        "most_common": [
+          [
+            " it is very clear clear",
+            400
+          ]
+        ]
+      },
+      "distinct_generated_words": 4,
+      "distinct_generated_content_words": 1,
+      "correct_content_overlap_counts": {
+        "clear": 2
+      },
+      "correct_all_word_tokens": 130,
+      "distinct_correct_all_word_types": 4,
+      "matched_minus_this_control": {
+        "f1_content": 0.0011111111111111113,
+        "f1_words": 0.023548758605708292
+      }
+    },
+    "shuffled": {
+      "bleu1_sentence": 0.04199078440498012,
+      "rouge1_precision": 0.06547505272505261,
+      "rouge1_recall": 0.054212385331386885,
+      "rouge1_f1": 0.05566162706474862,
+      "f1_words": 0.05543507443899629,
+      "f1_content": 0.0023493867243867244,
+      "rows": 400,
+      "bleu1_corpus": 0.049310632254573994,
+      "rows_hit": 4,
+      "words_hit": 4,
+      "different_words_hit": 3,
+      "wer": 1.0837529817121654,
+      "generated_words": 2863,
+      "reference_words": 3773,
+      "collapse": {
+        "rows": 400,
+        "unique_outputs": 67,
+        "unique_output_fraction": 0.1675,
+        "effective_modes": 8.387498246954996,
+        "top1_fraction": 0.625,
+        "top5_fraction": 0.7,
+        "top10_fraction": 0.7675,
+        "top100_fraction": 1.0,
+        "adjacent_repeat_row_fraction": 0.7825,
+        "empty_fraction": 0.0,
+        "most_common": [
+          [
+            " it is very clear clear",
+            250
+          ],
+          [
+            "It is very clear said Holmes",
+            8
+          ],
+          [
+            "It is very very well very very",
+            8
+          ],
+          [
+            "There is no upon on this device.\"",
+            7
+          ],
+          [
+            "It was a saint velvet artistic weed of a savagebled verte of his neck",
+            7
+          ],
+          [
+            "It was a primbralionic deserts of aorical slog salon of his neck neck",
+            6
+          ],
+          [
+            "It was a oscilllectesp weed of a savagebledbone of his hair",
+            6
+          ],
+          [
+            "It was a remarkable remarkable with his boots of his throat and lips",
+            5
+          ],
+          [
+            "It was a remarkable remarkable with his remarkable of his throat and lips",
+            5
+          ],
+          [
+            "It was a remarkable and a remarkable device observation fragile and relaxed face",
+            5
+          ]
+        ]
+      },
+      "distinct_generated_words": 124,
+      "distinct_generated_content_words": 101,
+      "correct_content_overlap_counts": {
+        "clear": 1,
+        "said": 1,
+        "holmes": 2
+      },
+      "correct_all_word_tokens": 194,
+      "distinct_correct_all_word_types": 19,
+      "matched_minus_this_control": {
+        "f1_content": 0.0011426767676767677,
+        "f1_words": 0.01689766484461678
+      }
+    },
+    "duration_matched": {
+      "bleu1_sentence": 0.05793548559793665,
+      "rouge1_precision": 0.08172377622377612,
+      "rouge1_recall": 0.06346122180622954,
+      "rouge1_f1": 0.07014586399633807,
+      "f1_words": 0.06986153138014818,
+      "f1_content": 0.0038095238095238095,
+      "rows": 400,
+      "bleu1_corpus": 0.06659477139535251,
+      "rows_hit": 3,
+      "words_hit": 4,
+      "different_words_hit": 3,
+      "wer": 0.9859528226875166,
+      "generated_words": 2863,
+      "reference_words": 3773,
+      "collapse": {
+        "rows": 400,
+        "unique_outputs": 67,
+        "unique_output_fraction": 0.1675,
+        "effective_modes": 8.387498246955,
+        "top1_fraction": 0.625,
+        "top5_fraction": 0.7,
+        "top10_fraction": 0.7675,
+        "top100_fraction": 1.0,
+        "adjacent_repeat_row_fraction": 0.7825,
+        "empty_fraction": 0.0,
+        "most_common": [
+          [
+            " it is very clear clear",
+            250
+          ],
+          [
+            "It is very clear said Holmes",
+            8
+          ],
+          [
+            "It is very very well very very",
+            8
+          ],
+          [
+            "There is no upon on this device.\"",
+            7
+          ],
+          [
+            "It was a saint velvet artistic weed of a savagebled verte of his neck",
+            7
+          ],
+          [
+            "It was a primbralionic deserts of aorical slog salon of his neck neck",
+            6
+          ],
+          [
+            "It was a oscilllectesp weed of a savagebledbone of his hair",
+            6
+          ],
+          [
+            "It was a remarkable remarkable with his boots of his throat and lips",
+            5
+          ],
+          [
+            "It is not very deep and very and I is my mind",
+            5
+          ],
+          [
+            "It was a remarkable and a remarkable device observation fragile and relaxed face",
+            5
+          ]
+        ]
+      },
+      "distinct_generated_words": 124,
+      "distinct_generated_content_words": 101,
+      "correct_content_overlap_counts": {
+        "clear": 2,
+        "holmes": 1,
+        "said": 1
+      },
+      "correct_all_word_tokens": 262,
+      "distinct_correct_all_word_types": 16,
+      "matched_minus_this_control": {
+        "f1_content": -0.00031746031746031746,
+        "f1_words": 0.0024712079034648893
+      }
+    }
+  },
+  "case_whitespace_normalized_sentence_collapse": {
+    "rows": 400,
+    "unique_outputs": 65,
+    "unique_output_fraction": 0.1625,
+    "effective_modes": 7.917345778771019,
+    "top1_fraction": 0.635,
+    "top5_fraction": 0.71,
+    "top10_fraction": 0.7775,
+    "top100_fraction": 1.0,
+    "adjacent_repeat_row_fraction": 0.7825,
+    "empty_fraction": 0.0,
+    "most_common": [
+      [
+        "it is very clear clear",
+        254
+      ],
+      [
+        "it is very very well very very",
+        8
+      ],
+      [
+        "it is very clear said holmes",
+        8
+      ],
+      [
+        "there is no upon on this device.\"",
+        7
+      ],
+      [
+        "it was a saint velvet artistic weed of a savagebled verte of his neck",
+        7
+      ],
+      [
+        "it was a oscilllectesp weed of a savagebledbone of his hair",
+        6
+      ],
+      [
+        "it was a primbralionic deserts of aorical slog salon of his neck neck",
+        6
+      ],
+      [
+        "it was a remarkable remarkable with his remarkable of his throat and lips",
+        5
+      ],
+      [
+        "it is not very deep and very and i is my mind",
+        5
+      ],
+      [
+        "it was a remarkable remarkable with his boots of his throat and lips",
+        5
+      ]
+    ],
+    "rows_in_repeated_sentence_groups": 365,
+    "duplicates_beyond_first": 335
+  },
+  "final_test_opened": false,
+  "scope": "Saved generation scoring only; no new evaluations or fitting."
+}

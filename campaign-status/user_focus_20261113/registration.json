@@ -1,0 +1,40 @@
+{
+  "status": "REGISTERED_BEFORE_SCHEDULER_CHANGE",
+  "registered_date_local": "2026-11-13",
+  "user_authorization": "Stop the no-ADA POOLED arm, keep no-ADA COMBINED, run no-ADA TEMPORAL for a few more epochs with loss monitoring, and run COMBINED with ADA contrastive supervision but no ADA cosine supervision.",
+  "operations": {
+    "NAD_POOLED": {
+      "action": "stop_active_job_and_controller_preserve_all_artifacts",
+      "job_id": 9353647,
+      "controller_job_id": 9353648,
+      "experiment_id": "NCM-306",
+      "scientific_label": "USER_STOPPED_NEGATIVE_RESULT"
+    },
+    "NAD_TEMPORAL": {
+      "action": "allow_current_job_to_update10000_then_hold_for_user_review",
+      "job_id": 9353700,
+      "controller_job_id": 9353701,
+      "experiment_id": "NCM-314",
+      "review_update": 10000
+    },
+    "NAD_COMBINED": {
+      "action": "continue_exact_registered_lineage",
+      "experiment_id": "NCM-298"
+    },
+    "NAD_CONTRASTIVE": {
+      "action": "prioritize_existing_registered_capacity32_stage",
+      "experiment_id": "NCM-321",
+      "architecture": "O768_COMBINED",
+      "ADA_cosine_weight": 0,
+      "ADA_contrastive_weight": 2,
+      "strict_content_presence_weight": 0.2
+    }
+  },
+  "preservation": {
+    "delete_artifacts": false,
+    "rewrite_results": false,
+    "retry_consumed": false,
+    "confirmation_opened": false,
+    "final_test_opened": false
+  }
+}

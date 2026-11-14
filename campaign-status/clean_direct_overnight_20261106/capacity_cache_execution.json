@@ -1,0 +1,12 @@
+{
+  "stage": "NCM-203",
+  "registration": "capacity_cache_registration.json",
+  "prior_registration_preserved": "relay_registration.v1.json",
+  "pending_jobs_held_for_deployment": [9275086, 9275087],
+  "remote_source_pins": "GUARD_AND_RELAY_SOURCE_PINS_PASSED",
+  "released_after_verification": true,
+  "scientific_source_or_manifest_changed": false,
+  "focused_tests_passed": 25,
+  "runtime_proof_required_before_training": true,
+  "final_test_opened": false
+}

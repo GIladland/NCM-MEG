@@ -1,0 +1,15 @@
+{
+  "experiment_id": "NCM-243",
+  "submitted_at_utc": "2026-11-08T10:28:48Z",
+  "job_id": "9299699",
+  "cluster": "htc",
+  "manifest_sha256": "ca2e08e79b4d40bd52d8e24f880d089fa6b82522b0284e57a84365b08729ba99",
+  "resources": {
+    "cpus": 4,
+    "memory_GiB": 12,
+    "gpus": 0,
+    "wall_hours": 2
+  },
+  "new_generations": 0,
+  "final_test_opened": false
+}

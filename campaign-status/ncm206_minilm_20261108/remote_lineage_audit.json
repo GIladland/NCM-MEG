@@ -1,0 +1,19 @@
+{
+  "status": "PASSED",
+  "checked_at": "worker_pre_registration",
+  "manifest_sha256": "6fab831b26e3864b8122b2e30be27a2373cc913e396f09aee9e0b832b7308b95",
+  "audit": {
+    "status": "PASSED",
+    "experiment_id": "NCM-204",
+    "manifest_sha256": "31804f0b2c7f106d3d7dfd67aaf106e4751ddb751eba6822967e6fa3d5543752",
+    "train_rows": 11315,
+    "development_rows": 400,
+    "normalization_training_recordings": 105,
+    "row_group_and_canonical_recording_overlap": 0,
+    "foreign_fitted_initializers": [],
+    "public_pretraining_text_exposure": "UNKNOWN",
+    "final_test_opened": false,
+    "distinct_training_raw_paths": 105,
+    "distinct_development_raw_paths": 3
+  }
+}

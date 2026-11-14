@@ -1,0 +1,43 @@
+{
+  "registered_at_utc": "2026-11-04T13:50:17.052660+00:00",
+  "user_authorization": "User requests more lexical60k word-variety ideas and explicitly instructs implementing them.",
+  "arms": {
+    "NCM-183": {
+      "kind": "idf12",
+      "run_suffix": "idf-lexical12",
+      "baseline": "NCM-175 original12 lexical60k",
+      "candidate_count": 12,
+      "use_training_idf": true,
+      "principal_change": "Training-document-frequency weights in the existing lexical evidence term only; unchanged12 candidates, code/repetition terms, weights and ties."
+    },
+    "NCM-184": {
+      "kind": "expanded",
+      "run_suffix": "lexical20",
+      "baseline": "NCM-175 original12 lexical60k",
+      "candidate_count": 20,
+      "use_training_idf": false,
+      "principal_change": "Retain all12 original proposals and add eight one-position fourth/fifth-ranked coarse alternatives; original selector unchanged."
+    },
+    "NCM-185": {
+      "kind": "idf20",
+      "run_suffix": "idf-lexical20",
+      "baseline": "NCM-184 same20 proposals, original selector",
+      "candidate_count": 20,
+      "use_training_idf": true,
+      "principal_change": "Training-document-frequency weights in lexical evidence relative to paired184; completes the2x2 interaction with identical20 proposals."
+    }
+  },
+  "common": {
+    "parent": "Exact original content60k checkpoint bfe91484ec135b783e2b9fa91a116f6cb101e225d78305174d5d219a29a61786, all parameters frozen",
+    "idf": "Strict-word document frequencies from all11315 original training sentences only; original4454-word minimumDF2 vocabulary must reconcile. log((N+1)/(df+1)), divided by its vocabulary mean. No weights from development reports,11 matched words,71 identities, reference strings or generated development frequencies.",
+    "weighted_term": "Sum over distinct generated strict words of training-IDF weight * (MEG-predicted word logit minus training-mean word logit), divided by original count of distinct generated strict words including out-of-vocabulary words. OOV contributes0. Original code.25/repetition1/lexical1 weights retained.",
+    "proposals": "Original4 CFG anchors and8 rank2/3 branches retained, then positions0..3 ranks4/5 (zero-based3/4). Change exactly one of the first4 decisions; remaining8 levels originalCFG1.",
+    "gates": "All parent prerequisites; fresh32 training-only all-condition candidate/decision/prediction reload replay before development construction; rank0=oldCFG1; old rank2/3 branches identical; uniform-IDF scores=old selector; save/reload training weights; mean-condition lexical evidence0; original12 held anchors reproduce175; cached/current code scores agree1e-4; final parent checksum.",
+    "population": "All400 exposed development rows/all original controls plus frozen172 duration mapping;94 original secondary slice. Frozen71/329 scorer-only; no fitting/filtering/prompt/sampling use.",
+    "completion": "All3 arms and controls/rows retained regardless of signs;25-panel full comparison,12/20 availability including word types, and clean71 hit diagnostic. No oracle selection.",
+    "execution": "One3h GPU attempt and at most one serial3h infrastructure-only retry/skip on the completed margin lane; max4 campaign GPUs and original other lanes/budgets preserved.",
+    "wandb": "One actual400-row fixed60000 entry per arm, no scorer/smoke entry; core counts/types/collapse/WER and duration comparison, semantic summaries read back afterward.",
+    "new_optimizer_updates": 0,
+    "final_test_opened": false
+  }
+}

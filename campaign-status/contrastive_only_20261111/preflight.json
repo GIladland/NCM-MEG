@@ -1,0 +1,11 @@
+{
+  "status": "PASSED",
+  "at_utc": "2026-11-11T17:05:25.369140+00:00",
+  "verified_smoke_manifests": [
+    "NCM-319",
+    "NCM-323"
+  ],
+  "tests_passed": 16,
+  "new_model_updates": 0,
+  "confirmation_opened": false
+}

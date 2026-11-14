@@ -1,0 +1,40 @@
+{
+  "recorded_at_utc": "2026-11-03T07:53:50.536233+00:00",
+  "candidate_audit": "COMPLETED_SCORER_ONLY_DIAGNOSTIC",
+  "initial_historical_recovery_observation": "BOOTSTRAP_IN_FIRST_ALLOCATED_CPU_WINDOW",
+  "bounded_cpu_observer_release": "RELEASED",
+  "focused_tests": "2 passed",
+  "diff_check": "passed",
+  "generation_inputs_changed": false,
+  "active_scientific_writers_interrupted": false,
+  "new_wandb_entries": 0,
+  "final_test_opened": false,
+  "sources": {
+    "scripts/diagnose_candidate_content_coverage.py": "eceb3a4cc5b7bdfa169a6c61bc870d63bcb6beb6a46b07fc41d539569958e01d",
+    "scripts/monitor_persistent_content_rescue.py": "7af9283c2f9b89df083da59863351e7eba6d4d73ae30a880b85262eae2e6382b",
+    "scripts/submit_persistent_recovery_observer.py": "5b1829d0d4e6c0b0deecfd769ca12e6268f46858698216bbd0f0539431fb3f07",
+    "experiment-manifests/NCM-169.json": "fcb5db3ec06fdd29b522fb03d9f87451ce79c69912652067a25df3a3a4f3702a",
+    "experiment-manifests/NCM-170.json": "28545d0ab0791c1a044c1eda1ebab6c6f9468eddd8848bf18f299e788fae0aed",
+    "artifacts/NCM-169/result.json": "18457ae2b814a701f58a42aa140561eae3e7062b89e760e5d159b9a9653067a8",
+    "artifacts/NCM-169/interpretation.json": "12b5a9c1bfa936e390e19d1196095b295a79168e608d1d6248fbe1f7cb53cb49"
+  },
+  "pending_gpu_priority_receipt": "campaign-status/persistent_failure_followup_v2/masked_gate_priority.json",
+  "interventions": "Preserve all current registered budgets; masked-BN independent gates now precede pending65k continuation; decoder capacity4 passed, capacity32 next; MOTH+content running.",
+  "diagnostic_handoff": {
+    "reason": "Shared login first historical scan throttled; no partial cache published",
+    "action": "Stopped only verified read-only scorer PID696186; bootstrap the identical immutable scorer in first allocated CPU window",
+    "scientific_workers_interrupted": false,
+    "source_or_data_changed": false
+  },
+  "observer_jobs": [
+    9243536,
+    9243537,
+    9243538,
+    9243539,
+    9243540,
+    9243541,
+    9243542,
+    9243543
+  ],
+  "observer_jobs_sha256": "c043ac5e389fa926f6559e84d1ae0315928633130e8146d611cc8ab3507d63c0"
+}

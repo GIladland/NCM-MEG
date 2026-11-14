@@ -1,0 +1,84 @@
+{
+  "observed_at_utc": "2026-11-04T09:53:12.323626+00:00",
+  "status": "HEALTHY_COMPLETED_FROZEN_PAIR_AND_COMPARISON",
+  "wandb_core_and_single_point_history_verified": [
+    {
+      "experiment_id": "NCM-178",
+      "run_id": "ncm178-conditional-code12-s82",
+      "state": "finished",
+      "url": "https://wandb.ai/giladland-university-of-oxford/Principled_BrainNCM/runs/ncm178-conditional-code12-s82",
+      "core_history_points": 1,
+      "values": {
+        "f1_content": 0.020220598845598844,
+        "rows_hit": 24,
+        "words_hit": 28,
+        "different_words_hit": 10,
+        "wer": 1.070235886562417,
+        "collapse_unique_outputs": 268,
+        "collapse_effective_modes": 192.3734012200071,
+        "collapse_top_output_fraction": 0.055,
+        "collapse_repetitive_rows_fraction": 0.39,
+        "f1_content_duration_matched": 0.0074491341991342,
+        "margin_vs_all_registered_controls": -0.021128954378954377
+      }
+    },
+    {
+      "experiment_id": "NCM-179",
+      "run_id": "ncm179-coarse-guidance14-s82",
+      "state": "finished",
+      "url": "https://wandb.ai/giladland-university-of-oxford/Principled_BrainNCM/runs/ncm179-coarse-guidance14-s82",
+      "core_history_points": 1,
+      "values": {
+        "f1_content": 0.02165313852813853,
+        "rows_hit": 23,
+        "words_hit": 27,
+        "different_words_hit": 12,
+        "wer": 1.0654651470978005,
+        "collapse_unique_outputs": 271,
+        "collapse_effective_modes": 190.5525340392308,
+        "collapse_top_output_fraction": 0.055,
+        "collapse_repetitive_rows_fraction": 0.4,
+        "f1_content_duration_matched": 0.0068341609371021135,
+        "margin_vs_all_registered_controls": -0.019696414696414692
+      }
+    }
+  ],
+  "semantic_publication": "COMPLETED_READBACK_VERIFIED",
+  "monitors": {
+    "campaign-status/overnight_20261102/supervision/latest.json": {
+      "at": "2026-11-04T09:45:10.395667+00:00",
+      "error": null,
+      "alerts": []
+    },
+    "campaign-status/overnight_20261102/observations/latest.json": {
+      "at": "2026-11-04T09:45:15.036626+00:00",
+      "error": null,
+      "alerts": []
+    },
+    "artifacts/NCM-170/state.json": {
+      "at": "2026-11-04T09:45:17.490041+00:00",
+      "error": null,
+      "alerts": []
+    }
+  },
+  "model_completion_marker": {
+    "all_400_rows": true,
+    "all_94_rows": true,
+    "all_six_conditions": true,
+    "final_test_opened": false,
+    "status": "COMPLETED_HISTORICAL_DIAGNOSTIC",
+    "train_only_replay_passed": true,
+    "update": 60000
+  },
+  "semantic_cache_audit": {
+    "probe_max_error": 1.2516132179563044e-06,
+    "historical_max_conflict": 3.565277371109232e-07,
+    "reuse": true,
+    "hash_code": "roberta-large_L17_no-idf_version=0.3.12(hug_trans=4.55.4)-rescaled",
+    "torch_version": "2.5.1+cu124"
+  },
+  "margin_status": "COMPLETED_HISTORICAL_DIAGNOSTIC",
+  "margin_updates_completed": 60000,
+  "new_jobs_or_updates": 0,
+  "final_test_opened": false
+}

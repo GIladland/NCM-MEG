@@ -1,0 +1,31 @@
+{
+  "status": "REGISTERED_BEFORE_FITTING",
+  "arms": {
+    "NAD_CONTRASTIVE": {
+      "82": [
+        "NCM-319",
+        "NCM-320",
+        "NCM-321",
+        "NCM-322"
+      ],
+      "83": [
+        "NCM-323",
+        "NCM-324",
+        "NCM-325",
+        "NCM-326"
+      ]
+    }
+  },
+  "manifest_sha256": {
+    "NCM-319": "f537a7a91770d9d2c5012ec7eab148623e293f2c85ced80d5c7c41b6817b9de7",
+    "NCM-320": "65b8ee15a454bcbc5d6cd11ea27d94acf0efef4f6f8536b4499203ed238b5e5e",
+    "NCM-321": "373110461fcd47eb164d37f648ddf5757feb4b7c0a2f988bc094602dfdfda954",
+    "NCM-322": "b6e8abc710d51af02b3b1028b3f8430a4c741b123fc034efaf472241fafaf383",
+    "NCM-323": "d94c2a2ba450bbfeb56553734e522a172bc052f421adcb931a7cbb2b2583da50",
+    "NCM-324": "374ed49df9b4e768ba8cf1aaeb102bb3b273eeef21fcc958dfec277c22bd02e4",
+    "NCM-325": "baa42fa67ddd79423aeb5c89b006cbb338ece7d9ebd624f012c1dfe706395626",
+    "NCM-326": "bfc6cd69b1c0cec6a3187c23796249a431879cbf9dd692de486d907a419970d2"
+  },
+  "execution_protocol_sha256": "7fc84b0e08816a2fc2e8ca709d2e3d35915f045fcf1433fa53cf6548540f9bbb",
+  "confirmation_opened": false
+}

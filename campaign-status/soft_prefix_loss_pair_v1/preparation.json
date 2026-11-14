@@ -1,0 +1,57 @@
+{
+  "active_run_sources_modified": false,
+  "campaign_cap": 4,
+  "checks": {
+    "all_eight_local_source_preflights": "PASSED",
+    "bash_syntax": "PASSED",
+    "dependency_graph": "30 allocations, acyclic, one replacement lane",
+    "focused_unit_tests": {
+      "failed": 0,
+      "passed": 16
+    },
+    "generated_trainer_and_manifest_equality": "PASSED",
+    "git_diff_check": "PASSED",
+    "python_compile": "PASSED",
+    "real_model_smoke": "NOT_RUN",
+    "remote_data_preflight": "NOT_RUN"
+  },
+  "existing_full_content_arm": "NCM-124 already queued; no duplicate",
+  "experiment_ids": [
+    "NCM-128",
+    "NCM-129",
+    "NCM-130",
+    "NCM-131",
+    "NCM-132",
+    "NCM-133",
+    "NCM-134",
+    "NCM-135"
+  ],
+  "final_test_opened": false,
+  "jobs_submitted": [],
+  "manifest_sha256": {
+    "NCM-128": "3245f44627f61112c6e98f7488177778f125c5aa772ea9a57fb498a7ef871dde",
+    "NCM-129": "0388161b14ae2ada59e7362e7cdfa4493cc90be5f0dfddc1da22dcb8e554391e",
+    "NCM-130": "c0a735ec7551f080ed45853c09b352901d2df04739df733af86988257ebc3632",
+    "NCM-131": "f6fb2d37b1435e1f35afe563cbf938c03a46b2ab9c47d3d536eff7cc75740fc5",
+    "NCM-132": "ef6300972839c1585522d5be5c77a3ff3be7bd8564b243143181204b52f7910b",
+    "NCM-133": "db22c616229eddd5ec31520e7e605aebaee25c90d14adb9791aebfe677b72e24",
+    "NCM-134": "d8c4e05f6e31ffb9c166f7e3c1f0ef608f3f8fd8bf514adccbe515460cc551f4",
+    "NCM-135": "3396e25899c0378fe31ddeed8c251c4db84fe5940ad753df4c6930695c226556"
+  },
+  "planned_gpu_lanes": 1,
+  "prepared_at_utc": "2026-11-01T07:06:04.260990+00:00",
+  "remote_transfers": [],
+  "scientific_prerequisites": "All independent affected gates must complete before either full run.",
+  "source_sha256": {
+    "brainncm/conditioning_margin.py": "3ccd1bc36d6d06fb2415727327add410029ec0a143cc5a457feeeaa92b3046f0",
+    "experiment-manifests/soft_prefix_loss_pair_v1.contract.md": "1a9453131e8619fc2490efd9a1ff1b4171766ccad45862763b75002ea73a1833",
+    "scripts/plan_soft_prefix_loss_pair.py": "7bb9f3da72eaed5d556bd5a20ff7ae401c2406a859d11513422725f24ea91a41",
+    "scripts/prepare_soft_prefix_loss_pair.py": "4baacbafbcfba49b8c6c3a1418695d595c1f59a1a4c428589db1be5ced13c188",
+    "scripts/train_soft_prefix_loss_pair.py": "d947ae411cf2bbe58c0f0ce00731eedad7882e3c025ba1a750aeb08e1622418a",
+    "scripts/validate_soft_prefix_loss_pair.py": "68eb0efc81459aadb318ef35ae84367c65a63aa42b0f3b3a5f0756fa231ba38a",
+    "submit-jobs/soft_prefix_loss_pair.sbatch": "295376dac8208a3538674c4540c27920b628271c8e51dec951b44c59bbe00120"
+  },
+  "status": "PREPARED_LOCAL_NOT_SUBMITTED",
+  "total_planned_optimizer_updates": 150004,
+  "user_request": "prepare next runs"
+}

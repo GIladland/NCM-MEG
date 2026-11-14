@@ -1,0 +1,24 @@
+{
+  "at_utc": "2026-11-13T10:41:22.873990+00:00",
+  "command": [
+    "sbatch",
+    "--clusters=htc",
+    "--hold",
+    "--parsable",
+    "--dependency=after:9354606+5",
+    "--export=ALL,WATCH_CAP_JOB=9354606",
+    "--job-name=NAD_contrastive_loss_watch",
+    "submit-jobs/contrastive_loss_watch_20261113.sbatch"
+  ],
+  "confirmation_opened": false,
+  "dependency": "after:9354606+5",
+  "final_test_opened": false,
+  "monitor_job_id": 9354651,
+  "read_only": true,
+  "registration_sha256": "c0628f8d39f974b7acf82b5cc195c8ffbc04a12c810d9c6282473e6d00b374a9",
+  "sbatch_sha256": "c1c56f0a2d75155d461205d670626b82f7ab5e5d1fd0821a700fc48e1b6ea375",
+  "status": "SUBMITTED",
+  "submitted_job": "JobId=9354651 JobName=NAD_contrastive_loss_watch UserId=glandau(7962) GroupId=internal(1001) MCS_label=N/A Priority=0 Nice=0 Account=engs-pnpl QOS=standard JobState=PENDING Reason=JobHeldUser Dependency=after:9354606+5(unfulfilled) Requeue=1 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=18:00:00 TimeMin=N/A SubmitTime=2026-11-13T10:41:20 EligibleTime=Unknown AccrueTime=Unknown StartTime=Unknown EndTime=Unknown Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-13T10:41:20 Partition=medium AllocNode:Sid=arc-login01:345001 ReqNodeList=(null) ExcNodeList=(null) NodeList=(null) NumNodes=1 NumCPUs=1 NumTasks=1 CPUs/Task=1 ReqB:S:C:T=0:0:*:* TRES=cpu=1,mem=2G,node=1,billing=1 Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=1 MinMemoryNode=2G MinTmpDiskNode=0 Features=cpu&os:redhat9&os_version:9.4&os_flavour:AlmaLinux DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) Network=(null) Command=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/contrastive_loss_watch_20261113.sbatch WorkDir=/data/engs-pnpl/glandau/BrainNCM StdErr=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NAD_contrastive_loss_watch-9354651.err StdIn=/dev/null StdOut=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NAD_contrastive_loss_watch-9354651.out Power= NtasksPerTRES:0",
+  "target_capacity_job_id": 9354606,
+  "watcher_sha256": "c709c0ef09d65eca33430063bfcf2b2f05dae36b026749ef64481560f5400aab"
+}

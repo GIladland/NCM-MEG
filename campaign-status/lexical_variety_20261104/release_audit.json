@@ -1,0 +1,38 @@
+{
+  "observed_at_utc": "2026-11-04T14:01:44.324465+00:00",
+  "jobs": [
+    {
+      "JobId": "9259504",
+      "JobName": "NCM183_185_word_variety",
+      "JobState": "PENDING",
+      "Reason": "Priority",
+      "Dependency": "(null)",
+      "RunTime": "00:00:00",
+      "TRES": "cpu=4,mem=24G,node=1,billing=4,gres/gpu=1"
+    },
+    {
+      "JobId": "9259505",
+      "JobName": "NCM183_variety_infra_only",
+      "JobState": "PENDING",
+      "Reason": "Dependency",
+      "Dependency": "afterany:9259504(unfulfilled)",
+      "RunTime": "00:00:00",
+      "TRES": "cpu=4,mem=24G,node=1,billing=4,gres/gpu=1"
+    },
+    {
+      "JobId": "9259506",
+      "JobName": "NCM186_187_variety_metrics",
+      "JobState": "PENDING",
+      "Reason": "Dependency",
+      "Dependency": "afterany:9259505(unfulfilled)",
+      "RunTime": "00:00:00",
+      "TRES": "cpu=4,mem=24G,node=1,billing=4"
+    }
+  ],
+  "active_gpu_jobs": [
+    "9237808|NCM149_40000|gpu:1",
+    "9224138|NCM135u040000|gpu:1"
+  ],
+  "max_campaign_gpus": 4,
+  "final_test_opened": false
+}

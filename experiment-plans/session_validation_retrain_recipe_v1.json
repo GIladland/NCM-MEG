@@ -1,0 +1,119 @@
+{
+  "schema": "brainncm_experiment_plan_v1",
+  "status": "PROPOSED_RECIPE_NOT_A_SCIENTIFIC_REGISTRATION_OR_LAUNCH",
+  "prepared_at_utc": "2026-11-09T23:30:36Z",
+  "request": "Recommend the best fresh retraining recipe and optimization duration based on varsity held-recording evidence; prepare for tomorrow without launching now.",
+  "benchmark_name": "varsity-holdout",
+  "benchmark_manifest": "experiment-manifests/varsity_holdout_v1.json",
+  "recommendation": "Retain ordered768 for its lexical advantage and ordered3072 for its stronger recent collapse profile. Evaluate native greedy and the unchanged NCM-206 coarse decoder on each. Include a freshly trained clean-direct reference and a fair T5 decoder control; do not assume the hybrid/coarse combination has already been validated.",
+  "split": {
+    "recording_identity": "book-specific canonical recording, including subject/task/session/run and aliases",
+    "validation_groups": {"0:11:Sherlock1:2": 55, "0:3:Sherlock9:1": 223},
+    "validation_rows_expected": 278,
+    "locked_confirmation_groups": {"0:12:Sherlock1:2": 39, "0:6:Sherlock8:1": 306},
+    "locked_confirmation_rows_expected": 345,
+    "older_confirmation_group_excluded": "0:11:Sherlock9:1",
+    "training_rows_before_new_overlap_purge_expected": 11092,
+    "training_recordings_before_new_overlap_purge_expected": 104,
+    "audit_required": "Verify counts, canonical recording/window identities, every ancestor and cached/pooled/projected derivative; rebuild normalization, vocabularies, means, priors and training controls from permitted training recordings only. Reapply exact/registered substantial text overlap purge without dropping held rows. Recheck on workers.",
+    "exposure_label": "RETROSPECTIVE_HELD_RECORDING_CONFIRMATION_DEVELOPMENT_EXPOSED",
+    "confirmation_use": "Keep confirmation outputs closed throughout new optimization and selection. Freeze architectures, seeds, checkpoints, decoding and reporting first. Score all predeclared systems and seeds together; never pick the winner using confirmation and report it as independently confirmed.",
+    "final_test_claim": "None; prospective final-test eligibility and original scientific gates are not satisfied by this split."
+  },
+  "model_families": [
+    {"name": "ordered768", "role": "lexical candidate", "conditioning": "same fresh conformer;1536D predicted semantic vector ->16 prefix tokens plus8 ordered true-length MEG-bin summaries through768-wide side bridge", "strict_word_weight": 0.2},
+    {"name": "ordered3072", "role": "balanced candidate", "conditioning": "identical to ordered768 except3072-wide side bridge", "strict_word_weight": 0.2},
+    {"name": "clean_direct", "role": "same-split balanced reference and semantic-only decoder comparison", "conditioning": "fresh conformer ->1536D predicted semantic vector ->16 prefix tokens", "strict_word_weight": 0.0},
+    {"name": "T5_AR_ordered768", "role": "decoder control matched to ordered768 feature access", "conditioning": "Same1536D MEG-predicted semantic vector and8x192 ordered true-length bin summaries as ordered768. Fresh16-token semantic bridge plus fresh768-wide side bridge producing8 tokens in T5's512D hidden space; same24 active memory tokens. Same semantic and training-only strict-head losses; replace NCM/VQ/code CE by released T5-small autoregressive token CE. This is a new separately registered control interface; preserve the existing16-token T5 experiment unchanged.", "strict_word_weight": 0.2}
+  ],
+  "initialization": {
+    "NCM": "Pinned original released XSum matching generator/VQ; fresh conformer and all bridges/heads at each stage; no existing varsity or other locally fitted weights",
+    "T5": "Pinned released T5-small; fresh conformer and bridge/head",
+    "frozen_NCM_components": ["VQ text autoencoder", "codebooks", "tokenizer"],
+    "trainable_NCM_groups": ["conformer", "semantic bridge", "ordered side bridge where present", "NCM transformer", "training-only strict-word head where present"],
+    "public_pretraining_Sherlock_exposure": "UNKNOWN"
+  },
+  "optimizer_proposal": {
+    "name": "AdamW",
+    "batch_size": 8,
+    "conformer_learning_rate": 0.0001,
+    "bridge_learning_rate": 0.0003,
+    "NCM_learning_rate": 0.00001,
+    "weight_decay": 0.01,
+    "gradient_clip_norm": 1.0,
+    "condition_dropout": 0.1,
+    "semantic_cosine_weight": 3.0,
+    "semantic_contrastive_weight": 2.0,
+    "NCM_code_CE_weight": 1.0,
+    "schedule": "Preserve tested cosine horizon60000 optimizer updates and minimum ratio0.1, then hold floor through epoch60. Do not introduce a simultaneous LR-restart experiment.",
+    "seeds": [82, 83],
+    "additional_seed": "A third seed is useful if resources permit, but must be registered before any confirmation access and retained regardless of outcome.",
+    "T5_learning_rate": "Use the registered T5 control recipe rather than assuming the NCM learning rate is suitable."
+  },
+  "loss_monitoring": {
+    "status": "REQUIRED_IN_PROPOSED_NEW_RUNS_NO_ACTIVE_TRAINER_CHANGE",
+    "reason": "Existing train/code and matched validation_teacher_forced_loss were logged but not adequately integrated into the duration recommendation. Total training loss mixes NCM code CE with semantic and auxiliary losses. Teacher-forced CE is a separate diagnostic from generated lexical F1.",
+    "training": "Log each unweighted and weighted objective component, code CE by each of nine refinement levels, and rolling epoch summaries. Label the original every50-update training values as sampled minibatches, not exact epoch means. Record condition-dropout and model-mode differences when comparing train and validation loss.",
+    "validation": "On the278 development rows, log eval-mode teacher-forced code CE for matched and every registered MEG control, per refinement level and recording. Define positive loss alignment as control NLL minus matched NLL. Targets are scorer/training labels in this diagnostic; never feed them to free generation or candidate selection.",
+    "coarse_weighting": "Under original per-position CE, the first four coarse queries account for4/200=2percent of the loss. Overall CE can conceal failures at the coarse level. Equal-per-level CE and coarse-margin arms already exist and should be assessed before adding a new loss sweep.",
+    "interpretation": "Matched validation loss for existing clean models largely plateaus around epochs25--40, while lexical uplift and sentence collapse continue to vary. Lower CE alone does not justify a later selected checkpoint or a fixed extension beyond60.",
+    "checkpoint_role": "Loss trends diagnose optimization/generalization and annotate the validation choice; generated strict-content performance against registered controls and whole-sentence collapse remain the selection evidence. Do not replace generation by minimum teacher-forced loss."
+  },
+  "training_duration": {
+    "fixed_training_cap_complete_epochs": 60,
+    "updates_per_epoch_before_extra_purge": 1387,
+    "epoch60_update_before_extra_purge": 83220,
+    "recompute_after_purge": true,
+    "meaning": "Training budget and deployed checkpoint are different decisions. Train the full60-epoch comparison but preserve early lexical checkpoints; the last epoch is not automatically selected.",
+    "beyond60": "No automatic80-epoch extension. Any extension must be registered before confirmation access and justified by validation trends in lexical uplift jointly with sentence collapse, rather than diversity alone.",
+    "evidence": "Ordered768 is currently observed through epoch40 and3072 through36; no60-epoch hybrid result establishes that collapse will resolve. Direct epoch80 improves mode diversity but loses substantial all-word uplift."
+  },
+  "decoding": {
+    "native": "Deterministic eval-mode greedy, CFG off; preserve as conditioning/decoder control",
+    "coarse": "Unchanged NCM-206 twelve proposals: CFG anchors0,.5,1,2 plus8 single-position alternatives among first4 codes at descending ranks2/3; later CFG1; rank by0.25*generated-code mean logp minus1.0*adjacent-repeat fraction; stable original-order ties; no lexical ranker",
+    "status": "Direct/coarse is supported by NCM-206; hybrid/coarse is a new combination requiring input-interface integration, gradient/mask/reload checks and independent training-only32-row all-condition candidate/decision replay.",
+    "no_cross_row_diversity_ranking": "Do not force globally unique sentences across evaluation inputs or tune any penalty on held references.",
+    "generation_inputs": "MEG-derived features or registered controls only; no target text/ADA/codes/length or retrieved target sentence"
+  },
+  "validation_and_selection_proposal": {
+    "authoritative_detailed_rule": "experiment-plans/epoch_selection_validation278_v1.json",
+    "native_frequency": "every complete epoch on278 validation rows; use a distinct validated panel namespace without relabeling it validation400",
+    "coarse_frequency": "every even complete epoch from10 through60 inclusive; same predeclared schedule for both widths and reference",
+    "controls": ["matched", "within-recording circular", "fixed seeded within-recording derangement", "absent", "training prediction mean", "training-frequency lexical reference", "duration-near derangement rebuilt for this validation population"],
+    "formal_primary": "Strict generated content F1 minus strongest registered control; all original gate thresholds and prerequisite requirements remain unchanged",
+    "shared_epoch_across_seeds": true,
+    "stability": "Rank candidate epochs by the mean primary margin across both seeds and the three consecutive scheduled validations ending at that epoch. Apply the same rule to every architecture and decoder. This is checkpoint selection using development only; report each actual checkpoint's unsmoothed operands as well.",
+    "joint_candidate_screen": {
+      "status": "PROPOSED_PRACTICAL_SCREEN_REQUIRES_PREREGISTRATION_NOT_A_GATE_REPLACEMENT",
+      "normalized_top1_sentence_share_max": 0.15,
+      "normalized_top10_sentence_share_max": 0.4,
+      "lexical_retention": "Both matched content F1 and its shuffle uplift must retain at least90percent of their own architecture/decoder's best validation three-point-window mean across seeds. Require positive all-word shuffle uplift in each validation recording after averaging the two seeds. Screen every window using its actual decoded text; never borrow native F1 for coarse collapse.",
+      "consistency": "Apply the collapse bounds to each seed's window mean and to the actual proposed endpoint checkpoint. No window average may substitute for the actual checkpoint's outputs. Retain all negatives and all other controls in the full report.",
+      "fallback": "If no checkpoint satisfies the joint screen, state that no combined lexical/collapse solution was found. Preserve/report the primary-metric selected checkpoint and fixed60 endpoint rather than relaxing the screen or opening confirmation to tune it."
+    },
+    "checkpoint_retention": "Follow the detailed epoch-selection rule: retain every still-eligible window endpoint model snapshot across both seeds, primary leader and fixed endpoint, plus atomic full optimization resume. Retaining only a current joint leader can lose the final winner as lexical retention floors increase. Prove safe pruning or budget worst-case26 endpoint model snapshots per seed before launch; preserve all generations, pools, metrics and negatives.",
+    "WandB": "One stable entry per registered scientific arm across gates/resumes; complete native and coarse panel trajectories with exact epoch/update axes; validate new278-row panel rather than passing it off as400."
+  },
+  "evidence_review": {
+    "older_age_analysis": "campaign-status/ordered_prefix_20261108/full_activation_20261108/collapse_age_comparison.json",
+    "semantic_result": "artifacts/NCM-259/result.json",
+    "remote_saved_panels_read_only_observed_20261109": {
+      "ordered768_epochs31_to36_mean": {"content_matched": 0.011494, "content_shuffled": 0.003717, "content_uplift": 0.007777, "all_word_matched": 0.079087, "all_word_shuffled": 0.060971, "all_word_uplift": 0.018116, "top1": 0.2675, "top10": 0.41, "effective_modes": 77.962298},
+      "ordered3072_epochs31_to36_mean": {"content_matched": 0.014339, "content_shuffled": 0.005948, "content_uplift": 0.008391, "all_word_matched": 0.079331, "all_word_shuffled": 0.062712, "all_word_uplift": 0.016619, "top1": 0.134583, "top10": 0.336667, "effective_modes": 124.248508},
+      "direct_epoch43": {"content_matched": 0.01610754033548151, "content_shuffled": 0.004720238095238095, "content_uplift": 0.011387302240243416, "all_word_matched": 0.07109521376199603, "all_word_shuffled": 0.05698076140473574, "all_word_uplift": 0.014114452357260283, "top1": 0.185, "top10": 0.405},
+      "direct_epoch80": {"content_matched": 0.016236, "content_shuffled": 0.003185, "content_uplift": 0.013051, "all_word_matched": 0.06961, "all_word_shuffled": 0.066157, "all_word_uplift": 0.003453, "top1": 0.1225, "top10": 0.305}
+    },
+    "interpretation": "Single-seed exposed development evidence with unequal completed budgets; recent window comparisons are descriptive and do not establish a width winner. Coarse ranking penalizes adjacent-word repetitions, not whole-sentence collisions, and cannot guarantee removal of cross-input sentence collapse."
+  },
+  "decisions_to_finish_before_scientific_registration": [
+    "Implement and verify the specified ordered-feature T5 interface with its own independent gates; audit equal feature access and shared strict/semantic objectives against ordered768.",
+    "Verify the final split/exposure/normalization audit and actual post-purge row counts.",
+    "Finalize and hash the proposed joint screen and checkpoint rule; new practical criteria do not weaken formal gates.",
+    "Register independent technical/capacity stages and full runs; no old capacity waiver automatically transfers.",
+    "Verify storage, source and worker audits, new278-row W&B contract and global GPU width<=4."
+  ],
+  "current_running_experiments_modified": false,
+  "new_jobs_submitted": 0,
+  "new_generations": 0,
+  "final_test_opened": false
+}

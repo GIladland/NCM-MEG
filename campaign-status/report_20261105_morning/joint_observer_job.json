@@ -1,0 +1,8 @@
+{
+  "job_id": 9269460,
+  "registered_at_utc": "2026-11-05T06:55:12.305514+00:00",
+  "prior_observer_accounting": "9265477|COMPLETED|0:0\n",
+  "registration_sha256": "9972e63b44c35d602201092008aeb39d06992acdf48961a410cf7535adc9bdab",
+  "gpu_count": 0,
+  "scientific_changes": false
+}

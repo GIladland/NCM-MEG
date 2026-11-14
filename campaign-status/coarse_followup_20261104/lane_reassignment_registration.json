@@ -1,0 +1,15 @@
+{
+  "registered_at_utc": "2026-11-04T08:52:20.188229+00:00",
+  "authorization": "Ongoing authorization to manage and progress the registered coarse-code experiments within four GPU lanes.",
+  "reason": "Coarse178/179 is blocked on unrelated terminal margin pacing while only three GPUs run and the completed MOTH lane waits on an H100-only job. Move the unchanged frozen follow-ups before that pending replay and suffix chain, on the vacated MOTH lane.",
+  "source_sha256": "d07562cb80066e04e9bf3bb0b371cbf3fe7481a86b24b206a61621b18c37df85",
+  "classification": "Operational scheduling amendment only. Original scientific contract/manifests/sources, parent checkpoint, gates, data, budgets, controls and W&B identities remain immutable.",
+  "new_first_edge": "afterok9238294 (completed MOTH lexical60k allocation); this is a resource predecessor only, never a scientific parent.",
+  "preserved_edges": "H100 replay and every pending suffix allocation receive direct afterany9256218 barrier in addition to every existing scientific dependency.",
+  "observation_handoff": "Hold future CPU windows; stop only active CPU observation; edit recovery/metric config under existing lock; release remaining original windows. Retain all canceled operational observation evidence.",
+  "campaign_gpu_cap": 4,
+  "models_interrupted": 0,
+  "new_jobs": 0,
+  "new_optimizer_updates": 0,
+  "final_test_opened": false
+}

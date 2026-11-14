@@ -1,0 +1,82 @@
+{
+  "schema": "brainncm_git_publication_v2",
+  "snapshot_date_local": "2026-11-14",
+  "timezone": "Europe/London",
+  "status": "SNAPSHOT_CONTENTS_REVIEWED_BEFORE_COMMIT",
+  "user_authorization": "Commit and push the current project; identify the current best baseline.",
+  "repository": {
+    "url": "https://github.com/GIladland/NCM-MEG",
+    "visibility": "public",
+    "branch": "main",
+    "base_commit": "940b88f",
+    "remote_fetched_and_no_divergence": true,
+    "force_push": false
+  },
+  "baseline_roles": {
+    "current278_frozen_comparator": {
+      "experiment_id": "NCM-289",
+      "family": "T5O768",
+      "profile": "native",
+      "seed": 82,
+      "epoch": 34,
+      "update": 47158,
+      "frozen_contract": "experiment-plans/ncm_vs_t5_capability_matched_v1.json",
+      "promoted_NCM_replacement": null
+    },
+    "historical400_balanced_NCM_reference": {
+      "experiment_id": "NCM-206",
+      "update": 60000,
+      "exact_checkpoint_retained_outside_git": true,
+      "contract": "experiment-manifests/varsity_development_benchmarks_v2.json"
+    },
+    "historical400_lexical_uplift_specialist": {
+      "experiment_id": "NCM-237",
+      "epoch": 16,
+      "update": 22640,
+      "substantially_worse_whole_sentence_collapse": true,
+      "exact_checkpoint_at_this_epoch_retained": false
+    },
+    "current_index": "CURRENT_BASELINE.md",
+    "different_cohorts_not_directly_interchangeable": true,
+    "baseline_promotion_or_scientific_gate_change": false
+  },
+  "included": [
+    "Project code and tests, including current contrastive-only and independent semantic/temporal encoders",
+    "Versioned plans, immutable manifests throughNCM338 and operational continuation instructions",
+    "Scientific harness, no-MEG-leak policy, baseline and reproducibility documentation",
+    "Historical execution receipts, stage failures, negative results and aggregate development diagnostics",
+    "Standalone aggregate plots and raw-score tradeoff analysis"
+  ],
+  "excluded_and_preserved_locally": [
+    "Raw/normalized MEG, model/optimizer checkpoints, predicted representations and protected test material",
+    "Corpus row inventories, saved target panels, reference/generation examples and full generation inputs",
+    "Scheduler logs, runtime locks and redundant source-transfer bundles",
+    "Empty status_review_20261111_retry.json from an interrupted read-only collection"
+  ],
+  "validation": {
+    "tests_command": "PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 /private/tmp/brainncm-snapshot-20261114-venv/bin/python -m pytest -q --junitxml=/private/tmp/brainncm-snapshot-20261114-tests.xml",
+    "test_environment": "Temporary venv with system PyTorch2.2.2 and local NumPy1.26.4, Hydra1.3.2, OmegaConf2.3.0 and einops. Training still requires the registered ARC environment and external assets.",
+    "passed": 282,
+    "failed": 1,
+    "failed_test": "tests/test_wandb_validation_contract.py::test_every_new_registered_manifest_obeys_contract",
+    "first_reported_failure": "NCM-150: invalid W&B entry_role; its immutable archived scorer-only role is no_new_run_scorer_only.",
+    "audit_limitation": "The failing global test stops at the first incompatible historical manifest. It does not establish that every remaining historical schema satisfies the old global contract.",
+    "historical_manifest_validator_and_test_preserved": true,
+    "initial_environment_attempt": "System-environment collection lacked OmegaConf. Temporary dependency setup initially attempted W&B, whose source build required Go; no W&B installation was needed for the final test run.",
+    "syntax_scan_before_this_receipt": {
+      "checked_candidate_files": 1769,
+      "JSON_parsed": 954,
+      "Python_AST_parsed": 580,
+      "Slurm_bash_syntax_checked": 147,
+      "errors": []
+    },
+    "credential_pattern_findings": [],
+    "git_diff_check": "Whitespace warnings remain in historical hash-bound sources/manifests and generated SVGs. Preserve their original bytes; no formatting rewrite is applied for publication.",
+    "largest_candidate_file_bytes": 7241923,
+    "live_training_or_generation_started_for_publication": false
+  },
+  "scientific_manifests_or_active_hash_bound_sources_modified_for_publication": false,
+  "running_jobs_cancelled_or_restarted": false,
+  "confirmation_opened": false,
+  "final_test_opened": false
+}

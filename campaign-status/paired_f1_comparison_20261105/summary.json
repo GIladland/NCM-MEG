@@ -1,0 +1,1392 @@
+{
+  "recorded_at_utc": "2026-11-04T23:17:07.969522+00:00",
+  "source": "artifacts/NCM-186/result.json",
+  "source_sha256": "65eaee98467ffa657f850a57238ebb446a729f3ae76102c98a074b5356f52109",
+  "source_manifest_sha256": "907526b6f4b0f8797396e8515f5988bfe71512f352631f3dea8d4ca2c3da20ad",
+  "scope": "All25 frozen historical400 comparison points; includes two duplicate anchor replays.",
+  "definition": "Both F1 metrics are row-macro over the same400 rows. All-word F1 and ROUGE1 use different tokenization. No-MEG means absent, not training mean or frequency prior.",
+  "scientific_boundary": "Inherited-training-contaminated development diagnostics. Strict content F1 versus strongest control remains the primary endpoint.",
+  "new_scoring": false,
+  "new_generations": 0,
+  "optimizer_updates": 0,
+  "new_wandb_entries": 0,
+  "wandb_history_mutations": 0,
+  "final_test_opened": false,
+  "points": [
+    {
+      "point": "direct44",
+      "checkpoint": {
+        "path": "artifacts/NCM-089/input_ncm069_full400_epoch044.json",
+        "sha256": "1c002b55f8dcba9d2e759fcaaaf40c22d59b427a275c5db6c58f59fff70c68c2",
+        "generation_manifest_sha256": "9314708827660e3e9329e179c46498c84516913bc66de06a0f77a89b4a56d40b",
+        "epoch": 44,
+        "update": 62260
+      },
+      "matched": {
+        "f1_all_words": 0.08974706935072102,
+        "f1_content": 0.015223861442396916,
+        "rows_hit": 24,
+        "words_hit": 28,
+        "different_words_hit": 16
+      },
+      "controls": {
+        "absent": {
+          "f1_all_words": 0.05286764722986703,
+          "f1_content": 0.003371212121212121,
+          "matched_minus_control_all_words": 0.03687942212085399,
+          "matched_minus_control_content": 0.011852649321184796
+        },
+        "circular": {
+          "f1_all_words": 0.06795681022691352,
+          "f1_content": 0.00201010101010101,
+          "matched_minus_control_all_words": 0.0217902591238075,
+          "matched_minus_control_content": 0.013213760432295905
+        },
+        "frequency_prior": {
+          "f1_all_words": 0.028031966786223737,
+          "f1_content": 0.04134955322455322,
+          "matched_minus_control_all_words": 0.06171510256449728,
+          "matched_minus_control_content": -0.026125691782156304
+        },
+        "mean_prediction": {
+          "f1_all_words": 0.06899849058155572,
+          "f1_content": 0.011504148629148631,
+          "matched_minus_control_all_words": 0.020748578769165305,
+          "matched_minus_control_content": 0.0037197128132482847
+        },
+        "shuffled": {
+          "f1_all_words": 0.06399575026833819,
+          "f1_content": 0.006540674603174605,
+          "matched_minus_control_all_words": 0.02575131908238283,
+          "matched_minus_control_content": 0.008683186839222312
+        },
+        "duration_matched": {
+          "f1_all_words": 0.07032040758768182,
+          "f1_content": 0.00613095238095238,
+          "matched_minus_control_all_words": 0.0194266617630392,
+          "matched_minus_control_content": 0.009092909061444537
+        }
+      }
+    },
+    {
+      "point": "lexical30k",
+      "checkpoint": {
+        "path": "artifacts/NCM-150/content_lexical_30k_input.json",
+        "sha256": "fec744167e53fa6c55517d67075f00b2ccb4cf242aab04f9e78fa5199b4293d6",
+        "generation_manifest_sha256": "1e2d0caf0fe29b961770f3ce73c43dbe2ad5b07832756487f7d46a9760f7048b",
+        "epoch": null,
+        "update": 30000
+      },
+      "matched": {
+        "f1_all_words": 0.08390183424121168,
+        "f1_content": 0.015225455100455101,
+        "rows_hit": 19,
+        "words_hit": 25,
+        "different_words_hit": 14
+      },
+      "controls": {
+        "absent": {
+          "f1_all_words": 0.0826374383184627,
+          "f1_content": 0.0025378787878787877,
+          "matched_minus_control_all_words": 0.0012643959227489898,
+          "matched_minus_control_content": 0.012687576312576315
+        },
+        "circular": {
+          "f1_all_words": 0.06993581728889592,
+          "f1_content": 0.009908605283605283,
+          "matched_minus_control_all_words": 0.013966016952315766,
+          "matched_minus_control_content": 0.005316849816849819
+        },
+        "frequency_prior": {
+          "f1_all_words": 0.028031966786223737,
+          "f1_content": 0.04134955322455322,
+          "matched_minus_control_all_words": 0.05586986745498795,
+          "matched_minus_control_content": -0.02612409812409812
+        },
+        "mean_prediction": {
+          "f1_all_words": 0.07643683504144622,
+          "f1_content": 0.0028452380952380956,
+          "matched_minus_control_all_words": 0.007464999199765468,
+          "matched_minus_control_content": 0.012380217005217006
+        },
+        "shuffled": {
+          "f1_all_words": 0.06279861213473578,
+          "f1_content": 0.003761904761904762,
+          "matched_minus_control_all_words": 0.021103222106475902,
+          "matched_minus_control_content": 0.01146355033855034
+        },
+        "duration_matched": {
+          "f1_all_words": 0.07003621547711343,
+          "f1_content": 0.008186845318424266,
+          "matched_minus_control_all_words": 0.013865618764098253,
+          "matched_minus_control_content": 0.007038609782030835
+        }
+      }
+    },
+    {
+      "point": "temporal_prefix50",
+      "checkpoint": {
+        "path": "artifacts/NCM-150/temporal_prefix_e50_input.json",
+        "sha256": "067b646c664a48e67bd02ee191ae0a46ae32158b905b266688b13352e2c62a9c",
+        "generation_manifest_sha256": "12fd7b5d205098a29a4bab77ee4e7e837999443ab91579ef21de53f5bbe6e407",
+        "epoch": 50,
+        "update": 70750
+      },
+      "matched": {
+        "f1_all_words": 0.07825864894659657,
+        "f1_content": 0.012350720766161942,
+        "rows_hit": 18,
+        "words_hit": 19,
+        "different_words_hit": 12
+      },
+      "controls": {
+        "absent": {
+          "f1_all_words": 0.0826374383184627,
+          "f1_content": 0.0025378787878787877,
+          "matched_minus_control_all_words": -0.004378789371866129,
+          "matched_minus_control_content": 0.009812841978283155
+        },
+        "circular": {
+          "f1_all_words": 0.0644151141018063,
+          "f1_content": 0.002746212121212121,
+          "matched_minus_control_all_words": 0.01384353484479027,
+          "matched_minus_control_content": 0.00960450864494982
+        },
+        "frequency_prior": {
+          "f1_all_words": 0.028031966786223737,
+          "f1_content": 0.04134955322455322,
+          "matched_minus_control_all_words": 0.05022668216037283,
+          "matched_minus_control_content": -0.02899883245839128
+        },
+        "mean_prediction": {
+          "f1_all_words": 0.0453514205877507,
+          "f1_content": 0.003371212121212121,
+          "matched_minus_control_all_words": 0.032907228358845866,
+          "matched_minus_control_content": 0.008979508644949822
+        },
+        "shuffled": {
+          "f1_all_words": 0.06008523033931452,
+          "f1_content": 0.003667133520074697,
+          "matched_minus_control_all_words": 0.018173418607282048,
+          "matched_minus_control_content": 0.008683587246087246
+        },
+        "duration_matched": {
+          "f1_all_words": 0.07012667476077293,
+          "f1_content": 0.008286181139122314,
+          "matched_minus_control_all_words": 0.008131974185823634,
+          "matched_minus_control_content": 0.0040645396270396275
+        }
+      }
+    },
+    {
+      "point": "lexical60k",
+      "checkpoint": {
+        "path": "artifacts/NCM-137/update_060000/validation400.json",
+        "sha256": "3ca781e26894955e0d14eb8556cdcfd92924923458e6543392fdf5b0c367fdcf",
+        "generation_manifest_sha256": "1e2d0caf0fe29b961770f3ce73c43dbe2ad5b07832756487f7d46a9760f7048b",
+        "epoch": null,
+        "update": 60000
+      },
+      "matched": {
+        "f1_all_words": 0.08310726958897441,
+        "f1_content": 0.018283355533355538,
+        "rows_hit": 23,
+        "words_hit": 27,
+        "different_words_hit": 15
+      },
+      "controls": {
+        "absent": {
+          "f1_all_words": 0.05286764722986703,
+          "f1_content": 0.003371212121212121,
+          "matched_minus_control_all_words": 0.030239622359107377,
+          "matched_minus_control_content": 0.014912143412143418
+        },
+        "circular": {
+          "f1_all_words": 0.0667319165202268,
+          "f1_content": 0.006213980463980464,
+          "matched_minus_control_all_words": 0.016375353068747614,
+          "matched_minus_control_content": 0.012069375069375074
+        },
+        "frequency_prior": {
+          "f1_all_words": 0.028031966786223737,
+          "f1_content": 0.04134955322455322,
+          "matched_minus_control_all_words": 0.05507530280275067,
+          "matched_minus_control_content": -0.023066197691197683
+        },
+        "mean_prediction": {
+          "f1_all_words": 0.07837952211239146,
+          "f1_content": 0.002130952380952381,
+          "matched_minus_control_all_words": 0.004727747476582944,
+          "matched_minus_control_content": 0.016152403152403155
+        },
+        "shuffled": {
+          "f1_all_words": 0.06724474391102048,
+          "f1_content": 0.005490079365079365,
+          "matched_minus_control_all_words": 0.01586252567795393,
+          "matched_minus_control_content": 0.012793276168276174
+        },
+        "duration_matched": {
+          "f1_all_words": 0.07728847851670906,
+          "f1_content": 0.0066873355402767174,
+          "matched_minus_control_all_words": 0.00581879107226535,
+          "matched_minus_control_content": 0.01159601999307882
+        }
+      }
+    },
+    {
+      "point": "code60k",
+      "checkpoint": {
+        "path": "artifacts/NCM-136/update_060000/validation400.json",
+        "sha256": "d2651184f32a4acff33af275a74d41e80d9da201d6ceb44aada91ca6ac10187d",
+        "generation_manifest_sha256": "8b529895e69af0033f9c7b4eb3946e73d2c3334428b192b1fdb055f6bfed5092",
+        "epoch": null,
+        "update": 60000
+      },
+      "matched": {
+        "f1_all_words": 0.08331851492251426,
+        "f1_content": 0.0155349580974581,
+        "rows_hit": 19,
+        "words_hit": 23,
+        "different_words_hit": 13
+      },
+      "controls": {
+        "absent": {
+          "f1_all_words": 0.05286764722986703,
+          "f1_content": 0.003371212121212121,
+          "matched_minus_control_all_words": 0.030450867692647224,
+          "matched_minus_control_content": 0.01216374597624598
+        },
+        "circular": {
+          "f1_all_words": 0.06524025900896024,
+          "f1_content": 0.005787698412698412,
+          "matched_minus_control_all_words": 0.01807825591355401,
+          "matched_minus_control_content": 0.009747259684759688
+        },
+        "frequency_prior": {
+          "f1_all_words": 0.028031966786223737,
+          "f1_content": 0.04134955322455322,
+          "matched_minus_control_all_words": 0.05528654813629052,
+          "matched_minus_control_content": -0.025814595127095122
+        },
+        "mean_prediction": {
+          "f1_all_words": 0.07837952211239146,
+          "f1_content": 0.002130952380952381,
+          "matched_minus_control_all_words": 0.0049389928101227915,
+          "matched_minus_control_content": 0.01340400571650572
+        },
+        "shuffled": {
+          "f1_all_words": 0.06839984809582092,
+          "f1_content": 0.006291361416361417,
+          "matched_minus_control_all_words": 0.014918666826693336,
+          "matched_minus_control_content": 0.009243596681096682
+        },
+        "duration_matched": {
+          "f1_all_words": 0.07546588102683885,
+          "f1_content": 0.005619514472455649,
+          "matched_minus_control_all_words": 0.007852633895675407,
+          "matched_minus_control_content": 0.009915443625002452
+        }
+      }
+    },
+    {
+      "point": "lexical70k",
+      "checkpoint": {
+        "path": "artifacts/NCM-162/update_070000/validation400.json",
+        "sha256": "f226f03f5ffab2e87383b10d0446495e00d2516f4ed0f862d8c040708fcf7fd2",
+        "generation_manifest_sha256": "af7745cd01bfef0b3c697290ecc050b1310a3f5474e95c18c2875e4c0415944e",
+        "epoch": null,
+        "update": 70000
+      },
+      "matched": {
+        "f1_all_words": 0.074677307672612,
+        "f1_content": 0.009457282913165268,
+        "rows_hit": 9,
+        "words_hit": 13,
+        "different_words_hit": 9
+      },
+      "controls": {
+        "absent": {
+          "f1_all_words": 0.05286764722986703,
+          "f1_content": 0.003371212121212121,
+          "matched_minus_control_all_words": 0.021809660442744974,
+          "matched_minus_control_content": 0.006086070791953148
+        },
+        "circular": {
+          "f1_all_words": 0.06093957954190745,
+          "f1_content": 0.00763064713064713,
+          "matched_minus_control_all_words": 0.013737728130704556,
+          "matched_minus_control_content": 0.001826635782518138
+        },
+        "frequency_prior": {
+          "f1_all_words": 0.028031966786223737,
+          "f1_content": 0.04134955322455322,
+          "matched_minus_control_all_words": 0.04664534088638827,
+          "matched_minus_control_content": -0.03189227031138795
+        },
+        "mean_prediction": {
+          "f1_all_words": 0.08232324430186906,
+          "f1_content": 0.0,
+          "matched_minus_control_all_words": -0.007645936629257055,
+          "matched_minus_control_content": 0.009457282913165268
+        },
+        "shuffled": {
+          "f1_all_words": 0.05758505874230374,
+          "f1_content": 0.004204545454545455,
+          "matched_minus_control_all_words": 0.017092248930308265,
+          "matched_minus_control_content": 0.0052527374586198135
+        },
+        "duration_matched": {
+          "f1_all_words": 0.06719298222161516,
+          "f1_content": 0.006024146905725852,
+          "matched_minus_control_all_words": 0.007484325450996851,
+          "matched_minus_control_content": 0.003433136007439416
+        }
+      }
+    },
+    {
+      "point": "content80k_greedy",
+      "checkpoint": {
+        "path": "artifacts/NCM-160/held_full_400.json",
+        "sha256": "13b8c6fe7f314498779c268edfa3407e875be201a8201758989a77c7c817ba09",
+        "generation_manifest_sha256": "de6abdc93deda65e3e51bb673f4536502942b8281b1cf0f518f3ce4093138332",
+        "epoch": 57,
+        "update": 80000
+      },
+      "matched": {
+        "f1_all_words": 0.07136786363604733,
+        "f1_content": 0.015239190548014078,
+        "rows_hit": 17,
+        "words_hit": 20,
+        "different_words_hit": 12
+      },
+      "controls": {
+        "absent": {
+          "f1_all_words": 0.05286764722986703,
+          "f1_content": 0.003371212121212121,
+          "matched_minus_control_all_words": 0.018500216406180298,
+          "matched_minus_control_content": 0.011867978426801958
+        },
+        "circular": {
+          "f1_all_words": 0.06326823695420669,
+          "f1_content": 0.0037526709401709403,
+          "matched_minus_control_all_words": 0.008099626681840638,
+          "matched_minus_control_content": 0.011486519607843138
+        },
+        "frequency_prior": {
+          "f1_all_words": 0.028031966786223737,
+          "f1_content": 0.04134955322455322,
+          "matched_minus_control_all_words": 0.04333589684982359,
+          "matched_minus_control_content": -0.026110362676539142
+        },
+        "mean_prediction": {
+          "f1_all_words": 0.025642261762382223,
+          "f1_content": 0.009377164502164501,
+          "matched_minus_control_all_words": 0.0457256018736651,
+          "matched_minus_control_content": 0.005862026045849577
+        },
+        "shuffled": {
+          "f1_all_words": 0.057667433545314666,
+          "f1_content": 0.005712481962481962,
+          "matched_minus_control_all_words": 0.013700430090732664,
+          "matched_minus_control_content": 0.009526708585532116
+        },
+        "duration_matched": {
+          "f1_all_words": 0.06971773991002798,
+          "f1_content": 0.0053670634920634916,
+          "matched_minus_control_all_words": 0.0016501237260193452,
+          "matched_minus_control_content": 0.009872127055950586
+        }
+      }
+    },
+    {
+      "point": "moth_lexical30k",
+      "checkpoint": {
+        "path": "artifacts/NCM-156/update_030000/validation400.json",
+        "sha256": "c4291a8319eb3adc97086983db34ef891be02c2619271ed83e962b62b26569ab",
+        "generation_manifest_sha256": "8664f6ce13773da177c69f4dbbbcd9aee7d4538d5e164fe6bc0d17c0ddabbe9c",
+        "epoch": null,
+        "update": 30000
+      },
+      "matched": {
+        "f1_all_words": 0.0706916229246732,
+        "f1_content": 0.008167207792207792,
+        "rows_hit": 10,
+        "words_hit": 10,
+        "different_words_hit": 6
+      },
+      "controls": {
+        "absent": {
+          "f1_all_words": 0.0646812051296702,
+          "f1_content": 0.006,
+          "matched_minus_control_all_words": 0.006010417795002998,
+          "matched_minus_control_content": 0.0021672077922077915
+        },
+        "circular": {
+          "f1_all_words": 0.06241421859472353,
+          "f1_content": 0.006891053391053392,
+          "matched_minus_control_all_words": 0.008277404329949667,
+          "matched_minus_control_content": 0.0012761544011543995
+        },
+        "frequency_prior": {
+          "f1_all_words": 0.028031966786223737,
+          "f1_content": 0.04134955322455322,
+          "matched_minus_control_all_words": 0.04265965613844946,
+          "matched_minus_control_content": -0.033182345432345425
+        },
+        "mean_prediction": {
+          "f1_all_words": 0.0826374383184627,
+          "f1_content": 0.002130952380952381,
+          "matched_minus_control_all_words": -0.0119458153937895,
+          "matched_minus_control_content": 0.006036255411255411
+        },
+        "shuffled": {
+          "f1_all_words": 0.0590128164201868,
+          "f1_content": 0.0048771645021645025,
+          "matched_minus_control_all_words": 0.011678806504486397,
+          "matched_minus_control_content": 0.003290043290043289
+        },
+        "duration_matched": {
+          "f1_all_words": 0.07175262030443198,
+          "f1_content": 0.009208388833388832,
+          "matched_minus_control_all_words": -0.001060997379758788,
+          "matched_minus_control_content": -0.0010411810411810399
+        }
+      }
+    },
+    {
+      "point": "moth_content_e18",
+      "checkpoint": {
+        "path": "artifacts/NCM-154/held_full_400_epoch_018.json",
+        "sha256": "339a9d5a3c8ac802733675cd7a8f305e418b17a5c93a73f82e35052fe141d332",
+        "generation_manifest_sha256": "43f57c262be085ff26425252e4413aff7071c4972d905e273cb3a2d5e5ac8d7c",
+        "epoch": 18,
+        "update": 31428
+      },
+      "matched": {
+        "f1_all_words": 0.07026399675474254,
+        "f1_content": 0.008178932178932178,
+        "rows_hit": 10,
+        "words_hit": 10,
+        "different_words_hit": 5
+      },
+      "controls": {
+        "absent": {
+          "f1_all_words": 0.06544741866955729,
+          "f1_content": 0.006,
+          "matched_minus_control_all_words": 0.00481657808518525,
+          "matched_minus_control_content": 0.002178932178932178
+        },
+        "circular": {
+          "f1_all_words": 0.06422616056679992,
+          "f1_content": 0.006909090909090909,
+          "matched_minus_control_all_words": 0.0060378361879426246,
+          "matched_minus_control_content": 0.001269841269841269
+        },
+        "frequency_prior": {
+          "f1_all_words": 0.028031966786223737,
+          "f1_content": 0.04134955322455322,
+          "matched_minus_control_all_words": 0.042232029968518804,
+          "matched_minus_control_content": -0.033170621045621046
+        },
+        "mean_prediction": {
+          "f1_all_words": 0.06267220207027079,
+          "f1_content": 0.0028452380952380956,
+          "matched_minus_control_all_words": 0.007591794684471756,
+          "matched_minus_control_content": 0.005333694083694083
+        },
+        "shuffled": {
+          "f1_all_words": 0.05399619614431668,
+          "f1_content": 0.0032916666666666667,
+          "matched_minus_control_all_words": 0.01626780061042586,
+          "matched_minus_control_content": 0.004887265512265511
+        },
+        "duration_matched": {
+          "f1_all_words": 0.0692482725724263,
+          "f1_content": 0.008476551226551226,
+          "matched_minus_control_all_words": 0.001015724182316241,
+          "matched_minus_control_content": -0.0002976190476190483
+        }
+      }
+    },
+    {
+      "point": "margin_e28",
+      "checkpoint": {
+        "path": "artifacts/NCM-131/held_full_400_epoch_028.json",
+        "sha256": "6d200c8c9e697b7db48b34ac507a3ee3482b25106d5d5d5ee7b6aac95288b1c1",
+        "generation_manifest_sha256": "f6fb2d37b1435e1f35afe563cbf938c03a46b2ab9c47d3d536eff7cc75740fc5",
+        "epoch": 28,
+        "update": 39620
+      },
+      "matched": {
+        "f1_all_words": 0.07558786686019477,
+        "f1_content": 0.010589142067083245,
+        "rows_hit": 15,
+        "words_hit": 16,
+        "different_words_hit": 9
+      },
+      "controls": {
+        "absent": {
+          "f1_all_words": 0.05286764722986703,
+          "f1_content": 0.003371212121212121,
+          "matched_minus_control_all_words": 0.022720219630327734,
+          "matched_minus_control_content": 0.007217929945871124
+        },
+        "circular": {
+          "f1_all_words": 0.06573139229778618,
+          "f1_content": 0.010581709956709954,
+          "matched_minus_control_all_words": 0.009856474562408582,
+          "matched_minus_control_content": 7.432110373290293e-06
+        },
+        "frequency_prior": {
+          "f1_all_words": 0.028031966786223737,
+          "f1_content": 0.04134955322455322,
+          "matched_minus_control_all_words": 0.04755590007397103,
+          "matched_minus_control_content": -0.030760411157469976
+        },
+        "mean_prediction": {
+          "f1_all_words": 0.06671080651279052,
+          "f1_content": 0.008866758241758243,
+          "matched_minus_control_all_words": 0.00887706034740425,
+          "matched_minus_control_content": 0.001722383825325002
+        },
+        "shuffled": {
+          "f1_all_words": 0.05868227344650847,
+          "f1_content": 0.0049097222222222224,
+          "matched_minus_control_all_words": 0.016905593413686297,
+          "matched_minus_control_content": 0.005679419844861022
+        },
+        "duration_matched": {
+          "f1_all_words": 0.06633318557953057,
+          "f1_content": 0.0072836420115831866,
+          "matched_minus_control_all_words": 0.009254681280664201,
+          "matched_minus_control_content": 0.003305500055500058
+        }
+      }
+    },
+    {
+      "point": "margin_content_e14",
+      "checkpoint": {
+        "path": "artifacts/NCM-135/held_full_400_epoch_014.json",
+        "sha256": "1eefe6a6813143ffad0f3fcf11b27f82c420ca3d9b0432d79881b761276b356e",
+        "generation_manifest_sha256": "3396e25899c0378fe31ddeed8c251c4db84fe5940ad753df4c6930695c226556",
+        "epoch": 14,
+        "update": 19810
+      },
+      "matched": {
+        "f1_all_words": 0.0850881955876232,
+        "f1_content": 0.00841654179154179,
+        "rows_hit": 12,
+        "words_hit": 14,
+        "different_words_hit": 9
+      },
+      "controls": {
+        "absent": {
+          "f1_all_words": 0.0665158840409558,
+          "f1_content": 0.0,
+          "matched_minus_control_all_words": 0.0185723115466674,
+          "matched_minus_control_content": 0.00841654179154179
+        },
+        "circular": {
+          "f1_all_words": 0.07728099867417965,
+          "f1_content": 0.006343489843489844,
+          "matched_minus_control_all_words": 0.007807196913443559,
+          "matched_minus_control_content": 0.002073051948051946
+        },
+        "frequency_prior": {
+          "f1_all_words": 0.028031966786223737,
+          "f1_content": 0.04134955322455322,
+          "matched_minus_control_all_words": 0.05705622880139947,
+          "matched_minus_control_content": -0.03293301143301143
+        },
+        "mean_prediction": {
+          "f1_all_words": 0.06651316891981962,
+          "f1_content": 0.0,
+          "matched_minus_control_all_words": 0.018575026667803585,
+          "matched_minus_control_content": 0.00841654179154179
+        },
+        "shuffled": {
+          "f1_all_words": 0.06278369978095406,
+          "f1_content": 0.006220238095238096,
+          "matched_minus_control_all_words": 0.022304495806669142,
+          "matched_minus_control_content": 0.0021963036963036937
+        },
+        "duration_matched": {
+          "f1_all_words": 0.07779501965621384,
+          "f1_content": 0.0052414529914529915,
+          "matched_minus_control_all_words": 0.007293175931409365,
+          "matched_minus_control_content": 0.0031750888000887986
+        }
+      }
+    },
+    {
+      "point": "decoder_words_e10",
+      "checkpoint": {
+        "path": "artifacts/NCM-145/held_full_400_epoch_010.json",
+        "sha256": "8de86d07609907d4ee36ce820f8b6a99ac04b783aad7468aa34459a1d894cf33",
+        "generation_manifest_sha256": "8d82698ed242ea6e8614933158dfef3af157c969dc82d8e10fdf9411a794d112",
+        "epoch": 10,
+        "update": 14150
+      },
+      "matched": {
+        "f1_all_words": 0.05991077632039,
+        "f1_content": 0.004558006535947713,
+        "rows_hit": 8,
+        "words_hit": 8,
+        "different_words_hit": 5
+      },
+      "controls": {
+        "absent": {
+          "f1_all_words": 0.10881282101654094,
+          "f1_content": 0.009540501165501163,
+          "matched_minus_control_all_words": -0.04890204469615094,
+          "matched_minus_control_content": -0.00498249462955345
+        },
+        "circular": {
+          "f1_all_words": 0.05839314929224405,
+          "f1_content": 0.0007142857142857144,
+          "matched_minus_control_all_words": 0.0015176270281459514,
+          "matched_minus_control_content": 0.003843720821661999
+        },
+        "frequency_prior": {
+          "f1_all_words": 0.028031966786223737,
+          "f1_content": 0.04134955322455322,
+          "matched_minus_control_all_words": 0.03187880953416626,
+          "matched_minus_control_content": -0.03679154668860551
+        },
+        "mean_prediction": {
+          "f1_all_words": 0.07400425202861953,
+          "f1_content": 0.0031666666666666666,
+          "matched_minus_control_all_words": -0.014093475708229532,
+          "matched_minus_control_content": 0.0013913398692810466
+        },
+        "shuffled": {
+          "f1_all_words": 0.05668029488058262,
+          "f1_content": 0.005025793650793652,
+          "matched_minus_control_all_words": 0.0032304814398073783,
+          "matched_minus_control_content": -0.00046778711484593907
+        },
+        "duration_matched": {
+          "f1_all_words": 0.05806023379646241,
+          "f1_content": 0.003119514472455649,
+          "matched_minus_control_all_words": 0.0018505425239275855,
+          "matched_minus_control_content": 0.001438492063492064
+        }
+      }
+    },
+    {
+      "point": "frozen_decoder_e7",
+      "checkpoint": {
+        "path": "artifacts/NCM-149/held_full_400_epoch_007.json",
+        "sha256": "9f035b4bcc3840b222bd50aceaa8a8fdb6c76ef2792a8602e856def484cda254",
+        "generation_manifest_sha256": "022ceb50b8eb17c905e1fa04bc14be9266722a3e092e49428637addc7cd6d462",
+        "epoch": 7,
+        "update": 9905
+      },
+      "matched": {
+        "f1_all_words": 0.06733402051593305,
+        "f1_content": 0.007306503438082385,
+        "rows_hit": 13,
+        "words_hit": 14,
+        "different_words_hit": 8
+      },
+      "controls": {
+        "absent": {
+          "f1_all_words": 0.04242955635117863,
+          "f1_content": 0.007089285714285714,
+          "matched_minus_control_all_words": 0.024904464164754427,
+          "matched_minus_control_content": 0.0002172177237966715
+        },
+        "circular": {
+          "f1_all_words": 0.059604110310046525,
+          "f1_content": 0.002329545454545455,
+          "matched_minus_control_all_words": 0.00772991020588653,
+          "matched_minus_control_content": 0.0049769579835369305
+        },
+        "frequency_prior": {
+          "f1_all_words": 0.028031966786223737,
+          "f1_content": 0.04134955322455322,
+          "matched_minus_control_all_words": 0.03930205372970932,
+          "matched_minus_control_content": -0.03404304978647084
+        },
+        "mean_prediction": {
+          "f1_all_words": 0.0729521843920045,
+          "f1_content": 0.0,
+          "matched_minus_control_all_words": -0.005618163876071447,
+          "matched_minus_control_content": 0.007306503438082385
+        },
+        "shuffled": {
+          "f1_all_words": 0.05043853437918775,
+          "f1_content": 0.0017499999999999998,
+          "matched_minus_control_all_words": 0.016895486136745304,
+          "matched_minus_control_content": 0.0055565034380823854
+        },
+        "duration_matched": {
+          "f1_all_words": 0.0625872979748572,
+          "f1_content": 0.005793650793650794,
+          "matched_minus_control_all_words": 0.0047467225410758596,
+          "matched_minus_control_content": 0.0015128526444315908
+        }
+      }
+    },
+    {
+      "point": "masked_bn_e3",
+      "checkpoint": {
+        "path": "artifacts/NCM-166/held_full_400_epoch_003.json",
+        "sha256": "5ebeefa75f08bdb5ae5a817b53797287cb22a5fd0dca5dc105e98407d3e4bf99",
+        "generation_manifest_sha256": "46d1ef2b742b75c2b750b48070ae46b8b3ae7c0a66419fcfff50fd3ee7989936",
+        "epoch": 3,
+        "update": 4245
+      },
+      "matched": {
+        "f1_all_words": 0.06734095569560589,
+        "f1_content": 0.009602443609022557,
+        "rows_hit": 13,
+        "words_hit": 13,
+        "different_words_hit": 5
+      },
+      "controls": {
+        "absent": {
+          "f1_all_words": 0.0673070273359093,
+          "f1_content": 0.01009096459096459,
+          "matched_minus_control_all_words": 3.392835969658059e-05,
+          "matched_minus_control_content": -0.0004885209819420339
+        },
+        "circular": {
+          "f1_all_words": 0.0580433874381527,
+          "f1_content": 0.003151154401154401,
+          "matched_minus_control_all_words": 0.009297568257453183,
+          "matched_minus_control_content": 0.006451289207868156
+        },
+        "frequency_prior": {
+          "f1_all_words": 0.028031966786223737,
+          "f1_content": 0.04134955322455322,
+          "matched_minus_control_all_words": 0.03930898890938215,
+          "matched_minus_control_content": -0.031747109615530664
+        },
+        "mean_prediction": {
+          "f1_all_words": 0.06741431234432994,
+          "f1_content": 0.010465964590964591,
+          "matched_minus_control_all_words": -7.335664872405723e-05,
+          "matched_minus_control_content": -0.0008635209819420342
+        },
+        "shuffled": {
+          "f1_all_words": 0.050960595021996895,
+          "f1_content": 0.0007142857142857144,
+          "matched_minus_control_all_words": 0.01638036067360899,
+          "matched_minus_control_content": 0.008888157894736843
+        },
+        "duration_matched": {
+          "f1_all_words": 0.06877910351294567,
+          "f1_content": 0.008492063492063493,
+          "matched_minus_control_all_words": -0.00143814781733978,
+          "matched_minus_control_content": 0.0011103801169590633
+        }
+      }
+    },
+    {
+      "point": "lexical80k",
+      "checkpoint": {
+        "path": "artifacts/NCM-162/update_080000/validation400.json",
+        "sha256": "b21ba56f2eb33b1b854e8d9473a46659896302c796e46987fd00135a3bf80d87",
+        "generation_manifest_sha256": "af7745cd01bfef0b3c697290ecc050b1310a3f5474e95c18c2875e4c0415944e",
+        "epoch": null,
+        "update": 80000
+      },
+      "matched": {
+        "f1_all_words": 0.07509693678108548,
+        "f1_content": 0.016766395369336547,
+        "rows_hit": 19,
+        "words_hit": 23,
+        "different_words_hit": 13
+      },
+      "controls": {
+        "absent": {
+          "f1_all_words": 0.05286764722986703,
+          "f1_content": 0.003371212121212121,
+          "matched_minus_control_all_words": 0.022229289551218445,
+          "matched_minus_control_content": 0.013395183248124427
+        },
+        "circular": {
+          "f1_all_words": 0.06485451767685671,
+          "f1_content": 0.006262896825396825,
+          "matched_minus_control_all_words": 0.010242419104228767,
+          "matched_minus_control_content": 0.010503498543939723
+        },
+        "frequency_prior": {
+          "f1_all_words": 0.028031966786223737,
+          "f1_content": 0.04134955322455322,
+          "matched_minus_control_all_words": 0.04706496999486174,
+          "matched_minus_control_content": -0.024583157855216673
+        },
+        "mean_prediction": {
+          "f1_all_words": 0.05426627149435563,
+          "f1_content": 0.016161075036075036,
+          "matched_minus_control_all_words": 0.020830665286729846,
+          "matched_minus_control_content": 0.0006053203332615116
+        },
+        "shuffled": {
+          "f1_all_words": 0.05889000704214581,
+          "f1_content": 0.004641053391053391,
+          "matched_minus_control_all_words": 0.016206929738939668,
+          "matched_minus_control_content": 0.012125341978283157
+        },
+        "duration_matched": {
+          "f1_all_words": 0.07185226032146595,
+          "f1_content": 0.008002450980392158,
+          "matched_minus_control_all_words": 0.003244676459619525,
+          "matched_minus_control_content": 0.00876394438894439
+        }
+      }
+    },
+    {
+      "point": "code80k",
+      "checkpoint": {
+        "path": "artifacts/NCM-161/update_080000/validation400.json",
+        "sha256": "2401e56c3117a671967b14f501464b2747b9b83bb8bed6836f25bb6c3363eeb5",
+        "generation_manifest_sha256": "4d9b0d9a2d9657f289d0e1043394832be4a872a2b3fb313c3684e38561d2de20",
+        "epoch": null,
+        "update": 80000
+      },
+      "matched": {
+        "f1_all_words": 0.07564198684171453,
+        "f1_content": 0.015348678282501813,
+        "rows_hit": 17,
+        "words_hit": 21,
+        "different_words_hit": 13
+      },
+      "controls": {
+        "absent": {
+          "f1_all_words": 0.05286764722986703,
+          "f1_content": 0.003371212121212121,
+          "matched_minus_control_all_words": 0.022774339611847494,
+          "matched_minus_control_content": 0.011977466161289693
+        },
+        "circular": {
+          "f1_all_words": 0.06541062508061457,
+          "f1_content": 0.005329059829059829,
+          "matched_minus_control_all_words": 0.010231361761099955,
+          "matched_minus_control_content": 0.010019618453441983
+        },
+        "frequency_prior": {
+          "f1_all_words": 0.028031966786223737,
+          "f1_content": 0.04134955322455322,
+          "matched_minus_control_all_words": 0.04761002005549079,
+          "matched_minus_control_content": -0.02600087494205141
+        },
+        "mean_prediction": {
+          "f1_all_words": 0.05426627149435563,
+          "f1_content": 0.016161075036075036,
+          "matched_minus_control_all_words": 0.021375715347358895,
+          "matched_minus_control_content": -0.0008123967535732229
+        },
+        "shuffled": {
+          "f1_all_words": 0.062086050234832546,
+          "f1_content": 0.007164862914862914,
+          "matched_minus_control_all_words": 0.01355593660688198,
+          "matched_minus_control_content": 0.008183815367638899
+        },
+        "duration_matched": {
+          "f1_all_words": 0.07158584163568435,
+          "f1_content": 0.005383403361344538,
+          "matched_minus_control_all_words": 0.004056145206030176,
+          "matched_minus_control_content": 0.009965274921157275
+        }
+      }
+    },
+    {
+      "point": "coarse_code60k",
+      "checkpoint": {
+        "path": "artifacts/NCM-174/update_060000/validation400.json",
+        "sha256": "447c22da41fda9490eefd87134a2f87665215991ef521818797bd07563b0b6f1",
+        "generation_manifest_sha256": "c1578c80f6d51939d71b7541d3a2ac58a4257d53bf8d0bb31547f94bf7845ef2",
+        "epoch": null,
+        "update": 60000
+      },
+      "matched": {
+        "f1_all_words": 0.08051684366363647,
+        "f1_content": 0.01758387445887446,
+        "rows_hit": 20,
+        "words_hit": 24,
+        "different_words_hit": 13
+      },
+      "controls": {
+        "absent": {
+          "f1_all_words": 0.07800163396593074,
+          "f1_content": 0.0028452380952380956,
+          "matched_minus_control_all_words": 0.002515209697705731,
+          "matched_minus_control_content": 0.014738636363636363
+        },
+        "circular": {
+          "f1_all_words": 0.06591783258458697,
+          "f1_content": 0.010280409133350307,
+          "matched_minus_control_all_words": 0.014599011079049498,
+          "matched_minus_control_content": 0.007303465325524151
+        },
+        "frequency_prior": {
+          "f1_all_words": 0.028031966786223737,
+          "f1_content": 0.04134955322455322,
+          "matched_minus_control_all_words": 0.05248487687741273,
+          "matched_minus_control_content": -0.023765678765678762
+        },
+        "mean_prediction": {
+          "f1_all_words": 0.05426627149435563,
+          "f1_content": 0.016161075036075036,
+          "matched_minus_control_all_words": 0.02625057216928084,
+          "matched_minus_control_content": 0.0014227994227994228
+        },
+        "shuffled": {
+          "f1_all_words": 0.06677667609562479,
+          "f1_content": 0.004339285714285715,
+          "matched_minus_control_all_words": 0.013740167568011677,
+          "matched_minus_control_content": 0.013244588744588743
+        },
+        "duration_matched": {
+          "f1_all_words": 0.07625475264842063,
+          "f1_content": 0.007676764605363676,
+          "matched_minus_control_all_words": 0.004262091015215838,
+          "matched_minus_control_content": 0.009907109853510784
+        }
+      }
+    },
+    {
+      "point": "coarse_lexical60k",
+      "checkpoint": {
+        "path": "artifacts/NCM-175/update_060000/validation400.json",
+        "sha256": "d60bdf92456c545a90d9722b527621bc09bb7d248869d822b9a25f981edaf0dc",
+        "generation_manifest_sha256": "5dd9442ef85145979d3cb41248eeb6f50f4664b83a90840987e1f49f6fba88ca",
+        "epoch": null,
+        "update": 60000
+      },
+      "matched": {
+        "f1_all_words": 0.0863372250016127,
+        "f1_content": 0.023220598845598843,
+        "rows_hit": 26,
+        "words_hit": 30,
+        "different_words_hit": 11
+      },
+      "controls": {
+        "absent": {
+          "f1_all_words": 0.1275534408422073,
+          "f1_content": 0.006052308802308802,
+          "matched_minus_control_all_words": -0.041216215840594594,
+          "matched_minus_control_content": 0.01716829004329004
+        },
+        "circular": {
+          "f1_all_words": 0.06919066542620385,
+          "f1_content": 0.0053612727142138905,
+          "matched_minus_control_all_words": 0.01714655957540885,
+          "matched_minus_control_content": 0.017859326131384953
+        },
+        "frequency_prior": {
+          "f1_all_words": 0.028031966786223737,
+          "f1_content": 0.04134955322455322,
+          "matched_minus_control_all_words": 0.05830525821538896,
+          "matched_minus_control_content": -0.018128954378954378
+        },
+        "mean_prediction": {
+          "f1_all_words": 0.05426627149435563,
+          "f1_content": 0.016161075036075036,
+          "matched_minus_control_all_words": 0.03207095350725707,
+          "matched_minus_control_content": 0.007059523809523807
+        },
+        "shuffled": {
+          "f1_all_words": 0.06604243412752263,
+          "f1_content": 0.007529761904761905,
+          "matched_minus_control_all_words": 0.02029479087409007,
+          "matched_minus_control_content": 0.015690836940836936
+        },
+        "duration_matched": {
+          "f1_all_words": 0.07028630795166504,
+          "f1_content": 0.00738971649265767,
+          "matched_minus_control_all_words": 0.016050917049947655,
+          "matched_minus_control_content": 0.015830882352941174
+        }
+      }
+    },
+    {
+      "point": "coarse_anchor_code60k",
+      "checkpoint": {
+        "path": "artifacts/coarse_branch_night_v1/anchor_control_full400.json",
+        "sha256": "9ce1a46098f38a97e2f1c59fa01f682fe6be55c585cd413fe6a19f25cbee581f",
+        "generation_manifest_sha256": "c1578c80f6d51939d71b7541d3a2ac58a4257d53bf8d0bb31547f94bf7845ef2",
+        "epoch": null,
+        "update": 60000
+      },
+      "matched": {
+        "f1_all_words": 0.08331851492251426,
+        "f1_content": 0.0155349580974581,
+        "rows_hit": 19,
+        "words_hit": 23,
+        "different_words_hit": 13
+      },
+      "controls": {
+        "absent": {
+          "f1_all_words": 0.05286764722986703,
+          "f1_content": 0.003371212121212121,
+          "matched_minus_control_all_words": 0.030450867692647224,
+          "matched_minus_control_content": 0.01216374597624598
+        },
+        "circular": {
+          "f1_all_words": 0.06524025900896024,
+          "f1_content": 0.005787698412698412,
+          "matched_minus_control_all_words": 0.01807825591355401,
+          "matched_minus_control_content": 0.009747259684759688
+        },
+        "frequency_prior": {
+          "f1_all_words": 0.028031966786223737,
+          "f1_content": 0.04134955322455322,
+          "matched_minus_control_all_words": 0.05528654813629052,
+          "matched_minus_control_content": -0.025814595127095122
+        },
+        "mean_prediction": {
+          "f1_all_words": 0.07837952211239146,
+          "f1_content": 0.002130952380952381,
+          "matched_minus_control_all_words": 0.0049389928101227915,
+          "matched_minus_control_content": 0.01340400571650572
+        },
+        "shuffled": {
+          "f1_all_words": 0.06839984809582092,
+          "f1_content": 0.006291361416361417,
+          "matched_minus_control_all_words": 0.014918666826693336,
+          "matched_minus_control_content": 0.009243596681096682
+        },
+        "duration_matched": {
+          "f1_all_words": 0.07546588102683885,
+          "f1_content": 0.005619514472455649,
+          "matched_minus_control_all_words": 0.007852633895675407,
+          "matched_minus_control_content": 0.009915443625002452
+        }
+      }
+    },
+    {
+      "point": "coarse_anchor_lexical60k",
+      "checkpoint": {
+        "path": "artifacts/coarse_branch_night_v1/anchor_lexical_full400.json",
+        "sha256": "d06f3869fe8082f81512b341620561c46161e3fd6020e5517eb0f3a7b05a2944",
+        "generation_manifest_sha256": "5dd9442ef85145979d3cb41248eeb6f50f4664b83a90840987e1f49f6fba88ca",
+        "epoch": null,
+        "update": 60000
+      },
+      "matched": {
+        "f1_all_words": 0.08310726958897441,
+        "f1_content": 0.018283355533355538,
+        "rows_hit": 23,
+        "words_hit": 27,
+        "different_words_hit": 15
+      },
+      "controls": {
+        "absent": {
+          "f1_all_words": 0.05286764722986703,
+          "f1_content": 0.003371212121212121,
+          "matched_minus_control_all_words": 0.030239622359107377,
+          "matched_minus_control_content": 0.014912143412143418
+        },
+        "circular": {
+          "f1_all_words": 0.0667319165202268,
+          "f1_content": 0.006213980463980464,
+          "matched_minus_control_all_words": 0.016375353068747614,
+          "matched_minus_control_content": 0.012069375069375074
+        },
+        "frequency_prior": {
+          "f1_all_words": 0.028031966786223737,
+          "f1_content": 0.04134955322455322,
+          "matched_minus_control_all_words": 0.05507530280275067,
+          "matched_minus_control_content": -0.023066197691197683
+        },
+        "mean_prediction": {
+          "f1_all_words": 0.07837952211239146,
+          "f1_content": 0.002130952380952381,
+          "matched_minus_control_all_words": 0.004727747476582944,
+          "matched_minus_control_content": 0.016152403152403155
+        },
+        "shuffled": {
+          "f1_all_words": 0.06724474391102048,
+          "f1_content": 0.005490079365079365,
+          "matched_minus_control_all_words": 0.01586252567795393,
+          "matched_minus_control_content": 0.012793276168276174
+        },
+        "duration_matched": {
+          "f1_all_words": 0.07728847851670906,
+          "f1_content": 0.0066873355402767174,
+          "matched_minus_control_all_words": 0.00581879107226535,
+          "matched_minus_control_content": 0.01159601999307882
+        }
+      }
+    },
+    {
+      "point": "conditional_code12",
+      "checkpoint": {
+        "path": "artifacts/NCM-178/update_060000/validation400.json",
+        "sha256": "381f11adc4b0e7178f052c77901a0144bbf7dbea68142d390d3143887d9de032",
+        "generation_manifest_sha256": "79ade8b95ac5afb905dc62612763947396658c3f49c05648e0a8dd3d39f3e428",
+        "epoch": null,
+        "update": 60000
+      },
+      "matched": {
+        "f1_all_words": 0.08330521791854073,
+        "f1_content": 0.020220598845598844,
+        "rows_hit": 24,
+        "words_hit": 28,
+        "different_words_hit": 10
+      },
+      "controls": {
+        "absent": {
+          "f1_all_words": 0.1275534408422073,
+          "f1_content": 0.006052308802308802,
+          "matched_minus_control_all_words": -0.044248222923666564,
+          "matched_minus_control_content": 0.014168290043290042
+        },
+        "circular": {
+          "f1_all_words": 0.06880784390936698,
+          "f1_content": 0.0053612727142138905,
+          "matched_minus_control_all_words": 0.014497374009173752,
+          "matched_minus_control_content": 0.014859326131384954
+        },
+        "frequency_prior": {
+          "f1_all_words": 0.028031966786223737,
+          "f1_content": 0.04134955322455322,
+          "matched_minus_control_all_words": 0.05527325113231699,
+          "matched_minus_control_content": -0.021128954378954377
+        },
+        "mean_prediction": {
+          "f1_all_words": 0.07963069370954422,
+          "f1_content": 0.008241758241758242,
+          "matched_minus_control_all_words": 0.003674524208996513,
+          "matched_minus_control_content": 0.011978840603840602
+        },
+        "shuffled": {
+          "f1_all_words": 0.06475821589477496,
+          "f1_content": 0.007529761904761905,
+          "matched_minus_control_all_words": 0.018547002023765774,
+          "matched_minus_control_content": 0.012690836940836938
+        },
+        "duration_matched": {
+          "f1_all_words": 0.07349013635128519,
+          "f1_content": 0.0074491341991342,
+          "matched_minus_control_all_words": 0.009815081567255537,
+          "matched_minus_control_content": 0.012771464646464644
+        }
+      }
+    },
+    {
+      "point": "coarse_guidance14",
+      "checkpoint": {
+        "path": "artifacts/NCM-179/update_060000/validation400.json",
+        "sha256": "c23fac6dc1b76dff22dcac61ce16f3f2450be222660fdbc6c1605a82de14e4e1",
+        "generation_manifest_sha256": "a612eaea1b2760be46f98d15df87b46964f5d055c96f61040aadbe63484ab97b",
+        "epoch": null,
+        "update": 60000
+      },
+      "matched": {
+        "f1_all_words": 0.08244835705463054,
+        "f1_content": 0.02165313852813853,
+        "rows_hit": 23,
+        "words_hit": 27,
+        "different_words_hit": 12
+      },
+      "controls": {
+        "absent": {
+          "f1_all_words": 0.1275534408422073,
+          "f1_content": 0.006052308802308802,
+          "matched_minus_control_all_words": -0.04510508378757676,
+          "matched_minus_control_content": 0.015600829725829726
+        },
+        "circular": {
+          "f1_all_words": 0.06719006119646212,
+          "f1_content": 0.005389575702075702,
+          "matched_minus_control_all_words": 0.015258295858168416,
+          "matched_minus_control_content": 0.016263562826062825
+        },
+        "frequency_prior": {
+          "f1_all_words": 0.028031966786223737,
+          "f1_content": 0.04134955322455322,
+          "matched_minus_control_all_words": 0.0544163902684068,
+          "matched_minus_control_content": -0.019696414696414692
+        },
+        "mean_prediction": {
+          "f1_all_words": 0.05426627149435563,
+          "f1_content": 0.016161075036075036,
+          "matched_minus_control_all_words": 0.028182085560274905,
+          "matched_minus_control_content": 0.0054920634920634925
+        },
+        "shuffled": {
+          "f1_all_words": 0.06312136487138978,
+          "f1_content": 0.007696428571428572,
+          "matched_minus_control_all_words": 0.019326992183240757,
+          "matched_minus_control_content": 0.013956709956709955
+        },
+        "duration_matched": {
+          "f1_all_words": 0.0678880114240384,
+          "f1_content": 0.0068341609371021135,
+          "matched_minus_control_all_words": 0.014560345630592136,
+          "matched_minus_control_content": 0.014818977591036415
+        }
+      }
+    },
+    {
+      "point": "idf_lexical12",
+      "checkpoint": {
+        "path": "artifacts/NCM-183/update_060000/validation400.json",
+        "sha256": "67b4d0d0a1a7c3792a39f2dab4a9e4027ec870b0b4ccd7c96f6bc6c278292d98",
+        "generation_manifest_sha256": "67f51b0a9b269dac526cf4a5289bbbc3b8b6a016d1367f9846d34bf2b0d5353f",
+        "epoch": null,
+        "update": 60000
+      },
+      "matched": {
+        "f1_all_words": 0.08388243828396519,
+        "f1_content": 0.021309884559884557,
+        "rows_hit": 23,
+        "words_hit": 27,
+        "different_words_hit": 13
+      },
+      "controls": {
+        "absent": {
+          "f1_all_words": 0.1275534408422073,
+          "f1_content": 0.006052308802308802,
+          "matched_minus_control_all_words": -0.043671002558242106,
+          "matched_minus_control_content": 0.015257575757575755
+        },
+        "circular": {
+          "f1_all_words": 0.06901753332470632,
+          "f1_content": 0.0060671550671550665,
+          "matched_minus_control_all_words": 0.014864904959258865,
+          "matched_minus_control_content": 0.01524272949272949
+        },
+        "frequency_prior": {
+          "f1_all_words": 0.028031966786223737,
+          "f1_content": 0.04134955322455322,
+          "matched_minus_control_all_words": 0.05585047149774145,
+          "matched_minus_control_content": -0.020039668664668664
+        },
+        "mean_prediction": {
+          "f1_all_words": 0.05426627149435563,
+          "f1_content": 0.016161075036075036,
+          "matched_minus_control_all_words": 0.029616166789609558,
+          "matched_minus_control_content": 0.005148809523809521
+        },
+        "shuffled": {
+          "f1_all_words": 0.06921498350075134,
+          "f1_content": 0.006418650793650794,
+          "matched_minus_control_all_words": 0.014667454783213851,
+          "matched_minus_control_content": 0.014891233766233762
+        },
+        "duration_matched": {
+          "f1_all_words": 0.07339711909989177,
+          "f1_content": 0.006063958916900094,
+          "matched_minus_control_all_words": 0.010485319184073416,
+          "matched_minus_control_content": 0.015245925642984461
+        }
+      }
+    },
+    {
+      "point": "lexical20",
+      "checkpoint": {
+        "path": "artifacts/NCM-184/update_060000/validation400.json",
+        "sha256": "8d2b66e01f5d4ad9a1504e7e13cbc60511e9e5b48ca5aeacb5879c8442f9d6c6",
+        "generation_manifest_sha256": "55fb286a7db5b7511a129b68b008dffacc0894c62453c88841a1b3ac361a12df",
+        "epoch": null,
+        "update": 60000
+      },
+      "matched": {
+        "f1_all_words": 0.08284731907249761,
+        "f1_content": 0.02112238455988456,
+        "rows_hit": 25,
+        "words_hit": 28,
+        "different_words_hit": 11
+      },
+      "controls": {
+        "absent": {
+          "f1_all_words": 0.1275534408422073,
+          "f1_content": 0.006052308802308802,
+          "matched_minus_control_all_words": -0.044706121769709686,
+          "matched_minus_control_content": 0.015070075757575758
+        },
+        "circular": {
+          "f1_all_words": 0.0695011150544618,
+          "f1_content": 0.007623376623376623,
+          "matched_minus_control_all_words": 0.01334620401803581,
+          "matched_minus_control_content": 0.013499007936507938
+        },
+        "frequency_prior": {
+          "f1_all_words": 0.028031966786223737,
+          "f1_content": 0.04134955322455322,
+          "matched_minus_control_all_words": 0.05481535228627387,
+          "matched_minus_control_content": -0.02022716866466866
+        },
+        "mean_prediction": {
+          "f1_all_words": 0.05426627149435563,
+          "f1_content": 0.016161075036075036,
+          "matched_minus_control_all_words": 0.028581047578141977,
+          "matched_minus_control_content": 0.004961309523809524
+        },
+        "shuffled": {
+          "f1_all_words": 0.06511158151809342,
+          "f1_content": 0.00806547619047619,
+          "matched_minus_control_all_words": 0.01773573755440419,
+          "matched_minus_control_content": 0.01305690836940837
+        },
+        "duration_matched": {
+          "f1_all_words": 0.07000842539610808,
+          "f1_content": 0.0077022164926576694,
+          "matched_minus_control_all_words": 0.012838893676389532,
+          "matched_minus_control_content": 0.01342016806722689
+        }
+      }
+    },
+    {
+      "point": "idf_lexical20",
+      "checkpoint": {
+        "path": "artifacts/NCM-185/update_060000/validation400.json",
+        "sha256": "09f5b77b13d781649517f4525b55e3954fe22ef3a2f53481501082d2f2b5dc97",
+        "generation_manifest_sha256": "5778d4117f0546d2bd32e37d54d575b636b2c38651496b2f75862d71dd8b02d9",
+        "epoch": null,
+        "update": 60000
+      },
+      "matched": {
+        "f1_all_words": 0.08537266688404704,
+        "f1_content": 0.02096960678210678,
+        "rows_hit": 23,
+        "words_hit": 27,
+        "different_words_hit": 13
+      },
+      "controls": {
+        "absent": {
+          "f1_all_words": 0.1275534408422073,
+          "f1_content": 0.006052308802308802,
+          "matched_minus_control_all_words": -0.04218077395816025,
+          "matched_minus_control_content": 0.014917297979797978
+        },
+        "circular": {
+          "f1_all_words": 0.07017881369076882,
+          "f1_content": 0.007555555555555557,
+          "matched_minus_control_all_words": 0.01519385319327822,
+          "matched_minus_control_content": 0.013414051226551224
+        },
+        "frequency_prior": {
+          "f1_all_words": 0.028031966786223737,
+          "f1_content": 0.04134955322455322,
+          "matched_minus_control_all_words": 0.057340700097823306,
+          "matched_minus_control_content": -0.02037994644244644
+        },
+        "mean_prediction": {
+          "f1_all_words": 0.05426627149435563,
+          "f1_content": 0.016161075036075036,
+          "matched_minus_control_all_words": 0.031106395389691413,
+          "matched_minus_control_content": 0.004808531746031745
+        },
+        "shuffled": {
+          "f1_all_words": 0.06634393952569224,
+          "f1_content": 0.006121031746031747,
+          "matched_minus_control_all_words": 0.0190287273583548,
+          "matched_minus_control_content": 0.014848575036075035
+        },
+        "duration_matched": {
+          "f1_all_words": 0.07001941833635442,
+          "f1_content": 0.006063958916900094,
+          "matched_minus_control_all_words": 0.015353248547692627,
+          "matched_minus_control_content": 0.014905647865206685
+        }
+      }
+    }
+  ]
+}

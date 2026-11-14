@@ -1,0 +1,6 @@
+{
+  "at_utc": "2026-11-10T00:06:02.137153+00:00",
+  "reason": "Run identical numerical tests on allocated CPU; all inference requires afterok9320963. Preserve ordered endpoint wait and every scientific gate.",
+  "gpu_jobs_added": 0,
+  "preflight_job": 9320963
+}

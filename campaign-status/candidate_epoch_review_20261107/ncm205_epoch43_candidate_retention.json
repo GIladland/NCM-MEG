@@ -1,0 +1,83 @@
+{
+  "schema": "brainncm_development_candidate_retention_v1",
+  "candidate": "NCM-205 epoch43 update60845 native greedy",
+  "status": "SHORTLISTED_DEVELOPMENT_CANDIDATE",
+  "user_designated": "Register as a candidate, 2026-11-07",
+  "role": "POSTHOC_DEVELOPMENT_SHORTLIST_NOT_FINAL_TEST_OR_SCIENTIFIC_PROMOTION",
+  "population": {
+    "name": "historical development400",
+    "rows": 400,
+    "exposure": "HISTORICALLY_EXPOSED_POSTHOC_EPOCH_TRAJECTORY",
+    "final_test_opened": false
+  },
+  "model_decoder": {
+    "experiment": "NCM-205 clean direct continuation",
+    "epoch": 43,
+    "update": 60845,
+    "decoder": "native greedy"
+  },
+  "retention": {
+    "generation_path": "artifacts/NCM-205/held_full_400_epoch_043.json",
+    "generation_sha256": "ba174e262ab6e5a565c335ca698eca9b9c1e1b0a12555b0bd20ca719c5e41745",
+    "checkpoint_availability": "Saved generations and scores retained; no separate exact epoch43 weight export retained."
+  },
+  "matched_vs_shuffled": {
+    "content_f1": {
+      "matched": 0.01610754033548151,
+      "shuffled": 0.004720238095238095,
+      "uplift": 0.011387302240243415
+    },
+    "all_word_f1": {
+      "matched": 0.07109521376199603,
+      "shuffled": 0.05698076140473574,
+      "uplift": 0.01411445235726029
+    },
+    "correct_content_overlap": {
+      "matched_tokens": 25,
+      "shuffled_tokens": 7,
+      "matched_distinct_types": 15,
+      "shuffled_distinct_types": 5,
+      "matched_hit_rows": 25,
+      "shuffled_hit_rows": 7
+    },
+    "correct_all_word_overlap": {
+      "matched_tokens": 281,
+      "shuffled_tokens": 225,
+      "matched_distinct_types": 42,
+      "shuffled_distinct_types": 33
+    }
+  },
+  "matched_content_words": {
+    "holmes": 7,
+    "said": 3,
+    "door": 2,
+    "end": 2,
+    "coincidence": 1,
+    "doubt": 1,
+    "feet": 1,
+    "handed": 1,
+    "head": 1,
+    "one": 1,
+    "open": 1,
+    "see": 1,
+    "sherlock": 1,
+    "thin": 1,
+    "way": 1
+  },
+  "collapse": {
+    "unique_sentences": 204,
+    "effective_modes": 88.46080565372118,
+    "top_sentence_share": 0.185,
+    "adjacent_repeat_row_fraction": 0.3125,
+    "empty_fraction": 0.0
+  },
+  "candidate_reason": "Best exact recovered-content coverage among the current registered clean shortlist: 25 hit rows, 25 overlap tokens and 15 distinct overlap types, with positive matched-versus-shuffled uplift in both F1 measures.",
+  "tradeoff": "Substantially more output collapse and adjacent repetition than NCM-206, and the exact epoch checkpoint is unavailable.",
+  "reporting_policy": {
+    "foreground": "matched versus shuffled/circular generation, both F1 measures, collapse, exact recovered vocabulary, and qualitative event recovery",
+    "lexical_reference": "A fixed word-frequency output may remain in complete registered records but is not foregrounded or interpreted as a generative model control."
+  },
+  "formal_scientific_pass": false,
+  "new_generation": false,
+  "new_training": false
+}

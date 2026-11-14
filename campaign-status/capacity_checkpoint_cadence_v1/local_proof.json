@@ -1,0 +1,12 @@
+{
+  "status": "PASSED",
+  "tests": 6,
+  "same_final_model_tensors": true,
+  "same_optimizer_and_lr_scheduler": true,
+  "same_python_numpy_torch_rng_states": true,
+  "mandatory_periodic_evaluation_endpoint_writes_preserved": true,
+  "new_writer_retains_no_model_or_optimizer_state": true,
+  "original_scientific_trainers_modified": false,
+  "scope": "Only capacity checkpoint disk writes; no data-loader, optimizer, model, loss, gate or budget change.",
+  "fresh_output_root_boundary": "PASSED; proof files do not precreate the scientific output root"
+}

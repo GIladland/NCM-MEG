@@ -1,0 +1,21 @@
+{
+  "status": "PASSED",
+  "tests": "17 passed: clean_direct80 and originalclean_direct_extension",
+  "checks": [
+    "80 epochs=113200updates; extra28300",
+    "Original60000 LRhorizon/minimum.1 preserved",
+    "Exact parent optimizer/RNG state, epoch60/cursor0 and immutable parent bytes",
+    "Reject wrong lineage, partial epoch and beyond80 states",
+    "Generated kernel identical except stage and duration validator"
+  ],
+  "source_sha256": {
+    "scripts/clean_direct80_support.py": "c27ed69159973f3da42e7a9c0ee99013169b366443e18672a75795b148e8c557",
+    "scripts/run_clean_direct80.py": "c207f623d43bff237fbd84a6d4e622add7e6c76d35a4340b8c8d0ab6e7fb450b",
+    "scripts/register_clean_direct80.py": "8d4a84107884c401e4e92166c8650e3251fc66e6f1e61cdf46ef6652556575d0",
+    "scripts/submit_clean_direct80.py": "f7ec4935c490f50beb17c6cac8c9208baafda40eff5600af5852b0dcf2a0059e",
+    "scripts/watch_clean_direct80.py": "6697b770d3f2f855046bb4bce085eff41bd434f3ec67c5488540dd3eb97b4896",
+    "submit-jobs/clean_direct80.sbatch": "5d6021b6292d68a7e002ab33f9b49c8d678c97c1a2a8d69a4ee7ed5eebc460fc",
+    "tests/test_clean_direct80.py": "8600c7c4f970457d821bb25af227d4550e1a6b1a7f51fc074d7bd82a0df844aa"
+  },
+  "protected_data_opened": false
+}

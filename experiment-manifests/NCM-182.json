@@ -1,0 +1,42 @@
+{
+  "schema": "brainncm_experiment_v1",
+  "experiment_id": "NCM-182",
+  "status": "REGISTERED",
+  "registration_date": "2026-11-04T13:42:20.455165+00:00",
+  "stage": "scorer-only-all-word-instantiations",
+  "user_authorization": "User requests each of the11 matched words and all its instantiations.",
+  "principal_change": "Descriptive complete word-use audit of frozen expanded lexical60k, without new generation or selection.",
+  "sources": {
+    "scripts/audit_lexical60k_words.py": "98f681764d22e56c5fa8f37e0f30e0d9d51b3ea2f0bd200747a2a2d3fc40fbac",
+    "brainncm/strict_content_words.py": "576e7f52b475b7dbca1267616103ce8dbae5c74db35438628db291775ba3624c"
+  },
+  "fixed_inputs": {
+    "artifacts/NCM-175/update_060000/validation400.json": "d60bdf92456c545a90d9722b527621bc09bb7d248869d822b9a25f981edaf0dc",
+    "artifacts/NCM-137/update_060000/validation400.json": "3ca781e26894955e0d14eb8556cdcfd92924923458e6543392fdf5b0c367fdcf",
+    "artifacts/NCM-172/result.json": "2fea8d6b1a1cd5517d2ce811d9b1830a62025ad5afecf9c048a7aafd5f290dab"
+  },
+  "panel": "artifacts/NCM-175/update_060000/validation400.json",
+  "original_lexical_panel": "artifacts/NCM-137/update_060000/validation400.json",
+  "generation_manifest_sha256": "5dd9442ef85145979d3cb41248eeb6f50f4664b83a90840987e1f49f6fba88ca",
+  "primary_metric": "Original generated strict contentF1 unchanged; literal multiset matches reconcile11 types/30 tokens/26 rows.",
+  "completion_gate": "Every credited instance, every generated use including false positives, every eligible reference use including misses, all original controls plus duration control. Complete400 denominator.",
+  "controls": [
+    "matched",
+    "circular",
+    "shuffled",
+    "absent",
+    "mean_prediction",
+    "frequency_prior",
+    "duration_matched"
+  ],
+  "trainable_parameters": [],
+  "optimizer": null,
+  "wandb": {
+    "entry_role": "disabled",
+    "reason": "Scorer-only word audit; no smoke/scorer entry."
+  },
+  "artifact_root": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-182",
+  "final_test_opened": false,
+  "no_exact_generation": true,
+  "test_lock_state": "LOCKED_UNAVAILABLE"
+}

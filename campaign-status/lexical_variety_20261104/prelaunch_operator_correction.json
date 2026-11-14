@@ -1,0 +1,6 @@
+{
+  "registered_at_utc": "2026-11-04T13:56:32.933149+00:00",
+  "old_attempt": "Source/data preflight passed; live scontrol lookup of completed margin9224145 failed because Slurm purged the completed job. No jobs submitted, no controller or scientific mutation occurred.",
+  "correction": "Verify terminal completion from sacct COMPLETED0:0 and matching60000 result/manifest. Treat completed resource predecessor as fulfilled; omit a physical edge to an already-purged job. Scientific lineage, model sources, gates and budgets unchanged.",
+  "preserved_originals": "prelaunch_operator_v1/"
+}

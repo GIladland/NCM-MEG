@@ -1,0 +1,19 @@
+{
+  "registered_at_utc": "2026-11-10T08:46:57.921307+00:00",
+  "experiment_id": "NCM-261",
+  "job_id": 9328741,
+  "command": [
+    "sbatch",
+    "--clusters=htc",
+    "--hold",
+    "--parsable",
+    "submit-jobs/principled_assets.sbatch"
+  ],
+  "manifest_sha256": "db0ed21cfe4eda2f4f3009c537522da01ea9e2127db5d740c6290d9ba3f29b6f",
+  "held_state": "JobId=9328741 JobName=NCM261_principled_assets UserId=glandau(7962) GroupId=internal(1001) MCS_label=N/A Priority=0 Nice=0 Account=engs-pnpl QOS=standard JobState=PENDING Reason=JobHeldUser Dependency=(null) Requeue=1 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=04:00:00 TimeMin=N/A SubmitTime=2026-11-10T08:46:57 EligibleTime=Unknown AccrueTime=Unknown StartTime=Unknown EndTime=Unknown Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-10T08:46:57 Partition=short AllocNode:Sid=arc-login02:1253553 ReqNodeList=(null) ExcNodeList=(null) NodeList=(null) NumNodes=1 NumCPUs=4 NumTasks=1 CPUs/Task=4 ReqB:S:C:T=0:0:*:* TRES=cpu=4,mem=16G,node=1,billing=4 Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=4 MinMemoryNode=16G MinTmpDiskNode=0 Features=cpu&os:redhat9&os_version:9.4&os_flavour:AlmaLinux&cpu DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) Network=(null) Command=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/principled_assets.sbatch WorkDir=/data/engs-pnpl/glandau/BrainNCM StdErr=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM261_principled_assets-9328741.err StdIn=/dev/null StdOut=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM261_principled_assets-9328741.out Power= NtasksPerTRES:0\n",
+  "GPUs": 0,
+  "global_GPU_width": 0,
+  "released": true,
+  "final_test_opened": false,
+  "state_after_release": "JobId=9328741 JobName=NCM261_principled_assets UserId=glandau(7962) GroupId=internal(1001) MCS_label=N/A Priority=1714 Nice=0 Account=engs-pnpl QOS=standard JobState=PENDING Reason=None Dependency=(null) Requeue=1 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=04:00:00 TimeMin=N/A SubmitTime=2026-11-10T08:46:57 EligibleTime=Unknown AccrueTime=Unknown StartTime=Unknown EndTime=Unknown Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-10T08:46:57 Partition=short AllocNode:Sid=arc-login02:1253553 ReqNodeList=(null) ExcNodeList=(null) NodeList=(null) NumNodes=1 NumCPUs=4 NumTasks=1 CPUs/Task=4 ReqB:S:C:T=0:0:*:* TRES=cpu=4,mem=16G,node=1,billing=4 Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=4 MinMemoryNode=16G MinTmpDiskNode=0 Features=cpu&os:redhat9&os_version:9.4&os_flavour:AlmaLinux&cpu DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) Network=(null) Command=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/principled_assets.sbatch WorkDir=/data/engs-pnpl/glandau/BrainNCM StdErr=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM261_principled_assets-9328741.err StdIn=/dev/null StdOut=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM261_principled_assets-9328741.out Power= NtasksPerTRES:0\n"
+}

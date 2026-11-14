@@ -1,0 +1,29 @@
+{
+  "family": "O3072",
+  "jobs": [
+    {
+      "job_id": 9329370,
+      "experiment_id": "NCM-270",
+      "end_update": 2,
+      "attempt": 1,
+      "command": [
+        "sbatch",
+        "--clusters=htc",
+        "--hold",
+        "--parsable",
+        "--job-name=PNT_O3072_s82_smoke_2_a1",
+        "--time=00:45:00",
+        "--export=ALL,PNT_MANIFEST=experiment-manifests/NCM-270.json,PNT_END=2",
+        "submit-jobs/principled_model.sbatch"
+      ],
+      "released": true,
+      "global_GPU_jobs_held": [
+        "9329368",
+        "9329370"
+      ],
+      "controller_job_id": 9329373
+    }
+  ],
+  "events": [],
+  "status": "SCHEDULED"
+}

@@ -1,0 +1,19 @@
+{
+  "authorization": "2026-11-02 user requests reliable overnight execution and useful experiments",
+  "classification": "HARDWARE_MATCHED_EXACT_REPLAY_DIAGNOSTIC",
+  "parent_runtime_gpu": "NVIDIA H100 NVL",
+  "failed_replay_gpu": "Quadro RTX 8000",
+  "hardware_difference_confirmed": true,
+  "hardware_cause_of_mismatch_confirmed": false,
+  "manifest_sha256": "e82207845a1c3195be670f8522516f53be0567eea635546dae969c67fc12ff73",
+  "scientific_configuration_changed": false,
+  "exact_scale0_gate_retained": true,
+  "standard_qos": true,
+  "scheduler_constraint": "gpu_sku:H100&gpu_mem:94GB&os:redhat9&os_version:9.4&os_flavour:AlmaLinux",
+  "execution_lane": "after prefix10 epoch20; before suffix10 smoke",
+  "failed_artifacts_to_preserve": "artifacts/NCM-127-failed-job9224151",
+  "guidance_grid": [0.0, 0.5, 1.0, 2.0],
+  "primary_scale": 1.0,
+  "wandb_identity_changed": false,
+  "final_test_opened": false
+}

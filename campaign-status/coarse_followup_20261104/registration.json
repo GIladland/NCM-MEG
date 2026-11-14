@@ -1,0 +1,19 @@
+{
+  "registered_at_utc": "2026-11-04T07:27:59.510720+00:00",
+  "user_authorization": "Continue coarse-code experiments and prevent collapse; manage existing registered runs to completion.",
+  "classification": "Two frozen single-change decoding arms and complete comparison; no new training or test access",
+  "manifest_sha256": {
+    "178": "79ade8b95ac5afb905dc62612763947396658c3f49c05648e0a8dd3d39f3e428",
+    "179": "a612eaea1b2760be46f98d15df87b46964f5d055c96f61040aadbe63484ab97b",
+    "180": "5d4fd18e9308b3576be3404da2e31a77b9021df727834bec374af59e6dc57b7e",
+    "181": "9c8025bd26d526864b39880e22fd2b1a827f24d9076dcc039984064a80e90946"
+  },
+  "submitter_sha256": "d7ce08fe784c3a69bbe02af2105ea5e63b39a9c4c3ecfbcc046335a003cc9768",
+  "gpu_protocol": "Inherit terminal margin60000 lane via afterok;3h first attempt and one serial3h infrastructure-only retry/skip. Four campaign GPUs maximum. Original lanes/budgets untouched.",
+  "gates": "Original fitted parent prerequisites and full source/data preflight; fresh32 training-only candidate/decision reload before development construction; fixed original12 anchor equality and score agreement1e-4; zero coarse guidance equals originalCFG1; final frozen parent checksum.",
+  "reporting": "All400/all7 controls;71/329 diagnostic only;22-point semantic/overlap/WER report,12/14 availability, existing actual-arm W&B entries only.",
+  "new_optimizer_updates": 0,
+  "final_test_opened": false,
+  "focused_tests_passed": 4,
+  "observer_renewal": "Eight additional serial bounded CPU-only windows, unchanged recovery/metric/collapse sources, original two exact training-recovery retries, new receipt directory only. No duplicate live observer allowed."
+}

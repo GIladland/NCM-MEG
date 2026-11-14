@@ -1,0 +1,144 @@
+{
+  "artifact_root": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-127",
+  "baseline": "NCM-069 deterministic epoch50/update70750 decoded with ordinary greedy soft-prefix generation (CFG scale 0).",
+  "campaign": "soft_prefix_cfg_epoch50_v1",
+  "completion_gate": {
+    "all_six_conditions_per_scale": true,
+    "guidance_scales": [0.0, 0.5, 1.0, 2.0],
+    "primary_scale": 1.0,
+    "scale0_exact_parent_output_replay": true,
+    "validation400_rows": 400,
+    "validation94_rows": 94
+  },
+  "controls": [
+    "matched",
+    "within-recording circular",
+    "within-recording seeded shuffled",
+    "absent MEG",
+    "training-mean MEG prediction",
+    "training-frequency lexical prior"
+  ],
+  "data": {
+    "assets": "/data/engs-pnpl/glandau/elf-cache/pbd001_simple_sentence_meg2sem_20261018",
+    "evaluation_role": "historically exposed development diagnostic only",
+    "final_test_opened": false,
+    "train_rows_used_only_for_prediction_mean_and_frequency_control": 11315,
+    "validation400_rows": 400,
+    "validation94_definition": "Sherlock1 sessions11/12 exact 94-row subset"
+  },
+  "decoding": {
+    "guidance_formula": "conditional + scale * level_fraction * (conditional - absent)",
+    "guidance_scales": [0.0, 0.5, 1.0, 2.0],
+    "level_fraction": "level_index / (number_of_levels - 1), matching released NCM",
+    "primary_scale": 1.0,
+    "sampling": "greedy argmax at every level",
+    "target_codes_or_text_as_generation_inputs": false
+  },
+  "development_challenge": {
+    "direct_epoch44_collapse_effective_modes": 168.187197432887,
+    "direct_epoch44_different_words_hit": 17,
+    "direct_epoch44_f1_content": 0.015223861442396916,
+    "direct_epoch44_rows_hit": 24,
+    "direct_epoch44_words_hit": 29,
+    "interpretation": "Descriptive challenge only; the causal CFG comparison is primary scale1 versus scale0 on the identical epoch50 state."
+  },
+  "experiment_id": "NCM-127",
+  "frozen_parameter_groups": [
+    "NCM-069 epoch50 conformer",
+    "NCM-069 epoch50 ADASoftPrefix bridge",
+    "NCM-069 epoch50 NCM transformer",
+    "NCM-034/XSum VQ tokenizer and decoder"
+  ],
+  "parents": {
+    "cfg_implementation": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/brainncm/soft_prefix_cfg.py",
+      "sha256": "f7c6d0346c8ee016e65e6aff35135074b16f8d184c56f4b90c4edd2c480a90e5"
+    },
+    "evaluator": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/scripts/evaluate_soft_prefix_cfg.py",
+      "sha256": "4922f9f0033894f42d85550a9fdda00bf2996da03b1415faa5f16a58e4337d38"
+    },
+    "launcher": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/evaluate_soft_prefix_cfg.sbatch",
+      "sha256": "ead792986405535df4b2c3f9895244f712d33e62d338a9fa97459e0fa8783ea4"
+    },
+    "ncm034_epoch20": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-034/epoch_020.pt",
+      "sha256": "909f2301b4b93c68fa0126fda3af6f1d3648a9a90ba71bed9e4ea58e26abd820"
+    },
+    "ncm069_epoch50_outputs": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-069/held_full_400_epoch_050.json",
+      "sha256": "fd154e850088662a7decf2d52cb72af471634d2510fc8c1ed522957b95509ca8"
+    },
+    "ncm069_epoch50_resume": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-069/resume.pt",
+      "sha256": "c02fbd4ff23c7d27ef12a2dc8b1855f9606e0a665619dc347131b619b682f4b5"
+    },
+    "ncm069_manifest": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/experiment-manifests/NCM-069.json",
+      "sha256": "9314708827660e3e9329e179c46498c84516913bc66de06a0f77a89b4a56d40b"
+    },
+    "stage0_ready": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-046/READY.json",
+      "sha256": "99a6ebf5f3bd0d22e5d0fe73db4dfb98f02addc79fc7d1fa99f747a9876bd504"
+    },
+    "soft_prefix_base": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/brainncm/soft_prefix.py",
+      "sha256": "bf1dfb65c73a53adce02c11922ab59882a2107356c74aa3245cf9aa4b858ab6b"
+    },
+    "wandb_contract": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/brainncm/wandb_validation_contract.py",
+      "sha256": "32338e7b6b7305a45c101abac580d78dabf66fabb6e624ee66ee4a6c15a4f352"
+    },
+    "wandb_decoding_contract": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/brainncm/wandb_decoding_sensitivity_contract.py",
+      "sha256": "1304ea6d6f9e937d5addd486804dc83b74fe82e991218097d40409683369a12b"
+    },
+    "xsum_manifest": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/xsum/manifest.json",
+      "sha256": "3289533d75e6422343ac03b0ca5222e00194e2371f62b49d8b3248029d47717a"
+    }
+  },
+  "primary_metric": {
+    "name": "validation400 generated strict content-word F1 at CFG scale1 relative to the strongest registered control",
+    "secondary_causal_comparison": "scale1 minus scale0 on the identical epoch50 checkpoint"
+  },
+  "principal_change": "Apply level-annealed classifier-free guidance during continuous-MEG-prefix decoding; model weights and all data are frozen.",
+  "question": "Does subtracting the NCM-069 null-condition language prior improve literal content and collapse on the exposed validation400 panel?",
+  "registered_utc": "2026-10-31T14:55:00Z",
+  "resources": {
+    "evaluation_batch_size": 8,
+    "gpu_count": 1,
+    "memory": "32G",
+    "num_workers": 4,
+    "prediction_batch_size": 16,
+    "scale0_replay_batch_size": 16,
+    "time_limit": "04:00:00"
+  },
+  "schema": "brainncm_experiment_v1",
+  "seeds": {
+    "decoding": "deterministic greedy",
+    "parameter_seed": 82,
+    "permutation_seed": 82
+  },
+  "selection_rule": "Scale1 is primary prospectively. Scale0 is a replay control; scales0.5 and2.0 are fixed sensitivity checks and do not select a winner.",
+  "stage": "decoding-only-cfg-grid",
+  "test_lock_state": "NO_PROSPECTIVE_FINAL_TEST_ASSIGNED",
+  "trainable_parameter_groups": [],
+  "user_authorization": "2026-10-31: queue classifier-free MEG guidance experiment and continue tracking active experiments.",
+  "wandb": {
+    "entity": "giladland-university-of-oxford",
+    "entry_role": "shared_experiment_run",
+    "experiment_key": "direct_epoch50_soft_prefix_cfg_s82",
+    "group": "ncm095-unified-validation-trajectories",
+    "phase": "decoding_sensitivity",
+    "project": "Principled_BrainNCM",
+    "publish_gate_trajectory": false,
+    "resume": "allow_exact_identity_only",
+    "run_id": "ncm127-direct-epoch50-soft-prefix-cfg-s82",
+    "run_name": "Direct epoch50 | soft-prefix CFG | seed82",
+    "schema": "validation400_simple_v1",
+    "trajectory_frequency": "fixed_cfg_scale_grid",
+    "trajectory_panel": "validation400"
+  }
+}

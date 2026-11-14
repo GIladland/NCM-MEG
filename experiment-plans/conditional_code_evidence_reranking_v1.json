@@ -1,0 +1,21 @@
+{
+  "status": "PROPOSED_NOT_REGISTERED_NOT_LAUNCHED",
+  "date": "2026-11-04",
+  "question": "Can conditional code evidence retain the expanded-pool content gain while reducing generic shared outputs?",
+  "baseline": "NCM-175 frozen60k expanded12-proposal lexical selector; retain NCM-137 original4 lexical selector and direct44 as comparators.",
+  "principal_change": "Replace the absolute generated-code likelihood contribution with its matched-condition minus training-mean-condition likelihood for the same self-generated candidate codes. Preserve proposal pool, lexical term, repetition term, weights and ties.",
+  "existing_behavior_not_a_new_idea": "The current lexical term already subtracts training-mean predicted word logits. This proposal concerns the code-likelihood term, not repeating the existing lexical subtraction.",
+  "requirements_before_registration": [
+    "Audit frozen candidate-code identities and implement likelihood scoring without reference text, reference ADA or target VQ codes.",
+    "Specify all-level generated-code scoring and normalization exactly; establish equivalence to the existing absolute code score on training-only replay where applicable.",
+    "Freeze source, parent/pool/data hashes, controls, completion budget, W&B identity, trainable parameter groups (none), and one principal change before launch.",
+    "Require32 training-only all-condition save/reload replay before any development scoring."
+  ],
+  "evaluation": "All400 exposed-development rows and all original controls plus duration-matched mapping. Fixed71/329 are scorer-only diagnostics, never training, sampling, prompts, calibration or reference-based selection inputs.",
+  "selection_endpoint": "Generated strict contentF1 relative to strongest registered control; retain matched rows/tokens/types, repeated-output concentration, adjacent repetition, BERTScore uplift, BLEU/ROUGE/wordF1 and every zero outcome.",
+  "availability_limit": "Expanded matched candidates contain strict content hits on only2/71; reranking alone cannot produce content absent from the pool.",
+  "alternative_if_proposal_limited": "Register a separate coarse-conditioning change, after a training-only short-window capacity audit and completion of the existing masked-normalization and decoder experiments. Do not combine it with the ranking change.",
+  "scientific_jobs_submitted": 0,
+  "optimizer_updates": 0,
+  "final_test_opened": false
+}

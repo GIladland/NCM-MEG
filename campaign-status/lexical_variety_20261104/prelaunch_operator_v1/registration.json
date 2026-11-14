@@ -1,0 +1,22 @@
+{
+  "registered_at_utc": "2026-11-04T13:52:33.308201+00:00",
+  "user_authorization": "Implement more ideas to expand correctly matched word variety of lexical60k, with complete11-word instantiation audit.",
+  "manifest_sha256": {
+    "183": "67f51b0a9b269dac526cf4a5289bbbc3b8b6a016d1367f9846d34bf2b0d5353f",
+    "184": "55fb286a7db5b7511a129b68b008dffacc0894c62453c88841a1b3ac361a12df",
+    "185": "5778d4117f0546d2bd32e37d54d575b636b2c38651496b2f75862d71dd8b02d9",
+    "186": "907526b6f4b0f8797396e8515f5988bfe71512f352631f3dea8d4ca2c3da20ad",
+    "187": "d06ac38d18c5b45e90e84a08cee5fe56ff3ee86f96fbccf082fc02fbf4575b5c"
+  },
+  "submitter_sha256": "6a1a8960b943c3a9a7156e10c7ee8535259e40c0fe5e21b8eabfdb75a811f2ea",
+  "factorial": "Original17512 ordinary is baseline;183 IDF12,184 ordinary20,185 IDF20. Two factors and one principal change per arm relative to its specified comparator.",
+  "new_optimizer_updates": 0,
+  "gpu_protocol": "Inherit completed terminal margin lane; one3h shared allocation plus one serial3h infra-only retry/skip, maximum4 campaign GPUs; all other budgets and scientific gates retained.",
+  "gates": "Full parent/source/data preflight;32 training-only all-condition candidate/decision reload; old generator/ranks/anchors/uniform scores identical; training-only IDF weights saved/reloaded before development; cached score tolerance1e-4; final parent checksum.",
+  "word_audit_separation": "NCM182 diagnostic words/instances are never imported by generation or used to fit weight vectors; IDF uses entire original training vocabulary.",
+  "observation_handoff": "Hold pending windows; pause only CPU observation; edit recovery/metric ledgers under existing lock; resume original remaining windows.",
+  "controls": "All6 original and frozen172 duration map;400/71/329 with every negative/zero, matched types and separate sentence modes/repetition; no final-test access.",
+  "wandb": "One actual full400 entry per arm; no smoke/scorer entry. Native simple names retained; BERT/BLEU/ROUGE fields published and read back after full comparison.",
+  "focused_tests_passed": 5,
+  "final_test_opened": false
+}

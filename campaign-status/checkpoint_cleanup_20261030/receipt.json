@@ -1,0 +1,1189 @@
+{
+  "schema": "brainncm_checkpoint_cleanup_v1",
+  "created_utc": "2026-10-30T16:49:27.749724+00:00",
+  "authorization": "User: clean all checkpoints other than our baselines",
+  "scope": "/data/engs-pnpl/glandau/BrainNCM/artifacts",
+  "queue": "9209393|NCM088_pooled5s_e50|PENDING|(Dependency)\n9209392|NCM088_pooled5s_e47|PENDING|(Dependency)\n9209391|NCM088_pooled5s_e44|PENDING|(Dependency)\n9209390|NCM088_pooled5s_e41|PENDING|(Dependency)\n9209389|NCM088_pooled5s_e38|PENDING|(Dependency)\n9209388|NCM088_pooled5s_e35|PENDING|(Dependency)\n9209387|NCM088_pooled5s_e32|PENDING|(Dependency)\n9209386|NCM088_pooled5s_e29|PENDING|(Dependency)\n9185442|ncm011_full_pipe|PENDING|(DependencyNeverSatisfied)\n9177673|pbd056_textelf|PENDING|(DependencyNeverSatisfied)\n9177581|pbd055_report|PENDING|(Dependency)\n9177580_[0-2]|pbd055_eval|PENDING|(DependencyNeverSatisfied)\n9209385|NCM088_pooled5s_e26|RUNNING|htc-g011\n9207280|NCM094_temporal_prefix_e50|RUNNING|htc-g011\n9211669|NCM120_indicator_60000|PENDING|(Dependency)\n9211668|NCM120_indicator_55000|PENDING|(Dependency)\n9211667|NCM120_indicator_50000|PENDING|(Dependency)\n9211666|NCM120_indicator_45000|PENDING|(Dependency)\n9211665|NCM120_indicator_40000|PENDING|(Dependency)\n9211664|NCM120_indicator_35000|PENDING|(Dependency)\n9211663|NCM120_indicator_30000|PENDING|(Dependency)\n9211662|NCM120_indicator_25000|PENDING|(Dependency)\n9211661|NCM120_indicator_20000|PENDING|(Dependency)\n9211660|NCM120_indicator_15000|PENDING|(Dependency)\n9211659|NCM120_indicator_10000|PENDING|(Dependency)\n9211658|NCM120_indicator_5000|PENDING|(Dependency)\n9211657|NCM119_indicator_capacity32|PENDING|(Dependency)\n9211656|NCM118_indicator_capacity4|PENDING|(DependencyNeverSatisfied)\n9211654|NCM116_interleaved_60000|PENDING|(Dependency)\n9211653|NCM116_interleaved_55000|PENDING|(Dependency)\n9211652|NCM116_interleaved_50000|PENDING|(Dependency)\n9211651|NCM116_interleaved_45000|PENDING|(Dependency)\n9211650|NCM116_interleaved_40000|PENDING|(Dependency)\n9211649|NCM116_interleaved_35000|PENDING|(Dependency)\n9211648|NCM116_interleaved_30000|PENDING|(Dependency)\n9211647|NCM116_interleaved_25000|PENDING|(Dependency)\n9211646|NCM116_interleaved_20000|PENDING|(Dependency)\n9211645|NCM116_interleaved_15000|PENDING|(Dependency)\n9211644|NCM116_interleaved_10000|PENDING|(Dependency)\n9211643|NCM116_interleaved_5000|PENDING|(Dependency)\n9211642|NCM115_interleaved_capacity32|PENDING|(Dependency)\n9211641|NCM114_interleaved_capacity4|PENDING|(DependencyNeverSatisfied)\n9209426|NCM107_suffix10_only_e20|PENDING|(Dependency)\n9209425|NCM107_suffix10_only_e15|PENDING|(Dependency)\n9209424|NCM107_suffix10_only_e10|PENDING|(Dependency)\n9209423|NCM107_suffix10_only_e5|PENDING|(Dependency)\n9209422|NCM106_suffix10_only_capacity32|PENDING|(Dependency)\n9209421|NCM105_suffix10_only_capacity4|PENDING|(Dependency)\n9209420|NCM104_suffix10_only_smoke|PENDING|(Dependency)\n9209419|NCM103_prefix10_only_e20|PENDING|(Dependency)\n9209418|NCM103_prefix10_only_e15|PENDING|(Dependency)\n9209417|NCM103_prefix10_only_e10|PENDING|(Dependency)\n9209412|NCM099_meg_margin_e20|PENDING|(Dependency)\n9209411|NCM099_meg_margin_e15|PENDING|(Dependency)\n9209410|NCM099_meg_margin_e10|PENDING|(Dependency)\n9199990|NCM-038_direct_t5|PENDING|(Priority)\n9200032|NCM-028_transformer|PENDING|(Priority)\n9200031|NCM-024_bridge|PENDING|(Priority)\n9200237|NCM-032_full_stack|PENDING|(Priority)\n9200768|NCM-042_contrastive|PENDING|(Priority)\n9209749|NCM095_sync_pool_e50|PENDING|(Dependency)\n9209748|NCM095_sync_pool_e47|PENDING|(Dependency)\n9209747|NCM095_sync_pool_e44|PENDING|(Dependency)\n9209746|NCM095_sync_pool_e41|PENDING|(Dependency)\n9209745|NCM095_sync_pool_e38|PENDING|(Dependency)\n9209744|NCM095_sync_pool_e35|PENDING|(Dependency)\n9209743|NCM095_sync_pool_e32|PENDING|(Dependency)\n9209742|NCM095_sync_pool_e29|PENDING|(Dependency)\n9209741|NCM095_sync_pool_e26|PENDING|(Dependency)\n9209357|NCM095_sync_prefix_e50|PENDING|(Dependency)\n",
+  "preserve": [
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-034/epoch_020.pt",
+      "bytes": 701049710,
+      "mtime_ns": 1793098703620765360,
+      "inode": 9229363937232962630,
+      "device": 76,
+      "links": 1,
+      "reasons": [
+        "NCM-069.json:parents",
+        "NCM-088.json:parents",
+        "NCM-094.json:parents",
+        "NCM-099.json:parents",
+        "NCM-103.json:parents",
+        "NCM-104.json:parents",
+        "NCM-105.json:parents",
+        "NCM-106.json:parents",
+        "NCM-107.json:parents",
+        "NCM-114.json:parents",
+        "NCM-115.json:parents",
+        "NCM-116.json:parents",
+        "NCM-118.json:parents",
+        "NCM-119.json:parents",
+        "NCM-120.json:parents"
+      ]
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-034/resume.pt",
+      "bytes": 1501446059,
+      "mtime_ns": 1793098715643574546,
+      "inode": 9229363937232963000,
+      "device": 76,
+      "links": 1,
+      "reasons": [
+        "NCM-050.json:parents"
+      ]
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-050/epoch_040.pt",
+      "bytes": 701049710,
+      "mtime_ns": 1793190137733496194,
+      "inode": 9229363894286290525,
+      "device": 76,
+      "links": 1,
+      "reasons": [
+        "best reusable legacy baseline snapshot"
+      ]
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-050/epoch_050.pt",
+      "bytes": 701049710,
+      "mtime_ns": 1793221133495322404,
+      "inode": 9229363894295466817,
+      "device": 76,
+      "links": 1,
+      "reasons": [
+        "legacy fixed endpoint model"
+      ]
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-050/resume.pt",
+      "bytes": 1501801579,
+      "mtime_ns": 1793221142261083723,
+      "inode": 9229363894294790458,
+      "device": 76,
+      "links": 1,
+      "reasons": [
+        "legacy baseline full state"
+      ]
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-055/resume.pt",
+      "bytes": 1283374916,
+      "mtime_ns": 1793282927332722048,
+      "inode": 9229363911462536035,
+      "device": 76,
+      "links": 1,
+      "reasons": [
+        "NCM-069.json:lineage_parent"
+      ]
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-069/resume.pt",
+      "bytes": 1283395332,
+      "mtime_ns": 1793299663782228272,
+      "inode": 9229363932928023043,
+      "device": 76,
+      "links": 1,
+      "reasons": [
+        "retained direct baseline lineage endpoint"
+      ]
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-087/resume.pt",
+      "bytes": 1277192484,
+      "mtime_ns": 1793313459991636568,
+      "inode": 9229363902848942466,
+      "device": 76,
+      "links": 1,
+      "reasons": [
+        "NCM-088.json:parents"
+      ]
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-088/resume.pt",
+      "bytes": 1277194020,
+      "mtime_ns": 1793378922057023887,
+      "inode": 9229363911455533026,
+      "device": 76,
+      "links": 1,
+      "reasons": [
+        "running/queued experiment: preserve all current state"
+      ]
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-094/resume.pt",
+      "bytes": 1162287100,
+      "mtime_ns": 1793378855639868509,
+      "inode": 9229363911455529770,
+      "device": 76,
+      "links": 1,
+      "reasons": [
+        "running/queued experiment: preserve all current state"
+      ]
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-099/resume.pt",
+      "bytes": 1277192676,
+      "mtime_ns": 1793361971033995000,
+      "inode": 9229363911474020637,
+      "device": 76,
+      "links": 1,
+      "reasons": [
+        "running/queued experiment: preserve all current state"
+      ]
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-103/resume.pt",
+      "bytes": 1277192740,
+      "mtime_ns": 1793363476053836713,
+      "inode": 9229363911474299470,
+      "device": 76,
+      "links": 1,
+      "reasons": [
+        "running/queued experiment: preserve all current state"
+      ]
+    }
+  ],
+  "delete": [
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-002/best.pt",
+      "bytes": 47259427,
+      "mtime_ns": 1792908945781294950,
+      "inode": 9229363911429309560,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-002/last.pt",
+      "bytes": 141781142,
+      "mtime_ns": 1792908949924215743,
+      "inode": 9229363911429280510,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-003/best.pt",
+      "bytes": 47258851,
+      "mtime_ns": 1792909602128104915,
+      "inode": 9229363911429311162,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-003/last.pt",
+      "bytes": 141781142,
+      "mtime_ns": 1792910725157209833,
+      "inode": 9229363911429312210,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-004/best.pt",
+      "bytes": 47270563,
+      "mtime_ns": 1792914307135745276,
+      "inode": 9229363911429311111,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-004/last.pt",
+      "bytes": 141781142,
+      "mtime_ns": 1792917277004617897,
+      "inode": 9229363911429284919,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-004/resume.pt",
+      "bytes": 141796378,
+      "mtime_ns": 1792917275971761510,
+      "inode": 9229363911429275612,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-005/best.pt",
+      "bytes": 47401891,
+      "mtime_ns": 1792924072419138343,
+      "inode": 9229363911463698919,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-005/last.pt",
+      "bytes": 141767714,
+      "mtime_ns": 1792929346436076415,
+      "inode": 9229363911446554646,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-005/resume.pt",
+      "bytes": 141928026,
+      "mtime_ns": 1792929345538702514,
+      "inode": 9229363911463698986,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-007/best.pt",
+      "bytes": 47401891,
+      "mtime_ns": 1792930930783518207,
+      "inode": 9229363911446605977,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-007/resume.pt",
+      "bytes": 141928026,
+      "mtime_ns": 1792930930460563329,
+      "inode": 9229363911446566933,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-012/best.pt",
+      "bytes": 47401891,
+      "mtime_ns": 1792972024521749982,
+      "inode": 9229363911467472805,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-012/last.pt",
+      "bytes": 141767714,
+      "mtime_ns": 1792983769786966109,
+      "inode": 9229363911420742788,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-012/resume.pt",
+      "bytes": 141928090,
+      "mtime_ns": 1792983768498146291,
+      "inode": 9229363911467473092,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-013/best.pt",
+      "bytes": 52132067,
+      "mtime_ns": 1792979832115309839,
+      "inode": 9229363911467474291,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-014/best.pt",
+      "bytes": 399509315,
+      "mtime_ns": 1792977114192683064,
+      "inode": 9229363911467473808,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-015/smoke.pt",
+      "bytes": 701013574,
+      "mtime_ns": 1792972535161851441,
+      "inode": 9229363911467472062,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-016/best.pt",
+      "bytes": 701179049,
+      "mtime_ns": 1792980434194152813,
+      "inode": 9229363911467480740,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-018/smoke.pt",
+      "bytes": 701013574,
+      "mtime_ns": 1792993730816298420,
+      "inode": 9229363911455526466,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-019/best.pt",
+      "bytes": 701062633,
+      "mtime_ns": 1792994429003205801,
+      "inode": 9229363911455536835,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-021/best.pt",
+      "bytes": 701048285,
+      "mtime_ns": 1793026975743317098,
+      "inode": 9229363898571139831,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-021/last.pt",
+      "bytes": 701048285,
+      "mtime_ns": 1793026987153712728,
+      "inode": 9229363898571139847,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-021/resume.pt",
+      "bytes": 795579758,
+      "mtime_ns": 1793026984721554691,
+      "inode": 9229363898571139834,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-022/best.pt",
+      "bytes": 701048285,
+      "mtime_ns": 1793039684584332552,
+      "inode": 9229363911461089474,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-022/last.pt",
+      "bytes": 701048285,
+      "mtime_ns": 1793040817092318956,
+      "inode": 9229363911414751589,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-022/resume.pt",
+      "bytes": 795580974,
+      "mtime_ns": 1793040815006110316,
+      "inode": 9229363911414751207,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-023/best.pt",
+      "bytes": 701048285,
+      "mtime_ns": 1793172079961126991,
+      "inode": 9229363932927521790,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-023/last.pt",
+      "bytes": 701048285,
+      "mtime_ns": 1793177898390120522,
+      "inode": 9229363932927531510,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-023/resume.pt",
+      "bytes": 795599022,
+      "mtime_ns": 1793177885181634138,
+      "inode": 9229363932927530461,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-025/best.pt",
+      "bytes": 701048285,
+      "mtime_ns": 1793026975750955949,
+      "inode": 9229363932932129738,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-025/last.pt",
+      "bytes": 701048285,
+      "mtime_ns": 1793026993853685795,
+      "inode": 9229363932932099250,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-025/resume.pt",
+      "bytes": 1499856299,
+      "mtime_ns": 1793026991292740870,
+      "inode": 9229363932932097442,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-026/best.pt",
+      "bytes": 701048285,
+      "mtime_ns": 1793037267044268165,
+      "inode": 9229363911462007714,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-026/last.pt",
+      "bytes": 701048285,
+      "mtime_ns": 1793038908949461160,
+      "inode": 9229363911418835675,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-026/resume.pt",
+      "bytes": 1499857067,
+      "mtime_ns": 1793038906120354746,
+      "inode": 9229363911418843211,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-027/best.pt",
+      "bytes": 701048285,
+      "mtime_ns": 1793171502167717114,
+      "inode": 9229363894274988320,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-027/last.pt",
+      "bytes": 701048285,
+      "mtime_ns": 1793177886253928245,
+      "inode": 9229363894286289058,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-027/resume.pt",
+      "bytes": 1499874347,
+      "mtime_ns": 1793177882603239654,
+      "inode": 9229363894286287919,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-029/best.pt",
+      "bytes": 701048285,
+      "mtime_ns": 1793036412938959428,
+      "inode": 9229363911461974213,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-029/last.pt",
+      "bytes": 701048285,
+      "mtime_ns": 1793036446799134395,
+      "inode": 9229363911461978678,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-029/resume.pt",
+      "bytes": 1871714616,
+      "mtime_ns": 1793036440824572138,
+      "inode": 9229363911461977492,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-030/best.pt",
+      "bytes": 701048285,
+      "mtime_ns": 1793139947471476832,
+      "inode": 9229363911474842532,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-030/last.pt",
+      "bytes": 701048285,
+      "mtime_ns": 1793140721571359405,
+      "inode": 9229363911474850876,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-030/resume.pt",
+      "bytes": 1871715064,
+      "mtime_ns": 1793140718863644209,
+      "inode": 9229363911474850668,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-031/best.pt",
+      "bytes": 701048285,
+      "mtime_ns": 1793173792474375195,
+      "inode": 9229363967247666314,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-031/last.pt",
+      "bytes": 701048285,
+      "mtime_ns": 1793182125194695672,
+      "inode": 9229363967298791506,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-031/resume.pt",
+      "bytes": 1871733240,
+      "mtime_ns": 1793182118398660754,
+      "inode": 9229363967247670011,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-033/best.pt",
+      "bytes": 701048285,
+      "mtime_ns": 1793047819455582948,
+      "inode": 9229363911470543395,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-033/last.pt",
+      "bytes": 701048285,
+      "mtime_ns": 1793047832195390956,
+      "inode": 9229363911470543399,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-033/resume.pt",
+      "bytes": 1501360043,
+      "mtime_ns": 1793047829236715914,
+      "inode": 9229363911470543422,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-034/best.pt",
+      "bytes": 701048285,
+      "mtime_ns": 1793098705780461223,
+      "inode": 9229363937232962750,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-034/epoch_005.pt",
+      "bytes": 701049710,
+      "mtime_ns": 1793061121815991649,
+      "inode": 9229363937218288215,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-034/epoch_010.pt",
+      "bytes": 701049710,
+      "mtime_ns": 1793073380126120025,
+      "inode": 9229363937231982754,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-034/epoch_015.pt",
+      "bytes": 701049710,
+      "mtime_ns": 1793085643246377194,
+      "inode": 9229363937244394990,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-034/last.pt",
+      "bytes": 701048285,
+      "mtime_ns": 1793098718144724147,
+      "inode": 9229363937232962848,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-035/best.pt",
+      "bytes": 301942395,
+      "mtime_ns": 1793077716798484790,
+      "inode": 9229363911422585036,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-035/last.pt",
+      "bytes": 301942395,
+      "mtime_ns": 1793077728763380389,
+      "inode": 9229363911422586263,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-035/resume.pt",
+      "bytes": 905841147,
+      "mtime_ns": 1793077727766448826,
+      "inode": 9229363911422586331,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-036/best.pt",
+      "bytes": 301942395,
+      "mtime_ns": 1793171576284184663,
+      "inode": 9229363911401553829,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-036/last.pt",
+      "bytes": 301942395,
+      "mtime_ns": 1793171865478706712,
+      "inode": 9229363911401553628,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-036/resume.pt",
+      "bytes": 905840827,
+      "mtime_ns": 1793171863458994876,
+      "inode": 9229363911401553622,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-037/best.pt",
+      "bytes": 301942395,
+      "mtime_ns": 1793174247757087949,
+      "inode": 9229363967247669670,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-037/last.pt",
+      "bytes": 301942395,
+      "mtime_ns": 1793175351928263017,
+      "inode": 9229363967247653227,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-037/resume.pt",
+      "bytes": 905863739,
+      "mtime_ns": 1793175350565457775,
+      "inode": 9229363967247653210,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-039/best.pt",
+      "bytes": 701048285,
+      "mtime_ns": 1793076926965590595,
+      "inode": 9229363911422571988,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-039/last.pt",
+      "bytes": 701048285,
+      "mtime_ns": 1793076946713825401,
+      "inode": 9229363911422572020,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-039/resume.pt",
+      "bytes": 1499856491,
+      "mtime_ns": 1793076944443643348,
+      "inode": 9229363911422571995,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-040/best.pt",
+      "bytes": 701048285,
+      "mtime_ns": 1793077391198579979,
+      "inode": 9229363911422580877,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-040/last.pt",
+      "bytes": 701048285,
+      "mtime_ns": 1793080092090238173,
+      "inode": 9229363911413858268,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-040/resume.pt",
+      "bytes": 1499858411,
+      "mtime_ns": 1793080090325485614,
+      "inode": 9229363911413857674,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-041/best.pt",
+      "bytes": 701048285,
+      "mtime_ns": 1793172497964898123,
+      "inode": 9229363958711253238,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-041/last.pt",
+      "bytes": 701048285,
+      "mtime_ns": 1793186815051583064,
+      "inode": 9229363958711258592,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-041/resume.pt",
+      "bytes": 1499875819,
+      "mtime_ns": 1793186806717730704,
+      "inode": 9229363958711258574,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-047/last.pt",
+      "bytes": 728612629,
+      "mtime_ns": 1793148068881501963,
+      "inode": 9229363941513602913,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-047/resume.pt",
+      "bytes": 1282973508,
+      "mtime_ns": 1793148066802380363,
+      "inode": 9229363941513602957,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-048/last.pt",
+      "bytes": 728612629,
+      "mtime_ns": 1793169435404683486,
+      "inode": 9229363950090702461,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-048/resume.pt",
+      "bytes": 1282973572,
+      "mtime_ns": 1793169431914677724,
+      "inode": 9229363950090702404,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-049/resume.pt",
+      "bytes": 1283006980,
+      "mtime_ns": 1793176599810176312,
+      "inode": 9229363937223262173,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-050/best.pt",
+      "bytes": 701048285,
+      "mtime_ns": 1793221134808136768,
+      "inode": 9229363894295466879,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-050/epoch_030.pt",
+      "bytes": 701049710,
+      "mtime_ns": 1793180025842795027,
+      "inode": 9229363894286292910,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-050/last.pt",
+      "bytes": 701048285,
+      "mtime_ns": 1793221143895352885,
+      "inode": 9229363894294789271,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-055/last.pt",
+      "bytes": 728612629,
+      "mtime_ns": 1793283646690645441,
+      "inode": 9229363911462487767,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-058/resume.pt",
+      "bytes": 1500117227,
+      "mtime_ns": 1793236016421580310,
+      "inode": 9229363945791987834,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-061/pooled/resume.pt",
+      "bytes": 1277158756,
+      "mtime_ns": 1793212430404151422,
+      "inode": 9229363911470295160,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-061/temporal/resume.pt",
+      "bytes": 1277158756,
+      "mtime_ns": 1793212401300241414,
+      "inode": 9229363911470294977,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-062/resume.pt",
+      "bytes": 1277159140,
+      "mtime_ns": 1793230452884675971,
+      "inode": 9229363971584068312,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-063/resume.pt",
+      "bytes": 1277159652,
+      "mtime_ns": 1793260166523151349,
+      "inode": 9229363911462491812,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-064/resume.pt",
+      "bytes": 1277192548,
+      "mtime_ns": 1793263627884935150,
+      "inode": 9229363911462509360,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-065/resume.pt",
+      "bytes": 1277159140,
+      "mtime_ns": 1793230466297626620,
+      "inode": 9229363950126751634,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-066/resume.pt",
+      "bytes": 1277159652,
+      "mtime_ns": 1793260172284840857,
+      "inode": 9229363924289724607,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-067/resume.pt",
+      "bytes": 1277192484,
+      "mtime_ns": 1793263630566057770,
+      "inode": 9229363911462501658,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-075/resume.pt",
+      "bytes": 1277195556,
+      "mtime_ns": 1793352684001212074,
+      "inode": 9229363920020565932,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-084/resume.pt",
+      "bytes": 1277158756,
+      "mtime_ns": 1793282422265896292,
+      "inode": 9229363950130877534,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-085/resume.pt",
+      "bytes": 1277159140,
+      "mtime_ns": 1793293602040520335,
+      "inode": 9229363954413190832,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-086/resume.pt",
+      "bytes": 1277159652,
+      "mtime_ns": 1793306766308694399,
+      "inode": 9229363958691577697,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-091/resume.pt",
+      "bytes": 1162250172,
+      "mtime_ns": 1793289975459431765,
+      "inode": 9229363894296838434,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-092/resume.pt",
+      "bytes": 1162250620,
+      "mtime_ns": 1793291859354983345,
+      "inode": 9229363958691557751,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-093/resume.pt",
+      "bytes": 1162251132,
+      "mtime_ns": 1793298549395402589,
+      "inode": 9229363962965598967,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-096/resume.pt",
+      "bytes": 1277158756,
+      "mtime_ns": 1793317225770311303,
+      "inode": 9229363911474018942,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-097/resume.pt",
+      "bytes": 1277159140,
+      "mtime_ns": 1793321264115319241,
+      "inode": 9229363915765995426,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-098/resume.pt",
+      "bytes": 1277159716,
+      "mtime_ns": 1793340320805600174,
+      "inode": 9229363889994659455,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-100/resume.pt",
+      "bytes": 1277158756,
+      "mtime_ns": 1793321470587644877,
+      "inode": 9229363911474012648,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-101/resume.pt",
+      "bytes": 1277159140,
+      "mtime_ns": 1793325018636646235,
+      "inode": 9229363885698140146,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-102/resume.pt",
+      "bytes": 1277159652,
+      "mtime_ns": 1793333536712728921,
+      "inode": 9229363911474305054,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-113/resume.pt",
+      "bytes": 0,
+      "mtime_ns": 1793358037985405817,
+      "inode": 9229363911474018973,
+      "device": 76,
+      "links": 1
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-117/resume.pt",
+      "bytes": 1283122124,
+      "mtime_ns": 1793362291878116003,
+      "inode": 9229363894293707211,
+      "device": 76,
+      "links": 1
+    }
+  ],
+  "delete_bytes": 86977424338,
+  "policy": "Only exact inventoried model checkpoint files; preserve baselines, immutable parents, running/queued state, all non-checkpoint artifacts and adjacent ELF.",
+  "preserved_sha256": [
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-034/epoch_020.pt",
+      "sha256": "909f2301b4b93c68fa0126fda3af6f1d3648a9a90ba71bed9e4ea58e26abd820"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-034/resume.pt",
+      "sha256": "e6840a2ba4126150024df808661d974085810a83a9bff3dfdf130535a4056e4c"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-050/epoch_040.pt",
+      "sha256": "267b7fa48d90363c7d54e6684ccc205afba01c15f25ed8751e14d3236a1d4d90"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-050/epoch_050.pt",
+      "sha256": "95a1d28b54a58f54b5702c6c7360edc0dbf0ec77aeb88166bd707b3d9fcba702"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-050/resume.pt",
+      "sha256": "78c762833f482d95733d5bd2741f1306ba335309e5518a06546a8a921e73c727"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-055/resume.pt",
+      "sha256": "904e62c0241ecb81c4d3c80eabd5b3092a89c1fdad44fedf0b9449e0df188653"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-069/resume.pt",
+      "sha256": "c02fbd4ff23c7d27ef12a2dc8b1855f9606e0a665619dc347131b619b682f4b5"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-087/resume.pt",
+      "sha256": "3c0e5a315ba7a5b08102d1a23337a19dc9bf0e5a11d29d67d989da7a7bd56814"
+    }
+  ],
+  "applied": true,
+  "deleted": [
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-002/best.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-002/last.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-003/best.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-003/last.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-004/best.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-004/last.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-004/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-005/best.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-005/last.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-005/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-007/best.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-007/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-012/best.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-012/last.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-012/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-013/best.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-014/best.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-015/smoke.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-016/best.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-018/smoke.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-019/best.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-021/best.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-021/last.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-021/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-022/best.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-022/last.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-022/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-023/best.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-023/last.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-023/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-025/best.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-025/last.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-025/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-026/best.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-026/last.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-026/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-027/best.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-027/last.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-027/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-029/best.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-029/last.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-029/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-030/best.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-030/last.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-030/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-031/best.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-031/last.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-031/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-033/best.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-033/last.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-033/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-034/best.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-034/epoch_005.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-034/epoch_010.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-034/epoch_015.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-034/last.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-035/best.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-035/last.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-035/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-036/best.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-036/last.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-036/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-037/best.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-037/last.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-037/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-039/best.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-039/last.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-039/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-040/best.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-040/last.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-040/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-041/best.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-041/last.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-041/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-047/last.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-047/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-048/last.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-048/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-049/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-050/best.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-050/epoch_030.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-050/last.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-055/last.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-058/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-061/pooled/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-061/temporal/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-062/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-063/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-064/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-065/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-066/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-067/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-075/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-084/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-085/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-086/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-091/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-092/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-093/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-096/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-097/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-098/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-100/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-101/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-102/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-113/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-117/resume.pt"
+  ],
+  "completed_utc": "2026-10-30T17:00:52.258018+00:00",
+  "df_after": "Filesystem                    Size  Used Avail Use% Mounted on\n10.137.13.19:/Bulk/engs-pnpl   15T   15T  118G 100% /data/engs-pnpl\n",
+  "verification": {
+    "utc": "2026-10-30T17:01:14.402296+00:00",
+    "all_107_deleted_paths_absent": true,
+    "all_12_retained_paths_present": true,
+    "active_resume_archives": [
+      {
+        "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-088/resume.pt",
+        "bytes": 1277194020,
+        "zip_directory_readable": true
+      },
+      {
+        "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-094/resume.pt",
+        "bytes": 1162287100,
+        "zip_directory_readable": true
+      },
+      {
+        "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-099/resume.pt",
+        "bytes": 1277192676,
+        "zip_directory_readable": true
+      },
+      {
+        "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-103/resume.pt",
+        "bytes": 1277192740,
+        "zip_directory_readable": true
+      }
+    ],
+    "note": "Archive checks inspect structure, not a model generation replay."
+  }
+}

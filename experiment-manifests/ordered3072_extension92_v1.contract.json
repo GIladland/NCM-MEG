@@ -1,0 +1,18 @@
+{
+  "absolute_endpoint": 130180,
+  "additional_complete_epochs": 50,
+  "additional_updates": 70180,
+  "authorization": "2026-11-09: user says the ordered3072 run definitely needs 50 more epochs to be evaluated properly and requests continue.",
+  "completed_epoch_target": 92,
+  "experiment": "NCM-257",
+  "final_test_opened": false,
+  "learning_rate_policy": "Preserve original60000 cosine trajectory; hold minimum ratio0.1 after60000; no restart or retrospective stretching.",
+  "parent": "NCM-241 fixed60000",
+  "parent_complete_epochs": 42,
+  "registered_at_utc": "2026-11-09T11:50:49.608776+00:00",
+  "reporting": "At each complete historical400 epoch lead with matched/shuffled strict-content and all-word F1/uplift, raw and normalized repeated-sentence concentration, top1/top5/top10, shared rows, uniques/modes, repetition, recovered vocabulary and hit rows/tokens/types; compare fixed varsity points separately.",
+  "schema": "ordered3072_extension92_v1",
+  "selection": "No early stopping or favorable checkpoint selection; preserve every complete epoch and fixed92-epoch endpoint.",
+  "test_lock_state": "LOCKED_UNAVAILABLE",
+  "updates_per_complete_epoch": 1415
+}

@@ -1,0 +1,15 @@
+{
+  "classification": "IMPLEMENTATION_SERIALIZATION_FAILURE",
+  "experiment_id": "NCM-140",
+  "failure": "TypeError: Object of type int64 is not JSON serializable",
+  "final_test_opened": false,
+  "input_inventory_modified": false,
+  "manifest_sha256": "905b5544efbad8f34ff656695e0a2310f90018762e650440e1161c004f641301",
+  "new_generations": 0,
+  "optimizer_updates": 0,
+  "original_scientific_source_modified": false,
+  "repair": "Map NumPy scalar values to identical native JSON scalar values. Reexecute the same frozen deterministic CPU diagnostic.",
+  "scientific_outputs_written_before_failure": false,
+  "selection_metric_threshold_or_statistic_modified": false,
+  "wrapper_sha256": "c082986fcef9b481750550d81e8f12c55452ffed08072fa6967f2b1073fe2564"
+}

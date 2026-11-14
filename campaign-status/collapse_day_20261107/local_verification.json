@@ -1,0 +1,32 @@
+{
+  "observed_at_utc": "2026-11-07T07:57:35.871598+00:00",
+  "local_pytest": "22 passed: collapse_day, joint_lexical_objective, conditioning_margin, clean_contenders",
+  "new_source_sha256": {
+    "brainncm/collapse_day_objective.py": "9bb26858787f2b42574ad82b099d17b07f3ed5415cbafdb0db9d272fa1dfc131",
+    "scripts/validate_collapse_day.py": "ec6102058123596c7ef014b0ab2bbf6dae9ac28b20e3df5d845dc2ef31b8b651",
+    "scripts/run_collapse_day.py": "90fa828d56499c9d4cf816a73e73910afe5ec50f4efe5d468559ac331c3b1813",
+    "scripts/evaluate_collapse_day.py": "ebbc5e951aebf6d95ff95c1d61b3b0e70cf3b15a3c0830228faa5039eb70c82e",
+    "scripts/register_collapse_day.py": "619f7fab0d0eee123f0bd2dca5d34ec5484bd2b79d5d1f70367ade9d6a2d43fa",
+    "scripts/submit_collapse_day.py": "125a99695e484b3b2f6429671d860e407e176d701a92f30d76414fe162468f7d",
+    "scripts/watch_collapse_day.py": "e145dfb8bbe20afd7dcd9728accc1bb5ba40a797cb8a8b893d6318aff2e156f7",
+    "scripts/cleanup_collapse_day_space.py": "62d642689065f165a179187b95d6f95c2e1bc7583d49fbd6d002f3fed6e70a5c",
+    "scripts/check_collapse_day_cpu.py": "b3ad64550d7ac86d0b06850b9709cf701397d7d17db568334ca356dce9775571",
+    "tests/test_collapse_day.py": "f4ad3455c023235c916844d5a95608f58e9c3366b46e7b878fb4ebb0185f8723",
+    "submit-jobs/collapse_day.sbatch": "b10fd52dd0fc65f86ad8bda7d1010d1df60b2f5c8ef735b31e8d2a415e65f9cc",
+    "submit-jobs/collapse_day_coarse.sbatch": "e0316d059230919229e3d5b2b27bef33c310f979f9df167591d60c4d92fde0e9",
+    "submit-jobs/watch_collapse_day.sbatch": "af15a25b03519c483e25fa43e4cf4de4b24f6a0c7a549e780631afddf271349f"
+  },
+  "prelaunch_failures_preserved": [
+    "One CPU test initially compared different floating-point reductions; per-position arm now preserves original CE kernel exactly.",
+    "One new scorer test used collapse_diagnostics list rather than dict; corrected before registration.",
+    "ARC pytest absent; numerical checks use a synthetic-only compute CPU job in actual training PyTorch.",
+    "Initial cleanup parent directory missing; fixed before registration, no files removed on that attempt.",
+    "Login node hard2GiB virtual-address limit prevented PyTorch CUDA-library mapping; compute allocation used."
+  ],
+  "scientific_updates_before_registration": 0,
+  "protected_data_opened": false,
+  "training_manifest_validation": "All12 registered training manifests pass local source/recipe checks",
+  "arc_cpu_check": "PASSED on job9293064, COMPLETED0:0, torch2.5.1+cu124; equal-level weighting, unchanged baseline reduction, coarse-label-only hinge, dropped-row exclusion, all32 rows/all3arms/bothheads gradients, generated runtimes compile",
+  "source_hashes_match_registration": true,
+  "updated_at_utc": "2026-11-07T11:42:28.807607+00:00"
+}

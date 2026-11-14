@@ -1,0 +1,27 @@
+{
+  "at_utc": "2026-11-02T22:57:51.940983+00:00",
+  "local_controlled_tests": 6,
+  "content_priority_swap_verified": true,
+  "full_training_writers_interrupted": false,
+  "gpu_capacity_continuations": {
+    "NCM-143": {
+      "job_id": 9241046,
+      "resume_update": 3143,
+      "last_observed_state": "PENDING Priority"
+    },
+    "NCM-152": {
+      "job_id": 9241050,
+      "resume_update": 1492,
+      "last_observed_state": "PENDING Priority"
+    }
+  },
+  "production_gpu_serializer_proof": "PENDING allocation",
+  "measured_throughput_gain": "NOT YET MEASURED",
+  "new_scientific_arms_added": 0,
+  "final_test_opened": false,
+  "campaign_gpu_cap": 4,
+  "allocation_watch_cpu_windows": 12,
+  "registered_source_hashes_verified": true,
+  "original_scientific_manifest_hashes_verified": true,
+  "wrapper_version": 2
+}

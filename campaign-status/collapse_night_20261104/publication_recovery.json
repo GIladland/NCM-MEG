@@ -1,0 +1,9 @@
+{
+  "registered_at_utc": "2026-11-04T00:03:05.929366+00:00",
+  "old_publication_job": 9250367,
+  "replacement_job": 9250515,
+  "reason": "Active native writer overwrote API summary fields. Defer active writers, retain full artifact comparison, verify every finished-writer summary. No model/metric/history change.",
+  "source_sha256": "5d32ad5e3a855b37beead1a8ac13775a882d87a65a994c1b0e5785d2b5cc45c6",
+  "held_resource_audit": "JobId=9250515 JobName=NCM173_comparison_publish_fixed UserId=glandau(7962) GroupId=internal(1001) MCS_label=N/A Priority=0 Nice=0 Account=engs-pnpl QOS=standard JobState=PENDING Reason=JobHeldUser Dependency=(null) Requeue=1 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=00:30:00 TimeMin=N/A SubmitTime=2026-11-04T00:03:05 EligibleTime=Unknown AccrueTime=Unknown StartTime=Unknown EndTime=Unknown Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-04T00:03:05 Partition=short,interactive AllocNode:Sid=arc-login02:3297881 ReqNodeList=(null) ExcNodeList=(null) NodeList=(null) NumNodes=1 NumCPUs=1 NumTasks=1 CPUs/Task=1 ReqB:S:C:T=0:0:*:* TRES=cpu=1,mem=4G,node=1,billing=1 Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=1 MinMemoryNode=4G MinTmpDiskNode=0 Features=cpu&os:redhat9&os_version:9.4&os_flavour:AlmaLinux DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) Network=(null) Command=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/finalize_contender_comparison.sbatch WorkDir=/data/engs-pnpl/glandau/BrainNCM StdErr=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM173_comparison_publish_fixed-9250515.err StdIn=/dev/null StdOut=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM173_comparison_publish_fixed-9250515.out Power= NtasksPerTRES:0\n",
+  "released": true
+}

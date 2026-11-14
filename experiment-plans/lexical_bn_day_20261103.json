@@ -1,0 +1,17 @@
+{
+  "status": "REGISTERED_VALIDATED_RELEASED",
+  "protocol": "experiment-manifests/lexical_bn_day_20261103.contract.json",
+  "supersedes_prior_unimplemented_plan": "experiment-plans/masked_temporal_normalization_v1.json",
+  "reason": "User prioritizes the strongest lexical/content candidate; normalization comparison therefore uses the unchanged content-only recipe, with BatchNorm as the sole delta.",
+  "extension": "NCM160: exact60k to80k, same60000 cosine horizon and .1 floor, preserved optimizer/head/RNG/cursor.",
+  "extension_ranking": "NCM161/162 at70k and80k, continuing existing136/137 W&B identities.",
+  "masked_training": "NCM163--166 independent2/5000/10000 gates then freshfull60000.",
+  "masked_ranking": "NCM167/168 at masked30000/60000.",
+  "new_semantic_result": "NCM159; BERTScore uplift over permutations, essentially tied with direct.",
+  "resource_policy": "Four existing lanes; one shared continuation/BN/combined lane with serial prefix barriers.",
+  "existing_active_writers_interrupted": false,
+  "old_budgets_preserved": true,
+  "final_test_opened": false,
+  "job_receipt": "campaign-status/lexical_bn_day_20261103/jobs.json",
+  "first_continuation_job": 9243374
+}

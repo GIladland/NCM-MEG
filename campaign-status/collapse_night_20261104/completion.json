@@ -1,0 +1,65 @@
+{
+  "recorded_at_utc": "2026-11-04T00:06:52.557218+00:00",
+  "status": "CURRENT_COMPARISON_COMPLETE_OVERNIGHT_JOBS_RELEASED",
+  "main_development_shortlist": "lexical60k",
+  "joint_direct_winners": [],
+  "comparison_experiment": "NCM-173",
+  "comparison_panels": 16,
+  "comparison_sha256": "2fcfd9706cce582e8b77d1cd9d1b9f7a36c8b6240a7757e0a35ac75b804b6c64",
+  "overnight_experiments": [
+    "NCM-174",
+    "NCM-175",
+    "NCM-176",
+    "NCM-177"
+  ],
+  "gpu_attempt_jobs": [
+    9250230,
+    9250231
+  ],
+  "scoring_jobs": [
+    9250428,
+    9250429
+  ],
+  "future_existing_run_publisher": 9250368,
+  "verified_current_publisher": 9250515,
+  "actual_current_queue_receipt": "final_queue_audit.json",
+  "new32_training_replay_gate": "PENDING_ALLOCATION_REQUIRED_BEFORE_GENERATION",
+  "new_optimizer_updates": 0,
+  "new_decoding_generations": "QUEUED_NOT_YET_STARTED",
+  "campaign_gpu_cap": 4,
+  "active_scientific_writers_interrupted": 0,
+  "focused_tests": {
+    "passed": 5,
+    "files": [
+      "tests/test_coarse_code_branching.py",
+      "tests/test_overnight_collapse_diagnostics.py"
+    ]
+  },
+  "git_diff_check": "PASS",
+  "wandb_current_publication": {
+    "status": "COMPLETED_READBACK_VERIFIED_WITH_ACTIVE_DEFERRED",
+    "finished_entries_verified": 8,
+    "active_entries_deferred": 4,
+    "new_entries": 0,
+    "history_points": 0
+  },
+  "report_mirror": {
+    "registration": "report_sync_registration.json",
+    "hours_bounded": 8,
+    "interval_seconds": 600,
+    "checkpoint_or_signal_transfer": false
+  },
+  "all400_and_all_controls_retained": true,
+  "fixed71_never_training_or_selection_input": true,
+  "final_test_opened": false,
+  "source_sha256": {
+    "scripts/overnight_coarse_branch.py": "9b027a14147ea5cadd69ed73d426a8af61327d8347a220a04e621a6538f6bcc5",
+    "brainncm/coarse_code_branching.py": "29928d2828f1dd7416e92753bcc808ed7b353daddaae0153a7cf80d716e7ec1c",
+    "scripts/score_frozen_contender_tournament.py": "a135246b56a15a890ebd1fb1115d695077a76d4d601fb894660028f392eee363",
+    "scripts/score_coarse_pool_coverage.py": "4c099956c299d3c3c0f31fe24e269a62245ee4980415afc0de0995e3ec333499",
+    "scripts/finalize_contender_comparison.py": "5d32ad5e3a855b37beead1a8ac13775a882d87a65a994c1b0e5785d2b5cc45c6",
+    "scripts/watch_overnight_reports.py": "d2b20d3511fd9c8720ae59a80e12897b2219239d663b056007cdfc9679be22ff",
+    "PROJECT_NCM_EXPERIMENT_HARNESS.md": "c3b53d4526a28cfac7d4beaf8c712054165f1b8ffe3e981e79bf09eff493f314",
+    "EXPERIMENT_REGISTRY.md": "13780e55e1f4df979ea515b6a2ec5c66ba6a73d03cac38a0e68ad4e276c1c902"
+  }
+}

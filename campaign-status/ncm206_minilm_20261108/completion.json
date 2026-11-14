@@ -1,0 +1,11 @@
+{
+  "experiment_id": "NCM-244",
+  "completed_at_utc": "2026-11-08T10:45:40Z",
+  "execution": "local frozen CPU scorer",
+  "status": "COMPLETED_EXPLORATORY_MINILM_GLOBAL_PERMUTATION",
+  "manifest_sha256": "3365a515841b6cf17f45327392960b95017066d402f2346887e83dc395a3a499",
+  "result_sha256": "f3c7c98c700145b75217a898c77c4c740c8bba7e5eebfea77a2cc2d9b40ac9b0",
+  "artifact_hashes_verified": true,
+  "new_generations": 0,
+  "final_test_opened": false
+}

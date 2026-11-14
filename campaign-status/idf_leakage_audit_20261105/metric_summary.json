@@ -1,0 +1,551 @@
+{
+  "recorded_at_utc": "2026-11-04T23:02:33.730936+00:00",
+  "source": "artifacts/NCM-186/result.json",
+  "source_sha256": "65eaee98467ffa657f850a57238ebb446a729f3ae76102c98a074b5356f52109",
+  "new_scoring": false,
+  "final_test_opened": false,
+  "arms": {
+    "idf_lexical12": {
+      "matched": {
+        "bleu1_sentence": 0.07361529616014476,
+        "rouge1_precision": 0.09040196670159899,
+        "rouge1_recall": 0.08603443642056259,
+        "rouge1_f1": 0.08606091904612595,
+        "f1_words": 0.08388243828396519,
+        "f1_content": 0.021309884559884557,
+        "rows": 400,
+        "bleu1_corpus": 0.09248968039456723,
+        "rows_hit": 23,
+        "words_hit": 27,
+        "different_words_hit": 13,
+        "wer": 1.0652001060164324,
+        "generated_words": 3719,
+        "reference_words": 3773,
+        "bertscore_raw_f1": 0.828674596980219,
+        "bertscore_rescaled_f1": -0.01511578865301999
+      },
+      "collapse": {
+        "rows": 400,
+        "unique_outputs": 263,
+        "unique_output_fraction": 0.6575,
+        "effective_modes": 182.17499551776854,
+        "top1_fraction": 0.0625,
+        "top5_fraction": 0.1725,
+        "top10_fraction": 0.245,
+        "top100_fraction": 0.5925,
+        "adjacent_repeat_row_fraction": 0.27,
+        "empty_fraction": 0.0,
+        "most_common": [
+          [
+            "It is very clear",
+            25
+          ],
+          [
+            "I'll tell it after you all",
+            14
+          ],
+          [
+            "I do not know you you",
+            11
+          ],
+          [
+            "That is very clear",
+            10
+          ],
+          [
+            "You do not know then then",
+            9
+          ],
+          [
+            "I do not think you I've you have got my mind",
+            8
+          ],
+          [
+            "I do not know it after all",
+            8
+          ],
+          [
+            "I'll tell you then then you",
+            5
+          ],
+          [
+            "You do not know you.",
+            4
+          ],
+          [
+            "It is a very common man Watson",
+            4
+          ]
+        ],
+        "global_mode_rows": 90
+      },
+      "controls": {
+        "absent": {
+          "bleu1_sentence": 0.10932691329652065,
+          "rouge1_precision": 0.12386363636363647,
+          "rouge1_recall": 0.14133585126174153,
+          "rouge1_f1": 0.1275088659723371,
+          "f1_words": 0.1275534408422073,
+          "f1_content": 0.006052308802308802,
+          "rows": 400,
+          "bleu1_corpus": 0.12363636363636364,
+          "rows_hit": 10,
+          "words_hit": 11,
+          "different_words_hit": 4,
+          "wer": 1.221309302941956,
+          "generated_words": 4400,
+          "reference_words": 3773,
+          "bertscore_raw_f1": 0.8304538055038929,
+          "bertscore_rescaled_f1": -0.004573845474405971
+        },
+        "circular": {
+          "bleu1_sentence": 0.05620820353632591,
+          "rouge1_precision": 0.07298160866910863,
+          "rouge1_recall": 0.07632229477179163,
+          "rouge1_f1": 0.07029584796134668,
+          "f1_words": 0.06901753332470632,
+          "f1_content": 0.0060671550671550665,
+          "rows": 400,
+          "bleu1_corpus": 0.07393874163347926,
+          "rows_hit": 10,
+          "words_hit": 10,
+          "different_words_hit": 7,
+          "wer": 1.1616750596342433,
+          "generated_words": 3719,
+          "reference_words": 3773,
+          "bertscore_raw_f1": 0.8256860700452521,
+          "bertscore_rescaled_f1": -0.03282303359759681
+        },
+        "frequency_prior": {
+          "bleu1_sentence": 0.015272332277490065,
+          "rouge1_precision": 0.0475,
+          "rouge1_recall": 0.022114995706907482,
+          "rouge1_f1": 0.0293356711958492,
+          "f1_words": 0.028031966786223737,
+          "f1_content": 0.04134955322455322,
+          "rows": 400,
+          "bleu1_corpus": 0.011410696988832595,
+          "rows_hit": 64,
+          "words_hit": 71,
+          "different_words_hit": 4,
+          "wer": 0.9893983567452955,
+          "generated_words": 1600,
+          "reference_words": 3773,
+          "bertscore_raw_f1": 0.8051116987926622,
+          "bertscore_rescaled_f1": -0.1547277175031195
+        },
+        "matched": {
+          "bleu1_sentence": 0.07361529616014476,
+          "rouge1_precision": 0.09040196670159899,
+          "rouge1_recall": 0.08603443642056259,
+          "rouge1_f1": 0.08606091904612595,
+          "f1_words": 0.08388243828396519,
+          "f1_content": 0.021309884559884557,
+          "rows": 400,
+          "bleu1_corpus": 0.09248968039456723,
+          "rows_hit": 23,
+          "words_hit": 27,
+          "different_words_hit": 13,
+          "wer": 1.0652001060164324,
+          "generated_words": 3719,
+          "reference_words": 3773,
+          "bertscore_raw_f1": 0.828674596980219,
+          "bertscore_rescaled_f1": -0.01511578865301999
+        },
+        "mean_prediction": {
+          "bleu1_sentence": 0.044933318253472014,
+          "rouge1_precision": 0.06071428571428563,
+          "rouge1_recall": 0.052388259358460566,
+          "rouge1_f1": 0.054408919333870494,
+          "f1_words": 0.05426627149435563,
+          "f1_content": 0.016161075036075036,
+          "rows": 400,
+          "bleu1_corpus": 0.04263942512646293,
+          "rows_hit": 20,
+          "words_hit": 22,
+          "different_words_hit": 2,
+          "wer": 1.0214683275907765,
+          "generated_words": 2800,
+          "reference_words": 3773,
+          "bertscore_raw_f1": 0.8341929857445775,
+          "bertscore_rescaled_f1": 0.017581076282876897
+        },
+        "shuffled": {
+          "bleu1_sentence": 0.055135943183684685,
+          "rouge1_precision": 0.07348493030662143,
+          "rouge1_recall": 0.07939121921465189,
+          "rouge1_f1": 0.0713546695173188,
+          "f1_words": 0.06921498350075134,
+          "f1_content": 0.006418650793650794,
+          "rows": 400,
+          "bleu1_corpus": 0.07208364775737046,
+          "rows_hit": 8,
+          "words_hit": 9,
+          "different_words_hit": 5,
+          "wer": 1.1900344553405777,
+          "generated_words": 3719,
+          "reference_words": 3773,
+          "bertscore_raw_f1": 0.8253928737504291,
+          "bertscore_rescaled_f1": -0.034560243508112765
+        },
+        "duration_matched": {
+          "bleu1_sentence": 0.06425028307805776,
+          "rouge1_precision": 0.07758727098065327,
+          "rouge1_recall": 0.0749230614264476,
+          "rouge1_f1": 0.07433534200200088,
+          "f1_words": 0.07339711909989177,
+          "f1_content": 0.006063958916900094,
+          "rows": 400,
+          "bleu1_corpus": 0.08321421101402324,
+          "rows_hit": 9,
+          "words_hit": 10,
+          "different_words_hit": 8,
+          "wer": 1.074476543864299,
+          "generated_words": 3719,
+          "reference_words": 3773,
+          "bertscore_raw_f1": 0.8265693606658391,
+          "bertscore_rescaled_f1": -0.027589470803504806
+        }
+      },
+      "uplifts": {
+        "absent": {
+          "bleu1_corpus": -0.03114668324179641,
+          "rouge1_f1": -0.04144794692621115,
+          "bertscore_raw_f1": -0.0017792085236739696,
+          "f1_words": -0.043671002558242106,
+          "f1_content": 0.015257575757575755,
+          "rows_hit": 13,
+          "words_hit": 16,
+          "different_words_hit": 9,
+          "wer": -0.1561091969255235
+        },
+        "circular": {
+          "bleu1_corpus": 0.018550938761087973,
+          "rouge1_f1": 0.015765071084779272,
+          "bertscore_raw_f1": 0.002988526934966873,
+          "f1_words": 0.014864904959258865,
+          "f1_content": 0.01524272949272949,
+          "rows_hit": 13,
+          "words_hit": 17,
+          "different_words_hit": 6,
+          "wer": -0.09647495361781089
+        },
+        "frequency_prior": {
+          "bleu1_corpus": 0.08107898340573463,
+          "rouge1_f1": 0.05672524785027675,
+          "bertscore_raw_f1": 0.023562898187556747,
+          "f1_words": 0.05585047149774145,
+          "f1_content": -0.020039668664668664,
+          "rows_hit": -41,
+          "words_hit": -44,
+          "different_words_hit": 9,
+          "wer": 0.07580174927113692
+        },
+        "mean_prediction": {
+          "bleu1_corpus": 0.0498502552681043,
+          "rouge1_f1": 0.031651999712255456,
+          "bertscore_raw_f1": -0.005518388764358506,
+          "f1_words": 0.029616166789609558,
+          "f1_content": 0.005148809523809521,
+          "rows_hit": 3,
+          "words_hit": 5,
+          "different_words_hit": 11,
+          "wer": 0.0437317784256559
+        },
+        "shuffled": {
+          "bleu1_corpus": 0.020406032637196772,
+          "rouge1_f1": 0.014706249528807155,
+          "bertscore_raw_f1": 0.0032817232297898125,
+          "f1_words": 0.014667454783213851,
+          "f1_content": 0.014891233766233762,
+          "rows_hit": 15,
+          "words_hit": 18,
+          "different_words_hit": 8,
+          "wer": -0.12483434932414528
+        },
+        "duration_matched": {
+          "bleu1_corpus": 0.009275469380543994,
+          "rouge1_f1": 0.011725577044125066,
+          "bertscore_raw_f1": 0.002105236314379866,
+          "f1_words": 0.010485319184073416,
+          "f1_content": 0.015245925642984461,
+          "rows_hit": 14,
+          "words_hit": 17,
+          "different_words_hit": 5,
+          "wer": -0.00927643784786647
+        }
+      }
+    },
+    "idf_lexical20": {
+      "matched": {
+        "bleu1_sentence": 0.07427143968462976,
+        "rouge1_precision": 0.09260470738411913,
+        "rouge1_recall": 0.08749843422831041,
+        "rouge1_f1": 0.08764487697354323,
+        "f1_words": 0.08537266688404704,
+        "f1_content": 0.02096960678210678,
+        "rows": 400,
+        "bleu1_corpus": 0.09300735523254415,
+        "rows_hit": 23,
+        "words_hit": 27,
+        "different_words_hit": 13,
+        "wer": 1.0596342433077126,
+        "generated_words": 3692,
+        "reference_words": 3773,
+        "bertscore_raw_f1": 0.8280882861849875,
+        "bertscore_rescaled_f1": -0.01858972383604851
+      },
+      "collapse": {
+        "rows": 400,
+        "unique_outputs": 260,
+        "unique_output_fraction": 0.65,
+        "effective_modes": 186.7957723572596,
+        "top1_fraction": 0.0525,
+        "top5_fraction": 0.155,
+        "top10_fraction": 0.23,
+        "top100_fraction": 0.6,
+        "adjacent_repeat_row_fraction": 0.265,
+        "empty_fraction": 0.0,
+        "most_common": [
+          [
+            "It is very clear",
+            21
+          ],
+          [
+            "I'll tell it after you all",
+            12
+          ],
+          [
+            "You do not know then then",
+            11
+          ],
+          [
+            "I do not know you you",
+            10
+          ],
+          [
+            "That is very clear",
+            8
+          ],
+          [
+            "I do not know it after all",
+            8
+          ],
+          [
+            "I don't know it Watson",
+            7
+          ],
+          [
+            "You do not know you.",
+            5
+          ],
+          [
+            "I'll tell you then then you",
+            5
+          ],
+          [
+            "I do not think you I've you have got my mind",
+            5
+          ]
+        ],
+        "global_mode_rows": 97
+      },
+      "controls": {
+        "absent": {
+          "bleu1_sentence": 0.10932691329652065,
+          "rouge1_precision": 0.12386363636363647,
+          "rouge1_recall": 0.14133585126174153,
+          "rouge1_f1": 0.1275088659723371,
+          "f1_words": 0.1275534408422073,
+          "f1_content": 0.006052308802308802,
+          "rows": 400,
+          "bleu1_corpus": 0.12363636363636364,
+          "rows_hit": 10,
+          "words_hit": 11,
+          "different_words_hit": 4,
+          "wer": 1.221309302941956,
+          "generated_words": 4400,
+          "reference_words": 3773,
+          "bertscore_raw_f1": 0.8304538055038929,
+          "bertscore_rescaled_f1": -0.004573845474405971
+        },
+        "circular": {
+          "bleu1_sentence": 0.05668671083643762,
+          "rouge1_precision": 0.07426828379953374,
+          "rouge1_recall": 0.07740410777088406,
+          "rouge1_f1": 0.07125082367144177,
+          "f1_words": 0.07017881369076882,
+          "f1_content": 0.007555555555555557,
+          "rows": 400,
+          "bleu1_corpus": 0.07339896694989952,
+          "rows_hit": 11,
+          "words_hit": 11,
+          "different_words_hit": 8,
+          "wer": 1.157169361250994,
+          "generated_words": 3692,
+          "reference_words": 3773,
+          "bertscore_raw_f1": 0.8253789168791559,
+          "bertscore_rescaled_f1": -0.03464293901117344
+        },
+        "frequency_prior": {
+          "bleu1_sentence": 0.015272332277490065,
+          "rouge1_precision": 0.0475,
+          "rouge1_recall": 0.022114995706907482,
+          "rouge1_f1": 0.0293356711958492,
+          "f1_words": 0.028031966786223737,
+          "f1_content": 0.04134955322455322,
+          "rows": 400,
+          "bleu1_corpus": 0.011410696988832595,
+          "rows_hit": 64,
+          "words_hit": 71,
+          "different_words_hit": 4,
+          "wer": 0.9893983567452955,
+          "generated_words": 1600,
+          "reference_words": 3773,
+          "bertscore_raw_f1": 0.8051116987926622,
+          "bertscore_rescaled_f1": -0.1547277175031195
+        },
+        "matched": {
+          "bleu1_sentence": 0.07427143968462976,
+          "rouge1_precision": 0.09260470738411913,
+          "rouge1_recall": 0.08749843422831041,
+          "rouge1_f1": 0.08764487697354323,
+          "f1_words": 0.08537266688404704,
+          "f1_content": 0.02096960678210678,
+          "rows": 400,
+          "bleu1_corpus": 0.09300735523254415,
+          "rows_hit": 23,
+          "words_hit": 27,
+          "different_words_hit": 13,
+          "wer": 1.0596342433077126,
+          "generated_words": 3692,
+          "reference_words": 3773,
+          "bertscore_raw_f1": 0.8280882861849875,
+          "bertscore_rescaled_f1": -0.01858972383604851
+        },
+        "mean_prediction": {
+          "bleu1_sentence": 0.044933318253472014,
+          "rouge1_precision": 0.06071428571428563,
+          "rouge1_recall": 0.052388259358460566,
+          "rouge1_f1": 0.054408919333870494,
+          "f1_words": 0.05426627149435563,
+          "f1_content": 0.016161075036075036,
+          "rows": 400,
+          "bleu1_corpus": 0.04263942512646293,
+          "rows_hit": 20,
+          "words_hit": 22,
+          "different_words_hit": 2,
+          "wer": 1.0214683275907765,
+          "generated_words": 2800,
+          "reference_words": 3773,
+          "bertscore_raw_f1": 0.8341929857445775,
+          "bertscore_rescaled_f1": 0.017581076282876897
+        },
+        "shuffled": {
+          "bleu1_sentence": 0.05318392162251263,
+          "rouge1_precision": 0.07047096653346649,
+          "rouge1_recall": 0.07488437382835603,
+          "rouge1_f1": 0.0680478152570673,
+          "f1_words": 0.06634393952569224,
+          "f1_content": 0.006121031746031747,
+          "rows": 400,
+          "bleu1_corpus": 0.06889433720929196,
+          "rows_hit": 7,
+          "words_hit": 8,
+          "different_words_hit": 4,
+          "wer": 1.1873840445269017,
+          "generated_words": 3692,
+          "reference_words": 3773,
+          "bertscore_raw_f1": 0.8245883489050704,
+          "bertscore_rescaled_f1": -0.03932711321040187
+        },
+        "duration_matched": {
+          "bleu1_sentence": 0.061564700520194734,
+          "rouge1_precision": 0.0732131073583279,
+          "rouge1_recall": 0.07164922956515445,
+          "rouge1_f1": 0.07079206692514102,
+          "f1_words": 0.07001941833635442,
+          "f1_content": 0.006063958916900094,
+          "rows": 400,
+          "bleu1_corpus": 0.07816857491054281,
+          "rows_hit": 9,
+          "words_hit": 10,
+          "different_words_hit": 8,
+          "wer": 1.0736814206201961,
+          "generated_words": 3692,
+          "reference_words": 3773,
+          "bertscore_raw_f1": 0.8263192113112342,
+          "bertscore_rescaled_f1": -0.02907162438321393
+        }
+      },
+      "uplifts": {
+        "absent": {
+          "bleu1_corpus": -0.03062900840381949,
+          "rouge1_f1": -0.03986398899879387,
+          "bertscore_raw_f1": -0.0023655193189053847,
+          "f1_words": -0.04218077395816025,
+          "f1_content": 0.014917297979797978,
+          "rows_hit": 13,
+          "words_hit": 16,
+          "different_words_hit": 9,
+          "wer": -0.16167505963424333
+        },
+        "circular": {
+          "bleu1_corpus": 0.019608388282644634,
+          "rouge1_f1": 0.01639405330210146,
+          "bertscore_raw_f1": 0.002709369305831655,
+          "f1_words": 0.01519385319327822,
+          "f1_content": 0.013414051226551224,
+          "rows_hit": 12,
+          "words_hit": 16,
+          "different_words_hit": 5,
+          "wer": -0.09753511794328129
+        },
+        "frequency_prior": {
+          "bleu1_corpus": 0.08159665824371155,
+          "rouge1_f1": 0.05830920577769403,
+          "bertscore_raw_f1": 0.02297658739232533,
+          "f1_words": 0.057340700097823306,
+          "f1_content": -0.02037994644244644,
+          "rows_hit": -41,
+          "words_hit": -44,
+          "different_words_hit": 9,
+          "wer": 0.07023588656241708
+        },
+        "mean_prediction": {
+          "bleu1_corpus": 0.05036793010608122,
+          "rouge1_f1": 0.033235957639672735,
+          "bertscore_raw_f1": -0.006104699559589921,
+          "f1_words": 0.031106395389691413,
+          "f1_content": 0.004808531746031745,
+          "rows_hit": 3,
+          "words_hit": 5,
+          "different_words_hit": 11,
+          "wer": 0.03816591571693606
+        },
+        "shuffled": {
+          "bleu1_corpus": 0.024113018023252192,
+          "rouge1_f1": 0.019597061716475933,
+          "bertscore_raw_f1": 0.0034999372799171535,
+          "f1_words": 0.0190287273583548,
+          "f1_content": 0.014848575036075035,
+          "rows_hit": 16,
+          "words_hit": 19,
+          "different_words_hit": 9,
+          "wer": -0.1277498012191891
+        },
+        "duration_matched": {
+          "bleu1_corpus": 0.014838780322001338,
+          "rouge1_f1": 0.01685281004840221,
+          "bertscore_raw_f1": 0.001769074873753329,
+          "f1_words": 0.015353248547692627,
+          "f1_content": 0.014905647865206685,
+          "rows_hit": 14,
+          "words_hit": 17,
+          "different_words_hit": 5,
+          "wer": -0.014047177312483505
+        }
+      }
+    }
+  }
+}

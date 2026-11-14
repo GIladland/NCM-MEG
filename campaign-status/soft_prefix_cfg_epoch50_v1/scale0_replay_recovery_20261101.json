@@ -1,0 +1,29 @@
+{
+  "registered_at_utc": "2026-11-01T06:46:31Z",
+  "classification": "IMPLEMENTATION_FAILURE_BEFORE_CFG_RESULT",
+  "failed_job_id": 9222159,
+  "failure": {
+    "scale0_mismatched_rows": {
+      "matched": 5,
+      "circular": 5,
+      "shuffled": 5,
+      "absent": 0,
+      "mean_prediction": 0,
+      "frequency_prior": 0
+    },
+    "cause": "Scale-0 MEG prediction and generation used batch size 8, while the frozen NCM-069 parent outputs used batch size 16."
+  },
+  "repair": {
+    "prediction_batch_size": 16,
+    "scale0_replay_batch_size": 16,
+    "guided_scale_batch_size": 8,
+    "guidance_scales_changed": false,
+    "parent_checkpoint_changed": false,
+    "model_parameters_changed": false,
+    "wandb_identity_changed": false
+  },
+  "manifest_sha256": "0bec4ae20ccbaf185d3b6a7e493c08325d9559c738d8c90fa46ca5abcdf7afca",
+  "preserved_failed_artifact_root": "artifacts/NCM-127-failed-job9222159",
+  "retry_job_id": 9223321,
+  "final_test_opened": false
+}

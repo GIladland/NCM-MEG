@@ -1,0 +1,40 @@
+{
+  "experiment_id": "NCM-127",
+  "registered_at_utc": "2026-10-31T15:47:38Z",
+  "submitted_job": {
+    "cluster": "htc",
+    "job_id": 9219719,
+    "job_name": "NCM127_soft_prefix_cfg",
+    "state_at_registration": "PENDING",
+    "reason_at_registration": "Priority"
+  },
+  "manifest": {
+    "path": "experiment-manifests/NCM-127.json",
+    "sha256": "6f3f446e0fe2d4ca7bc5281c5407bdfb2f72a47b5ba500a1802453adf9302a55"
+  },
+  "parent": {
+    "experiment_id": "NCM-069",
+    "checkpoint": "artifacts/NCM-069/resume.pt",
+    "epoch": 50,
+    "update": 70750
+  },
+  "intervention": {
+    "type": "decoding_only_classifier_free_meg_guidance",
+    "cfg_scales": [0.0, 0.5, 1.0, 2.0],
+    "primary_cfg_scale": 1.0,
+    "selection_policy": "fixed_grid_no_posthoc_winner_selection",
+    "scale_zero_requirement": "exact_replay_of_saved_epoch50_outputs"
+  },
+  "wandb": {
+    "project": "Principled_BrainNCM",
+    "run_id": "ncm127-direct-epoch50-soft-prefix-cfg-s82",
+    "run_name": "Direct epoch50 | soft-prefix CFG | seed82",
+    "group": "unified",
+    "entries": 1,
+    "trajectory_axis": "cfg_scale"
+  },
+  "evaluation_scope": {
+    "panels": ["validation400", "confirmation94"],
+    "final_test_opened": false
+  }
+}

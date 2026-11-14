@@ -1,0 +1,187 @@
+{
+  "registered_at_utc": "2026-11-06T23:36:12.220244+00:00",
+  "authorization": "Existing user instruction clean all checkpoints other than baselines, documented in harness and checkpoint_cleanup_20261104/plan.json; narrow this operation to redundant clean fitted-gate last.pt exports.",
+  "source_sha256": "ea237ef9eef7ec77cbf8f22efc8736fd795362e4b81df3f1a41e64250a5e7d2b",
+  "files": [
+    {
+      "experiment_id": "NCM-189",
+      "delete": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-189/last.pt",
+      "signature": {
+        "bytes": 735546635,
+        "mtime_ns": 1793838390815920865,
+        "inode": 9229363911440503692,
+        "links": 1
+      },
+      "export_sha256": "036f63f5ad2a6619addab60ea93a9b220946bd7b11c07467bf45e8cee46ba136",
+      "retained_resume": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-189/resume.pt",
+      "retained_resume_sha256": "3601b30be8eee8b96dc711ee5c51080e7adf43c2caf551c6d4706666921757b3",
+      "retained_cursor": {
+        "manifest_sha256": "9bea7777980849f96830bc2b7f588c14d22c2910c6fb13a7d4d1a55c7976661e",
+        "update": 2,
+        "epoch": 2,
+        "cursor": 0
+      },
+      "result_sha256": "a1eaedb944a75dfbae5bbd50368fb3df119dad38812c34b87ddfbe431173121e",
+      "manifest_sha256": "9bea7777980849f96830bc2b7f588c14d22c2910c6fb13a7d4d1a55c7976661e",
+      "reason": "Redundant last export; complete same-endpoint resume, released matching VQ, all scores/controls and gate markers retained."
+    },
+    {
+      "experiment_id": "NCM-190",
+      "delete": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-190/last.pt",
+      "signature": {
+        "bytes": 735546635,
+        "mtime_ns": 1793902355280316333,
+        "inode": 9229363945816964246,
+        "links": 1
+      },
+      "export_sha256": "1569a5288a0e0dd6ac55d852edbe8df392219796979295f9876838f0f73a84c0",
+      "retained_resume": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-190/resume.pt",
+      "retained_resume_sha256": "f990464e6b66a83a7e7cf1bccb8ea158f38366d88db706d46f43c3f6422e57c0",
+      "retained_cursor": {
+        "manifest_sha256": "797afafe3dd574e09764072f1eecf541c70f56c44fd322cb36f7a6b4cd1ed46d",
+        "update": 5000,
+        "epoch": 5000,
+        "cursor": 0
+      },
+      "result_sha256": "6b51cb14cf749c8356299cb42fbf88b7d000b0d76e6db757c20ce12fa0721f11",
+      "manifest_sha256": "797afafe3dd574e09764072f1eecf541c70f56c44fd322cb36f7a6b4cd1ed46d",
+      "reason": "Redundant last export; complete same-endpoint resume, released matching VQ, all scores/controls and gate markers retained."
+    },
+    {
+      "experiment_id": "NCM-193",
+      "delete": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-193/last.pt",
+      "signature": {
+        "bytes": 742953409,
+        "mtime_ns": 1793851652809402604,
+        "inode": 9229363975899569400,
+        "links": 1
+      },
+      "export_sha256": "6959ac08ec1230c014685ef11ab365de58cfed421f258615dbb35860b8b201ca",
+      "retained_resume": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-193/resume.pt",
+      "retained_resume_sha256": "c28e7612dc4ce9efb32a19ae7503dbc37a1e4dd82ebd8e29bd1f8cd3c2062c58",
+      "retained_cursor": {
+        "manifest_sha256": "ffbe89e93d5de293edabc0baca9e46a09d75229de4da9583b2c1a9368948d51d",
+        "update": 2,
+        "epoch": 2,
+        "cursor": 0
+      },
+      "result_sha256": "2d94cfc5d104a9242a16184fcee54aa55fe97c54308bc74c26854cd89a7e2129",
+      "manifest_sha256": "ffbe89e93d5de293edabc0baca9e46a09d75229de4da9583b2c1a9368948d51d",
+      "reason": "Redundant last export; complete same-endpoint resume, released matching VQ, all scores/controls and gate markers retained."
+    },
+    {
+      "experiment_id": "NCM-194",
+      "delete": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-194/last.pt",
+      "signature": {
+        "bytes": 742953409,
+        "mtime_ns": 1793910897542116063,
+        "inode": 9229363911444396944,
+        "links": 1
+      },
+      "export_sha256": "158116762cf39ec4d4161609f4abe904c51ed5ed02377a65d7dc8b0eb4de68ef",
+      "retained_resume": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-194/resume.pt",
+      "retained_resume_sha256": "1ac262b2f75ee1ad655100c35f5364523db062628140e6d08bbf5efb21f5b906",
+      "retained_cursor": {
+        "manifest_sha256": "25a34c6550276b8f7d45aa7de0c4c8d152275746dbe9f598e4d2fa518f9d8ec2",
+        "update": 5000,
+        "epoch": 5000,
+        "cursor": 0
+      },
+      "result_sha256": "98cc98002ee9a1fab7c4e4dbbb604520319b7ed801f09b6683edb212e5b50c26",
+      "manifest_sha256": "25a34c6550276b8f7d45aa7de0c4c8d152275746dbe9f598e4d2fa518f9d8ec2",
+      "reason": "Redundant last export; complete same-endpoint resume, released matching VQ, all scores/controls and gate markers retained."
+    },
+    {
+      "experiment_id": "NCM-197",
+      "delete": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-197/last.pt",
+      "signature": {
+        "bytes": 742953409,
+        "mtime_ns": 1793856761894121070,
+        "inode": 9229363911474963806,
+        "links": 1
+      },
+      "export_sha256": "1f8e4c411517c966ca608e70989d7ebb4855712f16b12791133fef19acc8a96d",
+      "retained_resume": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-197/resume.pt",
+      "retained_resume_sha256": "ef801ad4ce72459a9fd83b4dbca5b6de8b47aacaa60c3433f3339013329321da",
+      "retained_cursor": {
+        "manifest_sha256": "0a9d83913884627e0db0fe4c013dfcabb33f94aefb786d5663e93f2548c5de89",
+        "update": 2,
+        "epoch": 2,
+        "cursor": 0
+      },
+      "result_sha256": "3503ce0da9e4b9ab43afa02849fabdd80674416199d86407b6b26bd718953c4d",
+      "manifest_sha256": "0a9d83913884627e0db0fe4c013dfcabb33f94aefb786d5663e93f2548c5de89",
+      "reason": "Redundant last export; complete same-endpoint resume, released matching VQ, all scores/controls and gate markers retained."
+    },
+    {
+      "experiment_id": "NCM-198",
+      "delete": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-198/last.pt",
+      "signature": {
+        "bytes": 742953409,
+        "mtime_ns": 1793946218021811221,
+        "inode": 9229363911475257840,
+        "links": 1
+      },
+      "export_sha256": "e9e883a41c6d9262fbd127663f7c18be7032632e835a72e8630d66510ffca775",
+      "retained_resume": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-198/resume.pt",
+      "retained_resume_sha256": "e29af39bbe0d0af8cd1b2fa955f739548a518523db84461d392985e3065a44a7",
+      "retained_cursor": {
+        "manifest_sha256": "6d66885a00f1787b103d54c99f8b04d137c3609ce8127bd121058dbb263b7ce3",
+        "update": 5000,
+        "epoch": 5000,
+        "cursor": 0
+      },
+      "result_sha256": "b6b2fdab6fe20d6154623d0da82935a1513fc08f36e685921f17bfddc00d4487",
+      "manifest_sha256": "6d66885a00f1787b103d54c99f8b04d137c3609ce8127bd121058dbb263b7ce3",
+      "reason": "Redundant last export; complete same-endpoint resume, released matching VQ, all scores/controls and gate markers retained."
+    },
+    {
+      "experiment_id": "NCM-201",
+      "delete": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-201/last.pt",
+      "signature": {
+        "bytes": 735546571,
+        "mtime_ns": 1793890250468746875,
+        "inode": 9229363911468700805,
+        "links": 1
+      },
+      "export_sha256": "ca6515320492ed1d944819a302d75b9fdc2fe496f4ff5f359af5f39f3e6a0e67",
+      "retained_resume": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-201/resume.pt",
+      "retained_resume_sha256": "4beae80ba4f100c223e980b707412e075e4e0d212b6965e0b090ba7be07559b2",
+      "retained_cursor": {
+        "manifest_sha256": "6615bcb847f7b9cf169533f3dc43fcc5b89ccd6a6494e9dfe928dd3606f3ce3d",
+        "update": 2,
+        "epoch": 2,
+        "cursor": 0
+      },
+      "result_sha256": "225c20bc83ccef7caed1e6ba3e5ad9c295e8093fd91a77dff4297636c68811ec",
+      "manifest_sha256": "6615bcb847f7b9cf169533f3dc43fcc5b89ccd6a6494e9dfe928dd3606f3ce3d",
+      "reason": "Redundant last export; complete same-endpoint resume, released matching VQ, all scores/controls and gate markers retained."
+    },
+    {
+      "experiment_id": "NCM-202",
+      "delete": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-202/last.pt",
+      "signature": {
+        "bytes": 735546571,
+        "mtime_ns": 1793923431918605635,
+        "inode": 9229363885643425354,
+        "links": 1
+      },
+      "export_sha256": "b47388cfae61a7b1caf5590ac147a5a65044abd899f769f7cc50dd0c7ba4e1d5",
+      "retained_resume": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-202/resume.pt",
+      "retained_resume_sha256": "86dedaa19ea20cb64fde3228fb082b1e475a77f57d967399dceca5307d6c4e83",
+      "retained_cursor": {
+        "manifest_sha256": "b734ecbbd41448124471e67dfadbcc36cbf7ec00b3961904a1c1aa032c6c1195",
+        "update": 5000,
+        "epoch": 5000,
+        "cursor": 0
+      },
+      "result_sha256": "eb967e1ba197779d852ae0252f1401b871ac45ab7eaba69d0487507f0f108994",
+      "manifest_sha256": "b734ecbbd41448124471e67dfadbcc36cbf7ec00b3961904a1c1aa032c6c1195",
+      "reason": "Redundant last export; complete same-endpoint resume, released matching VQ, all scores/controls and gate markers retained."
+    }
+  ],
+  "delete_bytes": 5914000048,
+  "all_complete_resume_states_retained": true,
+  "all_nonweight_artifacts_retained": true,
+  "free_bytes_before": 16405102592
+}

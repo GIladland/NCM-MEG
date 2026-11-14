@@ -1,0 +1,26 @@
+{
+  "registered_at_utc": "2026-10-31T22:46:49Z",
+  "classification": "PREFLIGHT_INFRASTRUCTURE_FAILURE",
+  "cause": "CFG-only additions temporarily changed two shared source hashes used by the already-running MOTH manifests.",
+  "repair": "CFG code was isolated; brainncm/soft_prefix.py and brainncm/wandb_validation_contract.py now exactly match their original registered hashes.",
+  "original_hashes_restored": {
+    "brainncm/soft_prefix.py": "bf1dfb65c73a53adce02c11922ab59882a2107356c74aa3245cf9aa4b858ab6b",
+    "brainncm/wandb_validation_contract.py": "32338e7b6b7305a45c101abac580d78dabf66fabb6e624ee66ee4a6c15a4f352"
+  },
+  "failed_jobs": {
+    "9211645": "NCM-116 update-15000 preflight",
+    "9211659": "NCM-120 update-10000 preflight",
+    "9222157": "NCM-116 operational retry used the obsolete launcher and failed before model loading"
+  },
+  "exact_resume_jobs": {
+    "NCM-116_update_15000": 9222166,
+    "NCM-120_update_10000": 9222158
+  },
+  "successor_dependency_repairs": {
+    "9211646": "afterok:9222166",
+    "9211660": "afterok:9222158"
+  },
+  "scientific_change": false,
+  "optimization_updates_in_failed_jobs": 0,
+  "final_test_opened": false
+}

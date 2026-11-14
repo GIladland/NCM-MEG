@@ -1,0 +1,9 @@
+{
+  "status": "PASSED",
+  "tests_passed": 7,
+  "at_utc": "2026-11-12T12:05:22.335478+00:00",
+  "confirmation_opened": false,
+  "seed83_allowed": false,
+  "priority_policy": "/data/engs-pnpl/glandau/BrainNCM/experiment-manifests/ada_priority_execution_v2.json",
+  "implementation_correction": "/data/engs-pnpl/glandau/BrainNCM/campaign-status/ada_priority_20261112/implementation_correction_v2.json"
+}

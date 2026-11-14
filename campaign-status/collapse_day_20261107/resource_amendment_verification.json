@@ -1,0 +1,6 @@
+{
+  "status": "PASSED",
+  "original_scientific_plans_AST_identical": true,
+  "existing_NCM200_mutations_removed": true,
+  "serial_operator_sha256": "428987cf02613fc8a4d36d7364fcfd62ce330357478e08f6766c577c8d077856"
+}

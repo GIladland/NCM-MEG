@@ -1,0 +1,81 @@
+{
+  "submitted_at_utc": "2026-11-06T13:09:26.922893+00:00",
+  "prior_observers": {
+    "9274921": {
+      "state": "COMPLETED",
+      "exit_code": "0:0"
+    },
+    "9274922": {
+      "state": "COMPLETED",
+      "exit_code": "0:0"
+    },
+    "9274923": {
+      "state": "COMPLETED",
+      "exit_code": "0:0"
+    },
+    "9274924": {
+      "state": "COMPLETED",
+      "exit_code": "0:0"
+    },
+    "9274925": {
+      "state": "COMPLETED",
+      "exit_code": "0:0"
+    },
+    "9274926": {
+      "state": "COMPLETED",
+      "exit_code": "0:0"
+    },
+    "9274927": {
+      "state": "COMPLETED",
+      "exit_code": "0:0"
+    },
+    "9274928": {
+      "state": "COMPLETED",
+      "exit_code": "0:0"
+    },
+    "9274929": {
+      "state": "COMPLETED",
+      "exit_code": "0:0"
+    },
+    "9274930": {
+      "state": "COMPLETED",
+      "exit_code": "0:0"
+    }
+  },
+  "jobs": [
+    9285674,
+    9285676,
+    9285677,
+    9285679,
+    9285680,
+    9285681,
+    9285682,
+    9285683,
+    9285684,
+    9285685,
+    9285686,
+    9285687,
+    9285688,
+    9285689,
+    9285690,
+    9285691,
+    9285692,
+    9285693,
+    9285695,
+    9285696,
+    9285697,
+    9285698,
+    9285699,
+    9285700,
+    9285701,
+    9285702,
+    9285704,
+    9285705,
+    9285706,
+    9285707
+  ],
+  "gpus": 0,
+  "released": true,
+  "scientific_job_mutations": 0,
+  "final_test_opened": false
+}

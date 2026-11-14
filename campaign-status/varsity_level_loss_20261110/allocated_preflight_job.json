@@ -1,0 +1,23 @@
+{
+  "at_utc": "2026-11-10T00:04:47.530377+00:00",
+  "login_test_failure": "Torch import: libcurand.so.10 failed to map segment on login node; no model/data inference occurred.",
+  "action": "Run identical3 numerical tests in allocated CPU environment before releasing the4 held diagnostic jobs.",
+  "command": [
+    "sbatch",
+    "--parsable",
+    "--clusters=htc",
+    "--partition=short",
+    "--account=engs-pnpl",
+    "--qos=standard",
+    "--constraint=cpu",
+    "--cpus-per-task=4",
+    "--mem=12G",
+    "--time=00:15:00",
+    "--job-name=NCM260_cpu_preflight",
+    "--output=submit-jobs/%x-%j.out",
+    "--error=submit-jobs/%x-%j.err",
+    "--wrap=PYTHONNOUSERSITE=1 OMP_NUM_THREADS=4 /data/engs-pnpl/glandau/conda/envs/meg2sem/bin/python -m unittest discover -s tests -p test_varsity_level_loss.py"
+  ],
+  "job_id": 9320963,
+  "status": "SUBMITTED_CPU_ONLY"
+}

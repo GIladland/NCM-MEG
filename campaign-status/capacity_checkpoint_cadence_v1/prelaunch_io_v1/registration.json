@@ -1,0 +1,157 @@
+{
+  "authorization": "2026-11-03 user asks us to consider further useful action; existing authorization to manage and continue experiments.",
+  "campaign_gpu_cap": 4,
+  "classification": "Operational checkpoint-I/O amendment, not a new scientific experiment or failed gate.",
+  "experiments": {
+    "NCM-143": {
+      "evaluation_updates": [
+        500,
+        1000,
+        1500,
+        2000,
+        2500,
+        3000,
+        3500,
+        4000,
+        4500,
+        5000
+      ],
+      "family": "decoder",
+      "manifest_sha256": "1557c5c58309bdad8700c4e290a3b3c524c8096511aa3264e831064025b858c4",
+      "target": 5000,
+      "trainer_module": "train_decoder_lexical"
+    },
+    "NCM-144": {
+      "evaluation_updates": [
+        500,
+        1000,
+        1500,
+        2000,
+        2500,
+        3000,
+        3500,
+        4000,
+        4500,
+        5000,
+        5500,
+        6000,
+        6500,
+        7000,
+        7500,
+        8000,
+        8500,
+        9000,
+        9500,
+        10000
+      ],
+      "family": "decoder",
+      "manifest_sha256": "af308c064c14b228b1723e6f8d44450bff7c5ca286c8adc6d52a3e54bc165f48",
+      "target": 10000,
+      "trainer_module": "train_decoder_lexical"
+    },
+    "NCM-147": {
+      "evaluation_updates": [
+        500,
+        1000,
+        1500,
+        2000,
+        2500,
+        3000,
+        3500,
+        4000,
+        4500,
+        5000
+      ],
+      "family": "decoder",
+      "manifest_sha256": "6c619c16c5fc53b66affaff8bf6e40418f078478fc48c36dfd1ed7b5c7812878",
+      "target": 5000,
+      "trainer_module": "train_decoder_lexical"
+    },
+    "NCM-148": {
+      "evaluation_updates": [
+        500,
+        1000,
+        1500,
+        2000,
+        2500,
+        3000,
+        3500,
+        4000,
+        4500,
+        5000,
+        5500,
+        6000,
+        6500,
+        7000,
+        7500,
+        8000,
+        8500,
+        9000,
+        9500,
+        10000
+      ],
+      "family": "decoder",
+      "manifest_sha256": "efe29d3eecec75c09d0f6e827858df6e9068224f451d348aba63e9fd4dbaedbc",
+      "target": 10000,
+      "trainer_module": "train_decoder_lexical"
+    },
+    "NCM-152": {
+      "evaluation_updates": [
+        500,
+        1000,
+        1500,
+        2000,
+        2500,
+        3000,
+        3500,
+        4000,
+        4500,
+        5000
+      ],
+      "family": "moth",
+      "manifest_sha256": "00284192eb6fdb31d939d6d80737ee4a71e1084b01bd0047bc2a1f3a24030f2b",
+      "target": 5000,
+      "trainer_module": "train_moth_content"
+    },
+    "NCM-153": {
+      "evaluation_updates": [
+        500,
+        1000,
+        1500,
+        2000,
+        2500,
+        3000,
+        3500,
+        4000,
+        4500,
+        5000,
+        5500,
+        6000,
+        6500,
+        7000,
+        7500,
+        8000,
+        8500,
+        9000,
+        9500,
+        10000
+      ],
+      "family": "moth",
+      "manifest_sha256": "4346b61432d0a29e66144434718e4beb1f1fce67a492235b5e34ad7f558a9a3f",
+      "target": 10000,
+      "trainer_module": "train_moth_content"
+    }
+  },
+  "new_wandb_runs": 0,
+  "policy": "Only capacity full-state disk writes: every250 updates, every unchanged evaluation update including post-evaluation history, and the full endpoint. Original save sites/state construction and all RNG queries still execute.",
+  "registered_at_utc": "2026-11-02T22:12:34.501580+00:00",
+  "scientific_models_data_losses_optimizer_scheduler_order_seeds_controls_budgets_gates_unchanged": true,
+  "source_sha256": {
+    "brainncm/checkpoint_cadence.py": "1df571be53be33156d7a2c3392f25ea374f37d57e45966b9c58405b94437cf6f",
+    "brainncm/checkpoint_io.py": "6b0e1243e19b4362d3382a383dc6f923688d54901207f543803b17987dacaec7",
+    "scripts/activate_capacity_checkpoint_cadence.py": "3e450e6e2f7d33c6eaec08fbd72fc950471bea342f6c8500f7be246610cd878f",
+    "scripts/run_capacity_checkpoint_cadence.py": "36806b61bb837433d6499f04ca2ffa9798f1e306619289f5ebef5d53ef71fcd6",
+    "submit-jobs/capacity_checkpoint_cadence.sbatch": "b5c217e382f53697c345b29332a348f78f2f44a4a0f099cae7cd17cae613e0fc"
+  },
+  "test_opened": false
+}

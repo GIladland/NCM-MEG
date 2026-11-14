@@ -1,0 +1,63 @@
+{
+  "authorization": "2026-11-09: user authorizes queueing the proposed best-model duration arm and adding it to the register.",
+  "controls": [
+    "matched",
+    "within_recording_circular",
+    "within_recording_shuffled",
+    "absent",
+    "train_prediction_mean",
+    "frequency_prior",
+    "duration_matched: frozen NCM172 map"
+  ],
+  "experiments": [
+    "NCM-251",
+    "NCM-252",
+    "NCM-253",
+    "NCM-254",
+    "NCM-255",
+    "NCM-256"
+  ],
+  "final_test_opened": false,
+  "initialization": {
+    "conformer_bridge": "Fresh parameter seed82 every stage; no fitted local checkpoint.",
+    "ncm_vq": "Released XSum matching generator/tokenizer pair only; pinned original release bytes.",
+    "public_pretraining_sherlock_exposure": "UNKNOWN; local adaptation exclusions do not establish absence from public pretraining."
+  },
+  "objective": {
+    "kind": "raw_meg_code_semantic_direct",
+    "lexical_auxiliary_weight": 0.0,
+    "meg_margin_weight": 0.0,
+    "semantic_contrastive_weight": 2.0,
+    "semantic_cosine_weight": 3.0,
+    "teacher_forced_code_weight": 1.0
+  },
+  "optimizer": {
+    "batch_size": 8,
+    "bridge_learning_rate": 0.0003,
+    "condition_dropout": 0.1,
+    "conformer_learning_rate": 0.0001,
+    "contrastive_temperature": 0.07,
+    "eval_batch_size": 16,
+    "gradient_clip_norm": 1.0,
+    "minimum_lr_ratio": 0.1,
+    "name": "AdamW",
+    "ncm_learning_rate": 1e-05,
+    "num_workers": 4,
+    "schedule": "cosine",
+    "semantic_contrastive_weight": 2.0,
+    "semantic_cosine_weight": 3.0,
+    "weight_decay": 0.01
+  },
+  "persistent71_role": "Frozen scorer-only subgroup from NCM-138; never training, weighting, calibration, retrieval, prompting or model selection.",
+  "primary_metric": "Full400 generated strict content-word F1 relative to the strongest registered control; collapse is interpreted jointly and persistent71 is descriptive only.",
+  "principal_change": "Relative to the clean NCM-204 to NCM-206 recipe, change only the raw MEG window start by -2.0 seconds. Preserve the canonical end, labels, normalization, training recipe, controls, budgets and fixed twelve-candidate decoder.",
+  "registered_at_utc": "2026-11-09T10:44:29.345932+00:00",
+  "schema": "prefix2s_best_contract_v1",
+  "scientific_question": "Does preserving the canonical sentence crop while adding exactly two causal pre-onset MEG seconds improve generated lexical uplift and whole-sentence uniqueness, especially on the frozen scorer-only persistent71 subgroup?",
+  "window": {
+    "canonical_end_unchanged": true,
+    "extra_tail_seconds": 0.0,
+    "padded_seconds": 12.0,
+    "prefix_seconds": 2.0
+  }
+}

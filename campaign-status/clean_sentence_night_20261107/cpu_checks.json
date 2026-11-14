@@ -1,0 +1,42 @@
+{
+  "status": "PASSED",
+  "tests_run": 5,
+  "failures": 0,
+  "errors": 0,
+  "slurm_job_id": "9296463",
+  "synthetic_only": true,
+  "scientific_optimizer_updates": 0,
+  "real_data_generations": 0,
+  "final_test_opened": false,
+  "registration_sha256": "6d655135a4bed0c2e1bde5aeee005f9516a053c79d5871489d386c76f672e8d0",
+  "lineage_audits": [
+    {
+      "status": "PASSED",
+      "experiment_id": "NCM-204",
+      "manifest_sha256": "31804f0b2c7f106d3d7dfd67aaf106e4751ddb751eba6822967e6fa3d5543752",
+      "train_rows": 11315,
+      "development_rows": 400,
+      "normalization_training_recordings": 105,
+      "row_group_and_canonical_recording_overlap": 0,
+      "foreign_fitted_initializers": [],
+      "public_pretraining_text_exposure": "UNKNOWN",
+      "final_test_opened": false,
+      "distinct_training_raw_paths": 105,
+      "distinct_development_raw_paths": 3
+    },
+    {
+      "status": "PASSED",
+      "experiment_id": "NCM-204",
+      "manifest_sha256": "31804f0b2c7f106d3d7dfd67aaf106e4751ddb751eba6822967e6fa3d5543752",
+      "train_rows": 11315,
+      "development_rows": 400,
+      "normalization_training_recordings": 105,
+      "row_group_and_canonical_recording_overlap": 0,
+      "foreign_fitted_initializers": [],
+      "public_pretraining_text_exposure": "UNKNOWN",
+      "final_test_opened": false,
+      "distinct_training_raw_paths": 105,
+      "distinct_development_raw_paths": 3
+    }
+  ]
+}

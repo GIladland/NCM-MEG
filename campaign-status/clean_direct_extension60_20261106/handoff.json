@@ -1,0 +1,20 @@
+{
+  "status": "EXTENSION_QUEUED_AFTER_ORIGINAL60K",
+  "parent_current_saved_cursor": {
+    "manifest_sha256": "31804f0b2c7f106d3d7dfd67aaf106e4751ddb751eba6822967e6fa3d5543752",
+    "update": 31000,
+    "epoch": 22,
+    "cursor": 10280
+  },
+  "extension_experiment": "NCM-205",
+  "first_job": 9288728,
+  "first_dependency": "afterany:9274900(unfulfilled)",
+  "last_job": 9288737,
+  "last_dependency": "afterany:9288736(unfulfilled)",
+  "absolute_endpoint": 84900,
+  "complete_epochs": 60,
+  "additional_updates": 24900,
+  "same_wandb_run_id": "ncm204-clean-direct-s82",
+  "observer_preflight_passed": true,
+  "final_test_opened": false
+}

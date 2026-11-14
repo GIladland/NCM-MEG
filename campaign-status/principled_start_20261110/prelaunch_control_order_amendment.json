@@ -1,0 +1,34 @@
+{
+  "registered_at_utc": "2026-11-10T09:19:18.813098+00:00",
+  "campaign": "principledNCMtests_v1",
+  "type": "PRE_MODEL_FIT_CONTROL_ORDER_CORRECTION",
+  "bootstrap_held": 9329208,
+  "old_protocol_sha256": "7e6d6b08f684ec1e7fab447c17dd2402e1f21be977d206cf30a62f83d594f014",
+  "new_protocol_sha256": "2b15f7476895827194f7e845c1e02c9c63ce2fdfca5190528eb3172d256bba49",
+  "changes": {
+    "scripts/register_principled_models.py": {
+      "before_sha256": "6a886c38fbaf7effa659e1da72bba2f8f0fea097d145d694698d3faacf0436cd",
+      "after_sha256": "59555f900b95c30dccfa9f91010e939dd7c6b28daebad87a04b51d5dd05932ad"
+    },
+    "scripts/train_principled.py": {
+      "before_sha256": "5e553670f8fd288fde5bc4f60eb2ecb10bc649f0dc1f8867d0d19ff4907779a6",
+      "after_sha256": "8763b8aa7d8927d52a1f0c7c07fcba22c5bb55cb5f22cf6ab434139c81a42906"
+    },
+    "submit-jobs/principled_boot.sbatch": {
+      "before_sha256": "98947bf52901ae59a54fa5d9de1d64ecc740054ecdcb5cc290f0a6a62f58dd87",
+      "after_sha256": "c8810503f626773296132c0e7ea486b0b87bf2a5f2f71d5e335820ed4227bf36"
+    },
+    "brainncm/principled_controls.py": {
+      "before_sha256": null,
+      "after_sha256": "439751f064157d8859a6f0b75a38f98f2bcdde2702f510f4a067dab0a2f7eaa5"
+    },
+    "tests/test_principled_controls.py": {
+      "before_sha256": null,
+      "after_sha256": "4e8e0493bded11896aa321b5797f6beef330c22398505041c5b13fe1b6ca3bf3"
+    }
+  },
+  "model_updates": 0,
+  "reason": "The source corpus is stored by simplicity tier. Freeze circular/shuffled/duration maps in physical acquisition order using group/start/end, then map back to unchanged validation row IDs. Preserve the provisional asset map and audit the corrected maps before model registration.",
+  "data_population_normalization_and_gates_unchanged": true,
+  "regression_test": "PASSED"
+}

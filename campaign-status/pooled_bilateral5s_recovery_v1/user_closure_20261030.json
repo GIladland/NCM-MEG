@@ -1,0 +1,64 @@
+{
+  "campaign": "pooled_bilateral5s_cross_attention_recovery_v1",
+  "closure_time_utc": "2026-10-30T18:57:36Z",
+  "classification": "COMPLETED_FAILED_GATE_USER_CLOSED",
+  "experiment_id": "NCM-088",
+  "interpretation": "Negative result for this registered pooled bilateral-five-second interface only. It does not establish absence of lexical information in MEG.",
+  "registered_endpoint": {
+    "completed": false,
+    "fixed_epoch": 50,
+    "reason_stopped": "The user explicitly closed the arm after persistent one-output collapse and no matched-versus-control separation through every completed epoch."
+  },
+  "last_complete_validation400": {
+    "artifact": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-088/held_full400_epoch_026.json",
+    "artifact_sha256": "7ebce393a4d1fddeee218beda18b397d8bdb7ccae8d0cf6f64c6ab2576273ed1",
+    "epoch": 26,
+    "update": 36790,
+    "strict_content_f1": 0.0025378787878787877,
+    "rows_hit": 3,
+    "rows_total": 400,
+    "words_hit": 3,
+    "different_words_hit": 1,
+    "unique_outputs": 1,
+    "unique_output_fraction": 0.0025,
+    "effective_modes": 1.0,
+    "top_output_fraction": 1.0,
+    "adjacent_repetitive_rows_fraction": 1.0,
+    "wer": 1.301351709514975,
+    "strongest_control": "frequency_prior",
+    "strongest_control_f1": 0.04134955322455322,
+    "margin_vs_strongest_control": -0.03881167443667443,
+    "matched_outputs_equal_circular": true,
+    "matched_outputs_equal_shuffled": true,
+    "matched_outputs_equal_absent": true,
+    "matched_outputs_equal_mean_prediction": true
+  },
+  "best_observed_validation400": {
+    "epoch": 15,
+    "update": 21225,
+    "strict_content_f1": 0.003371212121212121,
+    "rows_hit": 4,
+    "rows_total": 400,
+    "words_hit": 4,
+    "different_words_hit": 2,
+    "unique_outputs": 1,
+    "margin_vs_strongest_control": -0.0379783411033411
+  },
+  "trajectory_audit": {
+    "complete_epochs": [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26],
+    "all_complete_epochs_had_one_unique_matched_output": true
+  },
+  "preserved_state": {
+    "manifest": "/data/engs-pnpl/glandau/BrainNCM/experiment-manifests/NCM-088.json",
+    "manifest_sha256": "16b2529258867f11ed180181086044dfdde8c05e8cb33336ad20edb76a6749a3",
+    "resume": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-088/resume.pt",
+    "resume_size_bytes": 1277194276,
+    "resume_mtime_utc": "2026-10-30T18:55:12.063519366Z",
+    "note": "The resume is a valid partial-state archive from the canceled epoch-29 segment; epoch 26 is the last complete validation boundary."
+  },
+  "canceled_training_jobs": [9209386, 9209387, 9209388, 9209389, 9209390, 9209391, 9209392, 9209393],
+  "canceled_bilateral_only_wandb_sync_jobs": [9209742, 9209743, 9209744, 9209745, 9209746, 9209747, 9209748, 9209749],
+  "last_completed_wandb_sync_job": 9209741,
+  "unaffected_scope": "MOTH, direct-baseline, temporal, margin, content-word auxiliary, and ten-second prefix/suffix jobs were not canceled or modified by this closure.",
+  "next_experiment_priority": "Evaluate the already registered ten-second prefix-only and suffix-only arms after the MOTH comparison; do not reinterpret them as a continuation of bilateral5s."
+}

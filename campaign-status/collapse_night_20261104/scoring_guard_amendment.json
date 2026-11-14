@@ -1,0 +1,9 @@
+{
+  "registered_at_utc": "2026-11-03T23:54:34.541661+00:00",
+  "reason": "Enforce already-registered full paired completion, including post-generation parent checksum, before semantic or coverage scoring. Do not score partial panels written before publication/completion.",
+  "old177_manifest_sha256": "c019dc347c16f84b08bc15ede6d0dc642ba1184e0e5ab00eff0fdafb464694e8",
+  "new177_manifest_sha256": "933bcff79208bb1ad852b3ad56f7438d2bed0c9cf8816236181a062c284662f7",
+  "new_scoring_launcher_sha256": "812dcd924cee165b87579e7f865efbfc4de563a4735295124fe78e6035258aad",
+  "new_thresholds_or_model_changes": false,
+  "scientific177_launched": false
+}

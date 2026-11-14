@@ -1,0 +1,9 @@
+{
+  "guarded_controller_tail_sha256": "40da9bdb5432c7cf45b895eba32ad68b1d2b821c608c0bd037be588084dc68d5",
+  "reason": "An unrelated compressed Slurm array ID is not an integer job ID; skip it when intersecting with our non-array registered jobs.",
+  "registered_original_controller_sha256": "3e450e6e2f7d33c6eaec08fbd72fc950471bea342f6c8500f7be246610cd878f",
+  "repair_source_sha256": "a3c0d4719e9a18d1e75f45bb8e78d2aae541ff252c6d24a67d447d97e536baef",
+  "scientific_recipe_changed": false,
+  "scientific_writers_stopped_before_repair": false,
+  "test_opened": false
+}

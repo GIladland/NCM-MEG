@@ -1,0 +1,51 @@
+{
+  "amended_at_utc": "2026-10-31T15:49:22Z",
+  "classification": "INFRASTRUCTURE_FAILURE_BEFORE_SCIENTIFIC_EXECUTION",
+  "failed_job_id": 9216600,
+  "failed_experiment_id": "NCM-122",
+  "failure": "The immutable-source guard rejected source_17 before training because CFG support had changed a shared source after content-word registration.",
+  "scientific_change": false,
+  "scientific_configuration_preserved": [
+    "data and data fingerprints",
+    "initialization and seed",
+    "trainable parameter groups",
+    "content-word objective and weight",
+    "optimizer and budgets",
+    "controls and primary metric",
+    "W&B identity"
+  ],
+  "source_rebindings_for_pending_NCM_122_through_NCM_124": {
+    "source_17": {
+      "path": "brainncm/soft_prefix.py",
+      "old_sha256": "bf1dfb65c73a53adce02c11922ab59882a2107356c74aa3245cf9aa4b858ab6b",
+      "new_sha256": "6170e8687ec0c9ed586b41b9a127b8c04e741e87f296d578278bf9130db53a96",
+      "reason": "Additive CFG decoding helpers; the existing non-CFG generation path remains unchanged."
+    },
+    "source_20": {
+      "path": "brainncm/wandb_validation_contract.py",
+      "old_sha256": "32338e7b6b7305a45c101abac580d78dabf66fabb6e624ee66ee4a6c15a4f352",
+      "new_sha256": "b2c072027eb7f63e99c109d2f656c779148ba526e151b90d2b7dade21edd94c2",
+      "reason": "Additive decoding_sensitivity W&B phase validation; existing content-word phase rules remain unchanged."
+    }
+  },
+  "manifest_hashes": {
+    "NCM-121": {
+      "completed_manifest_sha256_preserved": "bb82d9a3851c4bee398b0731c8d692e44c8265c9ea5c893e0af87b34c7088ca4"
+    },
+    "NCM-122": {
+      "old_sha256": "c9958c3fb75354d2eabc812935150ffdf6c80fcdf5050fb5cc2a7fde8d92bc2a",
+      "new_sha256": "e9d40ffa0fc85c27e7293c3ec2f81c7047c27a14d7f26dc9dbc4ff797a21b3f6"
+    },
+    "NCM-123": {
+      "old_sha256": "73478266a6969cf9b43cd7ef2b60969ff5ef8d43280b5e432c129c11e9fe6035",
+      "new_sha256": "2912665590fe9dacaf836d8e817ffbdb212444bfd6bc4db6c1f9ba80b85b9590"
+    },
+    "NCM-124": {
+      "old_sha256": "7851c6689a1d0e3c67a1089a57245b401c556231f544f8f8cb8c3af43b9624de",
+      "new_sha256": "b1c872a5457b056d03769de8ec125cf925f6901b6bb513077f21641a0ff85be8"
+    }
+  },
+  "test_lock_state": "LOCKED_UNAVAILABLE",
+  "final_test_opened": false,
+  "retry_policy": "Retry the exact NCM-122 scientific lineage; do not count job 9216600 as a scientific result."
+}

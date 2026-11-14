@@ -1,0 +1,2182 @@
+{
+  "observed_at_utc": "2026-11-08T08:17:42.402529+00:00",
+  "scope": "saved development outputs only; no model generation, fitting, or test access",
+  "frequency_prior_role": "lexical_reference_only",
+  "points": {
+    "NCM-196_epoch17": {
+      "path": "artifacts/NCM-196/held_full_400_epoch_017.json",
+      "sha256": "827c3e5d812635e1e8fafe8ebb22951fa6b4aa8d851feb0f3d4ab8701627bd1b",
+      "epoch": 17,
+      "update": 24055,
+      "scores": {
+        "absent": {
+          "bleu1_sentence": 0.0806925471990861,
+          "rouge1_precision": 0.08854166666666666,
+          "rouge1_recall": 0.11419978171768053,
+          "rouge1_f1": 0.09608300861164373,
+          "f1_words": 0.09556963780972229,
+          "f1_content": 0.002130952380952381,
+          "rows": 400,
+          "bleu1_corpus": 0.08791666666666667,
+          "rows_hit": 3,
+          "words_hit": 3,
+          "different_words_hit": 1,
+          "wer": 1.2944606413994169,
+          "generated_words": 4800,
+          "reference_words": 3773,
+          "collapse": {
+            "rows": 400,
+            "unique_outputs": 1,
+            "unique_output_fraction": 0.0025,
+            "effective_modes": 1.0,
+            "top1_fraction": 1.0,
+            "top5_fraction": 1.0,
+            "top10_fraction": 1.0,
+            "top100_fraction": 1.0,
+            "adjacent_repeat_row_fraction": 0.0,
+            "empty_fraction": 0.0,
+            "most_common": [
+              [
+                "It is a very strong voice and I is to my mind",
+                400
+              ]
+            ]
+          },
+          "distinct_generated_words": 11,
+          "distinct_generated_content_words": 3,
+          "correct_content_overlap_counts": {
+            "mind": 3
+          },
+          "correct_all_word_tokens": 422,
+          "distinct_correct_all_word_types": 9,
+          "matched_minus_this_control": {
+            "f1_content": 0.0068910533910533905,
+            "f1_words": -0.02191369060824086
+          }
+        },
+        "circular": {
+          "bleu1_sentence": 0.05095830442782303,
+          "rouge1_precision": 0.07885030349552402,
+          "rouge1_recall": 0.06927494067035476,
+          "rouge1_f1": 0.06851382664318509,
+          "f1_words": 0.06628691760497385,
+          "f1_content": 0.006921807359307359,
+          "rows": 400,
+          "bleu1_corpus": 0.0674525624566356,
+          "rows_hit": 8,
+          "words_hit": 8,
+          "different_words_hit": 8,
+          "wer": 1.126954677975086,
+          "generated_words": 3291,
+          "reference_words": 3773,
+          "collapse": {
+            "rows": 400,
+            "unique_outputs": 141,
+            "unique_output_fraction": 0.3525,
+            "effective_modes": 43.59799442620537,
+            "top1_fraction": 0.2525,
+            "top5_fraction": 0.4825,
+            "top10_fraction": 0.54,
+            "top100_fraction": 0.8975,
+            "adjacent_repeat_row_fraction": 0.2575,
+            "empty_fraction": 0.0,
+            "most_common": [
+              [
+                "It is very clear",
+                101
+              ],
+              [
+                "That is very possible",
+                40
+              ],
+              [
+                "I'll see tomorrow",
+                30
+              ],
+              [
+                "It was a very deep weapon to open it to the.",
+                14
+              ],
+              [
+                "It is clear said Holmes",
+                8
+              ],
+              [
+                "That is a very very simple message and I is my mind",
+                7
+              ],
+              [
+                "It was a remarkable and a sensational superb superb cried and visibly answered",
+                4
+              ],
+              [
+                "That is a very strong and simple message to my lawyer.",
+                4
+              ],
+              [
+                "I can only tell you as you to I enjoy my uncle",
+                4
+              ],
+              [
+                "It is a very very simple message very well as you tell you",
+                4
+              ]
+            ]
+          },
+          "distinct_generated_words": 208,
+          "distinct_generated_content_words": 163,
+          "correct_content_overlap_counts": {
+            "holmes": 1,
+            "clear": 1,
+            "see": 1,
+            "cried": 1,
+            "said": 1,
+            "thin": 1,
+            "important": 1,
+            "open": 1
+          },
+          "correct_all_word_tokens": 257,
+          "distinct_correct_all_word_types": 28,
+          "matched_minus_this_control": {
+            "f1_content": 0.002100198412698412,
+            "f1_words": 0.007369029596507579
+          }
+        },
+        "frequency_prior": {
+          "bleu1_sentence": 0.015272332277490065,
+          "rouge1_precision": 0.0475,
+          "rouge1_recall": 0.022114995706907482,
+          "rouge1_f1": 0.0293356711958492,
+          "f1_words": 0.028031966786223737,
+          "f1_content": 0.04134955322455322,
+          "rows": 400,
+          "bleu1_corpus": 0.011410696988832595,
+          "rows_hit": 64,
+          "words_hit": 71,
+          "different_words_hit": 4,
+          "wer": 0.9893983567452955,
+          "generated_words": 1600,
+          "reference_words": 3773,
+          "collapse": {
+            "rows": 400,
+            "unique_outputs": 1,
+            "unique_output_fraction": 0.0025,
+            "effective_modes": 1.0,
+            "top1_fraction": 1.0,
+            "top5_fraction": 1.0,
+            "top10_fraction": 1.0,
+            "top100_fraction": 1.0,
+            "adjacent_repeat_row_fraction": 0.0,
+            "empty_fraction": 0.0,
+            "most_common": [
+              [
+                "holmes said one man",
+                400
+              ]
+            ]
+          },
+          "distinct_generated_words": 4,
+          "distinct_generated_content_words": 4,
+          "correct_content_overlap_counts": {
+            "holmes": 28,
+            "said": 13,
+            "one": 13,
+            "man": 17
+          },
+          "correct_all_word_tokens": 71,
+          "distinct_correct_all_word_types": 4,
+          "matched_minus_this_control": {
+            "f1_content": -0.03232754745254745,
+            "f1_words": 0.04562398041525769
+          }
+        },
+        "matched": {
+          "bleu1_sentence": 0.061662126847810896,
+          "rouge1_precision": 0.08715060858259385,
+          "rouge1_recall": 0.07145223492108164,
+          "rouge1_f1": 0.07665071746496867,
+          "f1_words": 0.07365594720148143,
+          "f1_content": 0.009022005772005771,
+          "rows": 400,
+          "bleu1_corpus": 0.07952578375237582,
+          "rows_hit": 10,
+          "words_hit": 11,
+          "different_words_hit": 6,
+          "wer": 1.0315398886827458,
+          "generated_words": 3291,
+          "reference_words": 3773,
+          "collapse": {
+            "rows": 400,
+            "unique_outputs": 141,
+            "unique_output_fraction": 0.3525,
+            "effective_modes": 43.59799442620537,
+            "top1_fraction": 0.2525,
+            "top5_fraction": 0.4825,
+            "top10_fraction": 0.54,
+            "top100_fraction": 0.8975,
+            "adjacent_repeat_row_fraction": 0.2575,
+            "empty_fraction": 0.0,
+            "most_common": [
+              [
+                "It is very clear",
+                101
+              ],
+              [
+                "That is very possible",
+                40
+              ],
+              [
+                "I'll see tomorrow",
+                30
+              ],
+              [
+                "It was a very deep weapon to open it to the.",
+                14
+              ],
+              [
+                "It is clear said Holmes",
+                8
+              ],
+              [
+                "That is a very very simple message and I is my mind",
+                7
+              ],
+              [
+                "It was a remarkable and a sensational superb superb cried and visibly answered",
+                4
+              ],
+              [
+                "That is a very strong and simple message to my lawyer.",
+                4
+              ],
+              [
+                "I can only tell you as you to I enjoy my uncle",
+                4
+              ],
+              [
+                "It is a very very simple message very well as you tell you",
+                4
+              ]
+            ]
+          },
+          "distinct_generated_words": 208,
+          "distinct_generated_content_words": 163,
+          "correct_content_overlap_counts": {
+            "see": 1,
+            "holmes": 3,
+            "said": 4,
+            "telling": 1,
+            "watson": 1,
+            "open": 1
+          },
+          "correct_all_word_tokens": 303,
+          "distinct_correct_all_word_types": 27,
+          "matched_minus_this_control": {
+            "f1_content": 0.0,
+            "f1_words": 0.0
+          }
+        },
+        "mean_prediction": {
+          "bleu1_sentence": 0.07355672873658206,
+          "rouge1_precision": 0.08041666666666662,
+          "rouge1_recall": 0.10268094883487695,
+          "rouge1_f1": 0.08695261083682075,
+          "f1_words": 0.08690713638975218,
+          "f1_content": 0.0028452380952380956,
+          "rows": 400,
+          "bleu1_corpus": 0.08020833333333334,
+          "rows_hit": 4,
+          "words_hit": 4,
+          "different_words_hit": 2,
+          "wer": 1.297111052213093,
+          "generated_words": 4800,
+          "reference_words": 3773,
+          "collapse": {
+            "rows": 400,
+            "unique_outputs": 1,
+            "unique_output_fraction": 0.0025,
+            "effective_modes": 1.0,
+            "top1_fraction": 1.0,
+            "top5_fraction": 1.0,
+            "top10_fraction": 1.0,
+            "top100_fraction": 1.0,
+            "adjacent_repeat_row_fraction": 0.0,
+            "empty_fraction": 0.0,
+            "most_common": [
+              [
+                "It is a very and simple message is very to my mind",
+                400
+              ]
+            ]
+          },
+          "distinct_generated_words": 10,
+          "distinct_generated_content_words": 3,
+          "correct_content_overlap_counts": {
+            "mind": 3,
+            "simple": 1
+          },
+          "correct_all_word_tokens": 385,
+          "distinct_correct_all_word_types": 9,
+          "matched_minus_this_control": {
+            "f1_content": 0.006176767676767676,
+            "f1_words": -0.013251189188270757
+          }
+        },
+        "shuffled": {
+          "bleu1_sentence": 0.04893426504645485,
+          "rouge1_precision": 0.07572224772776238,
+          "rouge1_recall": 0.06845120355220974,
+          "rouge1_f1": 0.06626350057122116,
+          "f1_words": 0.06452304380643575,
+          "f1_content": 0.0060854978354978355,
+          "rows": 400,
+          "bleu1_corpus": 0.06561533312902296,
+          "rows_hit": 8,
+          "words_hit": 9,
+          "different_words_hit": 8,
+          "wer": 1.155049032600053,
+          "generated_words": 3291,
+          "reference_words": 3773,
+          "collapse": {
+            "rows": 400,
+            "unique_outputs": 141,
+            "unique_output_fraction": 0.3525,
+            "effective_modes": 43.59799442620535,
+            "top1_fraction": 0.2525,
+            "top5_fraction": 0.4825,
+            "top10_fraction": 0.54,
+            "top100_fraction": 0.8975,
+            "adjacent_repeat_row_fraction": 0.2575,
+            "empty_fraction": 0.0,
+            "most_common": [
+              [
+                "It is very clear",
+                101
+              ],
+              [
+                "That is very possible",
+                40
+              ],
+              [
+                "I'll see tomorrow",
+                30
+              ],
+              [
+                "It was a very deep weapon to open it to the.",
+                14
+              ],
+              [
+                "It is clear said Holmes",
+                8
+              ],
+              [
+                "That is a very very simple message and I is my mind",
+                7
+              ],
+              [
+                "It is a very very simple message very well as you tell you",
+                4
+              ],
+              [
+                "You can only find my my thoughts and it is my uncle",
+                4
+              ],
+              [
+                "I can only tell you as you to I enjoy my uncle",
+                4
+              ],
+              [
+                "It is very said Holmes",
+                4
+              ]
+            ]
+          },
+          "distinct_generated_words": 208,
+          "distinct_generated_content_words": 163,
+          "correct_content_overlap_counts": {
+            "said": 2,
+            "holmes": 1,
+            "dear": 1,
+            "watson": 1,
+            "see": 1,
+            "clear": 1,
+            "friend": 1,
+            "possible": 1
+          },
+          "correct_all_word_tokens": 250,
+          "distinct_correct_all_word_types": 28,
+          "matched_minus_this_control": {
+            "f1_content": 0.002936507936507936,
+            "f1_words": 0.009132903395045674
+          }
+        },
+        "duration_matched": {
+          "bleu1_sentence": 0.06181576084987678,
+          "rouge1_precision": 0.08476646454036155,
+          "rouge1_recall": 0.07279679396755631,
+          "rouge1_f1": 0.07632191006461897,
+          "f1_words": 0.07318616903578695,
+          "f1_content": 0.001785714285714286,
+          "rows": 400,
+          "bleu1_corpus": 0.07926332241985973,
+          "rows_hit": 3,
+          "words_hit": 3,
+          "different_words_hit": 3,
+          "wer": 1.0386959978796713,
+          "generated_words": 3291,
+          "reference_words": 3773,
+          "collapse": {
+            "rows": 400,
+            "unique_outputs": 141,
+            "unique_output_fraction": 0.3525,
+            "effective_modes": 43.59799442620537,
+            "top1_fraction": 0.2525,
+            "top5_fraction": 0.4825,
+            "top10_fraction": 0.54,
+            "top100_fraction": 0.8975,
+            "adjacent_repeat_row_fraction": 0.2575,
+            "empty_fraction": 0.0,
+            "most_common": [
+              [
+                "It is very clear",
+                101
+              ],
+              [
+                "That is very possible",
+                40
+              ],
+              [
+                "I'll see tomorrow",
+                30
+              ],
+              [
+                "It was a very deep weapon to open it to the.",
+                14
+              ],
+              [
+                "It is clear said Holmes",
+                8
+              ],
+              [
+                "That is a very very simple message and I is my mind",
+                7
+              ],
+              [
+                "It is a very very simple message very well as you tell you",
+                4
+              ],
+              [
+                "You can only find my my thoughts and it is my uncle",
+                4
+              ],
+              [
+                "That is a very strong and simple message to my lawyer.",
+                4
+              ],
+              [
+                "I can only tell you as you to I enjoy my uncle",
+                4
+              ]
+            ]
+          },
+          "distinct_generated_words": 208,
+          "distinct_generated_content_words": 163,
+          "correct_content_overlap_counts": {
+            "simple": 1,
+            "watson": 1,
+            "man": 1
+          },
+          "correct_all_word_tokens": 302,
+          "distinct_correct_all_word_types": 26,
+          "matched_minus_this_control": {
+            "f1_content": 0.007236291486291485,
+            "f1_words": 0.00046977816569447606
+          }
+        }
+      },
+      "same_epoch_NCM192_comparison": {
+        "matched_content_delta": 0.0007718253968253957,
+        "content_uplift_delta": 0.003553085803085801,
+        "matched_all_words_delta": 0.0010152410527260597,
+        "all_words_uplift_delta": -0.0001468220056204811,
+        "effective_modes_delta": 4.312660902971189
+      },
+      "case_whitespace_normalized_sentence_diagnostic": {
+        "rows": 400,
+        "unique_outputs": 141,
+        "unique_output_fraction": 0.3525,
+        "effective_modes": 43.59799442620537,
+        "top1_fraction": 0.2525,
+        "top5_fraction": 0.4825,
+        "top10_fraction": 0.54,
+        "top100_fraction": 0.8975,
+        "adjacent_repeat_row_fraction": 0.2575,
+        "empty_fraction": 0.0,
+        "most_common": [
+          [
+            "it is very clear",
+            101
+          ],
+          [
+            "that is very possible",
+            40
+          ],
+          [
+            "i'll see tomorrow",
+            30
+          ],
+          [
+            "it was a very deep weapon to open it to the.",
+            14
+          ],
+          [
+            "it is clear said holmes",
+            8
+          ],
+          [
+            "that is a very very simple message and i is my mind",
+            7
+          ],
+          [
+            "it was a remarkable and a sensational superb superb cried and visibly answered",
+            4
+          ],
+          [
+            "that is a very strong and simple message to my lawyer.",
+            4
+          ],
+          [
+            "i can only tell you as you to i enjoy my uncle",
+            4
+          ],
+          [
+            "it is a very very simple message very well as you tell you",
+            4
+          ]
+        ]
+      }
+    },
+    "NCM-200_epoch11": {
+      "path": "artifacts/NCM-200/held_full_400_epoch_011.json",
+      "sha256": "2a2260dd736c3d606ef80200ee0716077227355b36c8134212233e471ec808fd",
+      "epoch": 11,
+      "update": 15565,
+      "scores": {
+        "absent": {
+          "bleu1_sentence": 0.03402413532898414,
+          "rouge1_precision": 0.06449999999999988,
+          "rouge1_recall": 0.04065608079356142,
+          "rouge1_f1": 0.048236528119806436,
+          "f1_words": 0.047944819838743935,
+          "f1_content": 0.0,
+          "rows": 400,
+          "bleu1_corpus": 0.026374116229792723,
+          "rows_hit": 0,
+          "words_hit": 0,
+          "different_words_hit": 0,
+          "wer": 0.9814471243042672,
+          "generated_words": 2000,
+          "reference_words": 3773,
+          "collapse": {
+            "rows": 400,
+            "unique_outputs": 1,
+            "unique_output_fraction": 0.0025,
+            "effective_modes": 1.0,
+            "top1_fraction": 1.0,
+            "top5_fraction": 1.0,
+            "top10_fraction": 1.0,
+            "top100_fraction": 1.0,
+            "adjacent_repeat_row_fraction": 0.0,
+            "empty_fraction": 0.0,
+            "most_common": [
+              [
+                "It is very impressive remarkable",
+                400
+              ]
+            ]
+          },
+          "distinct_generated_words": 5,
+          "distinct_generated_content_words": 2,
+          "correct_content_overlap_counts": {},
+          "correct_all_word_tokens": 128,
+          "distinct_correct_all_word_types": 3,
+          "matched_minus_this_control": {
+            "f1_content": 0.005444139194139195,
+            "f1_words": 0.02815008660926141
+          }
+        },
+        "circular": {
+          "bleu1_sentence": 0.05262171522299114,
+          "rouge1_precision": 0.07720535020535006,
+          "rouge1_recall": 0.06653423024988424,
+          "rouge1_f1": 0.0674959482853413,
+          "f1_words": 0.06700133325981698,
+          "f1_content": 0.002765567765567766,
+          "rows": 400,
+          "bleu1_corpus": 0.06341396804837607,
+          "rows_hit": 3,
+          "words_hit": 3,
+          "different_words_hit": 3,
+          "wer": 1.0877285979326796,
+          "generated_words": 3058,
+          "reference_words": 3773,
+          "collapse": {
+            "rows": 400,
+            "unique_outputs": 71,
+            "unique_output_fraction": 0.1775,
+            "effective_modes": 17.02149584005776,
+            "top1_fraction": 0.3325,
+            "top5_fraction": 0.6275,
+            "top10_fraction": 0.715,
+            "top100_fraction": 1.0,
+            "adjacent_repeat_row_fraction": 0.735,
+            "empty_fraction": 0.0,
+            "most_common": [
+              [
+                " it is very clear clear",
+                133
+              ],
+              [
+                "It is very clear clear",
+                81
+              ],
+              [
+                "It is clear said Holmes",
+                17
+              ],
+              [
+                "It was a remarkable remarkable with his remarkable wooden his knees and lips",
+                11
+              ],
+              [
+                "It was a remarkable remarkable with dazzling ultraviolet his eyes and his feet",
+                9
+              ],
+              [
+                "It is very strong and long and I will be my mind",
+                9
+              ],
+              [
+                "It is very clear",
+                8
+              ],
+              [
+                "It was a brightness ofimentsmil with the Bert hangs feet of his eyes",
+                7
+              ],
+              [
+                "It was a dark malfold malaphaph yours concluded with a signal",
+                6
+              ],
+              [
+                "It was a pod of peacaph with the Symphonyomed feet of his feet",
+                5
+              ]
+            ]
+          },
+          "distinct_generated_words": 131,
+          "distinct_generated_content_words": 104,
+          "correct_content_overlap_counts": {
+            "clear": 1,
+            "feet": 1,
+            "said": 1
+          },
+          "correct_all_word_tokens": 245,
+          "distinct_correct_all_word_types": 19,
+          "matched_minus_this_control": {
+            "f1_content": 0.002678571428571429,
+            "f1_words": 0.009093573188188361
+          }
+        },
+        "frequency_prior": {
+          "bleu1_sentence": 0.015272332277490065,
+          "rouge1_precision": 0.0475,
+          "rouge1_recall": 0.022114995706907482,
+          "rouge1_f1": 0.0293356711958492,
+          "f1_words": 0.028031966786223737,
+          "f1_content": 0.04134955322455322,
+          "rows": 400,
+          "bleu1_corpus": 0.011410696988832595,
+          "rows_hit": 64,
+          "words_hit": 71,
+          "different_words_hit": 4,
+          "wer": 0.9893983567452955,
+          "generated_words": 1600,
+          "reference_words": 3773,
+          "collapse": {
+            "rows": 400,
+            "unique_outputs": 1,
+            "unique_output_fraction": 0.0025,
+            "effective_modes": 1.0,
+            "top1_fraction": 1.0,
+            "top5_fraction": 1.0,
+            "top10_fraction": 1.0,
+            "top100_fraction": 1.0,
+            "adjacent_repeat_row_fraction": 0.0,
+            "empty_fraction": 0.0,
+            "most_common": [
+              [
+                "holmes said one man",
+                400
+              ]
+            ]
+          },
+          "distinct_generated_words": 4,
+          "distinct_generated_content_words": 4,
+          "correct_content_overlap_counts": {
+            "holmes": 28,
+            "said": 13,
+            "one": 13,
+            "man": 17
+          },
+          "correct_all_word_tokens": 71,
+          "distinct_correct_all_word_types": 4,
+          "matched_minus_this_control": {
+            "f1_content": -0.03590541403041403,
+            "f1_words": 0.04806293966178161
+          }
+        },
+        "matched": {
+          "bleu1_sentence": 0.06291875533406364,
+          "rouge1_precision": 0.08677193639693638,
+          "rouge1_recall": 0.07067648908109431,
+          "rouge1_f1": 0.07613782058348127,
+          "f1_words": 0.07609490644800534,
+          "f1_content": 0.005444139194139195,
+          "rows": 400,
+          "bleu1_corpus": 0.07454376652217269,
+          "rows_hit": 7,
+          "words_hit": 7,
+          "different_words_hit": 4,
+          "wer": 1.0111317254174397,
+          "generated_words": 3058,
+          "reference_words": 3773,
+          "collapse": {
+            "rows": 400,
+            "unique_outputs": 71,
+            "unique_output_fraction": 0.1775,
+            "effective_modes": 17.02149584005776,
+            "top1_fraction": 0.3325,
+            "top5_fraction": 0.6275,
+            "top10_fraction": 0.715,
+            "top100_fraction": 1.0,
+            "adjacent_repeat_row_fraction": 0.735,
+            "empty_fraction": 0.0,
+            "most_common": [
+              [
+                " it is very clear clear",
+                133
+              ],
+              [
+                "It is very clear clear",
+                81
+              ],
+              [
+                "It is clear said Holmes",
+                17
+              ],
+              [
+                "It was a remarkable remarkable with his remarkable wooden his knees and lips",
+                11
+              ],
+              [
+                "It was a remarkable remarkable with dazzling ultraviolet his eyes and his feet",
+                9
+              ],
+              [
+                "It is very strong and long and I will be my mind",
+                9
+              ],
+              [
+                "It is very clear",
+                8
+              ],
+              [
+                "It was a brightness ofimentsmil with the Bert hangs feet of his eyes",
+                7
+              ],
+              [
+                "It was a dark malfold malaphaph yours concluded with a signal",
+                6
+              ],
+              [
+                "It was a pod of peacaph with the Symphonyomed feet of his feet",
+                5
+              ]
+            ]
+          },
+          "distinct_generated_words": 131,
+          "distinct_generated_content_words": 104,
+          "correct_content_overlap_counts": {
+            "clear": 2,
+            "holmes": 1,
+            "said": 3,
+            "dark": 1
+          },
+          "correct_all_word_tokens": 288,
+          "distinct_correct_all_word_types": 20,
+          "matched_minus_this_control": {
+            "f1_content": 0.0,
+            "f1_words": 0.0
+          }
+        },
+        "mean_prediction": {
+          "bleu1_sentence": 0.03470790652357014,
+          "rouge1_precision": 0.06549999999999988,
+          "rouge1_recall": 0.04138524746022807,
+          "rouge1_f1": 0.04907568895896727,
+          "f1_words": 0.04878398067790478,
+          "f1_content": 0.0023809523809523807,
+          "rows": 400,
+          "bleu1_corpus": 0.02678621179588323,
+          "rows_hit": 2,
+          "words_hit": 2,
+          "different_words_hit": 1,
+          "wer": 0.9811820832228996,
+          "generated_words": 2000,
+          "reference_words": 3773,
+          "collapse": {
+            "rows": 400,
+            "unique_outputs": 1,
+            "unique_output_fraction": 0.0025,
+            "effective_modes": 1.0,
+            "top1_fraction": 1.0,
+            "top5_fraction": 1.0,
+            "top10_fraction": 1.0,
+            "top100_fraction": 1.0,
+            "adjacent_repeat_row_fraction": 1.0,
+            "empty_fraction": 0.0,
+            "most_common": [
+              [
+                " it is very clear clear",
+                400
+              ]
+            ]
+          },
+          "distinct_generated_words": 4,
+          "distinct_generated_content_words": 1,
+          "correct_content_overlap_counts": {
+            "clear": 2
+          },
+          "correct_all_word_tokens": 130,
+          "distinct_correct_all_word_types": 4,
+          "matched_minus_this_control": {
+            "f1_content": 0.003063186813186814,
+            "f1_words": 0.027310925770100566
+          }
+        },
+        "shuffled": {
+          "bleu1_sentence": 0.04480455868603423,
+          "rouge1_precision": 0.06652056970806959,
+          "rouge1_recall": 0.05736367766650271,
+          "rouge1_f1": 0.05787556729512388,
+          "f1_words": 0.05796384193527247,
+          "f1_content": 0.001168831168831169,
+          "rows": 400,
+          "bleu1_corpus": 0.05435482975575092,
+          "rows_hit": 2,
+          "words_hit": 2,
+          "different_words_hit": 2,
+          "wer": 1.1118473363371322,
+          "generated_words": 3058,
+          "reference_words": 3773,
+          "collapse": {
+            "rows": 400,
+            "unique_outputs": 71,
+            "unique_output_fraction": 0.1775,
+            "effective_modes": 17.02149584005776,
+            "top1_fraction": 0.3325,
+            "top5_fraction": 0.6275,
+            "top10_fraction": 0.715,
+            "top100_fraction": 1.0,
+            "adjacent_repeat_row_fraction": 0.735,
+            "empty_fraction": 0.0,
+            "most_common": [
+              [
+                " it is very clear clear",
+                133
+              ],
+              [
+                "It is very clear clear",
+                81
+              ],
+              [
+                "It is clear said Holmes",
+                17
+              ],
+              [
+                "It was a remarkable remarkable with his remarkable wooden his knees and lips",
+                11
+              ],
+              [
+                "It is very strong and long and I will be my mind",
+                9
+              ],
+              [
+                "It was a remarkable remarkable with dazzling ultraviolet his eyes and his feet",
+                9
+              ],
+              [
+                "It is very clear",
+                8
+              ],
+              [
+                "It was a brightness ofimentsmil with the Bert hangs feet of his eyes",
+                7
+              ],
+              [
+                "It was a dark malfold malaphaph yours concluded with a signal",
+                6
+              ],
+              [
+                "It is very strong and and indeed I I said my mind",
+                5
+              ]
+            ]
+          },
+          "distinct_generated_words": 131,
+          "distinct_generated_content_words": 104,
+          "correct_content_overlap_counts": {
+            "name": 1,
+            "said": 1
+          },
+          "correct_all_word_tokens": 210,
+          "distinct_correct_all_word_types": 17,
+          "matched_minus_this_control": {
+            "f1_content": 0.004275308025308026,
+            "f1_words": 0.018131064512732872
+          }
+        },
+        "duration_matched": {
+          "bleu1_sentence": 0.0658984788817923,
+          "rouge1_precision": 0.08897958291708286,
+          "rouge1_recall": 0.07347860704826643,
+          "rouge1_f1": 0.07877758866260319,
+          "f1_words": 0.07865967881681646,
+          "f1_content": 0.005916236541236542,
+          "rows": 400,
+          "bleu1_corpus": 0.07946158445245491,
+          "rows_hit": 9,
+          "words_hit": 9,
+          "different_words_hit": 5,
+          "wer": 1.0045056983832494,
+          "generated_words": 3058,
+          "reference_words": 3773,
+          "collapse": {
+            "rows": 400,
+            "unique_outputs": 71,
+            "unique_output_fraction": 0.1775,
+            "effective_modes": 17.02149584005776,
+            "top1_fraction": 0.3325,
+            "top5_fraction": 0.6275,
+            "top10_fraction": 0.715,
+            "top100_fraction": 1.0,
+            "adjacent_repeat_row_fraction": 0.735,
+            "empty_fraction": 0.0,
+            "most_common": [
+              [
+                " it is very clear clear",
+                133
+              ],
+              [
+                "It is very clear clear",
+                81
+              ],
+              [
+                "It is clear said Holmes",
+                17
+              ],
+              [
+                "It was a remarkable remarkable with his remarkable wooden his knees and lips",
+                11
+              ],
+              [
+                "It was a remarkable remarkable with dazzling ultraviolet his eyes and his feet",
+                9
+              ],
+              [
+                "It is very strong and long and I will be my mind",
+                9
+              ],
+              [
+                "It is very clear",
+                8
+              ],
+              [
+                "It was a brightness ofimentsmil with the Bert hangs feet of his eyes",
+                7
+              ],
+              [
+                "It was a dark malfold malaphaph yours concluded with a signal",
+                6
+              ],
+              [
+                "It was a 1860 of Crrocible and and tiredness cried",
+                5
+              ]
+            ]
+          },
+          "distinct_generated_words": 131,
+          "distinct_generated_content_words": 104,
+          "correct_content_overlap_counts": {
+            "said": 3,
+            "lips": 1,
+            "clear": 2,
+            "feet": 2,
+            "dark": 1
+          },
+          "correct_all_word_tokens": 307,
+          "distinct_correct_all_word_types": 22,
+          "matched_minus_this_control": {
+            "f1_content": -0.00047209734709734684,
+            "f1_words": -0.0025647723688111135
+          }
+        }
+      },
+      "same_epoch_NCM192_comparison": {
+        "matched_content_delta": 0.0010691391941391945,
+        "content_uplift_delta": 0.001233641358641359,
+        "matched_all_words_delta": -0.013891077856300574,
+        "all_words_uplift_delta": -0.0011925401389096257,
+        "effective_modes_delta": -6.552226076984475
+      },
+      "case_whitespace_normalized_sentence_diagnostic": {
+        "rows": 400,
+        "unique_outputs": 70,
+        "unique_output_fraction": 0.175,
+        "effective_modes": 11.936451594392262,
+        "top1_fraction": 0.535,
+        "top5_fraction": 0.65,
+        "top10_fraction": 0.7275,
+        "top100_fraction": 1.0,
+        "adjacent_repeat_row_fraction": 0.735,
+        "empty_fraction": 0.0,
+        "most_common": [
+          [
+            "it is very clear clear",
+            214
+          ],
+          [
+            "it is clear said holmes",
+            17
+          ],
+          [
+            "it was a remarkable remarkable with his remarkable wooden his knees and lips",
+            11
+          ],
+          [
+            "it was a remarkable remarkable with dazzling ultraviolet his eyes and his feet",
+            9
+          ],
+          [
+            "it is very strong and long and i will be my mind",
+            9
+          ],
+          [
+            "it is very clear",
+            8
+          ],
+          [
+            "it was a brightness ofimentsmil with the bert hangs feet of his eyes",
+            7
+          ],
+          [
+            "it was a dark malfold malaphaph yours concluded with a signal",
+            6
+          ],
+          [
+            "it was a pod of peacaph with the symphonyomed feet of his feet",
+            5
+          ],
+          [
+            "it was a remarkable and superb his superb shaved and his shaved feet",
+            5
+          ]
+        ]
+      }
+    },
+    "NCM-192_epoch17": {
+      "path": "artifacts/NCM-192/held_full_400_epoch_017.json",
+      "sha256": "61ac80c09c880378f6cdeceb2a8121bbeedbbeaedd371b8ed7c2e2a82ff3aa33",
+      "epoch": 17,
+      "update": 24055,
+      "scores": {
+        "absent": {
+          "bleu1_sentence": 0.06558438300251575,
+          "rouge1_precision": 0.071875,
+          "rouge1_recall": 0.09342424001866732,
+          "rouge1_f1": 0.07820894630342788,
+          "f1_words": 0.07762562086701008,
+          "f1_content": 0.0028452380952380956,
+          "rows": 400,
+          "bleu1_corpus": 0.07125,
+          "rows_hit": 4,
+          "words_hit": 4,
+          "different_words_hit": 2,
+          "wer": 1.3058574078982241,
+          "generated_words": 4800,
+          "reference_words": 3773,
+          "collapse": {
+            "rows": 400,
+            "unique_outputs": 1,
+            "unique_output_fraction": 0.0025,
+            "effective_modes": 1.0,
+            "top1_fraction": 1.0,
+            "top5_fraction": 1.0,
+            "top10_fraction": 1.0,
+            "top100_fraction": 1.0,
+            "adjacent_repeat_row_fraction": 0.0,
+            "empty_fraction": 0.0,
+            "most_common": [
+              [
+                "It is a very simple future I and I is my mind",
+                400
+              ]
+            ]
+          },
+          "distinct_generated_words": 10,
+          "distinct_generated_content_words": 3,
+          "correct_content_overlap_counts": {
+            "mind": 3,
+            "simple": 1
+          },
+          "correct_all_word_tokens": 342,
+          "distinct_correct_all_word_types": 9,
+          "matched_minus_this_control": {
+            "f1_content": 0.0054049422799422805,
+            "f1_words": -0.004984914718254713
+          }
+        },
+        "circular": {
+          "bleu1_sentence": 0.051674408599012296,
+          "rouge1_precision": 0.07554040567275853,
+          "rouge1_recall": 0.07130000716088176,
+          "rouge1_f1": 0.06833333793138613,
+          "f1_words": 0.06569500998022194,
+          "f1_content": 0.00715079365079365,
+          "rows": 400,
+          "bleu1_corpus": 0.06879309767441225,
+          "rows_hit": 6,
+          "words_hit": 6,
+          "different_words_hit": 6,
+          "wer": 1.139411608799364,
+          "generated_words": 3402,
+          "reference_words": 3773,
+          "collapse": {
+            "rows": 400,
+            "unique_outputs": 109,
+            "unique_output_fraction": 0.2725,
+            "effective_modes": 39.28533352323419,
+            "top1_fraction": 0.21,
+            "top5_fraction": 0.445,
+            "top10_fraction": 0.5825,
+            "top100_fraction": 0.9775,
+            "adjacent_repeat_row_fraction": 0.295,
+            "empty_fraction": 0.0,
+            "most_common": [
+              [
+                "It is very clear",
+                84
+              ],
+              [
+                "That is very possible",
+                32
+              ],
+              [
+                "I'll see tomorrow",
+                26
+              ],
+              [
+                "It was a remarkable and a protector and a distinctly Lincoln calmed answered",
+                21
+              ],
+              [
+                "It is clear said Holmes",
+                15
+              ],
+              [
+                "It was a tin of tin solid thinman upon the waist of his toe",
+                14
+              ],
+              [
+                "It was a very weapon weapon and I said I was my mind",
+                11
+              ],
+              [
+                "It is a very strong and simple message to my lawyer.",
+                10
+              ],
+              [
+                "I'll see me me",
+                10
+              ],
+              [
+                "It is a very simple simple very well as you'll tell you",
+                10
+              ]
+            ]
+          },
+          "distinct_generated_words": 190,
+          "distinct_generated_content_words": 146,
+          "correct_content_overlap_counts": {
+            "clear": 1,
+            "see": 1,
+            "answered": 1,
+            "watson": 1,
+            "said": 1,
+            "mind": 1
+          },
+          "correct_all_word_tokens": 261,
+          "distinct_correct_all_word_types": 26,
+          "matched_minus_this_control": {
+            "f1_content": 0.0010993867243867259,
+            "f1_words": 0.0069456961685334245
+          }
+        },
+        "frequency_prior": {
+          "bleu1_sentence": 0.015272332277490065,
+          "rouge1_precision": 0.0475,
+          "rouge1_recall": 0.022114995706907482,
+          "rouge1_f1": 0.0293356711958492,
+          "f1_words": 0.028031966786223737,
+          "f1_content": 0.04134955322455322,
+          "rows": 400,
+          "bleu1_corpus": 0.011410696988832595,
+          "rows_hit": 64,
+          "words_hit": 71,
+          "different_words_hit": 4,
+          "wer": 0.9893983567452955,
+          "generated_words": 1600,
+          "reference_words": 3773,
+          "collapse": {
+            "rows": 400,
+            "unique_outputs": 1,
+            "unique_output_fraction": 0.0025,
+            "effective_modes": 1.0,
+            "top1_fraction": 1.0,
+            "top5_fraction": 1.0,
+            "top10_fraction": 1.0,
+            "top100_fraction": 1.0,
+            "adjacent_repeat_row_fraction": 0.0,
+            "empty_fraction": 0.0,
+            "most_common": [
+              [
+                "holmes said one man",
+                400
+              ]
+            ]
+          },
+          "distinct_generated_words": 4,
+          "distinct_generated_content_words": 4,
+          "correct_content_overlap_counts": {
+            "holmes": 28,
+            "said": 13,
+            "one": 13,
+            "man": 17
+          },
+          "correct_all_word_tokens": 71,
+          "distinct_correct_all_word_types": 4,
+          "matched_minus_this_control": {
+            "f1_content": -0.033099372849372845,
+            "f1_words": 0.04460873936253163
+          }
+        },
+        "matched": {
+          "bleu1_sentence": 0.062066210412673996,
+          "rouge1_precision": 0.08562316543750359,
+          "rouge1_recall": 0.07344524482440504,
+          "rouge1_f1": 0.07726839318634311,
+          "f1_words": 0.07264070614875537,
+          "f1_content": 0.008250180375180376,
+          "rows": 400,
+          "bleu1_corpus": 0.07933610114941796,
+          "rows_hit": 11,
+          "words_hit": 11,
+          "different_words_hit": 5,
+          "wer": 1.041611449774715,
+          "generated_words": 3402,
+          "reference_words": 3773,
+          "collapse": {
+            "rows": 400,
+            "unique_outputs": 109,
+            "unique_output_fraction": 0.2725,
+            "effective_modes": 39.28533352323418,
+            "top1_fraction": 0.21,
+            "top5_fraction": 0.445,
+            "top10_fraction": 0.5825,
+            "top100_fraction": 0.9775,
+            "adjacent_repeat_row_fraction": 0.295,
+            "empty_fraction": 0.0,
+            "most_common": [
+              [
+                "It is very clear",
+                84
+              ],
+              [
+                "That is very possible",
+                32
+              ],
+              [
+                "I'll see tomorrow",
+                26
+              ],
+              [
+                "It was a remarkable and a protector and a distinctly Lincoln calmed answered",
+                21
+              ],
+              [
+                "It is clear said Holmes",
+                15
+              ],
+              [
+                "It was a tin of tin solid thinman upon the waist of his toe",
+                14
+              ],
+              [
+                "It was a very weapon weapon and I said I was my mind",
+                11
+              ],
+              [
+                "It is a very strong and simple message to my lawyer.",
+                10
+              ],
+              [
+                "I'll see me me",
+                10
+              ],
+              [
+                "It is a very simple simple very well as you'll tell you",
+                10
+              ]
+            ]
+          },
+          "distinct_generated_words": 190,
+          "distinct_generated_content_words": 146,
+          "correct_content_overlap_counts": {
+            "holmes": 4,
+            "said": 4,
+            "see": 1,
+            "simple": 1,
+            "open": 1
+          },
+          "correct_all_word_tokens": 301,
+          "distinct_correct_all_word_types": 29,
+          "matched_minus_this_control": {
+            "f1_content": 0.0,
+            "f1_words": 0.0
+          }
+        },
+        "mean_prediction": {
+          "bleu1_sentence": 0.07455333618027381,
+          "rouge1_precision": 0.0820833333333333,
+          "rouge1_recall": 0.10181281594652347,
+          "rouge1_f1": 0.08763372712195208,
+          "f1_words": 0.0875449788702173,
+          "f1_content": 0.0028452380952380956,
+          "rows": 400,
+          "bleu1_corpus": 0.081875,
+          "rows_hit": 4,
+          "words_hit": 4,
+          "different_words_hit": 2,
+          "wer": 1.2928703949112113,
+          "generated_words": 4800,
+          "reference_words": 3773,
+          "collapse": {
+            "rows": 400,
+            "unique_outputs": 1,
+            "unique_output_fraction": 0.0025,
+            "effective_modes": 1.0,
+            "top1_fraction": 1.0,
+            "top5_fraction": 1.0,
+            "top10_fraction": 1.0,
+            "top100_fraction": 1.0,
+            "adjacent_repeat_row_fraction": 0.0,
+            "empty_fraction": 0.0,
+            "most_common": [
+              [
+                "It is a very and simple of it clearly is my mind",
+                400
+              ]
+            ]
+          },
+          "distinct_generated_words": 10,
+          "distinct_generated_content_words": 3,
+          "correct_content_overlap_counts": {
+            "mind": 3,
+            "simple": 1
+          },
+          "correct_all_word_tokens": 393,
+          "distinct_correct_all_word_types": 9,
+          "matched_minus_this_control": {
+            "f1_content": 0.0054049422799422805,
+            "f1_words": -0.014904272721461928
+          }
+        },
+        "shuffled": {
+          "bleu1_sentence": 0.04858335425046221,
+          "rouge1_precision": 0.07204792552219019,
+          "rouge1_recall": 0.06943740949023454,
+          "rouge1_f1": 0.06492191240736005,
+          "f1_words": 0.06336098074808921,
+          "f1_content": 0.00886675824175824,
+          "rows": 400,
+          "bleu1_corpus": 0.06642092189253596,
+          "rows_hit": 13,
+          "words_hit": 13,
+          "different_words_hit": 8,
+          "wer": 1.1746620726212562,
+          "generated_words": 3402,
+          "reference_words": 3773,
+          "collapse": {
+            "rows": 400,
+            "unique_outputs": 109,
+            "unique_output_fraction": 0.2725,
+            "effective_modes": 39.28533352323419,
+            "top1_fraction": 0.21,
+            "top5_fraction": 0.445,
+            "top10_fraction": 0.5825,
+            "top100_fraction": 0.9775,
+            "adjacent_repeat_row_fraction": 0.295,
+            "empty_fraction": 0.0,
+            "most_common": [
+              [
+                "It is very clear",
+                84
+              ],
+              [
+                "That is very possible",
+                32
+              ],
+              [
+                "I'll see tomorrow",
+                26
+              ],
+              [
+                "It was a remarkable and a protector and a distinctly Lincoln calmed answered",
+                21
+              ],
+              [
+                "It is clear said Holmes",
+                15
+              ],
+              [
+                "It was a tin of tin solid thinman upon the waist of his toe",
+                14
+              ],
+              [
+                "It was a very weapon weapon and I said I was my mind",
+                11
+              ],
+              [
+                "I'll see me me",
+                10
+              ],
+              [
+                "It is a very simple simple very well as you'll tell you",
+                10
+              ],
+              [
+                "It is a very strong and simple message to my lawyer.",
+                10
+              ]
+            ]
+          },
+          "distinct_generated_words": 190,
+          "distinct_generated_content_words": 146,
+          "correct_content_overlap_counts": {
+            "said": 2,
+            "holmes": 4,
+            "see": 2,
+            "door": 1,
+            "clear": 1,
+            "young": 1,
+            "friend": 1,
+            "possible": 1
+          },
+          "correct_all_word_tokens": 252,
+          "distinct_correct_all_word_types": 27,
+          "matched_minus_this_control": {
+            "f1_content": -0.0006165778665778651,
+            "f1_words": 0.009279725400666156
+          }
+        },
+        "duration_matched": {
+          "bleu1_sentence": 0.06432490173500476,
+          "rouge1_precision": 0.08994473622782446,
+          "rouge1_recall": 0.07720056038302936,
+          "rouge1_f1": 0.08076134117000992,
+          "f1_words": 0.077169429972497,
+          "f1_content": 0.007781746031746032,
+          "rows": 400,
+          "bleu1_corpus": 0.08302615236566994,
+          "rows_hit": 8,
+          "words_hit": 9,
+          "different_words_hit": 4,
+          "wer": 1.0474423535648025,
+          "generated_words": 3402,
+          "reference_words": 3773,
+          "collapse": {
+            "rows": 400,
+            "unique_outputs": 109,
+            "unique_output_fraction": 0.2725,
+            "effective_modes": 39.28533352323419,
+            "top1_fraction": 0.21,
+            "top5_fraction": 0.445,
+            "top10_fraction": 0.5825,
+            "top100_fraction": 0.9775,
+            "adjacent_repeat_row_fraction": 0.295,
+            "empty_fraction": 0.0,
+            "most_common": [
+              [
+                "It is very clear",
+                84
+              ],
+              [
+                "That is very possible",
+                32
+              ],
+              [
+                "I'll see tomorrow",
+                26
+              ],
+              [
+                "It was a remarkable and a protector and a distinctly Lincoln calmed answered",
+                21
+              ],
+              [
+                "It is clear said Holmes",
+                15
+              ],
+              [
+                "It was a tin of tin solid thinman upon the waist of his toe",
+                14
+              ],
+              [
+                "It was a very weapon weapon and I said I was my mind",
+                11
+              ],
+              [
+                "I'll see me me",
+                10
+              ],
+              [
+                "It is a very simple simple very well as you'll tell you",
+                10
+              ],
+              [
+                "It is a very strong and simple message to my lawyer.",
+                10
+              ]
+            ]
+          },
+          "distinct_generated_words": 190,
+          "distinct_generated_content_words": 146,
+          "correct_content_overlap_counts": {
+            "holmes": 4,
+            "said": 2,
+            "see": 2,
+            "man": 1
+          },
+          "correct_all_word_tokens": 315,
+          "distinct_correct_all_word_types": 26,
+          "matched_minus_this_control": {
+            "f1_content": 0.0004684343434343437,
+            "f1_words": -0.004528723823741629
+          }
+        }
+      },
+      "case_whitespace_normalized_sentence_diagnostic": {
+        "rows": 400,
+        "unique_outputs": 109,
+        "unique_output_fraction": 0.2725,
+        "effective_modes": 39.28533352323418,
+        "top1_fraction": 0.21,
+        "top5_fraction": 0.445,
+        "top10_fraction": 0.5825,
+        "top100_fraction": 0.9775,
+        "adjacent_repeat_row_fraction": 0.295,
+        "empty_fraction": 0.0,
+        "most_common": [
+          [
+            "it is very clear",
+            84
+          ],
+          [
+            "that is very possible",
+            32
+          ],
+          [
+            "i'll see tomorrow",
+            26
+          ],
+          [
+            "it was a remarkable and a protector and a distinctly lincoln calmed answered",
+            21
+          ],
+          [
+            "it is clear said holmes",
+            15
+          ],
+          [
+            "it was a tin of tin solid thinman upon the waist of his toe",
+            14
+          ],
+          [
+            "it was a very weapon weapon and i said i was my mind",
+            11
+          ],
+          [
+            "it is a very strong and simple message to my lawyer.",
+            10
+          ],
+          [
+            "i'll see me me",
+            10
+          ],
+          [
+            "it is a very simple simple very well as you'll tell you",
+            10
+          ]
+        ]
+      }
+    },
+    "NCM-192_epoch11": {
+      "path": "artifacts/NCM-192/held_full_400_epoch_011.json",
+      "sha256": "ff58180fdf46831b65b37bc084a67912f8e526e3e0cb61a773dcca616e5005b6",
+      "epoch": 11,
+      "update": 15565,
+      "scores": {
+        "absent": {
+          "bleu1_sentence": 0.04492439821494102,
+          "rouge1_precision": 0.04833333333333333,
+          "rouge1_recall": 0.06483957126894431,
+          "rouge1_f1": 0.05340805262404068,
+          "f1_words": 0.05324950656258874,
+          "f1_content": 0.002130952380952381,
+          "rows": 400,
+          "bleu1_corpus": 0.048125,
+          "rows_hit": 3,
+          "words_hit": 3,
+          "different_words_hit": 1,
+          "wer": 1.3106281473628412,
+          "generated_words": 4800,
+          "reference_words": 3773,
+          "collapse": {
+            "rows": 400,
+            "unique_outputs": 1,
+            "unique_output_fraction": 0.0025,
+            "effective_modes": 1.0,
+            "top1_fraction": 1.0,
+            "top5_fraction": 1.0,
+            "top10_fraction": 1.0,
+            "top100_fraction": 1.0,
+            "adjacent_repeat_row_fraction": 1.0,
+            "empty_fraction": 0.0,
+            "most_common": [
+              [
+                "It is very strong and my message it is is my mind",
+                400
+              ]
+            ]
+          },
+          "distinct_generated_words": 8,
+          "distinct_generated_content_words": 3,
+          "correct_content_overlap_counts": {
+            "mind": 3
+          },
+          "correct_all_word_tokens": 231,
+          "distinct_correct_all_word_types": 6,
+          "matched_minus_this_control": {
+            "f1_content": 0.0022440476190476195,
+            "f1_words": 0.03673647774171718
+          }
+        },
+        "circular": {
+          "bleu1_sentence": 0.06040093982963732,
+          "rouge1_precision": 0.08998692973692975,
+          "rouge1_recall": 0.07872110331833626,
+          "rouge1_f1": 0.07856493259386096,
+          "f1_words": 0.0781116593174006,
+          "f1_content": 0.005555555555555556,
+          "rows": 400,
+          "bleu1_corpus": 0.07827796478638077,
+          "rows_hit": 4,
+          "words_hit": 5,
+          "different_words_hit": 4,
+          "wer": 1.1168831168831168,
+          "generated_words": 3310,
+          "reference_words": 3773,
+          "collapse": {
+            "rows": 400,
+            "unique_outputs": 78,
+            "unique_output_fraction": 0.195,
+            "effective_modes": 23.573721917042224,
+            "top1_fraction": 0.345,
+            "top5_fraction": 0.535,
+            "top10_fraction": 0.6425,
+            "top100_fraction": 1.0,
+            "adjacent_repeat_row_fraction": 0.3075,
+            "empty_fraction": 0.0,
+            "most_common": [
+              [
+                "It is very clear",
+                138
+              ],
+              [
+                "That is very interesting",
+                31
+              ],
+              [
+                "It was a remarkable remarkable with his remarkable boots his knees and lips",
+                17
+              ],
+              [
+                "It was a very deep and deep deep open to the.",
+                16
+              ],
+              [
+                "It was a remarkable and superb his formidable movement to his lips feet",
+                12
+              ],
+              [
+                "It is very interesting",
+                10
+              ],
+              [
+                "It is very very very strong and I said said my mind",
+                9
+              ],
+              [
+                "It was a very deep deep deep deep and the door open",
+                9
+              ],
+              [
+                "It was a remarkable remarkable with his boots of throat throat and lips",
+                8
+              ],
+              [
+                "It is very very strong and and I have my my mind",
+                7
+              ]
+            ]
+          },
+          "distinct_generated_words": 119,
+          "distinct_generated_content_words": 91,
+          "correct_content_overlap_counts": {
+            "clear": 1,
+            "possible": 1,
+            "mind": 1,
+            "said": 2
+          },
+          "correct_all_word_tokens": 298,
+          "distinct_correct_all_word_types": 23,
+          "matched_minus_this_control": {
+            "f1_content": -0.0011805555555555554,
+            "f1_words": 0.011874324986905313
+          }
+        },
+        "frequency_prior": {
+          "bleu1_sentence": 0.015272332277490065,
+          "rouge1_precision": 0.0475,
+          "rouge1_recall": 0.022114995706907482,
+          "rouge1_f1": 0.0293356711958492,
+          "f1_words": 0.028031966786223737,
+          "f1_content": 0.04134955322455322,
+          "rows": 400,
+          "bleu1_corpus": 0.011410696988832595,
+          "rows_hit": 64,
+          "words_hit": 71,
+          "different_words_hit": 4,
+          "wer": 0.9893983567452955,
+          "generated_words": 1600,
+          "reference_words": 3773,
+          "collapse": {
+            "rows": 400,
+            "unique_outputs": 1,
+            "unique_output_fraction": 0.0025,
+            "effective_modes": 1.0,
+            "top1_fraction": 1.0,
+            "top5_fraction": 1.0,
+            "top10_fraction": 1.0,
+            "top100_fraction": 1.0,
+            "adjacent_repeat_row_fraction": 0.0,
+            "empty_fraction": 0.0,
+            "most_common": [
+              [
+                "holmes said one man",
+                400
+              ]
+            ]
+          },
+          "distinct_generated_words": 4,
+          "distinct_generated_content_words": 4,
+          "correct_content_overlap_counts": {
+            "holmes": 28,
+            "said": 13,
+            "one": 13,
+            "man": 17
+          },
+          "correct_all_word_tokens": 71,
+          "distinct_correct_all_word_types": 4,
+          "matched_minus_this_control": {
+            "f1_content": -0.03697455322455322,
+            "f1_words": 0.06195401751808218
+          }
+        },
+        "matched": {
+          "bleu1_sentence": 0.07340515772880205,
+          "rouge1_precision": 0.10353397297147308,
+          "rouge1_recall": 0.08482781007906785,
+          "rouge1_f1": 0.09044076155322778,
+          "f1_words": 0.08998598430430592,
+          "f1_content": 0.004375,
+          "rows": 400,
+          "bleu1_corpus": 0.09193720696387005,
+          "rows_hit": 4,
+          "words_hit": 4,
+          "different_words_hit": 4,
+          "wer": 1.0453220249138617,
+          "generated_words": 3310,
+          "reference_words": 3773,
+          "collapse": {
+            "rows": 400,
+            "unique_outputs": 78,
+            "unique_output_fraction": 0.195,
+            "effective_modes": 23.573721917042235,
+            "top1_fraction": 0.345,
+            "top5_fraction": 0.535,
+            "top10_fraction": 0.6425,
+            "top100_fraction": 1.0,
+            "adjacent_repeat_row_fraction": 0.3075,
+            "empty_fraction": 0.0,
+            "most_common": [
+              [
+                "It is very clear",
+                138
+              ],
+              [
+                "That is very interesting",
+                31
+              ],
+              [
+                "It was a remarkable remarkable with his remarkable boots his knees and lips",
+                17
+              ],
+              [
+                "It was a very deep and deep deep open to the.",
+                16
+              ],
+              [
+                "It was a remarkable and superb his formidable movement to his lips feet",
+                12
+              ],
+              [
+                "It is very interesting",
+                10
+              ],
+              [
+                "It is very very very strong and I said said my mind",
+                9
+              ],
+              [
+                "It was a very deep deep deep deep and the door open",
+                9
+              ],
+              [
+                "It was a remarkable remarkable with his boots of throat throat and lips",
+                8
+              ],
+              [
+                "It is very very strong and and I have my my mind",
+                7
+              ]
+            ]
+          },
+          "distinct_generated_words": 119,
+          "distinct_generated_content_words": 91,
+          "correct_content_overlap_counts": {
+            "clear": 1,
+            "door": 1,
+            "holmes": 1,
+            "said": 1
+          },
+          "correct_all_word_tokens": 350,
+          "distinct_correct_all_word_types": 23,
+          "matched_minus_this_control": {
+            "f1_content": 0.0,
+            "f1_words": 0.0
+          }
+        },
+        "mean_prediction": {
+          "bleu1_sentence": 0.0542026059877422,
+          "rouge1_precision": 0.05854166666666663,
+          "rouge1_recall": 0.07965850335809702,
+          "rouge1_f1": 0.0650912623529914,
+          "f1_words": 0.06451330164821177,
+          "f1_content": 0.00946596459096459,
+          "rows": 400,
+          "bleu1_corpus": 0.057916666666666665,
+          "rows_hit": 15,
+          "words_hit": 16,
+          "different_words_hit": 2,
+          "wer": 1.313543599257885,
+          "generated_words": 4800,
+          "reference_words": 3773,
+          "collapse": {
+            "rows": 400,
+            "unique_outputs": 1,
+            "unique_output_fraction": 0.0025,
+            "effective_modes": 1.0,
+            "top1_fraction": 1.0,
+            "top5_fraction": 1.0,
+            "top10_fraction": 1.0,
+            "top100_fraction": 1.0,
+            "adjacent_repeat_row_fraction": 1.0,
+            "empty_fraction": 0.0,
+            "most_common": [
+              [
+                "It is very very very strong and I said said my mind",
+                400
+              ]
+            ]
+          },
+          "distinct_generated_words": 9,
+          "distinct_generated_content_words": 3,
+          "correct_content_overlap_counts": {
+            "said": 13,
+            "mind": 3
+          },
+          "correct_all_word_tokens": 278,
+          "distinct_correct_all_word_types": 8,
+          "matched_minus_this_control": {
+            "f1_content": -0.00509096459096459,
+            "f1_words": 0.025472682656094148
+          }
+        },
+        "shuffled": {
+          "bleu1_sentence": 0.05254256490267355,
+          "rouge1_precision": 0.08191701354201349,
+          "rouge1_recall": 0.07228774858612319,
+          "rouge1_f1": 0.07064885538267265,
+          "f1_words": 0.07066237965266342,
+          "f1_content": 0.0013333333333333335,
+          "rows": 400,
+          "bleu1_corpus": 0.0701349550267237,
+          "rows_hit": 2,
+          "words_hit": 2,
+          "different_words_hit": 2,
+          "wer": 1.1518685396236417,
+          "generated_words": 3310,
+          "reference_words": 3773,
+          "collapse": {
+            "rows": 400,
+            "unique_outputs": 78,
+            "unique_output_fraction": 0.195,
+            "effective_modes": 23.573721917042235,
+            "top1_fraction": 0.345,
+            "top5_fraction": 0.535,
+            "top10_fraction": 0.6425,
+            "top100_fraction": 1.0,
+            "adjacent_repeat_row_fraction": 0.3075,
+            "empty_fraction": 0.0,
+            "most_common": [
+              [
+                "It is very clear",
+                138
+              ],
+              [
+                "That is very interesting",
+                31
+              ],
+              [
+                "It was a remarkable remarkable with his remarkable boots his knees and lips",
+                17
+              ],
+              [
+                "It was a very deep and deep deep open to the.",
+                16
+              ],
+              [
+                "It was a remarkable and superb his formidable movement to his lips feet",
+                12
+              ],
+              [
+                "It is very interesting",
+                10
+              ],
+              [
+                "It is very very very strong and I said said my mind",
+                9
+              ],
+              [
+                "It was a very deep deep deep deep and the door open",
+                9
+              ],
+              [
+                "It was a remarkable remarkable with his boots of throat throat and lips",
+                8
+              ],
+              [
+                "It is very very strong and and I have my my mind",
+                7
+              ]
+            ]
+          },
+          "distinct_generated_words": 119,
+          "distinct_generated_content_words": 91,
+          "correct_content_overlap_counts": {
+            "clear": 1,
+            "man": 1
+          },
+          "correct_all_word_tokens": 267,
+          "distinct_correct_all_word_types": 20,
+          "matched_minus_this_control": {
+            "f1_content": 0.003041666666666667,
+            "f1_words": 0.019323604651642498
+          }
+        },
+        "duration_matched": {
+          "bleu1_sentence": 0.07315651088053884,
+          "rouge1_precision": 0.10353647047397059,
+          "rouge1_recall": 0.084751592394104,
+          "rouge1_f1": 0.09017538186496699,
+          "f1_words": 0.0901828786344783,
+          "f1_content": 0.006973595848595848,
+          "rows": 400,
+          "bleu1_corpus": 0.09219988469805251,
+          "rows_hit": 10,
+          "words_hit": 10,
+          "different_words_hit": 6,
+          "wer": 1.0487675589716405,
+          "generated_words": 3310,
+          "reference_words": 3773,
+          "collapse": {
+            "rows": 400,
+            "unique_outputs": 78,
+            "unique_output_fraction": 0.195,
+            "effective_modes": 23.573721917042235,
+            "top1_fraction": 0.345,
+            "top5_fraction": 0.535,
+            "top10_fraction": 0.6425,
+            "top100_fraction": 1.0,
+            "adjacent_repeat_row_fraction": 0.3075,
+            "empty_fraction": 0.0,
+            "most_common": [
+              [
+                "It is very clear",
+                138
+              ],
+              [
+                "That is very interesting",
+                31
+              ],
+              [
+                "It was a remarkable remarkable with his remarkable boots his knees and lips",
+                17
+              ],
+              [
+                "It was a very deep and deep deep open to the.",
+                16
+              ],
+              [
+                "It was a remarkable and superb his formidable movement to his lips feet",
+                12
+              ],
+              [
+                "It is very interesting",
+                10
+              ],
+              [
+                "It was a very deep deep deep deep and the door open",
+                9
+              ],
+              [
+                "It is very very very strong and I said said my mind",
+                9
+              ],
+              [
+                "It was a remarkable remarkable with his boots of throat throat and lips",
+                8
+              ],
+              [
+                "It is very very strong and and I have my my mind",
+                7
+              ]
+            ]
+          },
+          "distinct_generated_words": 119,
+          "distinct_generated_content_words": 91,
+          "correct_content_overlap_counts": {
+            "clear": 1,
+            "feet": 1,
+            "gentleman": 1,
+            "said": 2,
+            "man": 4,
+            "holmes": 1
+          },
+          "correct_all_word_tokens": 351,
+          "distinct_correct_all_word_types": 25,
+          "matched_minus_this_control": {
+            "f1_content": -0.0025985958485958477,
+            "f1_words": -0.00019689433017237856
+          }
+        }
+      },
+      "case_whitespace_normalized_sentence_diagnostic": {
+        "rows": 400,
+        "unique_outputs": 78,
+        "unique_output_fraction": 0.195,
+        "effective_modes": 23.573721917042235,
+        "top1_fraction": 0.345,
+        "top5_fraction": 0.535,
+        "top10_fraction": 0.6425,
+        "top100_fraction": 1.0,
+        "adjacent_repeat_row_fraction": 0.3075,
+        "empty_fraction": 0.0,
+        "most_common": [
+          [
+            "it is very clear",
+            138
+          ],
+          [
+            "that is very interesting",
+            31
+          ],
+          [
+            "it was a remarkable remarkable with his remarkable boots his knees and lips",
+            17
+          ],
+          [
+            "it was a very deep and deep deep open to the.",
+            16
+          ],
+          [
+            "it was a remarkable and superb his formidable movement to his lips feet",
+            12
+          ],
+          [
+            "it is very interesting",
+            10
+          ],
+          [
+            "it is very very very strong and i said said my mind",
+            9
+          ],
+          [
+            "it was a very deep deep deep deep and the door open",
+            9
+          ],
+          [
+            "it was a remarkable remarkable with his boots of throat throat and lips",
+            8
+          ],
+          [
+            "it is very very strong and and i have my my mind",
+            7
+          ]
+        ]
+      }
+    }
+  },
+  "normalization_diagnostic_role": "Secondary case/whitespace-only sentence concentration; registered raw-string metrics remain unchanged."
+}

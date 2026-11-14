@@ -1,0 +1,49 @@
+{
+  "schema": "brainncm_capability_matched_epoch_selection_v2",
+  "registered_date": "2026-11-12",
+  "user_direction": "Leave the frequency-prior reference out of decoder success and epoch choice because it receives explicit corpus vocabulary/frequency statistics unavailable to the MEG-conditioned generator.",
+  "scope": [
+    "principledNCMtests_v1 development reporting",
+    "principled_no_ada_v1 development reporting",
+    "principled_contrastive_only_v1 development reporting"
+  ],
+  "frequency_prior": {
+    "construction": "One fixed string containing the most frequent strict content words in the training corpus, with output length set to the median training-sentence strict-content length.",
+    "validation_targets_used": false,
+    "capability_label": "PRIVILEGED_TRAINING_CORPUS_STATISTICS_LEXICAL_REFERENCE",
+    "is_MEG_conditioning_control": false,
+    "retain_absolute_metric_in_complete_reports": true,
+    "exclude_from_primary_margin": true,
+    "exclude_from_epoch_choice": true,
+    "exclude_from_decoder_success_gate": true
+  },
+  "capability_matched_controls": [
+    "shuffled",
+    "circular",
+    "duration_matched",
+    "absent",
+    "mean_prediction"
+  ],
+  "primary_epoch_score": "Three-checkpoint validation278 mean matched strict-content F1 minus the maximum mean over capability_matched_controls; preserve absolute matched and every control operand.",
+  "required_companion_endpoints": [
+    "matched and shuffled strict-content F1 and uplift",
+    "matched and shuffled all-word F1 and uplift",
+    "positive uplift in both validation recordings",
+    "raw and normalized whole-sentence top1/top5/top10 and repeated-output fraction",
+    "unique outputs and effective modes",
+    "generated vocabulary separated from correctly recovered content tokens/types/hit rows",
+    "all registered controls including the separately labelled frequency reference"
+  ],
+  "collapse_screen_unchanged": {
+    "top1_fraction_max": 0.15,
+    "top10_fraction_max": 0.4,
+    "empty_fraction_max": 0.0
+  },
+  "historical_preservation": "Do not rewrite the original v1 plan, manifests, saved panels or legacy frequency-inclusive score. Report it only when auditing the originally registered calculation, clearly labelled as capability-mismatched and non-decisional under this user-directed v2 policy.",
+  "training_changed": false,
+  "saved_outputs_changed": false,
+  "controls_removed_from_artifacts": false,
+  "confirmation_opened": false,
+  "final_test_opened": false,
+  "seed83_replication_requirement_waived": false
+}

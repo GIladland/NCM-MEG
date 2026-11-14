@@ -1,0 +1,19 @@
+{
+  "status": "DEFERRED_VERIFIED",
+  "at_utc": "2026-11-12T14:32:57.339125+00:00",
+  "user_authorization": "2026-11-12: expedite no-ADA and obtain information by tomorrow",
+  "deferred_DIRECT_job": 9347320,
+  "cancelled_unused_controller": 9347321,
+  "last_committed_update": 40000,
+  "preserved_request": {
+    "experiment_id": "NCM-281",
+    "end_update": 45000,
+    "attempt": 1
+  },
+  "retry_attempt_consumed": false,
+  "running_jobs_cancelled": 0,
+  "confirmation_opened": false,
+  "script_sha256": "045dd324fd826f8f77ae8e53668ef3ca3543d392e0ddf0a34406bc11e3166688",
+  "before_job": "JobId=9347320 JobName=PNT_DIRECT_s82_full_45000_a1 UserId=glandau(7962) GroupId=internal(1001) MCS_label=N/A Priority=1684 Nice=0 Account=engs-pnpl QOS=standard JobState=PENDING Reason=Priority Dependency=(null) Requeue=1 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=08:00:00 TimeMin=N/A SubmitTime=2026-11-12T14:10:52 EligibleTime=2026-11-12T14:10:57 AccrueTime=2026-11-12T14:10:57 StartTime=Unknown EndTime=Unknown Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-12T14:32:36 Partition=short,interactive AllocNode:Sid=htc-c074:4024119 ReqNodeList=(null) ExcNodeList=htc-g010 NodeList=(null) NumNodes=1 NumCPUs=4 NumTasks=1 CPUs/Task=4 ReqB:S:C:T=0:0:*:* TRES=cpu=4,mem=32G,node=1,billing=4,gres/gpu=1 Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=4 MinMemoryNode=32G MinTmpDiskNode=0 Features=gpu_mem:40GB|gpu_mem:48GB|gpu_mem:80GB|gpu_mem:94GB&os:redhat9&os_version:9.4&os_flavour:AlmaLinux DelayBoot=00:00:00 OverSubscribe=YES Contiguous=0 Licenses=(null) Network=(null) Command=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/principled_model.sbatch WorkDir=/data/engs-pnpl/glandau/BrainNCM StdErr=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/PNT_DIRECT_s82_full_45000_a1-9347320.err StdIn=/dev/null StdOut=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/PNT_DIRECT_s82_full_45000_a1-9347320.out Power= TresPerNode=gpu:1 NtasksPerTRES:0",
+  "before_controller": "JobId=9347321 JobName=PNT_noada_priority_v3 UserId=glandau(7962) GroupId=internal(1001) MCS_label=N/A Priority=1682 Nice=0 Account=engs-pnpl QOS=standard JobState=PENDING Reason=Dependency Dependency=afterany:9347320(unfulfilled) Requeue=1 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=00:10:00 TimeMin=N/A SubmitTime=2026-11-12T14:10:53 EligibleTime=Unknown AccrueTime=Unknown StartTime=Unknown EndTime=Unknown Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-12T14:10:53 Partition=short,interactive AllocNode:Sid=htc-c074:4024119 ReqNodeList=(null) ExcNodeList=(null) NodeList=(null) NumNodes=1 NumCPUs=1 NumTasks=1 CPUs/Task=1 ReqB:S:C:T=0:0:*:* TRES=cpu=1,mem=2G,node=1,billing=1 Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=1 MinMemoryNode=2G MinTmpDiskNode=0 Features=cpu&os:redhat9&os_version:9.4&os_flavour:AlmaLinux DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) Network=(null) Command=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/noada_priority_v3.sbatch WorkDir=/data/engs-pnpl/glandau/BrainNCM StdErr=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/PNT_noada_priority_v3-9347321.err StdIn=/dev/null StdOut=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/PNT_noada_priority_v3-9347321.out Power= NtasksPerTRES:0"
+}

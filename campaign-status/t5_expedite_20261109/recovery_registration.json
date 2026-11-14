@@ -1,0 +1,18 @@
+{
+  "status": "REGISTERED_BEFORE_HELD_REWIRE_RECOVERY",
+  "registered_at_utc": "2026-11-09T21:42:25Z",
+  "authorization": "2026-11-09: user asks to expedite the F1 autoregressive T5 control for an exact lexical-metric comparison with NCM.",
+  "reason": "The first held graph proof found width5 because both the already-queued prefix2 best-recipe chain and pooled768 remainder branched after the expedited T5 terminal.",
+  "operation": "Keep T5 first after pooled768 update45000 retry; change the held pooled768 update50000 successor to wait for the already-queued prefix2 terminal, yielding T5 then prefix2 then pooled768 remainder.",
+  "t5_first_job": 9304440,
+  "t5_terminal_job": 9304472,
+  "prefix2_terminal_job": 9308227,
+  "pooled_delayed_successor": 9303912,
+  "source": "scripts/complete_t5_expedite.py",
+  "source_sha256": "184d53be3820200b33eb299762dc4ac48bc509f6f78bb00f2bc594380690efd0",
+  "scientific_recipe_change": false,
+  "new_jobs": 0,
+  "cancelled_jobs": 0,
+  "interrupted_jobs": 0,
+  "final_test_opened": false
+}

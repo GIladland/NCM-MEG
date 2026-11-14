@@ -1,0 +1,40 @@
+{
+  "events": [],
+  "family": "DUAL_CONTRASTIVE",
+  "jobs": [
+    {
+      "attempt": 1,
+      "command": [
+        "sbatch",
+        "--clusters=htc",
+        "--hold",
+        "--parsable",
+        "--job-name=NAD_DUAL_s82_smoke_2_a1",
+        "--time=00:45:00",
+        "--export=ALL,PNT_MANIFEST=experiment-manifests/NCM-335.json,PNT_END=2",
+        "submit-jobs/dual_encoder_model.sbatch"
+      ],
+      "controller_job_id": 9363974,
+      "end_update": 2,
+      "experiment_id": "NCM-335",
+      "global_GPU_jobs_at_submission": [
+        [
+          "9360955",
+          "PNT_O768_s82_full_70000_a1"
+        ],
+        [
+          "9361765",
+          "NAD_NAD_CONTRASTIVE_s82_full_15000_a1"
+        ],
+        [
+          "9363973",
+          "NAD_DUAL_s82_smoke_2_a1"
+        ]
+      ],
+      "job_id": 9363973,
+      "released": true
+    }
+  ],
+  "next_request": null,
+  "status": "SCHEDULED"
+}

@@ -1,0 +1,74 @@
+{
+  "schema": "brainncm_experiment_v1",
+  "experiment_id": "NCM-171",
+  "stage": "scorer-only-duration-and-content-opportunity-audit",
+  "status": "REGISTERED",
+  "registration_date": "2026-11-03T23:02:58.018577+00:00",
+  "user_authorization": "Current results/next-actions request and standing request to identify causes of persistent collapse.",
+  "lineage": [
+    "NCM-138 frozen71 audit",
+    "NCM-157 fixed400 metadata",
+    "NCM-069 fixed44 saved all-control outputs"
+  ],
+  "principal_change": "Scorer-only descriptive conditioning of duration association on strict reference-word count and training-frequency-prior hit opportunity; no model change.",
+  "question": "Does the short-window association persist after accounting for scorer opportunity within recording?",
+  "sources": {
+    "scripts/audit_collapse_content_opportunity.py": "d6ba66b4c9fac70a7f15a0c902ae3caf996ebdac02b3461486322918d89feab4",
+    "brainncm/strict_content_words.py": "576e7f52b475b7dbca1267616103ce8dbae5c74db35438628db291775ba3624c"
+  },
+  "inputs": {
+    "artifacts/NCM-138/result.json": "fed62e6d2e13a75dfaf05e897c8e9fdc6840646f5f7c54bde5269bddc3d1634f",
+    "artifacts/NCM-157/window_metadata.json": "497f0e3db7e840adf1dea5db5415fcc05e809419ac8414030ccf7120b4876715",
+    "artifacts/NCM-138/inputs/held_full_400_epoch_044.json": "1c002b55f8dcba9d2e759fcaaaf40c22d59b427a275c5db6c58f59fff70c68c2"
+  },
+  "population": {
+    "rows": 400,
+    "persistent": 71,
+    "other": 329,
+    "exposure": "All development-exposed; all rows remain in denominator"
+  },
+  "analysis": {
+    "duration_statistic": "Mean within-stratum normalized duration midrank difference,71 minus329; same original157 midrank definition",
+    "all_conditionings_required": [
+      [
+        "group"
+      ],
+      [
+        "group",
+        "content_bin"
+      ],
+      [
+        "group",
+        "content_bin",
+        "prior_hit"
+      ]
+    ],
+    "reference_bins": "Reuse NCM138 bins0/1/2-3/4-7/8+",
+    "permutation": "Preserve frozen71 membership count within each stratum; no row dropping; report mixed-strata row counts; descriptive only",
+    "seed": 82
+  },
+  "permutations": 5000,
+  "controls": [
+    "matched",
+    "circular",
+    "shuffled",
+    "absent",
+    "mean_prediction",
+    "frequency_prior"
+  ],
+  "primary_metric": "Whole400 generated strict content F1 versus strongest registered control unchanged; this association cannot select/promote a model.",
+  "completion_gate": "Exact400 metadata/audit/panel alignment and frozen71 membership; all controls, variants, bins and zero-content rows retained; original157 recording-only observed statistic reconciles; HTML/JSON report.",
+  "selection_rule": "No reference-derived prompts, weights, sampler, filtering, fitting or generation conditioning. No bad-MEG or causal claim.",
+  "artifact_root": "/Users/gilad/Desktop/Projects/BrainNCM/artifacts/NCM-171",
+  "trainable_parameters": [],
+  "optimizer": {
+    "optimizer_updates": 0
+  },
+  "no_exact_generation": true,
+  "test_lock_state": "LOCKED_UNAVAILABLE",
+  "final_test_opened": false,
+  "wandb": {
+    "entry_role": "disabled",
+    "reason": "Read-only scorer diagnostic; no new experiment entry or history point."
+  }
+}

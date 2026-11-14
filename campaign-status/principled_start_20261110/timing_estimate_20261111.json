@@ -1,0 +1,109 @@
+{
+  "as_of_utc": "2026-11-11 10:22:12.532226+00:00",
+  "assumptions": [
+    "Fixed83220-update endpoint",
+    "Recent2 completed5000-update allocations for central estimate",
+    "Latest3 completed allocations for runtime range",
+    "No future queue delay included",
+    "Future validation/generation cost may change",
+    "First seed82 only; seed83 follows serially"
+  ],
+  "families": {
+    "O768": {
+      "known_update": 20805,
+      "remaining_updates": 62415,
+      "recent_full_allocations_seconds": [
+        [
+          10000,
+          17360
+        ],
+        [
+          15000,
+          10396
+        ],
+        [
+          20000,
+          12274
+        ]
+      ],
+      "central_remaining_hours": 39.304112499999995,
+      "central_60epoch_ETA_without_queue": "2026-11-13T01:40:27.337226+00:00",
+      "runtime_range_ETA_without_queue": [
+        "2026-11-12T22:25:05.800226+00:00",
+        "2026-11-13T22:33:57.412226+00:00"
+      ]
+    },
+    "O3072": {
+      "known_update": 19750,
+      "remaining_updates": 63470,
+      "recent_full_allocations_seconds": [
+        [
+          5000,
+          13498
+        ],
+        [
+          10000,
+          15658
+        ],
+        [
+          15000,
+          10741
+        ]
+      ],
+      "central_remaining_hours": 46.542903611111115,
+      "central_60epoch_ETA_without_queue": "2026-11-13T08:54:46.985226+00:00",
+      "runtime_range_ETA_without_queue": [
+        "2026-11-13T00:14:38.786226+00:00",
+        "2026-11-13T17:34:55.184226+00:00"
+      ]
+    },
+    "DIRECT": {
+      "known_update": 19750,
+      "remaining_updates": 63470,
+      "recent_full_allocations_seconds": [
+        [
+          5000,
+          13222
+        ],
+        [
+          10000,
+          15812
+        ],
+        [
+          15000,
+          10197
+        ]
+      ],
+      "central_remaining_hours": 45.85531194444445,
+      "central_60epoch_ETA_without_queue": "2026-11-13T08:13:31.655226+00:00",
+      "runtime_range_ETA_without_queue": [
+        "2026-11-12T22:19:33.250226+00:00",
+        "2026-11-13T18:07:30.060226+00:00"
+      ]
+    },
+    "T5O768": {
+      "known_update": 28200,
+      "remaining_updates": 55020,
+      "recent_full_allocations_seconds": [
+        [
+          15000,
+          9426
+        ],
+        [
+          20000,
+          8076
+        ],
+        [
+          25000,
+          8238
+        ]
+      ],
+      "central_remaining_hours": 24.93323,
+      "central_60epoch_ETA_without_queue": "2026-11-12T11:18:12.160226+00:00",
+      "runtime_range_ETA_without_queue": [
+        "2026-11-12T11:03:20.836226+00:00",
+        "2026-11-12T15:10:56.236226+00:00"
+      ]
+    }
+  }
+}

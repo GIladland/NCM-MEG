@@ -1,0 +1,13 @@
+{
+  "event": "SCHEDULER_ONLY_PARTITION_ELIGIBILITY_EXTENSION",
+  "status": "REGISTERED_BEFORE_SCHEDULER_UPDATE",
+  "job_ids": [9209409, 9209410, 9209411, 9209412, 9209417, 9209418, 9209419, 9209420, 9209421, 9209422, 9209423, 9209424, 9209425, 9209426],
+  "partition_before": "interactive",
+  "partition_requested": "interactive,short",
+  "reason": "Retain both standard GPU partitions for the existing campaign's future segments so they do not return to the smaller interactive-only queue after the recovery or running segment finishes.",
+  "preconditions": "Only the listed already-submitted PENDING standard-QoS jobs; preserve dependency strings, CPU, memory, GPU, wall time, exclusions, feature constraints and command.",
+  "scientific_change": false,
+  "duplicate_job_created": false,
+  "new_campaign_gpu_concurrency_cap": 2,
+  "concurrency_proof": "Unchanged dependency chains: one margin lane, and one prefix lane followed by suffix; each job still requests one GPU. Running allocations are untouched."
+}

@@ -1,0 +1,113 @@
+{
+  "experiment_id": "NCM-244",
+  "registered_at_utc": "2026-11-08T10:45:21.274572+00:00",
+  "authorization": "User2026-11-08 asks to recreate the prior Sentence-BERT permutation table.",
+  "stage": "posthoc_frozen_statistical_diagnostic",
+  "candidate": "NCM-206 parent60000,42complete epochs partway43",
+  "principal_change": "Score the fixed400 outputs with the earlier all-MiniLM-L6-v2 normalized sentence-cosine recipe.",
+  "trainable_parameter_groups": [],
+  "optimizer_updates": 0,
+  "new_generations": 0,
+  "generation_lineage_audit": {
+    "status": "PASSED",
+    "checked_at": "worker_pre_registration",
+    "manifest_sha256": "6fab831b26e3864b8122b2e30be27a2373cc913e396f09aee9e0b832b7308b95",
+    "audit": {
+      "status": "PASSED",
+      "experiment_id": "NCM-204",
+      "manifest_sha256": "31804f0b2c7f106d3d7dfd67aaf106e4751ddb751eba6822967e6fa3d5543752",
+      "train_rows": 11315,
+      "development_rows": 400,
+      "normalization_training_recordings": 105,
+      "row_group_and_canonical_recording_overlap": 0,
+      "foreign_fitted_initializers": [],
+      "public_pretraining_text_exposure": "UNKNOWN",
+      "final_test_opened": false,
+      "distinct_training_raw_paths": 105,
+      "distinct_development_raw_paths": 3
+    }
+  },
+  "fixed_inputs": {
+    "artifacts/NCM-206/validation400.json": "51f2f3b8725545cd75f9481b76fe4f475d55c16d3080ef01c55c76fd4661bda1",
+    "artifacts/NCM-172/result.json": "2fea8d6b1a1cd5517d2ce811d9b1830a62025ad5afecf9c048a7aafd5f290dab",
+    "artifacts/NCM-243/result.json": "ad21d42649bad1f10ef93f486264131a35cd4137cd5dec503d1bc9526f46159a",
+    "experiment-manifests/NCM-206.json": "6fab831b26e3864b8122b2e30be27a2373cc913e396f09aee9e0b832b7308b95",
+    "experiment-manifests/NCM-243.json": "ca2e08e79b4d40bd52d8e24f880d089fa6b82522b0284e57a84365b08729ba99",
+    "experiment-manifests/varsity_development_benchmarks_v1.json": "14d83beb8d9d1a2f1221a63aed71b5728d2dc2fc864cc550121fc5cbf3619e26",
+    "campaign-status/ncm206_minilm_20261108/remote_lineage_audit.json": "d7f60af4095654ec1ec25f32a8dfaac36ced4c14558d5f6dde74295a93a6f75e"
+  },
+  "sources": {
+    "scripts/ncm206_minilm_permutation.py": "25fac9a8b937b695e7b1e453a23ae956e889383fd89caf2abf9ead3b91c92104",
+    "scripts/validate_clean_direct.py": "cfd06246ea65d1784dd314935f53dd55f4ab81bd8ea35a9f27631394fcda39cc",
+    "scripts/submit_joint_lexical.py": "4fe32de9b3827366a8e379edd445ae22278eb9bb141bd49c5d4ca06315e6ffba"
+  },
+  "metric": {
+    "name": "Sentence-BERT normalized cosine",
+    "model_id": "sentence-transformers/all-MiniLM-L6-v2",
+    "model_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "model_snapshot": "/Users/gilad/.cache/huggingface/hub/models--sentence-transformers--all-MiniLM-L6-v2/snapshots/1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "asset_sha256": {
+      "1_Pooling/config.json": "4be450dde3b0273bb9787637cfbd28fe04a7ba6ab9d36ac48e92b11e350ffc23",
+      "README.md": "dcd602d2fd35c203a247304a06fec6654a12f7941b739f9221a064fe8dc3b7f0",
+      "config.json": "953f9c0d463486b10a6871cc2fd59f223b2c70184f49815e7efbcab5d8908b41",
+      "config_sentence_transformers.json": "061ca9d39661d6c6d6de5ba27f79a1cd5770ea247f8d46412a68a498dc5ac9f3",
+      "model.safetensors": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db",
+      "modules.json": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf",
+      "sentence_bert_config.json": "fc1993fde0a95c24ec6c022539d41cf6e2f7c9721e5415d6fb6897472a9cd4b7",
+      "special_tokens_map.json": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3",
+      "tokenizer.json": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037",
+      "tokenizer_config.json": "acb92769e8195aabd29b7b2137a9e6d6e25c476a4f15aa4355c233426c61576b",
+      "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+    },
+    "pooling": "checkpoint-defined attention-mask mean pooling then L2 normalization",
+    "embedding_dimension": 384,
+    "dtype": "float32 embeddings; float64 cosine and aggregation",
+    "batch_size": 32,
+    "cpu_threads": 4,
+    "device": "cpu",
+    "network": "OFFLINE",
+    "reference_use": "scoring only; never a generation input"
+  },
+  "controls": [
+    "matched",
+    "circular",
+    "shuffled",
+    "absent",
+    "mean_prediction",
+    "frequency_prior",
+    "duration_matched"
+  ],
+  "null": {
+    "name": "unrestricted_all400_sentence_pairing",
+    "rows_per_draw": 400,
+    "draws": 10000,
+    "seed": 82,
+    "method": "Uniform unrestricted permutation of the complete400 matched-output vector; fixed points allowed; every draw scores all400 references.",
+    "assumption": "All400 row labels are exchangeable for the corpus-level null; recording, time, and duration are intentionally unrestricted."
+  },
+  "test": {
+    "alternative": "Higher observed mean normalized sentence cosine than globally permuted pairings.",
+    "p_value": "(number of null draws at least observed +1)/(10000+1)",
+    "null_sd": "Population SD across the10000 prespecified null draws (ddof=0).",
+    "null_95_interval": "2.5th and97.5th percentiles of the null distribution; not a confidence interval.",
+    "absolute_uplift": "observed-null mean",
+    "relative_uplift": "100*(observed-null mean)/null mean",
+    "analytic_check": "Compare MonteCarlo null mean against the exact mean of the complete400x400 cosine matrix."
+  },
+  "reporting": "Recreate the supplied table and retain complete controls, per-recording scores, row scores, pair matrix, null distribution, scorer versions and hashes.",
+  "primary_metric": "Strict content relative to registered generative controls remains primary; Sentence-BERT is secondary.",
+  "interpretation": "EXPLORATORY_POST_SELECTION_DEVELOPMENT. The unrestricted corpus null may include recording/story/duration effects; it does not correct candidate selection, establish independent generalization, change collapse, or promote the model.",
+  "resources": {
+    "cpus": 4,
+    "gpus": 0,
+    "network": "OFFLINE",
+    "execution": "local frozen CPU scorer"
+  },
+  "artifact_root": "artifacts/NCM-244",
+  "wandb": {
+    "entry_role": "no_new_run_scorer_only"
+  },
+  "completion_gate": "All400 rows/all7 controls; complete400x400 cosine matrix;10000 seed82 permutations; finite scores; no truncation; exact-null-mean check; full provenance and result hashes.",
+  "final_test_opened": false,
+  "public_pretraining_text_exposure": "UNKNOWN"
+}

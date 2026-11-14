@@ -1,0 +1,20 @@
+{
+  "checkpoint_path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/meg_lexical_rerank_v1/update_030000/parent.pt",
+  "checkpoint_sha256": "3565f2ed16c7d7760fbbd92e4bd98068513809a6720a7d5ea7c74aa6cdadb784",
+  "cursor": {
+    "cursor": 2280,
+    "epoch": 22,
+    "manifest_sha256": "7851c6689a1d0e3c67a1089a57245b401c556231f544f8f8cb8c3af43b9624de",
+    "update": 30000
+  },
+  "endpoint_marker": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-124/SEGMENT_030000.json",
+  "endpoint_marker_sha256": "034db812c87ddd47f38a259b18f430f0dc1202daabb8a01eb4c4ec9a3f54659b",
+  "final_test_opened": false,
+  "parent_experiment_id": "NCM-124",
+  "parent_manifest_sha256": "7851c6689a1d0e3c67a1089a57245b401c556231f544f8f8cb8c3af43b9624de",
+  "registered_source_job": 9216607,
+  "sealed_at_utc": "2026-11-02T06:53:17.789598+00:00",
+  "source_job": 9216607,
+  "source_job_state": "COMPLETED",
+  "update": 30000
+}

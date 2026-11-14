@@ -1,0 +1,11 @@
+{
+  "registered_at_utc": "2026-11-04T23:41:58.052593+00:00",
+  "scope": "Explicit statement of the already-frozen original evaluator control routing, before new capacity jobs execute.",
+  "frozen_evaluator": "scripts/train_validation_pilot.py calling train_capacity.derangements",
+  "derangement_source_sha256": "e5819b6b465a8acc63bbd8d1b279dcbd2507be6484600c88ff32c390ab83bdfb",
+  "capacity_controls": "Use fixed global seed82 circular/deranged assignment when the4/32 training probes have singleton recording groups; fitted evidence only.",
+  "full400_controls": "Fixed seed82 within-recording circular/deranged assignments; the3 groups all have>=2 rows. Retain absent, training mean, frequency prior and frozen duration mapping.",
+  "new_control_seed_or_mapping_policy": false,
+  "model_data_budget_threshold_source_changes": false,
+  "final_test_opened": false
+}

@@ -1,5 +1,25 @@
 # Baselines, concerns, and next hypotheses
 
+## Current baseline roles — 14 November 2026
+
+Use **T5 NCM-289/native/seed82/epoch34/update47158** as the frozen comparator
+on the current 278 development rows. No NCM replacement has established the
+registered joint lexical/control/collapse win on that cohort. Use
+**NCM-206/update60000** as the balanced historical NCM “varsity” reference
+on the older 400 rows; NCM-237 epoch 16 is the lexical-uplift specialist with
+worse sentence collapse. Keep the cohorts and roles separate.
+
+[CURRENT_BASELINE.md](CURRENT_BASELINE.md) is the current baseline index and
+links the exact frozen identities and policies. The October decisions below
+remain historical records; NCM-069/epoch44 is superseded and has contaminated
+fitted ancestry. The ongoing contrastive-only and dual-encoder candidates are
+not promoted baselines; their fixed 60-epoch budgets and fitted gates remain.
+
+Mandatory: `NO_MEG_LEAK_POLICY.md`. Historical400 results from NCM-034
+descendants are inherited training-contaminated development diagnostics.
+NCM-034 training included306/400 reference sentences. A disjoint current split
+or a fresh conformer does not erase exposure in inherited bridge/NCM weights.
+
 Snapshot date: 2026-10-29.
 
 ## Baseline decision
@@ -30,6 +50,27 @@ is therefore the more balanced working baseline for the next registered arm.
 The legacy NCM-050 epoch43 result remains a separate incumbent on a different
 425-row panel: matched strict F1 .0129322, 32 hit rows, and .9576 unique fraction.
 It cannot be compared as if the panels and training budgets were identical.
+
+## User-designated promising lexical-reranking candidate, 2026-11-02
+
+After inspecting all matched/circular/shuffled hit generations, the user marks
+NCM-137 at the fixed NCM-124 update30000 snapshot as one of the best current
+development candidates. Keep this on the shortlist alongside the working
+direct44 reference. It is partway through content-training epoch22, not a new
+training run at epoch0. Preserve the immutable30k full-state snapshot and all
+candidate/generation/scoring artifacts; do not delete it as an obsolete checkpoint.
+
+On the same400 development rows: strict F1 .0152254551,19 hit rows,25 matched
+tokens/14 types,199 unique outputs,107.86 effective modes, top fraction .12 and
+repetitive-row fraction .37. Circular F1 is .0099086053 and shuffled .0037619048.
+This is a user-designated promising result, not a demonstrated joint direct win,
+a replacement of the strongest-control endpoint, or formal Stage3 evidence.
+The existing fixed60k continuation/reranking remains required.
+
+Frozen NCM-150 scoring uses the unchanged RoBERTa-large layer17/no-IDF recipe on
+saved strings only. Raw BERTScore F1 is .82866925 versus .82644221 circular and
+.82523150 shuffled. WER is1.06758548 versus1.17227670/1.20673204. Semantic uplift
+and all-word overlap are useful secondary evidence; they do not change gates.
 
 ## Deterministic direct-60k trajectory
 
@@ -104,6 +145,15 @@ Model promotion therefore cannot be based on matched-versus-shuffled alone.
 
 ### 4. Development exposure
 
+2026-11-05 correction:306/400 normalized reference sentences (all from
+0:6:Sherlock8:1) occur in the training inventory of the inherited NCM-034
+decoder. This affects its descendants, including direct/content and IDF lexical
+arms. The later11315/400 split is disjoint, but the complete fitted lineage is
+not. These results are inherited training-contaminated development diagnostics,
+not evidence of unseen-sentence generalization. See
+campaign-status/idf_leakage_audit_20261105/parent_overlap.json and the harness
+correction. The other94 rows remain development-exposed.
+
 The historical 400-row panel and Sherlock1 sessions11/12 have been repeatedly
 inspected. They are development diagnostics. Repartitioning cannot make them
 untouched. Formal claims require a prospective recording panel and frozen
@@ -128,6 +178,14 @@ The best observed legacy epoch43 has saved generations and metrics but no saved
 model checkpoint. Epoch40 is the best reusable snapshot. Always distinguish a
 best observed string artifact, a reusable checkpoint, and a fixed endpoint.
 
+The 2026-10-30 storage inventory also found no separate NCM-069 epoch44 model
+checkpoint. Its saved generations and metrics remain the working direct
+comparison baseline; the available NCM-069 resume file is a later lineage state,
+not epoch44 weights. User-authorized cleanup preserves that available state,
+legacy epoch40/epoch50/full-state checkpoints, required initialization weights
+and ongoing-job resumes. Obsolete checkpoint tombstones and retained-file
+hashes are recorded in `campaign-status/checkpoint_cleanup_20261030/`.
+
 ## Immediate plan
 
 1. Complete NCM-069 through at least epoch50 under its unchanged saturation rule.
@@ -138,3 +196,42 @@ best observed string artifact, a reusable checkpoint, and a fixed endpoint.
 4. If collapse remains, register one duplicate-aware loss arm—preferably the
    matched-versus-deranged conditional NLL margin—against frozen epoch44.
 
+## November 3 development shortlist and next comparison
+
+Lexical ranking at content update60000 is the preferred balanced development
+candidate: strictF1 .01828336,23/400 hits (5.75%),27 matched tokens/15 types,
+247 unique outputs and repetition .3425. Direct44 remains the joint challenge
+reference at .01522386,24/400 hits (6%),28/16,250 unique and repetition .4125.
+The lexical candidate improves F1/repetition but still misses coverage and some
+diversity operands; the strongest-control margin remains negative. Preserve the
+fixed30k/60k snapshots and every negative result.
+
+Raw BERTScore .82857966 exceeds circular by+.00261848 and shuffle by+.00316420;
+paired-row intervals exclude zero. Versus direct44 it is essentially tied:
++.00013989 with95% interval[-.00165352,.00197408]. These are exposed-development
+diagnostics, not independent recording replication. Report artifacts/NCM-159/.
+
+The user's current request authorizes a bounded exact continuation to80000,
+with unchanged learning-rate horizon/floor and fixed70k/80k frozen ranking.
+The next architecture test is masked temporal BatchNorm under the same content
+recipe, through fresh independent gates and full60000. Actual encoder checks
+confirm initialization/RNG/all-valid numerical equivalence, while the earlier
+padding probe establishes a plausible mechanism rather than a content benefit.
+These new comparisons share an existing GPU lane; current MOTH, decoder and
+margin budgets remain, with four-GPU cap and bounded exact recovery.
+
+
+## Persistent71 follow-up, 2026-11-03
+
+These are shared-output-mode failures, not71 adjacent-repetition cases:41 never
+repeat adjacent tokens over direct43--50. NCM-169 finds no strict-content hit
+in any of the four matched candidates on any of the71 at lexical60k;55 rows
+have distinct candidates but all are content-wrong. Across400, the pool offers
+25 hit rows and lexical ranking selects23. Seventy references are strict-scoreable;
+row52 has none and remains in the denominator. This narrows the next useful
+interventions to upstream representation/normalization and word supervision;
+changing ranking weights alone cannot recover missing candidate content.
+Masked-BN smoke/capacity4 now precede pending65k continuation. Registered decoder,
+MOTH, margin/combined and continuation budgets remain intact. NCM-170 observes
+saved complete panels, tracking content recovery and329 regressions separately
+from diversity, with no fitting use of71 and no new W&B entry.

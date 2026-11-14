@@ -1,0 +1,15 @@
+{
+  "experiment_id": "NCM-141",
+  "job_id": 9237676,
+  "registered_held_before_release": true,
+  "full_remote_preflight": "PASSED",
+  "training_probe_rows": 512,
+  "models": ["direct50", "content30k"],
+  "new_development_generations": 0,
+  "optimizer_updates": 0,
+  "campaign_gpu_cap": 4,
+  "lane": "otherwise idle fourth campaign lane before pending CFG and new smokes",
+  "pending_cfg_job": 9226395,
+  "pending_content40k_job": 9216610,
+  "final_test_opened": false
+}

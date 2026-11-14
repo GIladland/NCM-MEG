@@ -1,0 +1,87 @@
+{
+  "registered_at_utc": "2026-11-08T00:15:44.473257+00:00",
+  "authorization": "2026-11-08 user explicitly asks to fix the issues and run experiments through the night.",
+  "original_registration_sha256": "6d655135a4bed0c2e1bde5aeee005f9516a053c79d5871489d386c76f672e8d0",
+  "manifest_sha256": {
+    "NCM-227": "9922adb702d33d561c8f802e480f7dc7175029da0939d50c1a842a4288b25abd",
+    "NCM-228": "c1ca90c0d3764ac4adfdf62c7357c8f87542c740544e5f3a0650c04b7e6ada03"
+  },
+  "sources": {
+    "brainncm/condition_identity.py": "3503e0f34efe9bf70fecf43573b38fdbf46ba5578d83c111e7d22252586c842a",
+    "scripts/clean_sentence_repair.py": "970f660cd5d6ee6a5f5b79088d321d48c922cdb7b742762aa7b44e689e4efd78",
+    "scripts/run_clean_sentence_repair.py": "fff01343efebd612ab16292c7deb2c7a210599eb429c69f68ce7100671e1641f",
+    "scripts/submit_clean_sentence_repair.py": "fe6f01fbbaa1c2707462d170dc8809564c518e7fbdc6fe11ebbb2bbe413c18fa",
+    "tests/test_clean_sentence_repair.py": "c40b7aa5cb3b3c03b9568d51891842930063b1c900c17fe4abf4ce46a1066132",
+    "submit-jobs/clean_sentence_repair.sbatch": "da02b1a4252880fbb7840fd95c855cb9569c1037cac42d5a1f1b02142e791b57",
+    "submit-jobs/watch_clean_sentence_repair.sbatch": "a5a6e35491b6c683120e973b97107acc19966e1fda94facf8f9832d7bc68636c"
+  },
+  "old_failure_accounting": {
+    "9296471": {
+      "state": "FAILED",
+      "exit_code": "1:0"
+    },
+    "9296472": {
+      "state": "COMPLETED",
+      "exit_code": "0:0"
+    }
+  },
+  "lineage_audits": [
+    {
+      "status": "PASSED",
+      "experiment_id": "NCM-204",
+      "manifest_sha256": "31804f0b2c7f106d3d7dfd67aaf106e4751ddb751eba6822967e6fa3d5543752",
+      "train_rows": 11315,
+      "development_rows": 400,
+      "normalization_training_recordings": 105,
+      "row_group_and_canonical_recording_overlap": 0,
+      "foreign_fitted_initializers": [],
+      "public_pretraining_text_exposure": "UNKNOWN",
+      "final_test_opened": false,
+      "distinct_training_raw_paths": 105,
+      "distinct_development_raw_paths": 3
+    },
+    {
+      "status": "PASSED",
+      "experiment_id": "NCM-204",
+      "manifest_sha256": "31804f0b2c7f106d3d7dfd67aaf106e4751ddb751eba6822967e6fa3d5543752",
+      "train_rows": 11315,
+      "development_rows": 400,
+      "normalization_training_recordings": 105,
+      "row_group_and_canonical_recording_overlap": 0,
+      "foreign_fitted_initializers": [],
+      "public_pretraining_text_exposure": "UNKNOWN",
+      "final_test_opened": false,
+      "distinct_training_raw_paths": 105,
+      "distinct_development_raw_paths": 3
+    }
+  ],
+  "original_failure_log_sha256": "62f2a455671bf3c7f8bcb477ce72c4ca93a17289cac7199ca0098d67bcf1c06f",
+  "original_failed_seal_sha256": "eaa144ecb90522f0f5f50cdb84e8cdbe470c8ddad65215d3b136ccd09540b814",
+  "implementation_fix": "For exactly equal non-null MEG conditions, reuse the already computed prefix and conditional likelihood. Do not recompute an identical training mean through a separate tensor layout.",
+  "unchanged": [
+    "parent weights",
+    "all data",
+    "candidate proposals",
+    "selector formula and weights",
+    "all tolerances",
+    "training32 reload replay",
+    "native400 replay",
+    "original12 replay",
+    "W&B IDs",
+    "primary endpoint",
+    "zero optimizer updates"
+  ],
+  "training_only_diagnostic": "Record raw-input equality and original separately computed prefix differences before applying identity reuse.",
+  "output_pool": "artifacts/clean_sentence_night_v2",
+  "resources": {
+    "wall_hours_per_attempt": 6,
+    "infrastructure_retries": 1,
+    "max_gpu_lanes": 4,
+    "qos": "standard"
+  },
+  "observer": {
+    "windows": 12,
+    "expires_at_utc": "2026-11-09T00:15:45.969599+00:00"
+  },
+  "final_test_opened": false
+}

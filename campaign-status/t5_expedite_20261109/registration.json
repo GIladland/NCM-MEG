@@ -1,0 +1,42 @@
+{
+  "status": "REGISTERED_BEFORE_RESOURCE_REWIRE",
+  "registered_at_utc": "2026-11-09T21:37:48Z",
+  "authorization": "2026-11-09: user asks to expedite the F1 autoregressive T5 control for exact same-metric comparison with NCM and reiterates ordered768 through epoch60.",
+  "operation": "Move the entirely unstarted NCM-247--250 T5 control chain onto the pooled768 resource lane after its completed45000 segment retry; delay but do not cancel pooled768 update50000--60000 jobs.",
+  "resource_predecessor": 9303911,
+  "t5_first_job": 9304440,
+  "t5_terminal_job": 9304472,
+  "pooled_delayed_successor": 9303912,
+  "source": "scripts/expedite_t5_control.py",
+  "source_sha256": "eccfafbd263d1686c28eeeb32b96bc88bf0557cba6a6c00dba51f4892d8fc798",
+  "scientific_recipe_change": false,
+  "new_jobs": 0,
+  "cancelled_jobs": 0,
+  "interrupted_jobs": 0,
+  "expected_maximum_gpu_antichain": 4,
+  "metrics_comparability": {
+    "schema": "validation400_simple_v1",
+    "train_rows": 11315,
+    "batch_size": 8,
+    "updates_per_complete_epoch": 1415,
+    "fixed_full_endpoint_updates": 60000,
+    "same_complete_epoch_update_mapping_as_ncm237": true,
+    "primary": "generated strict content-word F1 relative to strongest registered control",
+    "required_common_metrics": [
+      "matched and shuffled strict-content F1 and uplift",
+      "matched and shuffled all-word F1 and uplift",
+      "raw and case/whitespace-normalized repeated-sentence counts and top1/top5/top10 shares",
+      "shared-output row fraction, unique sentences and effective modes",
+      "adjacent repetition and empties",
+      "distinct generated words and content words",
+      "correct content overlap tokens/types and rows with a content hit"
+    ]
+  },
+  "ordered768_epoch60": {
+    "experiment": "NCM-258",
+    "target_complete_epochs": 60,
+    "target_update": 84900,
+    "already_queued": true
+  },
+  "final_test_opened": false
+}

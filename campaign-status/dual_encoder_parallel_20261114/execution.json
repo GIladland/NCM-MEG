@@ -1,0 +1,32 @@
+{
+  "status": "SMOKE_RUNNING_FIRST_UPDATES_VERIFIED",
+  "observed_at_utc": "2026-11-14T09:48:12.178003+00:00",
+  "user_authorization": "Dual encoders now, in parallel with contrastive-only (Recommended)",
+  "bootstrap": {"job_id": 9363926, "state": "COMPLETED", "exit_code": "0:0", "CPU_tests_passed": 13},
+  "stages": {"smoke": "NCM-335", "capacity4": "NCM-336", "capacity32": "NCM-337", "full60": "NCM-338"},
+  "active_job": {"job_id": 9363973, "state": "RUNNING", "node": "htc-g076", "GPU": "NVIDIA L40S", "phase": "smoke", "worker_tests_passed": 11, "last_optimizer_update": 2, "finite_components": true, "final_gate_replay_complete": false},
+  "controller_job": {"job_id": 9363974, "state": "PENDING_DEPENDENCY", "automatic_progression": "Only after complete passed independent gates and exact source/manifest/resource proofs; otherwise stop."},
+  "worker_gradient_route_audit": {
+    "status": "PASSED", "training_rows": 2,
+    "parameters_and_normalization_buffers_independent": true,
+    "ADA_semantic_gradient_norm": 2.3161453351824473,
+    "ADA_temporal_gradient_norm": 0.0,
+    "CE_semantic_gradient_norm": 6.786158144738331,
+    "CE_temporal_gradient_norm": 2.18077280119964,
+    "encoder_state_unchanged": true,
+    "remote_receipt": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-335/gradient_route_audit_9363973.json"
+  },
+  "optimizer_update2_gradient_norms": {"conformer_semantic": 27.13184199240382, "conformer_temporal": 1.1044000015755702, "bridge": 2.3892308690400976, "decoder": 5.228613076415937, "head": 0.02217391415935234},
+  "trainable_parameter_counts": {"bridge": 15362304, "conformer_semantic": 6882362, "conformer_temporal": 3289338, "decoder": 88015881, "head": 1699005},
+  "other_running_jobs_preserved": {"guided_O768": 9360955, "ADA_contrastive_only": 9361765},
+  "observed_total_project_GPU_jobs": 3,
+  "maximum_project_GPU_jobs": 4,
+  "full_WandB_entry_initialized": false,
+  "expected_full_native_WandB_id": "pnt-dual-encoder-v1-native-s82",
+  "loss_dynamics_v2_bound": true,
+  "old_scientific_sources_or_manifests_modified": false,
+  "seed83_deferred": true,
+  "CC10_still_deferred": true,
+  "confirmation_opened": false,
+  "final_test_opened": false
+}

@@ -1,0 +1,23 @@
+{
+  "at_utc": "2026-11-13T10:37:43.090312+00:00",
+  "gpu_jobs": [
+    [
+      "9352744",
+      "PNT_O768_s82_full_55000_a1"
+    ],
+    [
+      "9353700",
+      "NAD_NAD_TEMPORAL_s82_full_10000_a1"
+    ],
+    [
+      "9353728",
+      "NAD_NAD_COMBINED_s82_full_20000_a1"
+    ],
+    [
+      "9354606",
+      "NAD_NAD_CONTRASTIVE_s82_capacity32_10000_a1"
+    ]
+  ],
+  "waiting_families": [],
+  "confirmation_opened": false
+}

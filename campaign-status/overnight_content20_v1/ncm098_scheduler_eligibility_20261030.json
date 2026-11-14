@@ -1,0 +1,26 @@
+{
+  "experiment_id": "NCM-098",
+  "job_id": 9210779,
+  "event": "SCHEDULER_ONLY_PARTITION_ELIGIBILITY_EXTENSION",
+  "status": "APPLIED_AND_VERIFIED_PENDING",
+  "partition_before": "interactive",
+  "partition_requested": "interactive,short",
+  "reason": "The two-node interactive partition has no eligible free GPU; allow the existing pending exact recovery to use the standard short partition as well.",
+  "partition_preflight": "Both partitions are UP, allow standard QoS and permit the unchanged one-hour wall time.",
+  "unchanged": {
+    "qos": "standard",
+    "gpus": 1,
+    "cpus": 4,
+    "host_memory_gb": 24,
+    "wall_time": "01:00:00",
+    "excluded_node": "htc-g010",
+    "checkpoint_update": 9750,
+    "completion_update": 10000,
+    "scientific_manifest": "NCM-098.json",
+    "dependent_first_full_job": 9209409,
+    "dependency": "afterok:9210779"
+  },
+  "scientific_change": false,
+  "duplicate_job_created": false,
+  "new_campaign_gpu_concurrency_cap": 2
+}

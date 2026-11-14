@@ -1,0 +1,86 @@
+{
+  "observed_at_utc": "2026-11-08T08:17:03+00:00",
+  "report_written_at_utc": "2026-11-08T08:19:06.255126+00:00",
+  "smokes": {
+    "NCM-230": {
+      "status": "SMOKE_PASSED",
+      "updates_completed": 2,
+      "checkpoint_reload_identical": true,
+      "trainable_parameters": {
+        "bridge": 15362304,
+        "conformer": 6882362,
+        "content_head": 1714790,
+        "ncm": 88015881
+      }
+    },
+    "NCM-234": {
+      "status": "SMOKE_PASSED",
+      "updates_completed": 2,
+      "checkpoint_reload_identical": true,
+      "trainable_parameters": {
+        "bridge": 15362304,
+        "conformer": 6882362,
+        "content_head": 1714790,
+        "ncm": 88015881
+      }
+    },
+    "NCM-238": {
+      "status": "SMOKE_PASSED",
+      "updates_completed": 2,
+      "checkpoint_reload_identical": true,
+      "trainable_parameters": {
+        "bridge": 25981440,
+        "conformer": 6882362,
+        "content_head": 1714790,
+        "ncm": 88015881
+      }
+    }
+  },
+  "worker_audits": [
+    {
+      "path": "campaign-status/ordered_prefix_20261108/workers/9297541/no_meg_leak_audit.json",
+      "experiment": "NCM-234",
+      "status": "PASSED"
+    },
+    {
+      "path": "campaign-status/ordered_prefix_20261108/workers/9297539/no_meg_leak_audit.json",
+      "experiment": "NCM-230",
+      "status": "PASSED"
+    },
+    {
+      "path": "campaign-status/ordered_prefix_20261108/workers/9297543/no_meg_leak_audit.json",
+      "experiment": "NCM-238",
+      "status": "PASSED"
+    }
+  ],
+  "NCM196": {
+    "saved_update": 25000,
+    "current_epoch": 18,
+    "latest_complete_epoch": 17,
+    "latest_complete_epoch_update": 24055,
+    "status": "SEGMENT_COMPLETE; next retry/continuation queued; no failure"
+  },
+  "NCM200": {
+    "saved_update": 16750,
+    "current_epoch": 12,
+    "latest_complete_epoch": 11,
+    "latest_complete_epoch_update": 15565,
+    "status": "RUNNING"
+  },
+  "NCM215": {
+    "capacity32_saved_update": 5250,
+    "registered_endpoint": 10000,
+    "status": "RUNNING_INCOMPLETE"
+  },
+  "NCM227_228": {
+    "job_id": 9297395,
+    "status": "RUNNING",
+    "complete_development_outputs_available": false
+  },
+  "capacity4_231_235_239": "QUEUED_AFTER_REPAIR",
+  "capacity32_232_236_240_and_full_233_237_241": "REGISTERED_NOT_SUBMITTED",
+  "free_storage_GiB_approx": 12,
+  "final_test_opened": false,
+  "scientific_changes_this_monitor": false,
+  "new_evaluations_launched": false
+}

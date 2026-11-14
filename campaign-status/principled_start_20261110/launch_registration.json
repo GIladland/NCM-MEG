@@ -1,0 +1,34 @@
+{
+  "campaign": "principledNCMtests_v1",
+  "status": "STARTED_ASSET_AUDIT_REGISTERED",
+  "start_date_local": "2026-11-10",
+  "timezone": "Europe/London",
+  "user_authorization": "2026-11-10: stop all current BrainNCM work and START PrincipledNCM Trials NOW, aiming for results by end of week. Supersedes planning-only and preserve-running-job clauses; scientific gates and closed confirmation remain.",
+  "prepared_plan_sha256": "ac1b5a6e09dce168782eeb53414b5afe596bbef53a4a9ec5a35b4091fc24e5b3",
+  "asset_experiment": "NCM-261",
+  "asset_manifest_sha256": "db0ed21cfe4eda2f4f3009c537522da01ea9e2127db5d740c6290d9ba3f29b6f",
+  "old_workload_stop_receipt": "/data/engs-pnpl/glandau/BrainNCM/campaign-status/principled_start_20261110/stop_20261110T083844Z.json",
+  "families": [
+    "O768",
+    "O3072",
+    "DIRECT",
+    "T5O768"
+  ],
+  "seeds": [
+    82,
+    83
+  ],
+  "budget_full_epochs": 60,
+  "max_GPUs": 4,
+  "target_results_date_local": "2026-11-13",
+  "deadline_note": "Target, not guaranteed. Publish measured runtime/queue projection; do not weaken gates/budgets to meet it.",
+  "required_next": [
+    "NCM261 pass",
+    "implementation/interface/telemetry checks",
+    "per-family/per-seed independent technical and fitted gates",
+    "fresh full training",
+    "validation-only selection and lock"
+  ],
+  "confirmation_opened": false,
+  "new_training_jobs_submitted": 0
+}

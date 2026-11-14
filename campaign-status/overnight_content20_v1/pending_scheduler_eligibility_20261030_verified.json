@@ -1,0 +1,259 @@
+{
+  "status": "APPLIED_AND_VERIFIED",
+  "scientific_change": false,
+  "duplicate_job_created": false,
+  "results": [
+    {
+      "job_id": 9209409,
+      "state": "PENDING",
+      "partition": "interactive,short",
+      "qos": "standard",
+      "dependency": "afterok:9210779(unfulfilled)",
+      "preserved_fields": [
+        "Dependency",
+        "QOS",
+        "TimeLimit",
+        "NumCPUs",
+        "MinMemoryNode",
+        "Features",
+        "ExcNodeList",
+        "Command",
+        "TresPerNode"
+      ]
+    },
+    {
+      "job_id": 9209410,
+      "state": "PENDING",
+      "partition": "interactive,short",
+      "qos": "standard",
+      "dependency": "afterok:9209409(unfulfilled)",
+      "preserved_fields": [
+        "Dependency",
+        "QOS",
+        "TimeLimit",
+        "NumCPUs",
+        "MinMemoryNode",
+        "Features",
+        "ExcNodeList",
+        "Command",
+        "TresPerNode"
+      ]
+    },
+    {
+      "job_id": 9209411,
+      "state": "PENDING",
+      "partition": "interactive,short",
+      "qos": "standard",
+      "dependency": "afterok:9209410(unfulfilled)",
+      "preserved_fields": [
+        "Dependency",
+        "QOS",
+        "TimeLimit",
+        "NumCPUs",
+        "MinMemoryNode",
+        "Features",
+        "ExcNodeList",
+        "Command",
+        "TresPerNode"
+      ]
+    },
+    {
+      "job_id": 9209412,
+      "state": "PENDING",
+      "partition": "interactive,short",
+      "qos": "standard",
+      "dependency": "afterok:9209411(unfulfilled)",
+      "preserved_fields": [
+        "Dependency",
+        "QOS",
+        "TimeLimit",
+        "NumCPUs",
+        "MinMemoryNode",
+        "Features",
+        "ExcNodeList",
+        "Command",
+        "TresPerNode"
+      ]
+    },
+    {
+      "job_id": 9209417,
+      "state": "PENDING",
+      "partition": "interactive,short",
+      "qos": "standard",
+      "dependency": "afterok:9209416(unfulfilled)",
+      "preserved_fields": [
+        "Dependency",
+        "QOS",
+        "TimeLimit",
+        "NumCPUs",
+        "MinMemoryNode",
+        "Features",
+        "ExcNodeList",
+        "Command",
+        "TresPerNode"
+      ]
+    },
+    {
+      "job_id": 9209418,
+      "state": "PENDING",
+      "partition": "interactive,short",
+      "qos": "standard",
+      "dependency": "afterok:9209417(unfulfilled)",
+      "preserved_fields": [
+        "Dependency",
+        "QOS",
+        "TimeLimit",
+        "NumCPUs",
+        "MinMemoryNode",
+        "Features",
+        "ExcNodeList",
+        "Command",
+        "TresPerNode"
+      ]
+    },
+    {
+      "job_id": 9209419,
+      "state": "PENDING",
+      "partition": "interactive,short",
+      "qos": "standard",
+      "dependency": "afterok:9209418(unfulfilled)",
+      "preserved_fields": [
+        "Dependency",
+        "QOS",
+        "TimeLimit",
+        "NumCPUs",
+        "MinMemoryNode",
+        "Features",
+        "ExcNodeList",
+        "Command",
+        "TresPerNode"
+      ]
+    },
+    {
+      "job_id": 9209420,
+      "state": "PENDING",
+      "partition": "interactive,short",
+      "qos": "standard",
+      "dependency": "afterok:9209419(unfulfilled)",
+      "preserved_fields": [
+        "Dependency",
+        "QOS",
+        "TimeLimit",
+        "NumCPUs",
+        "MinMemoryNode",
+        "Features",
+        "ExcNodeList",
+        "Command",
+        "TresPerNode"
+      ]
+    },
+    {
+      "job_id": 9209421,
+      "state": "PENDING",
+      "partition": "interactive,short",
+      "qos": "standard",
+      "dependency": "afterok:9209420(unfulfilled)",
+      "preserved_fields": [
+        "Dependency",
+        "QOS",
+        "TimeLimit",
+        "NumCPUs",
+        "MinMemoryNode",
+        "Features",
+        "ExcNodeList",
+        "Command",
+        "TresPerNode"
+      ]
+    },
+    {
+      "job_id": 9209422,
+      "state": "PENDING",
+      "partition": "interactive,short",
+      "qos": "standard",
+      "dependency": "afterok:9209421(unfulfilled)",
+      "preserved_fields": [
+        "Dependency",
+        "QOS",
+        "TimeLimit",
+        "NumCPUs",
+        "MinMemoryNode",
+        "Features",
+        "ExcNodeList",
+        "Command",
+        "TresPerNode"
+      ]
+    },
+    {
+      "job_id": 9209423,
+      "state": "PENDING",
+      "partition": "interactive,short",
+      "qos": "standard",
+      "dependency": "afterok:9209422(unfulfilled)",
+      "preserved_fields": [
+        "Dependency",
+        "QOS",
+        "TimeLimit",
+        "NumCPUs",
+        "MinMemoryNode",
+        "Features",
+        "ExcNodeList",
+        "Command",
+        "TresPerNode"
+      ]
+    },
+    {
+      "job_id": 9209424,
+      "state": "PENDING",
+      "partition": "interactive,short",
+      "qos": "standard",
+      "dependency": "afterok:9209423(unfulfilled)",
+      "preserved_fields": [
+        "Dependency",
+        "QOS",
+        "TimeLimit",
+        "NumCPUs",
+        "MinMemoryNode",
+        "Features",
+        "ExcNodeList",
+        "Command",
+        "TresPerNode"
+      ]
+    },
+    {
+      "job_id": 9209425,
+      "state": "PENDING",
+      "partition": "interactive,short",
+      "qos": "standard",
+      "dependency": "afterok:9209424(unfulfilled)",
+      "preserved_fields": [
+        "Dependency",
+        "QOS",
+        "TimeLimit",
+        "NumCPUs",
+        "MinMemoryNode",
+        "Features",
+        "ExcNodeList",
+        "Command",
+        "TresPerNode"
+      ]
+    },
+    {
+      "job_id": 9209426,
+      "state": "PENDING",
+      "partition": "interactive,short",
+      "qos": "standard",
+      "dependency": "afterok:9209425(unfulfilled)",
+      "preserved_fields": [
+        "Dependency",
+        "QOS",
+        "TimeLimit",
+        "NumCPUs",
+        "MinMemoryNode",
+        "Features",
+        "ExcNodeList",
+        "Command",
+        "TresPerNode"
+      ]
+    }
+  ]
+}

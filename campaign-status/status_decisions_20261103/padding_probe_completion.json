@@ -1,0 +1,40 @@
+{
+  "experiment_id": "NCM-158",
+  "status": "COMPLETED_TRAINING_PADDING_DIAGNOSTIC",
+  "job_id": 9243280,
+  "manifest_sha256": "d3f4add22056589c6457a2aec670f121bd9f8e7b22209cb690870b5e49191713",
+  "result_sha256": "6d06ba6f8094fe26d404c2e44bfe12ffc25eb052354903ea940760d72cf0b4f0",
+  "summary": {
+    "content30k": {
+      "eval": {
+        "max_normalized_prediction_l2": 0.003207468194887042,
+        "min_cosine": 0.9999949336051941,
+        "max_bn_stat_difference": 0.0
+      },
+      "isolated_temporal_batchnorm_train": {
+        "max_normalized_prediction_l2": 0.6981413960456848,
+        "min_cosine": 0.7562993168830872,
+        "max_bn_stat_difference": 0.1161506175994873
+      }
+    },
+    "direct50": {
+      "eval": {
+        "max_normalized_prediction_l2": 0.0003497912548482418,
+        "min_cosine": 1.0,
+        "max_bn_stat_difference": 0.0
+      },
+      "isolated_temporal_batchnorm_train": {
+        "max_normalized_prediction_l2": 0.7301544547080994,
+        "min_cosine": 0.7334374189376831,
+        "max_bn_stat_difference": 0.11780285835266113
+      }
+    }
+  },
+  "all_state_restoration_and_replay_checks_passed": true,
+  "optimizer_updates": 0,
+  "new_text_generations": 0,
+  "new_wandb_entries": 0,
+  "final_test_opened": false,
+  "next_arm_plan": "experiment-plans/masked_temporal_normalization_v1.json",
+  "new_full_training_arm_launched": false
+}

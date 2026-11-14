@@ -1,0 +1,76 @@
+{
+  "observed_at_utc": "2026-11-04T00:06:11.698760+00:00",
+  "jobs": [
+    {
+      "JobId": "9250230",
+      "JobName": "NCM174_coarse_branch",
+      "JobState": "PENDING",
+      "Reason": "Dependency",
+      "Dependency": "afterok:9224132(unfulfilled)",
+      "RunTime": "00:00:00",
+      "TimeLimit": "02:30:00",
+      "TRES": "cpu=4,mem=24G,node=1,billing=4,gres/gpu=1"
+    },
+    {
+      "JobId": "9250231",
+      "JobName": "NCM174_coarse_infra_only",
+      "JobState": "PENDING",
+      "Reason": "Dependency",
+      "Dependency": "afterany:9250230(unfulfilled)",
+      "RunTime": "00:00:00",
+      "TimeLimit": "02:30:00",
+      "TRES": "cpu=4,mem=24G,node=1,billing=4,gres/gpu=1"
+    },
+    {
+      "JobId": "9250428",
+      "JobName": "NCM176_guarded_metrics",
+      "JobState": "PENDING",
+      "Reason": "Dependency",
+      "Dependency": "afterany:9250231(unfulfilled)",
+      "RunTime": "00:00:00",
+      "TimeLimit": "04:00:00",
+      "TRES": "cpu=4,mem=24G,node=1,billing=4"
+    },
+    {
+      "JobId": "9250429",
+      "JobName": "NCM177_pool_coverage",
+      "JobState": "PENDING",
+      "Reason": "Dependency",
+      "Dependency": "afterany:9250231(unfulfilled)",
+      "RunTime": "00:00:00",
+      "TimeLimit": "00:20:00",
+      "TRES": "cpu=1,mem=2G,node=1,billing=1"
+    },
+    {
+      "JobId": "9250368",
+      "JobName": "NCM176_comparison_publish",
+      "JobState": "PENDING",
+      "Reason": "Dependency",
+      "Dependency": "afterok:9250428(unfulfilled)",
+      "RunTime": "00:00:00",
+      "TimeLimit": "00:30:00",
+      "TRES": "cpu=1,mem=4G,node=1,billing=1"
+    },
+    {
+      "JobId": "9250515",
+      "JobName": "NCM173_comparison_publish_fixed",
+      "JobState": "COMPLETED",
+      "Reason": "None",
+      "Dependency": "(null)",
+      "RunTime": "00:00:28",
+      "TimeLimit": "00:30:00",
+      "TRES": "cpu=1,mem=4G,node=1,billing=1"
+    },
+    {
+      "JobId": "9249614",
+      "JobName": "NCM_observe_bundle_01",
+      "JobState": "RUNNING",
+      "Reason": "None",
+      "Dependency": "(null)",
+      "RunTime": "00:27:47",
+      "TimeLimit": "01:10:00",
+      "TRES": "cpu=1,mem=8G,node=1,billing=1"
+    }
+  ],
+  "final_test_opened": false
+}

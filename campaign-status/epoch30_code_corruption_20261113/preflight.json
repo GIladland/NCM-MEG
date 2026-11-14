@@ -1,0 +1,9 @@
+{
+  "confirmation_opened": false,
+  "final_test_opened": false,
+  "generations": 0,
+  "model_updates": 0,
+  "registration_sha256": "78aed35989e7c8e1c68f6167405cd217777e519b0c8de35cf12391dbe2883667",
+  "status": "PASSED",
+  "tests": ".....................\n----------------------------------------------------------------------\nRan 21 tests in 2.660s\n\nOK\n"
+}

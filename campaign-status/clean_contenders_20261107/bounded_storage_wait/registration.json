@@ -1,0 +1,12 @@
+{
+  "registered_at_utc": "2026-11-06T23:53:54.952696+00:00",
+  "parent_registration_sha256": "3d91b7b937df4272c3e61c6102eadace52e6fc5bb65dfca82c36ceddd9d51590",
+  "wrapper_source_sha256": "8c5f3a71c69cbe5f70c29b4e9238e6868cfa37b07a34ff37a449a9be45f31e65",
+  "original_controller_source_sha256": "7ec786bad4f39ce226a198fefbcb95eb4e7fe0614d5505457f60ee8c4ccbb3f4",
+  "minimum_free_bytes": 21474836480,
+  "max_wait_seconds": 120,
+  "all_original_scientific_sources_unchanged": true,
+  "scientific_gates_or_budgets_changed": false,
+  "authorization": "Current user clean-contender request; wait through transient existing checkpoint writes at the original registered20GiB threshold.",
+  "final_test_opened": false
+}

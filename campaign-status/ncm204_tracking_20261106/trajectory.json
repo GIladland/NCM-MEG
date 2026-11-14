@@ -1,0 +1,2633 @@
+{
+  "observed_at_utc": "2026-11-06T16:37:26.577149+00:00",
+  "epochs": [
+    {
+      "file": "held_full_400_epoch_001.json",
+      "sha256": "dea87faebce9fa198dde5faf1f8aa89623b723b7b5aa866d50093d10b5944560",
+      "epoch": 1,
+      "update": 1415,
+      "NCM-204": {
+        "scores": {
+          "absent": {
+            "content_f1": 0.0,
+            "all_word_f1": 0.04863632324959552,
+            "content_uplift": 0.0,
+            "all_word_uplift": 0.017690634498825117
+          },
+          "circular": {
+            "content_f1": 0.0025,
+            "all_word_f1": 0.056871804703292964,
+            "content_uplift": -0.0025,
+            "all_word_uplift": 0.009455153045127673
+          },
+          "frequency_prior": {
+            "content_f1": 0.04134955322455322,
+            "all_word_f1": 0.028031966786223737,
+            "content_uplift": -0.04134955322455322,
+            "all_word_uplift": 0.0382949909621969
+          },
+          "matched": {
+            "content_f1": 0.0,
+            "all_word_f1": 0.06632695774842064,
+            "content_uplift": 0.0,
+            "all_word_uplift": 0.0
+          },
+          "mean_prediction": {
+            "content_f1": 0.0,
+            "all_word_f1": 0.07175906056906423,
+            "content_uplift": 0.0,
+            "all_word_uplift": -0.005432102820643589
+          },
+          "shuffled": {
+            "content_f1": 0.00375,
+            "all_word_f1": 0.05656087447942539,
+            "content_uplift": -0.00375,
+            "all_word_uplift": 0.009766083268995245
+          },
+          "duration_matched": {
+            "content_f1": 0.00125,
+            "all_word_f1": 0.0665923043765689,
+            "content_uplift": -0.00125,
+            "all_word_uplift": -0.00026534662814826915
+          }
+        },
+        "margin_over_all_registered_controls": -0.04134955322455322,
+        "collapse": {
+          "adjacent_repeat_row_fraction": 0.345,
+          "effective_modes": 8.106475538604597,
+          "empty_fraction": 0.0,
+          "rows": 400,
+          "top100_fraction": 1.0,
+          "top10_fraction": 0.985,
+          "top1_fraction": 0.3,
+          "top5_fraction": 0.765,
+          "unique_output_fraction": 0.035,
+          "unique_outputs": 14
+        }
+      },
+      "original_sha256": "f3d59fce2048a7ee59d851b975e786a7ddcedce90b3786981b372f620ea0bd50",
+      "NCM-055_archived_dropout": {
+        "scores": {
+          "absent": {
+            "content_f1": 0.002525974025974026,
+            "all_word_f1": 0.06924834648947983,
+            "content_uplift": 0.0029978354978354984,
+            "all_word_uplift": -0.013682047322337756
+          },
+          "circular": {
+            "content_f1": 0.0032539682539682547,
+            "all_word_f1": 0.05339597904155371,
+            "content_uplift": 0.00226984126984127,
+            "all_word_uplift": 0.0021703201255883695
+          },
+          "frequency_prior": {
+            "content_f1": 0.04134955322455322,
+            "all_word_f1": 0.028031966786223737,
+            "content_uplift": -0.03582574370074369,
+            "all_word_uplift": 0.02753433238091834
+          },
+          "matched": {
+            "content_f1": 0.005523809523809525,
+            "all_word_f1": 0.05556629916714208,
+            "content_uplift": 0.0,
+            "all_word_uplift": 0.0
+          },
+          "mean_prediction": {
+            "content_f1": 0.007631132756132757,
+            "all_word_f1": 0.0722926902184762,
+            "content_uplift": -0.002107323232323232,
+            "all_word_uplift": -0.016726391051334125
+          },
+          "shuffled": {
+            "content_f1": 0.0035256687756687753,
+            "all_word_f1": 0.05545166185023876,
+            "content_uplift": 0.0019981407481407493,
+            "all_word_uplift": 0.00011463731690331685
+          },
+          "duration_matched": {
+            "content_f1": 0.004733877233877234,
+            "all_word_f1": 0.06089417634664783,
+            "content_uplift": 0.000789932289932291,
+            "all_word_uplift": -0.005327877179505752
+          }
+        },
+        "margin_over_all_registered_controls": -0.03582574370074369,
+        "collapse": {
+          "adjacent_repeat_row_fraction": 0.485,
+          "effective_modes": 229.72821348582772,
+          "empty_fraction": 0.0,
+          "rows": 400,
+          "top100_fraction": 0.475,
+          "top10_fraction": 0.2025,
+          "top1_fraction": 0.0725,
+          "top5_fraction": 0.1475,
+          "unique_output_fraction": 0.775,
+          "unique_outputs": 310
+        }
+      },
+      "comparison_caveats": [
+        "Original NCM055 has inherited NCM034 contamination.",
+        "Original early generation has active NCM dropout; descriptive only, not deterministic-greedy evidence.",
+        "NCM204 bridge/NCM learning rates are10x the original; this is not a leakage-only ablation.",
+        "Same-update original comparisons require identical ordered400 references/groups; all400 remain development exposed."
+      ]
+    },
+    {
+      "file": "held_full_400_epoch_002.json",
+      "sha256": "7f85624e6d0624f730ec678cf21f3af92c09531dc168e37e08a433060de35f85",
+      "epoch": 2,
+      "update": 2830,
+      "NCM-204": {
+        "scores": {
+          "absent": {
+            "content_f1": 0.0,
+            "all_word_f1": 0.052075296556989864,
+            "content_uplift": 0.003289557664557664,
+            "all_word_uplift": 0.03756735338357531
+          },
+          "circular": {
+            "content_f1": 0.006208333333333333,
+            "all_word_f1": 0.08600017260845734,
+            "content_uplift": -0.002918775668775669,
+            "all_word_uplift": 0.0036424773321078324
+          },
+          "frequency_prior": {
+            "content_f1": 0.04134955322455322,
+            "all_word_f1": 0.028031966786223737,
+            "content_uplift": -0.038059995559995556,
+            "all_word_uplift": 0.061610683154341435
+          },
+          "matched": {
+            "content_f1": 0.003289557664557664,
+            "all_word_f1": 0.08964264994056517,
+            "content_uplift": 0.0,
+            "all_word_uplift": 0.0
+          },
+          "mean_prediction": {
+            "content_f1": 0.0,
+            "all_word_f1": 0.06755740189201614,
+            "content_uplift": 0.003289557664557664,
+            "all_word_uplift": 0.022085248048549028
+          },
+          "shuffled": {
+            "content_f1": 0.0032045454545454543,
+            "all_word_f1": 0.07578363967780209,
+            "content_uplift": 8.501221001220964e-05,
+            "all_word_uplift": 0.01385901026276308
+          },
+          "duration_matched": {
+            "content_f1": 0.003289557664557664,
+            "all_word_f1": 0.09014626615679383,
+            "content_uplift": 0.0,
+            "all_word_uplift": -0.0005036162162286584
+          }
+        },
+        "margin_over_all_registered_controls": -0.038059995559995556,
+        "collapse": {
+          "adjacent_repeat_row_fraction": 0.9025,
+          "effective_modes": 4.918575820989498,
+          "empty_fraction": 0.0,
+          "rows": 400,
+          "top100_fraction": 1.0,
+          "top10_fraction": 1.0,
+          "top1_fraction": 0.535,
+          "top5_fraction": 0.8825,
+          "unique_output_fraction": 0.025,
+          "unique_outputs": 10
+        }
+      },
+      "original_sha256": "010f535c3490ed92787205d8f12a076866c11d0d836e913e0525679fdab0e118",
+      "NCM-055_archived_dropout": {
+        "scores": {
+          "absent": {
+            "content_f1": 0.006238275613275613,
+            "all_word_f1": 0.06940378160811599,
+            "content_uplift": -0.0014116256550467075,
+            "all_word_uplift": 0.0019821678989200564
+          },
+          "circular": {
+            "content_f1": 0.004259615384615384,
+            "all_word_f1": 0.06953292744728316,
+            "content_uplift": 0.0005670345736135214,
+            "all_word_uplift": 0.001853022059752879
+          },
+          "frequency_prior": {
+            "content_f1": 0.04134955322455322,
+            "all_word_f1": 0.028031966786223737,
+            "content_uplift": -0.03652290326632431,
+            "all_word_uplift": 0.043353982720812305
+          },
+          "matched": {
+            "content_f1": 0.004826649958228906,
+            "all_word_f1": 0.07138594950703604,
+            "content_uplift": 0.0,
+            "all_word_uplift": 0.0
+          },
+          "mean_prediction": {
+            "content_f1": 0.005039682539682541,
+            "all_word_f1": 0.07195517641686501,
+            "content_uplift": -0.0002130325814536354,
+            "all_word_uplift": -0.0005692269098289682
+          },
+          "shuffled": {
+            "content_f1": 0.005972222222222223,
+            "all_word_f1": 0.05932775775998433,
+            "content_uplift": -0.0011455722639933177,
+            "all_word_uplift": 0.012058191747051715
+          },
+          "duration_matched": {
+            "content_f1": 0.004951388888888889,
+            "all_word_f1": 0.07190434578964366,
+            "content_uplift": -0.0001247389306599832,
+            "all_word_uplift": -0.0005183962826076222
+          }
+        },
+        "margin_over_all_registered_controls": -0.03652290326632431,
+        "collapse": {
+          "adjacent_repeat_row_fraction": 0.4575,
+          "effective_modes": 280.99232689217246,
+          "empty_fraction": 0.0,
+          "rows": 400,
+          "top100_fraction": 0.4225,
+          "top10_fraction": 0.14,
+          "top1_fraction": 0.04,
+          "top5_fraction": 0.0975,
+          "unique_output_fraction": 0.8275,
+          "unique_outputs": 331
+        }
+      },
+      "comparison_caveats": [
+        "Original NCM055 has inherited NCM034 contamination.",
+        "Original early generation has active NCM dropout; descriptive only, not deterministic-greedy evidence.",
+        "NCM204 bridge/NCM learning rates are10x the original; this is not a leakage-only ablation.",
+        "Same-update original comparisons require identical ordered400 references/groups; all400 remain development exposed."
+      ]
+    },
+    {
+      "file": "held_full_400_epoch_003.json",
+      "sha256": "05f9caf20d1e98f8705bdb2ea11379c9a6b1fc29b69b6689eb97510fb38135b5",
+      "epoch": 3,
+      "update": 4245,
+      "NCM-204": {
+        "scores": {
+          "absent": {
+            "content_f1": 0.0,
+            "all_word_f1": 0.05202116487453622,
+            "content_uplift": 0.0,
+            "all_word_uplift": 0.03583695588694983
+          },
+          "circular": {
+            "content_f1": 0.001,
+            "all_word_f1": 0.07975457747226802,
+            "content_uplift": -0.001,
+            "all_word_uplift": 0.00810354328921803
+          },
+          "frequency_prior": {
+            "content_f1": 0.04134955322455322,
+            "all_word_f1": 0.028031966786223737,
+            "content_uplift": -0.04134955322455322,
+            "all_word_uplift": 0.059826153975262315
+          },
+          "matched": {
+            "content_f1": 0.0,
+            "all_word_f1": 0.08785812076148605,
+            "content_uplift": 0.0,
+            "all_word_uplift": 0.0
+          },
+          "mean_prediction": {
+            "content_f1": 0.0025378787878787877,
+            "all_word_f1": 0.06343212276782734,
+            "content_uplift": -0.0025378787878787877,
+            "all_word_uplift": 0.024425997993658716
+          },
+          "shuffled": {
+            "content_f1": 0.0,
+            "all_word_f1": 0.07112683096573719,
+            "content_uplift": 0.0,
+            "all_word_uplift": 0.016731289795748866
+          },
+          "duration_matched": {
+            "content_f1": 0.0,
+            "all_word_f1": 0.08928710871035127,
+            "content_uplift": 0.0,
+            "all_word_uplift": -0.0014289879488652152
+          }
+        },
+        "margin_over_all_registered_controls": -0.04134955322455322,
+        "collapse": {
+          "adjacent_repeat_row_fraction": 0.295,
+          "effective_modes": 9.250278890182189,
+          "empty_fraction": 0.0,
+          "rows": 400,
+          "top100_fraction": 1.0,
+          "top10_fraction": 0.8675,
+          "top1_fraction": 0.415,
+          "top5_fraction": 0.71,
+          "unique_output_fraction": 0.0525,
+          "unique_outputs": 21
+        }
+      },
+      "original_sha256": "5b3da5316abf234b438b89d502f4bdd1686fa959dc6c845073c3a4663bbce8b5",
+      "NCM-055_archived_dropout": {
+        "scores": {
+          "absent": {
+            "content_f1": 0.006529942279942279,
+            "all_word_f1": 0.07413774231633347,
+            "content_uplift": -0.0029789055973266487,
+            "all_word_uplift": -0.00875538011020957
+          },
+          "circular": {
+            "content_f1": 0.00788665501165501,
+            "all_word_f1": 0.0714833434240432,
+            "content_uplift": -0.004335618329039379,
+            "all_word_uplift": -0.006100981217919299
+          },
+          "frequency_prior": {
+            "content_f1": 0.04134955322455322,
+            "all_word_f1": 0.028031966786223737,
+            "content_uplift": -0.03779851654193759,
+            "all_word_uplift": 0.03735039541990016
+          },
+          "matched": {
+            "content_f1": 0.0035510366826156303,
+            "all_word_f1": 0.0653823622061239,
+            "content_uplift": 0.0,
+            "all_word_uplift": 0.0
+          },
+          "mean_prediction": {
+            "content_f1": 0.003081709956709957,
+            "all_word_f1": 0.07611302843926147,
+            "content_uplift": 0.0004693267259056732,
+            "all_word_uplift": -0.010730666233137579
+          },
+          "shuffled": {
+            "content_f1": 0.004603174603174604,
+            "all_word_f1": 0.05923667936079314,
+            "content_uplift": -0.0010521379205589735,
+            "all_word_uplift": 0.006145682845330756
+          },
+          "duration_matched": {
+            "content_f1": 0.006790854978354978,
+            "all_word_f1": 0.07294774124823937,
+            "content_uplift": -0.0032398182957393473,
+            "all_word_uplift": -0.007565379042115475
+          }
+        },
+        "margin_over_all_registered_controls": -0.03779851654193759,
+        "collapse": {
+          "adjacent_repeat_row_fraction": 0.4625,
+          "effective_modes": 263.55163862114586,
+          "empty_fraction": 0.0,
+          "rows": 400,
+          "top100_fraction": 0.4425,
+          "top10_fraction": 0.165,
+          "top1_fraction": 0.0475,
+          "top5_fraction": 0.115,
+          "unique_output_fraction": 0.8075,
+          "unique_outputs": 323
+        }
+      },
+      "comparison_caveats": [
+        "Original NCM055 has inherited NCM034 contamination.",
+        "Original early generation has active NCM dropout; descriptive only, not deterministic-greedy evidence.",
+        "NCM204 bridge/NCM learning rates are10x the original; this is not a leakage-only ablation.",
+        "Same-update original comparisons require identical ordered400 references/groups; all400 remain development exposed."
+      ]
+    },
+    {
+      "file": "held_full_400_epoch_004.json",
+      "sha256": "a83082b6ce2bfa7ec01b0477037233e0d2111e80d62a9a616c14fd801412a81b",
+      "epoch": 4,
+      "update": 5660,
+      "NCM-204": {
+        "scores": {
+          "absent": {
+            "content_f1": 0.005234126984126984,
+            "all_word_f1": 0.055514290005383146,
+            "content_uplift": -0.005234126984126984,
+            "all_word_uplift": 0.01445428629464987
+          },
+          "circular": {
+            "content_f1": 0.001,
+            "all_word_f1": 0.06358167159924412,
+            "content_uplift": -0.001,
+            "all_word_uplift": 0.006386904700788898
+          },
+          "frequency_prior": {
+            "content_f1": 0.04134955322455322,
+            "all_word_f1": 0.028031966786223737,
+            "content_uplift": -0.04134955322455322,
+            "all_word_uplift": 0.04193660951380928
+          },
+          "matched": {
+            "content_f1": 0.0,
+            "all_word_f1": 0.06996857630003302,
+            "content_uplift": 0.0,
+            "all_word_uplift": 0.0
+          },
+          "mean_prediction": {
+            "content_f1": 0.0031666666666666666,
+            "all_word_f1": 0.057083850259864025,
+            "content_uplift": -0.0031666666666666666,
+            "all_word_uplift": 0.012884726040168992
+          },
+          "shuffled": {
+            "content_f1": 0.0005555555555555556,
+            "all_word_f1": 0.058375113297588266,
+            "content_uplift": -0.0005555555555555556,
+            "all_word_uplift": 0.011593463002444751
+          },
+          "duration_matched": {
+            "content_f1": 0.0,
+            "all_word_f1": 0.0692636255611703,
+            "content_uplift": 0.0,
+            "all_word_uplift": 0.0007049507388627169
+          }
+        },
+        "margin_over_all_registered_controls": -0.04134955322455322,
+        "collapse": {
+          "adjacent_repeat_row_fraction": 0.9225,
+          "effective_modes": 11.626933947449222,
+          "empty_fraction": 0.0,
+          "rows": 400,
+          "top100_fraction": 1.0,
+          "top10_fraction": 0.8925,
+          "top1_fraction": 0.235,
+          "top5_fraction": 0.6725,
+          "unique_output_fraction": 0.0525,
+          "unique_outputs": 21
+        }
+      },
+      "original_sha256": "35b53e32543b0178b92570f30d3caccc77f2c654f425151453a3dc2bf65d0048",
+      "NCM-055_archived_dropout": {
+        "scores": {
+          "absent": {
+            "content_f1": 0.008315656565656566,
+            "all_word_f1": 0.06906081253442362,
+            "content_uplift": -0.0054348290598290605,
+            "all_word_uplift": 0.0023070985672473954
+          },
+          "circular": {
+            "content_f1": 0.006575757575757577,
+            "all_word_f1": 0.06439362015481243,
+            "content_uplift": -0.003694930069930071,
+            "all_word_uplift": 0.006974290946858586
+          },
+          "frequency_prior": {
+            "content_f1": 0.04134955322455322,
+            "all_word_f1": 0.028031966786223737,
+            "content_uplift": -0.03846872571872571,
+            "all_word_uplift": 0.043335944315447274
+          },
+          "matched": {
+            "content_f1": 0.0028808275058275056,
+            "all_word_f1": 0.07136791110167101,
+            "content_uplift": 0.0,
+            "all_word_uplift": 0.0
+          },
+          "mean_prediction": {
+            "content_f1": 0.009737789987789989,
+            "all_word_f1": 0.07131496030726203,
+            "content_uplift": -0.006856962481962483,
+            "all_word_uplift": 5.2950794408979096e-05
+          },
+          "shuffled": {
+            "content_f1": 0.00395734126984127,
+            "all_word_f1": 0.057823006821029255,
+            "content_uplift": -0.001076513764013764,
+            "all_word_uplift": 0.013544904280641756
+          },
+          "duration_matched": {
+            "content_f1": 0.0027281746031746035,
+            "all_word_f1": 0.07148839011567906,
+            "content_uplift": 0.00015265290265290216,
+            "all_word_uplift": -0.00012047901400805139
+          }
+        },
+        "margin_over_all_registered_controls": -0.03846872571872571,
+        "collapse": {
+          "adjacent_repeat_row_fraction": 0.49,
+          "effective_modes": 281.74894244731826,
+          "empty_fraction": 0.0,
+          "rows": 400,
+          "top100_fraction": 0.4175,
+          "top10_fraction": 0.1525,
+          "top1_fraction": 0.035,
+          "top5_fraction": 0.1025,
+          "unique_output_fraction": 0.8325,
+          "unique_outputs": 333
+        }
+      },
+      "comparison_caveats": [
+        "Original NCM055 has inherited NCM034 contamination.",
+        "Original early generation has active NCM dropout; descriptive only, not deterministic-greedy evidence.",
+        "NCM204 bridge/NCM learning rates are10x the original; this is not a leakage-only ablation.",
+        "Same-update original comparisons require identical ordered400 references/groups; all400 remain development exposed."
+      ]
+    },
+    {
+      "file": "held_full_400_epoch_005.json",
+      "sha256": "581aac184a470f9322d695d29d0edd83d3a1093ea1a2e713cefe16a57580d40e",
+      "epoch": 5,
+      "update": 7075,
+      "NCM-204": {
+        "scores": {
+          "absent": {
+            "content_f1": 0.0025378787878787877,
+            "all_word_f1": 0.07005319074149143,
+            "content_uplift": -0.0010795454545454546,
+            "all_word_uplift": 0.02034444882609393
+          },
+          "circular": {
+            "content_f1": 0.0014583333333333332,
+            "all_word_f1": 0.08043383143937914,
+            "content_uplift": 0.0,
+            "all_word_uplift": 0.009963808128206214
+          },
+          "frequency_prior": {
+            "content_f1": 0.04134955322455322,
+            "all_word_f1": 0.028031966786223737,
+            "content_uplift": -0.03989121989121989,
+            "all_word_uplift": 0.06236567278136162
+          },
+          "matched": {
+            "content_f1": 0.0014583333333333332,
+            "all_word_f1": 0.09039763956758536,
+            "content_uplift": 0.0,
+            "all_word_uplift": 0.0
+          },
+          "mean_prediction": {
+            "content_f1": 0.003371212121212121,
+            "all_word_f1": 0.08652199616765541,
+            "content_uplift": -0.0019128787878787876,
+            "all_word_uplift": 0.0038756433999299483
+          },
+          "shuffled": {
+            "content_f1": 0.0004545454545454545,
+            "all_word_f1": 0.07516705238820974,
+            "content_uplift": 0.0010037878787878787,
+            "all_word_uplift": 0.015230587179375615
+          },
+          "duration_matched": {
+            "content_f1": 0.0008333333333333333,
+            "all_word_f1": 0.09033442474025158,
+            "content_uplift": 0.0006249999999999999,
+            "all_word_uplift": 6.321482733377681e-05
+          }
+        },
+        "margin_over_all_registered_controls": -0.03989121989121989,
+        "collapse": {
+          "adjacent_repeat_row_fraction": 0.3125,
+          "effective_modes": 7.326144994076448,
+          "empty_fraction": 0.0,
+          "rows": 400,
+          "top100_fraction": 1.0,
+          "top10_fraction": 0.9725,
+          "top1_fraction": 0.3275,
+          "top5_fraction": 0.8625,
+          "unique_output_fraction": 0.0375,
+          "unique_outputs": 15
+        }
+      },
+      "original_sha256": "8a3bf7f94702613f64e67f2bfb5966a9de083c42b8d12fa35748bdb0c0ff2f19",
+      "NCM-055_archived_dropout": {
+        "scores": {
+          "absent": {
+            "content_f1": 0.0034305555555555556,
+            "all_word_f1": 0.0694667790107077,
+            "content_uplift": 0.0034024725274725276,
+            "all_word_uplift": 0.008952241585386447
+          },
+          "circular": {
+            "content_f1": 0.0022601010101010095,
+            "all_word_f1": 0.06879011828370263,
+            "content_uplift": 0.004572927072927073,
+            "all_word_uplift": 0.009628902312391524
+          },
+          "frequency_prior": {
+            "content_f1": 0.04134955322455322,
+            "all_word_f1": 0.028031966786223737,
+            "content_uplift": -0.03451652514152514,
+            "all_word_uplift": 0.050387053809870415
+          },
+          "matched": {
+            "content_f1": 0.006833028083028083,
+            "all_word_f1": 0.07841902059609415,
+            "content_uplift": 0.0,
+            "all_word_uplift": 0.0
+          },
+          "mean_prediction": {
+            "content_f1": 0.004199786324786325,
+            "all_word_f1": 0.06849028662133534,
+            "content_uplift": 0.002633241758241758,
+            "all_word_uplift": 0.00992873397475881
+          },
+          "shuffled": {
+            "content_f1": 0.0021328671328671328,
+            "all_word_f1": 0.06285500344011517,
+            "content_uplift": 0.00470016095016095,
+            "all_word_uplift": 0.01556401715597898
+          },
+          "duration_matched": {
+            "content_f1": 0.0043776709401709395,
+            "all_word_f1": 0.07647892796306788,
+            "content_uplift": 0.0024553571428571437,
+            "all_word_uplift": 0.0019400926330262747
+          }
+        },
+        "margin_over_all_registered_controls": -0.03451652514152514,
+        "collapse": {
+          "adjacent_repeat_row_fraction": 0.4775,
+          "effective_modes": 292.04073894001215,
+          "empty_fraction": 0.0,
+          "rows": 400,
+          "top100_fraction": 0.4025,
+          "top10_fraction": 0.1425,
+          "top1_fraction": 0.025,
+          "top5_fraction": 0.0975,
+          "unique_output_fraction": 0.8475,
+          "unique_outputs": 339
+        }
+      },
+      "comparison_caveats": [
+        "Original NCM055 has inherited NCM034 contamination.",
+        "Original early generation has active NCM dropout; descriptive only, not deterministic-greedy evidence.",
+        "NCM204 bridge/NCM learning rates are10x the original; this is not a leakage-only ablation.",
+        "Same-update original comparisons require identical ordered400 references/groups; all400 remain development exposed."
+      ]
+    },
+    {
+      "file": "held_full_400_epoch_006.json",
+      "sha256": "1c34d1645cca6a9294d922fbac06ceaa921464b182158c87e076e84049250f62",
+      "epoch": 6,
+      "update": 8490,
+      "NCM-204": {
+        "scores": {
+          "absent": {
+            "content_f1": 0.0,
+            "all_word_f1": 0.12015591796535223,
+            "content_uplift": 0.0020985958485958485,
+            "all_word_uplift": -0.034481622544244056
+          },
+          "circular": {
+            "content_f1": 0.002343434343434343,
+            "all_word_f1": 0.07211975021865732,
+            "content_uplift": -0.00024483849483849466,
+            "all_word_uplift": 0.013554545202450849
+          },
+          "frequency_prior": {
+            "content_f1": 0.04134955322455322,
+            "all_word_f1": 0.028031966786223737,
+            "content_uplift": -0.03925095737595737,
+            "all_word_uplift": 0.057642328634884436
+          },
+          "matched": {
+            "content_f1": 0.0020985958485958485,
+            "all_word_f1": 0.08567429542110817,
+            "content_uplift": 0.0,
+            "all_word_uplift": 0.0
+          },
+          "mean_prediction": {
+            "content_f1": 0.0025378787878787877,
+            "all_word_f1": 0.05324950656258874,
+            "content_uplift": -0.00043928293928293923,
+            "all_word_uplift": 0.03242478885851943
+          },
+          "shuffled": {
+            "content_f1": 0.00035714285714285714,
+            "all_word_f1": 0.06674093911666779,
+            "content_uplift": 0.0017414529914529914,
+            "all_word_uplift": 0.018933356304440388
+          },
+          "duration_matched": {
+            "content_f1": 0.0019975857475857477,
+            "all_word_f1": 0.08254706254837331,
+            "content_uplift": 0.00010101010101010079,
+            "all_word_uplift": 0.003127232872734864
+          }
+        },
+        "margin_over_all_registered_controls": -0.03925095737595737,
+        "collapse": {
+          "adjacent_repeat_row_fraction": 0.4325,
+          "effective_modes": 10.965522257414838,
+          "empty_fraction": 0.0,
+          "rows": 400,
+          "top100_fraction": 1.0,
+          "top10_fraction": 0.895,
+          "top1_fraction": 0.2825,
+          "top5_fraction": 0.68,
+          "unique_output_fraction": 0.0575,
+          "unique_outputs": 23
+        }
+      },
+      "original_sha256": "24a1371aba3c62f94241f5964b7e92f4f7757e2804e1c7846d2d18e7c10a697c",
+      "NCM-055_archived_dropout": {
+        "scores": {
+          "absent": {
+            "content_f1": 0.004650793650793652,
+            "all_word_f1": 0.06783353872298566,
+            "content_uplift": -0.0011759004884004894,
+            "all_word_uplift": -0.003548525255111637
+          },
+          "circular": {
+            "content_f1": 0.004520202020202021,
+            "all_word_f1": 0.06259031592331894,
+            "content_uplift": -0.0010453088578088582,
+            "all_word_uplift": 0.0016946975445550766
+          },
+          "frequency_prior": {
+            "content_f1": 0.04134955322455322,
+            "all_word_f1": 0.028031966786223737,
+            "content_uplift": -0.03787466006216006,
+            "all_word_uplift": 0.03625304668165028
+          },
+          "matched": {
+            "content_f1": 0.0034748931623931625,
+            "all_word_f1": 0.06428501346787402,
+            "content_uplift": 0.0,
+            "all_word_uplift": 0.0
+          },
+          "mean_prediction": {
+            "content_f1": 0.002361111111111111,
+            "all_word_f1": 0.06677889951957525,
+            "content_uplift": 0.0011137820512820513,
+            "all_word_uplift": -0.0024938860517012273
+          },
+          "shuffled": {
+            "content_f1": 0.0003333333333333333,
+            "all_word_f1": 0.05206266674722703,
+            "content_uplift": 0.003141559829059829,
+            "all_word_uplift": 0.012222346720646989
+          },
+          "duration_matched": {
+            "content_f1": 0.001287878787878788,
+            "all_word_f1": 0.0637108275779083,
+            "content_uplift": 0.0021870143745143745,
+            "all_word_uplift": 0.0005741858899657171
+          }
+        },
+        "margin_over_all_registered_controls": -0.03787466006216006,
+        "collapse": {
+          "adjacent_repeat_row_fraction": 0.4725,
+          "effective_modes": 289.9242057198215,
+          "empty_fraction": 0.0,
+          "rows": 400,
+          "top100_fraction": 0.4075,
+          "top10_fraction": 0.1425,
+          "top1_fraction": 0.03,
+          "top5_fraction": 0.095,
+          "unique_output_fraction": 0.8425,
+          "unique_outputs": 337
+        }
+      },
+      "comparison_caveats": [
+        "Original NCM055 has inherited NCM034 contamination.",
+        "Original early generation has active NCM dropout; descriptive only, not deterministic-greedy evidence.",
+        "NCM204 bridge/NCM learning rates are10x the original; this is not a leakage-only ablation.",
+        "Same-update original comparisons require identical ordered400 references/groups; all400 remain development exposed."
+      ]
+    },
+    {
+      "file": "held_full_400_epoch_007.json",
+      "sha256": "423e65b9d28349e4efdd407f7a56e337201a4f01a6036856340c39330678a6f9",
+      "epoch": 7,
+      "update": 9905,
+      "NCM-204": {
+        "scores": {
+          "absent": {
+            "content_f1": 0.010640984015984014,
+            "all_word_f1": 0.11897064978647241,
+            "content_uplift": -0.00853780941280941,
+            "all_word_uplift": -0.03392851072949542
+          },
+          "circular": {
+            "content_f1": 0.0017424242424242424,
+            "all_word_f1": 0.07610959699903115,
+            "content_uplift": 0.00036075036075036097,
+            "all_word_uplift": 0.008932542057945844
+          },
+          "frequency_prior": {
+            "content_f1": 0.04134955322455322,
+            "all_word_f1": 0.028031966786223737,
+            "content_uplift": -0.039246378621378614,
+            "all_word_uplift": 0.05701017227075326
+          },
+          "matched": {
+            "content_f1": 0.0021031746031746033,
+            "all_word_f1": 0.085042139056977,
+            "content_uplift": 0.0,
+            "all_word_uplift": 0.0
+          },
+          "mean_prediction": {
+            "content_f1": 0.007799048174048172,
+            "all_word_f1": 0.10881584774324128,
+            "content_uplift": -0.005695873570873569,
+            "all_word_uplift": -0.023773708686264286
+          },
+          "shuffled": {
+            "content_f1": 0.003116452991452991,
+            "all_word_f1": 0.07155098486756342,
+            "content_uplift": -0.0010132783882783876,
+            "all_word_uplift": 0.013491154189413573
+          },
+          "duration_matched": {
+            "content_f1": 0.004120726495726495,
+            "all_word_f1": 0.08557442844929669,
+            "content_uplift": -0.002017551892551892,
+            "all_word_uplift": -0.0005322893923196959
+          }
+        },
+        "margin_over_all_registered_controls": -0.039246378621378614,
+        "collapse": {
+          "adjacent_repeat_row_fraction": 0.195,
+          "effective_modes": 8.164140862555106,
+          "empty_fraction": 0.0,
+          "rows": 400,
+          "top100_fraction": 1.0,
+          "top10_fraction": 0.8925,
+          "top1_fraction": 0.4525,
+          "top5_fraction": 0.7575,
+          "unique_output_fraction": 0.075,
+          "unique_outputs": 30
+        }
+      },
+      "original_sha256": "cba2a16cc7dc3c74784f78c10480bfe2ab79ca0aacc489971eae347cf8821afa",
+      "NCM-055_archived_dropout": {
+        "scores": {
+          "absent": {
+            "content_f1": 0.009012265512265513,
+            "all_word_f1": 0.07421869870516536,
+            "content_uplift": -0.0020835324805913054,
+            "all_word_uplift": -0.0028463514374680865
+          },
+          "circular": {
+            "content_f1": 0.006525668775668776,
+            "all_word_f1": 0.07052223977547699,
+            "content_uplift": 0.000403064256005432,
+            "all_word_uplift": 0.0008501074922202811
+          },
+          "frequency_prior": {
+            "content_f1": 0.04134955322455322,
+            "all_word_f1": 0.028031966786223737,
+            "content_uplift": -0.03442082019287901,
+            "all_word_uplift": 0.04334038048147353
+          },
+          "matched": {
+            "content_f1": 0.006928733031674208,
+            "all_word_f1": 0.07137234726769727,
+            "content_uplift": 0.0,
+            "all_word_uplift": 0.0
+          },
+          "mean_prediction": {
+            "content_f1": 0.005819624819624821,
+            "all_word_f1": 0.07003258371574722,
+            "content_uplift": 0.0011091082120493869,
+            "all_word_uplift": 0.001339763551950049
+          },
+          "shuffled": {
+            "content_f1": 0.0023851010101010096,
+            "all_word_f1": 0.06108860992892079,
+            "content_uplift": 0.004543632021573199,
+            "all_word_uplift": 0.01028373733877648
+          },
+          "duration_matched": {
+            "content_f1": 0.005844712885154062,
+            "all_word_f1": 0.07287966566555071,
+            "content_uplift": 0.0010840201465201456,
+            "all_word_uplift": -0.0015073183978534382
+          }
+        },
+        "margin_over_all_registered_controls": -0.03442082019287901,
+        "collapse": {
+          "adjacent_repeat_row_fraction": 0.4575,
+          "effective_modes": 282.49175640449477,
+          "empty_fraction": 0.0,
+          "rows": 400,
+          "top100_fraction": 0.4075,
+          "top10_fraction": 0.1575,
+          "top1_fraction": 0.0375,
+          "top5_fraction": 0.1125,
+          "unique_output_fraction": 0.8425,
+          "unique_outputs": 337
+        }
+      },
+      "comparison_caveats": [
+        "Original NCM055 has inherited NCM034 contamination.",
+        "Original early generation has active NCM dropout; descriptive only, not deterministic-greedy evidence.",
+        "NCM204 bridge/NCM learning rates are10x the original; this is not a leakage-only ablation.",
+        "Same-update original comparisons require identical ordered400 references/groups; all400 remain development exposed."
+      ]
+    },
+    {
+      "file": "held_full_400_epoch_008.json",
+      "sha256": "ac49c89919c179a038c96540fc665e4c5866730f2f839af318f67d271318b972",
+      "epoch": 8,
+      "update": 11320,
+      "NCM-204": {
+        "scores": {
+          "absent": {
+            "content_f1": 0.005234126984126984,
+            "all_word_f1": 0.08745861307790317,
+            "content_uplift": 0.009356227106227105,
+            "all_word_uplift": -0.0016952847941072713
+          },
+          "circular": {
+            "content_f1": 0.007326950826950828,
+            "all_word_f1": 0.08128462824332619,
+            "content_uplift": 0.007263403263403263,
+            "all_word_uplift": 0.004478700040469713
+          },
+          "frequency_prior": {
+            "content_f1": 0.04134955322455322,
+            "all_word_f1": 0.028031966786223737,
+            "content_uplift": -0.02675919913419913,
+            "all_word_uplift": 0.057731361497572166
+          },
+          "matched": {
+            "content_f1": 0.01459035409035409,
+            "all_word_f1": 0.0857633282837959,
+            "content_uplift": 0.0,
+            "all_word_uplift": 0.0
+          },
+          "mean_prediction": {
+            "content_f1": 0.01151369463869464,
+            "all_word_f1": 0.10993270380546395,
+            "content_uplift": 0.00307665945165945,
+            "all_word_uplift": -0.02416937552166805
+          },
+          "shuffled": {
+            "content_f1": 0.00854123654123654,
+            "all_word_f1": 0.07122270977089123,
+            "content_uplift": 0.00604911754911755,
+            "all_word_uplift": 0.014540618512904668
+          },
+          "duration_matched": {
+            "content_f1": 0.014223776223776225,
+            "all_word_f1": 0.08377895071479396,
+            "content_uplift": 0.0003665778665778649,
+            "all_word_uplift": 0.0019843775690019383
+          }
+        },
+        "margin_over_all_registered_controls": -0.02675919913419913,
+        "collapse": {
+          "adjacent_repeat_row_fraction": 0.4925,
+          "effective_modes": 17.699311244087657,
+          "empty_fraction": 0.0,
+          "rows": 400,
+          "top100_fraction": 1.0,
+          "top10_fraction": 0.75,
+          "top1_fraction": 0.1225,
+          "top5_fraction": 0.505,
+          "unique_output_fraction": 0.065,
+          "unique_outputs": 26
+        }
+      },
+      "original_sha256": "d5feb284071216670fa1b1a073da84d5f4fd5fdf10610c79905527b5db9ea1fa",
+      "NCM-055_archived_dropout": {
+        "scores": {
+          "absent": {
+            "content_f1": 0.003650793650793651,
+            "all_word_f1": 0.07315870569312337,
+            "content_uplift": 0.0037117509683299143,
+            "all_word_uplift": -0.002187013738311691
+          },
+          "circular": {
+            "content_f1": 0.0024877899877899876,
+            "all_word_f1": 0.06230252818662002,
+            "content_uplift": 0.004874754631333578,
+            "all_word_uplift": 0.008669163768191657
+          },
+          "frequency_prior": {
+            "content_f1": 0.04134955322455322,
+            "all_word_f1": 0.028031966786223737,
+            "content_uplift": -0.03398700860542966,
+            "all_word_uplift": 0.04293972516858794
+          },
+          "matched": {
+            "content_f1": 0.007362544619123565,
+            "all_word_f1": 0.07097169195481168,
+            "content_uplift": 0.0,
+            "all_word_uplift": 0.0
+          },
+          "mean_prediction": {
+            "content_f1": 0.0046723137973137974,
+            "all_word_f1": 0.06901739929925074,
+            "content_uplift": 0.002690230821809768,
+            "all_word_uplift": 0.0019542926555609352
+          },
+          "shuffled": {
+            "content_f1": 0.0038888888888888888,
+            "all_word_f1": 0.061836647613940754,
+            "content_uplift": 0.0034736557302346765,
+            "all_word_uplift": 0.009135044340870924
+          },
+          "duration_matched": {
+            "content_f1": 0.002569444444444444,
+            "all_word_f1": 0.06926037543952158,
+            "content_uplift": 0.004793100174679122,
+            "all_word_uplift": 0.0017113165152900928
+          }
+        },
+        "margin_over_all_registered_controls": -0.03398700860542966,
+        "collapse": {
+          "adjacent_repeat_row_fraction": 0.525,
+          "effective_modes": 292.6981458620252,
+          "empty_fraction": 0.0,
+          "rows": 400,
+          "top100_fraction": 0.3975,
+          "top10_fraction": 0.15,
+          "top1_fraction": 0.0275,
+          "top5_fraction": 0.1,
+          "unique_output_fraction": 0.8525,
+          "unique_outputs": 341
+        }
+      },
+      "comparison_caveats": [
+        "Original NCM055 has inherited NCM034 contamination.",
+        "Original early generation has active NCM dropout; descriptive only, not deterministic-greedy evidence.",
+        "NCM204 bridge/NCM learning rates are10x the original; this is not a leakage-only ablation.",
+        "Same-update original comparisons require identical ordered400 references/groups; all400 remain development exposed."
+      ]
+    },
+    {
+      "file": "held_full_400_epoch_009.json",
+      "sha256": "26562d8f508cf10492981b755373da241ce4bf1939d15796ae8779c8fe7d4015",
+      "epoch": 9,
+      "update": 12735,
+      "NCM-204": {
+        "scores": {
+          "absent": {
+            "content_f1": 0.0025378787878787877,
+            "all_word_f1": 0.0630618719608595,
+            "content_uplift": -0.00075,
+            "all_word_uplift": 0.020518354604590644
+          },
+          "circular": {
+            "content_f1": 0.004273504273504273,
+            "all_word_f1": 0.07574037825371564,
+            "content_uplift": -0.002485625485625485,
+            "all_word_uplift": 0.007839848311734496
+          },
+          "frequency_prior": {
+            "content_f1": 0.04134955322455322,
+            "all_word_f1": 0.028031966786223737,
+            "content_uplift": -0.03956167443667443,
+            "all_word_uplift": 0.0555482597792264
+          },
+          "matched": {
+            "content_f1": 0.0017878787878787877,
+            "all_word_f1": 0.08358022656545014,
+            "content_uplift": 0.0,
+            "all_word_uplift": 0.0
+          },
+          "mean_prediction": {
+            "content_f1": 0.002547619047619048,
+            "all_word_f1": 0.08645631472266363,
+            "content_uplift": -0.0007597402597402604,
+            "all_word_uplift": -0.002876088157213491
+          },
+          "shuffled": {
+            "content_f1": 0.004821428571428572,
+            "all_word_f1": 0.07253845525220513,
+            "content_uplift": -0.003033549783549784,
+            "all_word_uplift": 0.011041771313245005
+          },
+          "duration_matched": {
+            "content_f1": 0.0021639471639471634,
+            "all_word_f1": 0.08643112116655764,
+            "content_uplift": -0.0003760683760683757,
+            "all_word_uplift": -0.0028508946011075037
+          }
+        },
+        "margin_over_all_registered_controls": -0.03956167443667443,
+        "collapse": {
+          "adjacent_repeat_row_fraction": 0.2875,
+          "effective_modes": 14.578224221686785,
+          "empty_fraction": 0.0,
+          "rows": 400,
+          "top100_fraction": 1.0,
+          "top10_fraction": 0.7975,
+          "top1_fraction": 0.3125,
+          "top5_fraction": 0.655,
+          "unique_output_fraction": 0.1075,
+          "unique_outputs": 43
+        }
+      },
+      "original_sha256": "8bb4a7c39f451762094542c6c013b37a4c24cc4c71d46bdf1572689144ca52cc",
+      "NCM-055_archived_dropout": {
+        "scores": {
+          "absent": {
+            "content_f1": 0.012150793650793655,
+            "all_word_f1": 0.07535043147124117,
+            "content_uplift": -0.0027403846153846185,
+            "all_word_uplift": 0.0005007106682683032
+          },
+          "circular": {
+            "content_f1": 0.00465018315018315,
+            "all_word_f1": 0.06527391711506157,
+            "content_uplift": 0.004760225885225886,
+            "all_word_uplift": 0.010577225024447898
+          },
+          "frequency_prior": {
+            "content_f1": 0.04134955322455322,
+            "all_word_f1": 0.028031966786223737,
+            "content_uplift": -0.03193914418914418,
+            "all_word_uplift": 0.04781917535328573
+          },
+          "matched": {
+            "content_f1": 0.009410409035409037,
+            "all_word_f1": 0.07585114213950947,
+            "content_uplift": 0.0,
+            "all_word_uplift": 0.0
+          },
+          "mean_prediction": {
+            "content_f1": 0.0061507936507936515,
+            "all_word_f1": 0.0706284152015498,
+            "content_uplift": 0.003259615384615385,
+            "all_word_uplift": 0.005222726937959665
+          },
+          "shuffled": {
+            "content_f1": 0.003450396825396826,
+            "all_word_f1": 0.06032606987973851,
+            "content_uplift": 0.0059600122100122105,
+            "all_word_uplift": 0.015525072259770963
+          },
+          "duration_matched": {
+            "content_f1": 0.007761846405228759,
+            "all_word_f1": 0.07297926159911805,
+            "content_uplift": 0.0016485626301802779,
+            "all_word_uplift": 0.0028718805403914194
+          }
+        },
+        "margin_over_all_registered_controls": -0.03193914418914418,
+        "collapse": {
+          "adjacent_repeat_row_fraction": 0.5025,
+          "effective_modes": 288.95365477741694,
+          "empty_fraction": 0.0,
+          "rows": 400,
+          "top100_fraction": 0.3925,
+          "top10_fraction": 0.155,
+          "top1_fraction": 0.03,
+          "top5_fraction": 0.1125,
+          "unique_output_fraction": 0.8575,
+          "unique_outputs": 343
+        }
+      },
+      "comparison_caveats": [
+        "Original NCM055 has inherited NCM034 contamination.",
+        "Original early generation has active NCM dropout; descriptive only, not deterministic-greedy evidence.",
+        "NCM204 bridge/NCM learning rates are10x the original; this is not a leakage-only ablation.",
+        "Same-update original comparisons require identical ordered400 references/groups; all400 remain development exposed."
+      ]
+    },
+    {
+      "file": "held_full_400_epoch_010.json",
+      "sha256": "8fb090dfa9c4efdb46f3d86a761a4f2ed6bc14f19e6dc97b5b5257414ea6e5b2",
+      "epoch": 10,
+      "update": 14150,
+      "NCM-204": {
+        "scores": {
+          "absent": {
+            "content_f1": 0.002130952380952381,
+            "all_word_f1": 0.08667986366247944,
+            "content_uplift": 0.0026458333333333334,
+            "all_word_uplift": -0.00041023436919787604
+          },
+          "circular": {
+            "content_f1": 0.0037142857142857142,
+            "all_word_f1": 0.07633869119003663,
+            "content_uplift": 0.0010625,
+            "all_word_uplift": 0.00993093810324494
+          },
+          "frequency_prior": {
+            "content_f1": 0.04134955322455322,
+            "all_word_f1": 0.028031966786223737,
+            "content_uplift": -0.03657276751026751,
+            "all_word_uplift": 0.05823766250705783
+          },
+          "matched": {
+            "content_f1": 0.004776785714285714,
+            "all_word_f1": 0.08626962929328157,
+            "content_uplift": 0.0,
+            "all_word_uplift": 0.0
+          },
+          "mean_prediction": {
+            "content_f1": 0.0028452380952380956,
+            "all_word_f1": 0.08652199616765541,
+            "content_uplift": 0.0019315476190476188,
+            "all_word_uplift": -0.0002523668743738411
+          },
+          "shuffled": {
+            "content_f1": 0.0008333333333333334,
+            "all_word_f1": 0.06946385654837525,
+            "content_uplift": 0.003943452380952381,
+            "all_word_uplift": 0.016805772744906314
+          },
+          "duration_matched": {
+            "content_f1": 0.005059523809523809,
+            "all_word_f1": 0.08825127382724597,
+            "content_uplift": -0.0002827380952380946,
+            "all_word_uplift": -0.001981644533964405
+          }
+        },
+        "margin_over_all_registered_controls": -0.03657276751026751,
+        "collapse": {
+          "adjacent_repeat_row_fraction": 0.335,
+          "effective_modes": 13.594459030951347,
+          "empty_fraction": 0.0,
+          "rows": 400,
+          "top100_fraction": 1.0,
+          "top10_fraction": 0.82,
+          "top1_fraction": 0.3225,
+          "top5_fraction": 0.6825,
+          "unique_output_fraction": 0.115,
+          "unique_outputs": 46
+        }
+      },
+      "original_sha256": "233ff6126baef5ed4599011ed700237de64ad8a4fb2419ac203bb800277f79b0",
+      "NCM-055_archived_dropout": {
+        "scores": {
+          "absent": {
+            "content_f1": 0.002793831168831169,
+            "all_word_f1": 0.07516765429030194,
+            "content_uplift": 0.001187155165096342,
+            "all_word_uplift": -0.0029910790638703055
+          },
+          "circular": {
+            "content_f1": 0.004787878787878788,
+            "all_word_f1": 0.07101908813266054,
+            "content_uplift": -0.0008068924539512768,
+            "all_word_uplift": 0.0011574870937710868
+          },
+          "frequency_prior": {
+            "content_f1": 0.04134955322455322,
+            "all_word_f1": 0.028031966786223737,
+            "content_uplift": -0.03736856689062571,
+            "all_word_uplift": 0.04414460844020789
+          },
+          "matched": {
+            "content_f1": 0.003980986333927511,
+            "all_word_f1": 0.07217657522643163,
+            "content_uplift": 0.0,
+            "all_word_uplift": 0.0
+          },
+          "mean_prediction": {
+            "content_f1": 0.00887157287157287,
+            "all_word_f1": 0.07346525978467787,
+            "content_uplift": -0.004890586537645359,
+            "all_word_uplift": -0.0012886845582462392
+          },
+          "shuffled": {
+            "content_f1": 0.0030192307692307697,
+            "all_word_f1": 0.06237740032492427,
+            "content_uplift": 0.0009617555646967415,
+            "all_word_uplift": 0.009799174901507363
+          },
+          "duration_matched": {
+            "content_f1": 0.004821079140158088,
+            "all_word_f1": 0.07664132515369357,
+            "content_uplift": -0.0008400928062305768,
+            "all_word_uplift": -0.004464749927261938
+          }
+        },
+        "margin_over_all_registered_controls": -0.03736856689062571,
+        "collapse": {
+          "adjacent_repeat_row_fraction": 0.41,
+          "effective_modes": 303.7492110884496,
+          "empty_fraction": 0.0,
+          "rows": 400,
+          "top100_fraction": 0.3775,
+          "top10_fraction": 0.1375,
+          "top1_fraction": 0.0275,
+          "top5_fraction": 0.1,
+          "unique_output_fraction": 0.8725,
+          "unique_outputs": 349
+        }
+      },
+      "comparison_caveats": [
+        "Original NCM055 has inherited NCM034 contamination.",
+        "Original early generation has active NCM dropout; descriptive only, not deterministic-greedy evidence.",
+        "NCM204 bridge/NCM learning rates are10x the original; this is not a leakage-only ablation.",
+        "Same-update original comparisons require identical ordered400 references/groups; all400 remain development exposed."
+      ]
+    },
+    {
+      "file": "held_full_400_epoch_011.json",
+      "sha256": "f3d380cd653ce74adb04055d93f024d1b2df6b69fcbd7ac37d1dc78da6b84bd6",
+      "epoch": 11,
+      "update": 15565,
+      "NCM-204": {
+        "scores": {
+          "absent": {
+            "content_f1": 0.0025378787878787877,
+            "all_word_f1": 0.05324950656258874,
+            "content_uplift": 0.00594047619047619,
+            "all_word_uplift": 0.035420541322463986
+          },
+          "circular": {
+            "content_f1": 0.005473901098901098,
+            "all_word_f1": 0.07625647092013071,
+            "content_uplift": 0.0030044538794538793,
+            "all_word_uplift": 0.012413576964922013
+          },
+          "frequency_prior": {
+            "content_f1": 0.04134955322455322,
+            "all_word_f1": 0.028031966786223737,
+            "content_uplift": -0.03287119824619825,
+            "all_word_uplift": 0.06063808109882899
+          },
+          "matched": {
+            "content_f1": 0.008478354978354977,
+            "all_word_f1": 0.08867004788505273,
+            "content_uplift": 0.0,
+            "all_word_uplift": 0.0
+          },
+          "mean_prediction": {
+            "content_f1": 0.0007142857142857144,
+            "all_word_f1": 0.07007425629907713,
+            "content_uplift": 0.007764069264069263,
+            "all_word_uplift": 0.018595791585975602
+          },
+          "shuffled": {
+            "content_f1": 0.0022045454545454547,
+            "all_word_f1": 0.0698881467794901,
+            "content_uplift": 0.006273809523809523,
+            "all_word_uplift": 0.01878190110556263
+          },
+          "duration_matched": {
+            "content_f1": 0.00619047619047619,
+            "all_word_f1": 0.08487052180901937,
+            "content_uplift": 0.0022878787878787875,
+            "all_word_uplift": 0.0037995260760333577
+          }
+        },
+        "margin_over_all_registered_controls": -0.03287119824619825,
+        "collapse": {
+          "adjacent_repeat_row_fraction": 0.2,
+          "effective_modes": 24.51147823001777,
+          "empty_fraction": 0.0,
+          "rows": 400,
+          "top100_fraction": 1.0,
+          "top10_fraction": 0.67,
+          "top1_fraction": 0.2575,
+          "top5_fraction": 0.52,
+          "unique_output_fraction": 0.17,
+          "unique_outputs": 68
+        }
+      },
+      "original_sha256": "b3c38be882c2aea90cc2ffd7b06dd2bab12bdaa16ebe9720830f8c291fea90d3",
+      "NCM-055_archived_dropout": {
+        "scores": {
+          "absent": {
+            "content_f1": 0.0060416666666666665,
+            "all_word_f1": 0.07505519303149683,
+            "content_uplift": 0.002468434343434343,
+            "all_word_uplift": 0.0049075070006265875
+          },
+          "circular": {
+            "content_f1": 0.006880827505827505,
+            "all_word_f1": 0.07021838589968897,
+            "content_uplift": 0.0016292735042735046,
+            "all_word_uplift": 0.009744314132434442
+          },
+          "frequency_prior": {
+            "content_f1": 0.04134955322455322,
+            "all_word_f1": 0.028031966786223737,
+            "content_uplift": -0.03283945221445221,
+            "all_word_uplift": 0.051930733245899675
+          },
+          "matched": {
+            "content_f1": 0.00851010101010101,
+            "all_word_f1": 0.07996270003212341,
+            "content_uplift": 0.0,
+            "all_word_uplift": 0.0
+          },
+          "mean_prediction": {
+            "content_f1": 0.008103174603174603,
+            "all_word_f1": 0.06762982282245451,
+            "content_uplift": 0.00040692640692640593,
+            "all_word_uplift": 0.0123328772096689
+          },
+          "shuffled": {
+            "content_f1": 0.005523504273504274,
+            "all_word_f1": 0.06340318523987266,
+            "content_uplift": 0.002986596736596735,
+            "all_word_uplift": 0.01655951479225075
+          },
+          "duration_matched": {
+            "content_f1": 0.010218309468309468,
+            "all_word_f1": 0.08263154450855997,
+            "content_uplift": -0.0017082084582084583,
+            "all_word_uplift": -0.0026688444764365604
+          }
+        },
+        "margin_over_all_registered_controls": -0.03283945221445221,
+        "collapse": {
+          "adjacent_repeat_row_fraction": 0.415,
+          "effective_modes": 297.66233648482074,
+          "empty_fraction": 0.0,
+          "rows": 400,
+          "top100_fraction": 0.385,
+          "top10_fraction": 0.135,
+          "top1_fraction": 0.04,
+          "top5_fraction": 0.1025,
+          "unique_output_fraction": 0.865,
+          "unique_outputs": 346
+        }
+      },
+      "comparison_caveats": [
+        "Original NCM055 has inherited NCM034 contamination.",
+        "Original early generation has active NCM dropout; descriptive only, not deterministic-greedy evidence.",
+        "NCM204 bridge/NCM learning rates are10x the original; this is not a leakage-only ablation.",
+        "Same-update original comparisons require identical ordered400 references/groups; all400 remain development exposed."
+      ]
+    },
+    {
+      "file": "held_full_400_epoch_012.json",
+      "sha256": "7c9dcdbcda1b88f60e248d9b5277998c09b9845157bc00b0d09bebaed162517b",
+      "epoch": 12,
+      "update": 16980,
+      "NCM-204": {
+        "scores": {
+          "absent": {
+            "content_f1": 0.004918831168831169,
+            "all_word_f1": 0.07194857401035135,
+            "content_uplift": 0.0011287878787878793,
+            "all_word_uplift": -0.00512888475783585
+          },
+          "circular": {
+            "content_f1": 0.0016724941724941722,
+            "all_word_f1": 0.06508511266244241,
+            "content_uplift": 0.004375124875124876,
+            "all_word_uplift": 0.0017345765900730892
+          },
+          "frequency_prior": {
+            "content_f1": 0.04134955322455322,
+            "all_word_f1": 0.028031966786223737,
+            "content_uplift": -0.03530193417693417,
+            "all_word_uplift": 0.03878772246629176
+          },
+          "matched": {
+            "content_f1": 0.006047619047619048,
+            "all_word_f1": 0.0668196892525155,
+            "content_uplift": 0.0,
+            "all_word_uplift": 0.0
+          },
+          "mean_prediction": {
+            "content_f1": 0.0028452380952380956,
+            "all_word_f1": 0.07506629948927532,
+            "content_uplift": 0.0032023809523809526,
+            "all_word_uplift": -0.008246610236759822
+          },
+          "shuffled": {
+            "content_f1": 0.00041666666666666664,
+            "all_word_f1": 0.056102676133081834,
+            "content_uplift": 0.0056309523809523815,
+            "all_word_uplift": 0.010717013119433662
+          },
+          "duration_matched": {
+            "content_f1": 0.0052053571428571435,
+            "all_word_f1": 0.06756192899036394,
+            "content_uplift": 0.0008422619047619047,
+            "all_word_uplift": -0.0007422397378484408
+          }
+        },
+        "margin_over_all_registered_controls": -0.03530193417693417,
+        "collapse": {
+          "adjacent_repeat_row_fraction": 0.5075,
+          "effective_modes": 28.950562714859974,
+          "empty_fraction": 0.0,
+          "rows": 400,
+          "top100_fraction": 1.0,
+          "top10_fraction": 0.6525,
+          "top1_fraction": 0.1775,
+          "top5_fraction": 0.5,
+          "unique_output_fraction": 0.1875,
+          "unique_outputs": 75
+        }
+      },
+      "original_sha256": "c2a696394d7e53f3e90601b8793083da6403b9f3f429f7ec51f69ebb56bd6304",
+      "NCM-055_archived_dropout": {
+        "scores": {
+          "absent": {
+            "content_f1": 0.009133297258297257,
+            "all_word_f1": 0.07496300395030057,
+            "content_uplift": -0.0017202568673156905,
+            "all_word_uplift": 0.001695073084459306
+          },
+          "circular": {
+            "content_f1": 0.0061645576645576634,
+            "all_word_f1": 0.07232545032817021,
+            "content_uplift": 0.0012484827264239032,
+            "all_word_uplift": 0.004332626706589668
+          },
+          "frequency_prior": {
+            "content_f1": 0.04134955322455322,
+            "all_word_f1": 0.028031966786223737,
+            "content_uplift": -0.03393651283357165,
+            "all_word_uplift": 0.04862611024853614
+          },
+          "matched": {
+            "content_f1": 0.007413040390981567,
+            "all_word_f1": 0.07665807703475988,
+            "content_uplift": 0.0,
+            "all_word_uplift": 0.0
+          },
+          "mean_prediction": {
+            "content_f1": 0.007242354867354868,
+            "all_word_f1": 0.08767525831376383,
+            "content_uplift": 0.0001706855236266987,
+            "all_word_uplift": -0.011017181279003946
+          },
+          "shuffled": {
+            "content_f1": 0.00554004329004329,
+            "all_word_f1": 0.061191970103791474,
+            "content_uplift": 0.0018729971009382763,
+            "all_word_uplift": 0.015466106930968407
+          },
+          "duration_matched": {
+            "content_f1": 0.009779151404151403,
+            "all_word_f1": 0.07806500034083336,
+            "content_uplift": -0.0023661110131698365,
+            "all_word_uplift": -0.0014069233060734765
+          }
+        },
+        "margin_over_all_registered_controls": -0.03393651283357165,
+        "collapse": {
+          "adjacent_repeat_row_fraction": 0.395,
+          "effective_modes": 301.5747631606451,
+          "empty_fraction": 0.0,
+          "rows": 400,
+          "top100_fraction": 0.3925,
+          "top10_fraction": 0.1325,
+          "top1_fraction": 0.025,
+          "top5_fraction": 0.09,
+          "unique_output_fraction": 0.8575,
+          "unique_outputs": 343
+        }
+      },
+      "comparison_caveats": [
+        "Original NCM055 has inherited NCM034 contamination.",
+        "Original early generation has active NCM dropout; descriptive only, not deterministic-greedy evidence.",
+        "NCM204 bridge/NCM learning rates are10x the original; this is not a leakage-only ablation.",
+        "Same-update original comparisons require identical ordered400 references/groups; all400 remain development exposed."
+      ]
+    },
+    {
+      "file": "held_full_400_epoch_013.json",
+      "sha256": "72296e74f8eb8af07937e91de6731a17e1337d1447aa101873f4536b297ab709",
+      "epoch": 13,
+      "update": 18395,
+      "NCM-204": {
+        "scores": {
+          "absent": {
+            "content_f1": 0.0,
+            "all_word_f1": 0.07068666924844659,
+            "content_uplift": 0.004571428571428572,
+            "all_word_uplift": 0.0013596307584149842
+          },
+          "circular": {
+            "content_f1": 0.0022500000000000003,
+            "all_word_f1": 0.06884554388352376,
+            "content_uplift": 0.0023214285714285715,
+            "all_word_uplift": 0.0032007561233378112
+          },
+          "frequency_prior": {
+            "content_f1": 0.04134955322455322,
+            "all_word_f1": 0.028031966786223737,
+            "content_uplift": -0.03677812465312465,
+            "all_word_uplift": 0.04401433322063784
+          },
+          "matched": {
+            "content_f1": 0.004571428571428572,
+            "all_word_f1": 0.07204630000686157,
+            "content_uplift": 0.0,
+            "all_word_uplift": 0.0
+          },
+          "mean_prediction": {
+            "content_f1": 0.003371212121212121,
+            "all_word_f1": 0.0708083832832041,
+            "content_uplift": 0.001200216450216451,
+            "all_word_uplift": 0.0012379167236574729
+          },
+          "shuffled": {
+            "content_f1": 0.0,
+            "all_word_f1": 0.059369516565737517,
+            "content_uplift": 0.004571428571428572,
+            "all_word_uplift": 0.012676783441124058
+          },
+          "duration_matched": {
+            "content_f1": 0.0020238095238095236,
+            "all_word_f1": 0.07132555755444026,
+            "content_uplift": 0.002547619047619048,
+            "all_word_uplift": 0.0007207424524213191
+          }
+        },
+        "margin_over_all_registered_controls": -0.03677812465312465,
+        "collapse": {
+          "adjacent_repeat_row_fraction": 0.235,
+          "effective_modes": 16.78884388080969,
+          "empty_fraction": 0.0,
+          "rows": 400,
+          "top100_fraction": 1.0,
+          "top10_fraction": 0.745,
+          "top1_fraction": 0.3525,
+          "top5_fraction": 0.625,
+          "unique_output_fraction": 0.145,
+          "unique_outputs": 58
+        }
+      },
+      "original_sha256": "3f4f1e0072ba096b9b31b7a9a57c5f3d0f4e6b4b2819bc9594029c04b35bb5a1",
+      "NCM-055_archived_dropout": {
+        "scores": {
+          "absent": {
+            "content_f1": 0.0031688311688311695,
+            "all_word_f1": 0.07619676300803489,
+            "content_uplift": 0.002664502164502164,
+            "all_word_uplift": 0.004063893629537407
+          },
+          "circular": {
+            "content_f1": 0.002418831168831169,
+            "all_word_f1": 0.07652834948658599,
+            "content_uplift": 0.0034145021645021647,
+            "all_word_uplift": 0.003732307150986311
+          },
+          "frequency_prior": {
+            "content_f1": 0.04134955322455322,
+            "all_word_f1": 0.028031966786223737,
+            "content_uplift": -0.035516219891219884,
+            "all_word_uplift": 0.05222868985134856
+          },
+          "matched": {
+            "content_f1": 0.005833333333333334,
+            "all_word_f1": 0.0802606566375723,
+            "content_uplift": 0.0,
+            "all_word_uplift": 0.0
+          },
+          "mean_prediction": {
+            "content_f1": 0.007755647130647132,
+            "all_word_f1": 0.08294945931730942,
+            "content_uplift": -0.0019223137973137985,
+            "all_word_uplift": -0.002688802679737118
+          },
+          "shuffled": {
+            "content_f1": 0.006143217893217894,
+            "all_word_f1": 0.06891859192176641,
+            "content_uplift": -0.00030988455988456044,
+            "all_word_uplift": 0.011342064715805886
+          },
+          "duration_matched": {
+            "content_f1": 0.006773989898989898,
+            "all_word_f1": 0.08025137908663642,
+            "content_uplift": -0.0009406565656565648,
+            "all_word_uplift": 9.277550935882228e-06
+          }
+        },
+        "margin_over_all_registered_controls": -0.035516219891219884,
+        "collapse": {
+          "adjacent_repeat_row_fraction": 0.405,
+          "effective_modes": 306.71072075179376,
+          "empty_fraction": 0.0,
+          "rows": 400,
+          "top100_fraction": 0.3775,
+          "top10_fraction": 0.135,
+          "top1_fraction": 0.025,
+          "top5_fraction": 0.09,
+          "unique_output_fraction": 0.8725,
+          "unique_outputs": 349
+        }
+      },
+      "comparison_caveats": [
+        "Original NCM055 has inherited NCM034 contamination.",
+        "Original early generation has active NCM dropout; descriptive only, not deterministic-greedy evidence.",
+        "NCM204 bridge/NCM learning rates are10x the original; this is not a leakage-only ablation.",
+        "Same-update original comparisons require identical ordered400 references/groups; all400 remain development exposed."
+      ]
+    },
+    {
+      "file": "held_full_400_epoch_014.json",
+      "sha256": "5b13e62bf3819406fe44f30762c87944fe0f16473fc31f70813f2c9afd629890",
+      "epoch": 14,
+      "update": 19810,
+      "NCM-204": {
+        "scores": {
+          "absent": {
+            "content_f1": 0.012567640692640691,
+            "all_word_f1": 0.09153330418489887,
+            "content_uplift": -0.0015446428571428573,
+            "all_word_uplift": -0.0051731585316243806
+          },
+          "circular": {
+            "content_f1": 0.005585497835497835,
+            "all_word_f1": 0.07528813621532042,
+            "content_uplift": 0.005437499999999999,
+            "all_word_uplift": 0.01107200943795407
+          },
+          "frequency_prior": {
+            "content_f1": 0.04134955322455322,
+            "all_word_f1": 0.028031966786223737,
+            "content_uplift": -0.030326555389055387,
+            "all_word_uplift": 0.05832817886705075
+          },
+          "matched": {
+            "content_f1": 0.011022997835497834,
+            "all_word_f1": 0.08636014565327449,
+            "content_uplift": 0.0,
+            "all_word_uplift": 0.0
+          },
+          "mean_prediction": {
+            "content_f1": 0.0029642857142857144,
+            "all_word_f1": 0.0675304171490337,
+            "content_uplift": 0.00805871212121212,
+            "all_word_uplift": 0.018829728504240792
+          },
+          "shuffled": {
+            "content_f1": 0.003880952380952381,
+            "all_word_f1": 0.07209489268138722,
+            "content_uplift": 0.007142045454545453,
+            "all_word_uplift": 0.014265252971887271
+          },
+          "duration_matched": {
+            "content_f1": 0.006647997835497835,
+            "all_word_f1": 0.08410274707759345,
+            "content_uplift": 0.004374999999999999,
+            "all_word_uplift": 0.0022573985756810383
+          }
+        },
+        "margin_over_all_registered_controls": -0.030326555389055387,
+        "collapse": {
+          "adjacent_repeat_row_fraction": 0.2225,
+          "effective_modes": 24.37284041901988,
+          "empty_fraction": 0.0,
+          "rows": 400,
+          "top100_fraction": 1.0,
+          "top10_fraction": 0.66,
+          "top1_fraction": 0.24,
+          "top5_fraction": 0.5025,
+          "unique_output_fraction": 0.1625,
+          "unique_outputs": 65
+        }
+      },
+      "original_sha256": "8bb0f25671e98a826b209f29992894c0682cdd63330abb31c1a073a6a836c7ce",
+      "NCM-055_archived_dropout": {
+        "scores": {
+          "absent": {
+            "content_f1": 0.006571428571428572,
+            "all_word_f1": 0.07752610364714312,
+            "content_uplift": 0.004149981962481963,
+            "all_word_uplift": 0.008913417273725618
+          },
+          "circular": {
+            "content_f1": 0.004884615384615384,
+            "all_word_f1": 0.07496728879306805,
+            "content_uplift": 0.0058367951492951506,
+            "all_word_uplift": 0.011472232127800686
+          },
+          "frequency_prior": {
+            "content_f1": 0.04134955322455322,
+            "all_word_f1": 0.028031966786223737,
+            "content_uplift": -0.030628142690642686,
+            "all_word_uplift": 0.058407554134645
+          },
+          "matched": {
+            "content_f1": 0.010721410533910535,
+            "all_word_f1": 0.08643952092086873,
+            "content_uplift": 0.0,
+            "all_word_uplift": 0.0
+          },
+          "mean_prediction": {
+            "content_f1": 0.006698412698412699,
+            "all_word_f1": 0.08031071355072365,
+            "content_uplift": 0.004022997835497835,
+            "all_word_uplift": 0.006128807370145081
+          },
+          "shuffled": {
+            "content_f1": 0.008452380952380953,
+            "all_word_f1": 0.06592302404467863,
+            "content_uplift": 0.002269029581529582,
+            "all_word_uplift": 0.020516496876190102
+          },
+          "duration_matched": {
+            "content_f1": 0.010583028083028084,
+            "all_word_f1": 0.07792748618293314,
+            "content_uplift": 0.00013838245088245056,
+            "all_word_uplift": 0.00851203473793559
+          }
+        },
+        "margin_over_all_registered_controls": -0.030628142690642686,
+        "collapse": {
+          "adjacent_repeat_row_fraction": 0.425,
+          "effective_modes": 298.7561862484789,
+          "empty_fraction": 0.0,
+          "rows": 400,
+          "top100_fraction": 0.38,
+          "top10_fraction": 0.1425,
+          "top1_fraction": 0.035,
+          "top5_fraction": 0.105,
+          "unique_output_fraction": 0.87,
+          "unique_outputs": 348
+        }
+      },
+      "comparison_caveats": [
+        "Original NCM055 has inherited NCM034 contamination.",
+        "Original early generation has active NCM dropout; descriptive only, not deterministic-greedy evidence.",
+        "NCM204 bridge/NCM learning rates are10x the original; this is not a leakage-only ablation.",
+        "Same-update original comparisons require identical ordered400 references/groups; all400 remain development exposed."
+      ]
+    },
+    {
+      "file": "held_full_400_epoch_015.json",
+      "sha256": "f6b4395fa9761bba4fd411430472c61f15718c16596f6b0931594395de5f1500",
+      "epoch": 15,
+      "update": 21225,
+      "NCM-204": {
+        "scores": {
+          "absent": {
+            "content_f1": 0.0025378787878787877,
+            "all_word_f1": 0.07852492492258745,
+            "content_uplift": 0.0022619047619047627,
+            "all_word_uplift": -0.001657573148291791
+          },
+          "circular": {
+            "content_f1": 0.005057720057720058,
+            "all_word_f1": 0.07490392533129511,
+            "content_uplift": -0.00025793650793650737,
+            "all_word_uplift": 0.0019634264430005433
+          },
+          "frequency_prior": {
+            "content_f1": 0.04134955322455322,
+            "all_word_f1": 0.028031966786223737,
+            "content_uplift": -0.03654976967476967,
+            "all_word_uplift": 0.04883538498807192
+          },
+          "matched": {
+            "content_f1": 0.0047997835497835505,
+            "all_word_f1": 0.07686735177429566,
+            "content_uplift": 0.0,
+            "all_word_uplift": 0.0
+          },
+          "mean_prediction": {
+            "content_f1": 0.0054108946608946605,
+            "all_word_f1": 0.08734644438497292,
+            "content_uplift": -0.00061111111111111,
+            "all_word_uplift": -0.010479092610677268
+          },
+          "shuffled": {
+            "content_f1": 0.004702380952380953,
+            "all_word_f1": 0.07197056311914954,
+            "content_uplift": 9.740259740259778e-05,
+            "all_word_uplift": 0.004896788655146117
+          },
+          "duration_matched": {
+            "content_f1": 0.0030519480519480523,
+            "all_word_f1": 0.07832307099364934,
+            "content_uplift": 0.0017478354978354982,
+            "all_word_uplift": -0.0014557192193536822
+          }
+        },
+        "margin_over_all_registered_controls": -0.03654976967476967,
+        "collapse": {
+          "adjacent_repeat_row_fraction": 0.3475,
+          "effective_modes": 32.952908659934145,
+          "empty_fraction": 0.0,
+          "rows": 400,
+          "top100_fraction": 1.0,
+          "top10_fraction": 0.59,
+          "top1_fraction": 0.26,
+          "top5_fraction": 0.4475,
+          "unique_output_fraction": 0.2275,
+          "unique_outputs": 91
+        }
+      },
+      "original_sha256": "373cf1c7171177c92b3bb8da8aa4edc3194a304102375ce62ce8185e95cd03be",
+      "NCM-055_archived_dropout": {
+        "scores": {
+          "absent": {
+            "content_f1": 0.008508116883116885,
+            "all_word_f1": 0.07656176148465059,
+            "content_uplift": -0.0020838189588189603,
+            "all_word_uplift": 0.005975019311251467
+          },
+          "circular": {
+            "content_f1": 0.003125,
+            "all_word_f1": 0.06669100373739695,
+            "content_uplift": 0.0032992979242979243,
+            "all_word_uplift": 0.01584577705850511
+          },
+          "frequency_prior": {
+            "content_f1": 0.04134955322455322,
+            "all_word_f1": 0.028031966786223737,
+            "content_uplift": -0.034925255300255295,
+            "all_word_uplift": 0.05450481400967832
+          },
+          "matched": {
+            "content_f1": 0.0064242979242979245,
+            "all_word_f1": 0.08253678079590206,
+            "content_uplift": 0.0,
+            "all_word_uplift": 0.0
+          },
+          "mean_prediction": {
+            "content_f1": 0.006166847041847041,
+            "all_word_f1": 0.06864699086135621,
+            "content_uplift": 0.0002574508824508834,
+            "all_word_uplift": 0.013889789934545843
+          },
+          "shuffled": {
+            "content_f1": 0.004952380952380953,
+            "all_word_f1": 0.06682586091506922,
+            "content_uplift": 0.0014719169719169716,
+            "all_word_uplift": 0.01571091988083284
+          },
+          "duration_matched": {
+            "content_f1": 0.004803932178932179,
+            "all_word_f1": 0.07493036723969072,
+            "content_uplift": 0.0016203657453657452,
+            "all_word_uplift": 0.007606413556211333
+          }
+        },
+        "margin_over_all_registered_controls": -0.034925255300255295,
+        "collapse": {
+          "adjacent_repeat_row_fraction": 0.435,
+          "effective_modes": 338.61657326217056,
+          "empty_fraction": 0.0,
+          "rows": 400,
+          "top100_fraction": 0.335,
+          "top10_fraction": 0.1025,
+          "top1_fraction": 0.02,
+          "top5_fraction": 0.0725,
+          "unique_output_fraction": 0.915,
+          "unique_outputs": 366
+        }
+      },
+      "comparison_caveats": [
+        "Original NCM055 has inherited NCM034 contamination.",
+        "Original early generation has active NCM dropout; descriptive only, not deterministic-greedy evidence.",
+        "NCM204 bridge/NCM learning rates are10x the original; this is not a leakage-only ablation.",
+        "Same-update original comparisons require identical ordered400 references/groups; all400 remain development exposed."
+      ]
+    },
+    {
+      "file": "held_full_400_epoch_016.json",
+      "sha256": "3cadf9083647f5fbbcc9584764ed147f849bf831feccb3c0be6273e2a2087987",
+      "epoch": 16,
+      "update": 22640,
+      "NCM-204": {
+        "scores": {
+          "absent": {
+            "content_f1": 0.0007142857142857144,
+            "all_word_f1": 0.07092476448654182,
+            "content_uplift": 0.013178571428571428,
+            "all_word_uplift": -0.007110288170682946
+          },
+          "circular": {
+            "content_f1": 0.0037601010101010104,
+            "all_word_f1": 0.05509087409061023,
+            "content_uplift": 0.010132756132756132,
+            "all_word_uplift": 0.008723602225248643
+          },
+          "frequency_prior": {
+            "content_f1": 0.04134955322455322,
+            "all_word_f1": 0.028031966786223737,
+            "content_uplift": -0.027456696081696076,
+            "all_word_uplift": 0.03578250952963514
+          },
+          "matched": {
+            "content_f1": 0.013892857142857143,
+            "all_word_f1": 0.06381447631585888,
+            "content_uplift": 0.0,
+            "all_word_uplift": 0.0
+          },
+          "mean_prediction": {
+            "content_f1": 0.000625,
+            "all_word_f1": 0.05810725227706876,
+            "content_uplift": 0.013267857142857142,
+            "all_word_uplift": 0.005707224038790114
+          },
+          "shuffled": {
+            "content_f1": 0.0042976190476190475,
+            "all_word_f1": 0.05121357480762219,
+            "content_uplift": 0.009595238095238094,
+            "all_word_uplift": 0.012600901508236687
+          },
+          "duration_matched": {
+            "content_f1": 0.007678571428571429,
+            "all_word_f1": 0.06207785917852854,
+            "content_uplift": 0.006214285714285714,
+            "all_word_uplift": 0.0017366171373303374
+          }
+        },
+        "margin_over_all_registered_controls": -0.027456696081696076,
+        "collapse": {
+          "adjacent_repeat_row_fraction": 0.2775,
+          "effective_modes": 22.577779824969397,
+          "empty_fraction": 0.0,
+          "rows": 400,
+          "top100_fraction": 1.0,
+          "top10_fraction": 0.67,
+          "top1_fraction": 0.37,
+          "top5_fraction": 0.595,
+          "unique_output_fraction": 0.25,
+          "unique_outputs": 100
+        }
+      },
+      "original_sha256": "31602d81eb0db918b9a0270e4c7805fc9880f18a11f2deb7cb762b9402e532ed",
+      "NCM-055_archived_dropout": {
+        "scores": {
+          "absent": {
+            "content_f1": 0.004143217893217894,
+            "all_word_f1": 0.08001000680782097,
+            "content_uplift": 0.0045072309226720985,
+            "all_word_uplift": -0.01027836444781692
+          },
+          "circular": {
+            "content_f1": 0.005945616883116884,
+            "all_word_f1": 0.06462560706461633,
+            "content_uplift": 0.0027048319327731083,
+            "all_word_uplift": 0.005106035295387723
+          },
+          "frequency_prior": {
+            "content_f1": 0.04134955322455322,
+            "all_word_f1": 0.028031966786223737,
+            "content_uplift": -0.03269910440866323,
+            "all_word_uplift": 0.041699675573780313
+          },
+          "matched": {
+            "content_f1": 0.008650448815889993,
+            "all_word_f1": 0.06973164236000405,
+            "content_uplift": 0.0,
+            "all_word_uplift": 0.0
+          },
+          "mean_prediction": {
+            "content_f1": 0.005745726495726497,
+            "all_word_f1": 0.07358428992637912,
+            "content_uplift": 0.0029047223201634957,
+            "all_word_uplift": -0.0038526475663750726
+          },
+          "shuffled": {
+            "content_f1": 0.006158730158730159,
+            "all_word_f1": 0.06171860881947651,
+            "content_uplift": 0.002491718657159834,
+            "all_word_uplift": 0.008013033540527542
+          },
+          "duration_matched": {
+            "content_f1": 0.00927518315018315,
+            "all_word_f1": 0.07215336157575952,
+            "content_uplift": -0.0006247343342931574,
+            "all_word_uplift": -0.0024217192157554718
+          }
+        },
+        "margin_over_all_registered_controls": -0.03269910440866323,
+        "collapse": {
+          "adjacent_repeat_row_fraction": 0.42,
+          "effective_modes": 291.8030147012857,
+          "empty_fraction": 0.0,
+          "rows": 400,
+          "top100_fraction": 0.3975,
+          "top10_fraction": 0.1525,
+          "top1_fraction": 0.0275,
+          "top5_fraction": 0.1,
+          "unique_output_fraction": 0.8525,
+          "unique_outputs": 341
+        }
+      },
+      "comparison_caveats": [
+        "Original NCM055 has inherited NCM034 contamination.",
+        "Original early generation has active NCM dropout; descriptive only, not deterministic-greedy evidence.",
+        "NCM204 bridge/NCM learning rates are10x the original; this is not a leakage-only ablation.",
+        "Same-update original comparisons require identical ordered400 references/groups; all400 remain development exposed."
+      ]
+    },
+    {
+      "file": "held_full_400_epoch_017.json",
+      "sha256": "a5d8059919d5ee32d8480852d063404f8d8aa0312e312d66575a60a03f0fcd5a",
+      "epoch": 17,
+      "update": 24055,
+      "NCM-204": {
+        "scores": {
+          "absent": {
+            "content_f1": 0.003371212121212121,
+            "all_word_f1": 0.0716480689598463,
+            "content_uplift": 0.008884740259740261,
+            "all_word_uplift": -0.009848637522783449
+          },
+          "circular": {
+            "content_f1": 0.006063186813186813,
+            "all_word_f1": 0.05644486265272886,
+            "content_uplift": 0.006192765567765568,
+            "all_word_uplift": 0.005354568784333984
+          },
+          "frequency_prior": {
+            "content_f1": 0.04134955322455322,
+            "all_word_f1": 0.028031966786223737,
+            "content_uplift": -0.02909360084360084,
+            "all_word_uplift": 0.03376746465083911
+          },
+          "matched": {
+            "content_f1": 0.012255952380952381,
+            "all_word_f1": 0.061799431437062846,
+            "content_uplift": 0.0,
+            "all_word_uplift": 0.0
+          },
+          "mean_prediction": {
+            "content_f1": 0.0007142857142857144,
+            "all_word_f1": 0.05810725227706876,
+            "content_uplift": 0.011541666666666667,
+            "all_word_uplift": 0.0036921791599940842
+          },
+          "shuffled": {
+            "content_f1": 0.008579545454545453,
+            "all_word_f1": 0.0580486896994931,
+            "content_uplift": 0.0036764069264069287,
+            "all_word_uplift": 0.0037507417375697433
+          },
+          "duration_matched": {
+            "content_f1": 0.008702380952380953,
+            "all_word_f1": 0.0591119692304265,
+            "content_uplift": 0.0035535714285714285,
+            "all_word_uplift": 0.0026874622066363485
+          }
+        },
+        "margin_over_all_registered_controls": -0.02909360084360084,
+        "collapse": {
+          "adjacent_repeat_row_fraction": 0.315,
+          "effective_modes": 27.695539592022957,
+          "empty_fraction": 0.0,
+          "rows": 400,
+          "top100_fraction": 1.0,
+          "top10_fraction": 0.6375,
+          "top1_fraction": 0.2625,
+          "top5_fraction": 0.5,
+          "unique_output_fraction": 0.2075,
+          "unique_outputs": 83
+        }
+      },
+      "original_sha256": "57ae5a7d3bd59a2aae282269c414f368d6ca09504a51a4cd37cb965bb7ee7f99",
+      "NCM-055_archived_dropout": {
+        "scores": {
+          "absent": {
+            "content_f1": 0.005067460317460317,
+            "all_word_f1": 0.07095346164207474,
+            "content_uplift": 0.0054183455433455445,
+            "all_word_uplift": 0.002352013567656505
+          },
+          "circular": {
+            "content_f1": 0.0064322344322344325,
+            "all_word_f1": 0.06215248246122366,
+            "content_uplift": 0.004053571428571429,
+            "all_word_uplift": 0.011152992748507583
+          },
+          "frequency_prior": {
+            "content_f1": 0.04134955322455322,
+            "all_word_f1": 0.028031966786223737,
+            "content_uplift": -0.03086374736374736,
+            "all_word_uplift": 0.045273508423507504
+          },
+          "matched": {
+            "content_f1": 0.010485805860805861,
+            "all_word_f1": 0.07330547520973124,
+            "content_uplift": 0.0,
+            "all_word_uplift": 0.0
+          },
+          "mean_prediction": {
+            "content_f1": 0.006223901098901098,
+            "all_word_f1": 0.07013984113696728,
+            "content_uplift": 0.004261904761904764,
+            "all_word_uplift": 0.003165634072763962
+          },
+          "shuffled": {
+            "content_f1": 0.0062080280830280835,
+            "all_word_f1": 0.0628378241377539,
+            "content_uplift": 0.004277777777777778,
+            "all_word_uplift": 0.010467651071977335
+          },
+          "duration_matched": {
+            "content_f1": 0.005676748904690082,
+            "all_word_f1": 0.06445905147647038,
+            "content_uplift": 0.004809056956115779,
+            "all_word_uplift": 0.00884642373326086
+          }
+        },
+        "margin_over_all_registered_controls": -0.03086374736374736,
+        "collapse": {
+          "adjacent_repeat_row_fraction": 0.4275,
+          "effective_modes": 289.1838590271159,
+          "empty_fraction": 0.0,
+          "rows": 400,
+          "top100_fraction": 0.4,
+          "top10_fraction": 0.15,
+          "top1_fraction": 0.03,
+          "top5_fraction": 0.105,
+          "unique_output_fraction": 0.85,
+          "unique_outputs": 340
+        }
+      },
+      "comparison_caveats": [
+        "Original NCM055 has inherited NCM034 contamination.",
+        "Original early generation has active NCM dropout; descriptive only, not deterministic-greedy evidence.",
+        "NCM204 bridge/NCM learning rates are10x the original; this is not a leakage-only ablation.",
+        "Same-update original comparisons require identical ordered400 references/groups; all400 remain development exposed."
+      ]
+    },
+    {
+      "file": "held_full_400_epoch_018.json",
+      "sha256": "389318884e20cc334991088e2e52e41c0856cf58eef3c81f93206faee02eb1bb",
+      "epoch": 18,
+      "update": 25470,
+      "NCM-204": {
+        "scores": {
+          "absent": {
+            "content_f1": 0.001,
+            "all_word_f1": 0.10570726650321742,
+            "content_uplift": 0.01339110889110889,
+            "all_word_uplift": -0.026190294327924482
+          },
+          "circular": {
+            "content_f1": 0.006416666666666667,
+            "all_word_f1": 0.06804254965325286,
+            "content_uplift": 0.007974442224442223,
+            "all_word_uplift": 0.011474422522040076
+          },
+          "frequency_prior": {
+            "content_f1": 0.04134955322455322,
+            "all_word_f1": 0.028031966786223737,
+            "content_uplift": -0.026958444333444333,
+            "all_word_uplift": 0.0514850053890692
+          },
+          "matched": {
+            "content_f1": 0.01439110889110889,
+            "all_word_f1": 0.07951697217529294,
+            "content_uplift": 0.0,
+            "all_word_uplift": 0.0
+          },
+          "mean_prediction": {
+            "content_f1": 0.0,
+            "all_word_f1": 0.07501579443877027,
+            "content_uplift": 0.01439110889110889,
+            "all_word_uplift": 0.004501177736522671
+          },
+          "shuffled": {
+            "content_f1": 0.006543831168831168,
+            "all_word_f1": 0.06505110218751041,
+            "content_uplift": 0.007847277722277722,
+            "all_word_uplift": 0.014465869987782529
+          },
+          "duration_matched": {
+            "content_f1": 0.013154761904761905,
+            "all_word_f1": 0.0807015069970997,
+            "content_uplift": 0.0012363469863469843,
+            "all_word_uplift": -0.0011845348218067625
+          }
+        },
+        "margin_over_all_registered_controls": -0.026958444333444333,
+        "collapse": {
+          "adjacent_repeat_row_fraction": 0.285,
+          "effective_modes": 40.03892582860602,
+          "empty_fraction": 0.0,
+          "rows": 400,
+          "top100_fraction": 0.96,
+          "top10_fraction": 0.555,
+          "top1_fraction": 0.2275,
+          "top5_fraction": 0.4575,
+          "unique_output_fraction": 0.29,
+          "unique_outputs": 116
+        }
+      },
+      "original_sha256": "d02b2b84b598d856fa5ef7a6ac214e266638ac5b492bc3262e9c6b9d628ee332",
+      "NCM-055_archived_dropout": {
+        "scores": {
+          "absent": {
+            "content_f1": 0.008148989898989899,
+            "all_word_f1": 0.07478630349253694,
+            "content_uplift": 0.003067482654943955,
+            "all_word_uplift": 0.0037093489368324045
+          },
+          "circular": {
+            "content_f1": 0.006750000000000001,
+            "all_word_f1": 0.07461802310669727,
+            "content_uplift": 0.004466472553933853,
+            "all_word_uplift": 0.003877629322672077
+          },
+          "frequency_prior": {
+            "content_f1": 0.04134955322455322,
+            "all_word_f1": 0.028031966786223737,
+            "content_uplift": -0.030133080670619365,
+            "all_word_uplift": 0.05046368564314561
+          },
+          "matched": {
+            "content_f1": 0.011216472553933854,
+            "all_word_f1": 0.07849565242936934,
+            "content_uplift": 0.0,
+            "all_word_uplift": 0.0
+          },
+          "mean_prediction": {
+            "content_f1": 0.008297619047619047,
+            "all_word_f1": 0.07221358921702546,
+            "content_uplift": 0.002918853506314807,
+            "all_word_uplift": 0.006282063212343883
+          },
+          "shuffled": {
+            "content_f1": 0.004553571428571429,
+            "all_word_f1": 0.05976256857328794,
+            "content_uplift": 0.006662901125362424,
+            "all_word_uplift": 0.018733083856081405
+          },
+          "duration_matched": {
+            "content_f1": 0.005893504371445547,
+            "all_word_f1": 0.0668954067587146,
+            "content_uplift": 0.0053229681824883066,
+            "all_word_uplift": 0.011600245670654749
+          }
+        },
+        "margin_over_all_registered_controls": -0.030133080670619365,
+        "collapse": {
+          "adjacent_repeat_row_fraction": 0.395,
+          "effective_modes": 272.0210828157525,
+          "empty_fraction": 0.0,
+          "rows": 400,
+          "top100_fraction": 0.4125,
+          "top10_fraction": 0.1675,
+          "top1_fraction": 0.0425,
+          "top5_fraction": 0.1275,
+          "unique_output_fraction": 0.8375,
+          "unique_outputs": 335
+        }
+      },
+      "comparison_caveats": [
+        "Original NCM055 has inherited NCM034 contamination.",
+        "Original early generation has active NCM dropout; descriptive only, not deterministic-greedy evidence.",
+        "NCM204 bridge/NCM learning rates are10x the original; this is not a leakage-only ablation.",
+        "Same-update original comparisons require identical ordered400 references/groups; all400 remain development exposed."
+      ]
+    },
+    {
+      "file": "held_full_400_epoch_019.json",
+      "sha256": "6f3823b144e298adfc31e023a611c23b7a4417bef2a97ebdb0d3df52e7d9974d",
+      "epoch": 19,
+      "update": 26885,
+      "NCM-204": {
+        "scores": {
+          "absent": {
+            "content_f1": 0.001,
+            "all_word_f1": 0.13533915399361993,
+            "content_uplift": 0.009044393106893107,
+            "all_word_uplift": -0.053397855085445686
+          },
+          "circular": {
+            "content_f1": 0.0044646464646464655,
+            "all_word_f1": 0.07355511731572,
+            "content_uplift": 0.00557974664224664,
+            "all_word_uplift": 0.008386181592454245
+          },
+          "frequency_prior": {
+            "content_f1": 0.04134955322455322,
+            "all_word_f1": 0.028031966786223737,
+            "content_uplift": -0.031305160117660116,
+            "all_word_uplift": 0.0539093321219505
+          },
+          "matched": {
+            "content_f1": 0.010044393106893106,
+            "all_word_f1": 0.08194129890817424,
+            "content_uplift": 0.0,
+            "all_word_uplift": 0.0
+          },
+          "mean_prediction": {
+            "content_f1": 0.009630883005883006,
+            "all_word_f1": 0.11737990105017829,
+            "content_uplift": 0.0004135101010101002,
+            "all_word_uplift": -0.03543860214200405
+          },
+          "shuffled": {
+            "content_f1": 0.005095238095238096,
+            "all_word_f1": 0.07027949198423991,
+            "content_uplift": 0.00494915501165501,
+            "all_word_uplift": 0.011661806923934329
+          },
+          "duration_matched": {
+            "content_f1": 0.009531496281496282,
+            "all_word_f1": 0.08678206322982136,
+            "content_uplift": 0.0005128968253968243,
+            "all_word_uplift": -0.004840764321647123
+          }
+        },
+        "margin_over_all_registered_controls": -0.031305160117660116,
+        "collapse": {
+          "adjacent_repeat_row_fraction": 0.2125,
+          "effective_modes": 36.318490667119704,
+          "empty_fraction": 0.0,
+          "rows": 400,
+          "top100_fraction": 0.96,
+          "top10_fraction": 0.56,
+          "top1_fraction": 0.3,
+          "top5_fraction": 0.4425,
+          "unique_output_fraction": 0.29,
+          "unique_outputs": 116
+        }
+      },
+      "original_sha256": "828a5fe60a997c5a15d5543c11a1307a4ea3b0d451b3708c152582daa97cd24e",
+      "NCM-055_archived_dropout": {
+        "scores": {
+          "absent": {
+            "content_f1": 0.0036827200577200575,
+            "all_word_f1": 0.07272602681879288,
+            "content_uplift": 0.0044408369408369406,
+            "all_word_uplift": 0.0027335706868410053
+          },
+          "circular": {
+            "content_f1": 0.002041666666666667,
+            "all_word_f1": 0.07214515556066008,
+            "content_uplift": 0.006081890331890331,
+            "all_word_uplift": 0.003314441944973809
+          },
+          "frequency_prior": {
+            "content_f1": 0.04134955322455322,
+            "all_word_f1": 0.028031966786223737,
+            "content_uplift": -0.03322599622599622,
+            "all_word_uplift": 0.04742763071941015
+          },
+          "matched": {
+            "content_f1": 0.008123556998556998,
+            "all_word_f1": 0.07545959750563389,
+            "content_uplift": 0.0,
+            "all_word_uplift": 0.0
+          },
+          "mean_prediction": {
+            "content_f1": 0.00806367243867244,
+            "all_word_f1": 0.07811309057014969,
+            "content_uplift": 5.9884559884558486e-05,
+            "all_word_uplift": -0.0026534930645158022
+          },
+          "shuffled": {
+            "content_f1": 0.006313852813852812,
+            "all_word_f1": 0.06285104907054351,
+            "content_uplift": 0.0018097041847041856,
+            "all_word_uplift": 0.012608548435090378
+          },
+          "duration_matched": {
+            "content_f1": 0.005873883061383062,
+            "all_word_f1": 0.07896521720512971,
+            "content_uplift": 0.0022496739371739363,
+            "all_word_uplift": -0.003505619699495824
+          }
+        },
+        "margin_over_all_registered_controls": -0.03322599622599622,
+        "collapse": {
+          "adjacent_repeat_row_fraction": 0.4275,
+          "effective_modes": 338.7870716369597,
+          "empty_fraction": 0.0,
+          "rows": 400,
+          "top100_fraction": 0.3375,
+          "top10_fraction": 0.1025,
+          "top1_fraction": 0.02,
+          "top5_fraction": 0.0675,
+          "unique_output_fraction": 0.9125,
+          "unique_outputs": 365
+        }
+      },
+      "comparison_caveats": [
+        "Original NCM055 has inherited NCM034 contamination.",
+        "Original early generation has active NCM dropout; descriptive only, not deterministic-greedy evidence.",
+        "NCM204 bridge/NCM learning rates are10x the original; this is not a leakage-only ablation.",
+        "Same-update original comparisons require identical ordered400 references/groups; all400 remain development exposed."
+      ]
+    },
+    {
+      "file": "held_full_400_epoch_020.json",
+      "sha256": "153452bd595c23ad85f43944eb69d246a2e321cf1b6b57d1f2959d033bb1781b",
+      "epoch": 20,
+      "update": 28300,
+      "NCM-204": {
+        "scores": {
+          "absent": {
+            "content_f1": 0.0028452380952380956,
+            "all_word_f1": 0.08736168184429763,
+            "content_uplift": 0.00716058941058941,
+            "all_word_uplift": -0.005640119423937509
+          },
+          "circular": {
+            "content_f1": 0.00466468253968254,
+            "all_word_f1": 0.07498395040536163,
+            "content_uplift": 0.005341144966144965,
+            "all_word_uplift": 0.0067376120149984925
+          },
+          "frequency_prior": {
+            "content_f1": 0.04134955322455322,
+            "all_word_f1": 0.028031966786223737,
+            "content_uplift": -0.031343725718725714,
+            "all_word_uplift": 0.05368959563413638
+          },
+          "matched": {
+            "content_f1": 0.010005827505827505,
+            "all_word_f1": 0.08172156242036012,
+            "content_uplift": 0.0,
+            "all_word_uplift": 0.0
+          },
+          "mean_prediction": {
+            "content_f1": 0.0028452380952380956,
+            "all_word_f1": 0.06283732620646745,
+            "content_uplift": 0.00716058941058941,
+            "all_word_uplift": 0.018884236213892666
+          },
+          "shuffled": {
+            "content_f1": 0.004107142857142858,
+            "all_word_f1": 0.07021422353793748,
+            "content_uplift": 0.005898684648684647,
+            "all_word_uplift": 0.01150733888242264
+          },
+          "duration_matched": {
+            "content_f1": 0.008083333333333333,
+            "all_word_f1": 0.07962298975938188,
+            "content_uplift": 0.001922494172494172,
+            "all_word_uplift": 0.0020985726609782374
+          }
+        },
+        "margin_over_all_registered_controls": -0.031343725718725714,
+        "collapse": {
+          "adjacent_repeat_row_fraction": 0.27,
+          "effective_modes": 40.149230678059034,
+          "empty_fraction": 0.0,
+          "rows": 400,
+          "top100_fraction": 0.9075,
+          "top10_fraction": 0.5375,
+          "top1_fraction": 0.3025,
+          "top5_fraction": 0.47,
+          "unique_output_fraction": 0.3425,
+          "unique_outputs": 137
+        }
+      },
+      "original_sha256": "884d5e028173196d445ab53d3da6e72c5b7ceed89a226f5b3d0904b4c1186e80",
+      "NCM-055_archived_dropout": {
+        "scores": {
+          "absent": {
+            "content_f1": 0.004958333333333333,
+            "all_word_f1": 0.07586454847430824,
+            "content_uplift": -1.5692640692640744e-05,
+            "all_word_uplift": 0.003611086747547121
+          },
+          "circular": {
+            "content_f1": 0.006958333333333333,
+            "all_word_f1": 0.07629161075974131,
+            "content_uplift": -0.002015692640692641,
+            "all_word_uplift": 0.003184024462114049
+          },
+          "frequency_prior": {
+            "content_f1": 0.04134955322455322,
+            "all_word_f1": 0.028031966786223737,
+            "content_uplift": -0.03640691253191253,
+            "all_word_uplift": 0.05144366843563162
+          },
+          "matched": {
+            "content_f1": 0.004942640692640692,
+            "all_word_f1": 0.07947563522185536,
+            "content_uplift": 0.0,
+            "all_word_uplift": 0.0
+          },
+          "mean_prediction": {
+            "content_f1": 0.007402833277833278,
+            "all_word_f1": 0.07620817375931033,
+            "content_uplift": -0.002460192585192586,
+            "all_word_uplift": 0.0032674614625450293
+          },
+          "shuffled": {
+            "content_f1": 0.005575091575091574,
+            "all_word_f1": 0.06262294041123434,
+            "content_uplift": -0.000632450882450882,
+            "all_word_uplift": 0.016852694810621016
+          },
+          "duration_matched": {
+            "content_f1": 0.002262371615312792,
+            "all_word_f1": 0.07191962502910677,
+            "content_uplift": 0.0026802690773279,
+            "all_word_uplift": 0.007556010192748583
+          }
+        },
+        "margin_over_all_registered_controls": -0.03640691253191253,
+        "collapse": {
+          "adjacent_repeat_row_fraction": 0.405,
+          "effective_modes": 300.1625063024721,
+          "empty_fraction": 0.0,
+          "rows": 400,
+          "top100_fraction": 0.38,
+          "top10_fraction": 0.14,
+          "top1_fraction": 0.03,
+          "top5_fraction": 0.105,
+          "unique_output_fraction": 0.87,
+          "unique_outputs": 348
+        }
+      },
+      "comparison_caveats": [
+        "Original NCM055 has inherited NCM034 contamination.",
+        "Original early generation has active NCM dropout; descriptive only, not deterministic-greedy evidence.",
+        "NCM204 bridge/NCM learning rates are10x the original; this is not a leakage-only ablation.",
+        "Same-update original comparisons require identical ordered400 references/groups; all400 remain development exposed."
+      ]
+    }
+  ],
+  "comparison_caveats": [
+    "Original NCM055 has inherited NCM034 contamination.",
+    "Original early generation has active NCM dropout; descriptive only, not deterministic-greedy evidence.",
+    "NCM204 bridge/NCM learning rates are10x the original; this is not a leakage-only ablation.",
+    "Same-update original comparisons require identical ordered400 references/groups; all400 remain development exposed."
+  ],
+  "new_generations": 0,
+  "final_test_opened": false
+}

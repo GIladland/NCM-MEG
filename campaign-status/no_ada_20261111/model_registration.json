@@ -1,0 +1,81 @@
+{
+  "status": "REGISTERED_BEFORE_FITTING",
+  "arms": {
+    "NAD_COMBINED": {
+      "82": [
+        "NCM-295",
+        "NCM-296",
+        "NCM-297",
+        "NCM-298"
+      ],
+      "83": [
+        "NCM-299",
+        "NCM-300",
+        "NCM-301",
+        "NCM-302"
+      ]
+    },
+    "NAD_POOLED": {
+      "82": [
+        "NCM-303",
+        "NCM-304",
+        "NCM-305",
+        "NCM-306"
+      ],
+      "83": [
+        "NCM-307",
+        "NCM-308",
+        "NCM-309",
+        "NCM-310"
+      ]
+    },
+    "NAD_TEMPORAL": {
+      "82": [
+        "NCM-311",
+        "NCM-312",
+        "NCM-313",
+        "NCM-314"
+      ],
+      "83": [
+        "NCM-315",
+        "NCM-316",
+        "NCM-317",
+        "NCM-318"
+      ]
+    }
+  },
+  "manifest_sha256": {
+    "NCM-295": "546597565030f78f17e406d73c6e24bb37f53207923a8a874e9e81fe295bcc97",
+    "NCM-296": "92c5c4023f7fce69eec8508a8daddc137af2d8bb5e8650943aefa5b859f6c18f",
+    "NCM-297": "eb3b594867df0106aea34df20164c01c94836a0d10909fb6a2263d81d6efce1e",
+    "NCM-298": "00f976053bf9924ef8def23f442c2da1e71ce0df948cb27e786b7b60e00f3337",
+    "NCM-299": "a241389fa75e4a951bccf58ff005a6765b6134449b8707958a986ab2262a20a5",
+    "NCM-300": "65082ef1562ce3cb89d1d997c29132d8584d8183347c3ac3c3dae3300c792713",
+    "NCM-301": "6205b71c55d38b94ba8680413eaf2f1ee946dd81166d130029ec5b9eabf3147b",
+    "NCM-302": "5ef9a964ba14be243309954a253ba992fcb2ea5e39e4676b4d2c82da83e0d5ae",
+    "NCM-303": "8dd36650b70b41b7455fb42d022f9609322818aa46e204597b8d38b0181bb411",
+    "NCM-304": "10782f3794b0b22e9a079981251812b53185fa37e68ae149bc1a24d1744bb4ca",
+    "NCM-305": "4c2cc910ea8a38cbb9a24f680c7771e7d35f0648f3920da56324c78d1d702376",
+    "NCM-306": "c15c9be092d9a54ffec3e59ab2b28a4ae4eca3b607c77d0e0dd646eae3e9d31c",
+    "NCM-307": "1a1ea53baf7995f64b08b4bcfa62cedd11974baa61f4b1ed249a068a65a6694b",
+    "NCM-308": "de44022acee6237e0b3626c5a6495a7138da42ef4bfffc4aebf0d6c7857acfe3",
+    "NCM-309": "50c0c7f6313173c1aaf9ae739a92b5db2e73778350baec73535d7748c413c99f",
+    "NCM-310": "da2c8afa464ad818a207446c104f6a517b3d3dd09bc189740fd9d713c480618e",
+    "NCM-311": "aa8b098ca269ba9082225c2e130ef7103efee08b6aaa0bdf5e9c6021e5d714da",
+    "NCM-312": "9932b841c67f1230ae0db386c0b6cc349c510fe4db76a3c920325d4a9fe8b6cc",
+    "NCM-313": "897f084736b6b4a59073dbf79681ab28d688636105b1e19b69107016be31d197",
+    "NCM-314": "0e7e80527fe8e4bc2eb99d19f9013c377af88d47b409bec23109a9605dd85bf7",
+    "NCM-315": "838509e1c43768e1f1f7fd115807f46797ad15d3f6620e9908d43b1bf13b5596",
+    "NCM-316": "d37c8e6e767de2e5d64b3e36d836c4e672a7c5aaaec83617339466eb674e1c8d",
+    "NCM-317": "77946e218c960debeb431bcc55742934b923670777ab2416dd5260f7982edc23",
+    "NCM-318": "3cb1e9c403889ff4520b62cfa8363a7100237890766470c8a12083a051d95414"
+  },
+  "execution_protocol_sha256": "4c2eab90c308eb84699ecf382a5d4090fcd1e82754d9951077a2c73e1cab3caa",
+  "asset_ready_sha256": "128222859e1f42d0282b8327db75b2569c66b405c6caeb0f36ea467bfe5326ee",
+  "full60_updates": 83220,
+  "training_rows": 11092,
+  "validation_rows": 278,
+  "confirmation_opened": false,
+  "maximum_total_GPU_jobs": 4,
+  "maximum_no_ADA_GPU_jobs": 1
+}

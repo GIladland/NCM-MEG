@@ -1,0 +1,31 @@
+{
+  "registered_at_utc": "2026-11-10T09:14:30.452442+00:00",
+  "campaign": "principledNCMtests_v1",
+  "type": "PRE_MODEL_FIT_PORTABILITY_CORRECTION",
+  "bootstrap_job_held": 9329069,
+  "model_updates": 0,
+  "asset_job_unchanged": 9328741,
+  "old_protocol_sha256": "a79e0a3dee2f1355af3b33bcc08ff01d698262ee4bfdb93042179a26946bacff",
+  "new_protocol_sha256": "7e6d6b08f684ec1e7fab447c17dd2402e1f21be977d206cf30a62f83d594f014",
+  "changes": {
+    "scripts/train_principled.py": {
+      "before_sha256": "a9977df2d602723488dc827be996f9d2827a6dfb7b99c69ea8421952eff0d105",
+      "after_sha256": "5e553670f8fd288fde5bc4f60eb2ecb10bc649f0dc1f8867d0d19ff4907779a6"
+    },
+    "submit-jobs/principled_boot.sbatch": {
+      "before_sha256": "58361f5dfad447b94f670eff3175c0426bc8985500beac8f0a983945f442285b",
+      "after_sha256": "98947bf52901ae59a54fa5d9de1d64ecc740054ecdcb5cc290f0a6a62f58dd87"
+    },
+    "brainncm/recording_identity.py": {
+      "before_sha256": null,
+      "after_sha256": "185a5ef5caf70191c5d5c2849f830d2cc1e86d864cb4d3c025648393c10b2a5e"
+    },
+    "tests/test_principled_identity.py": {
+      "before_sha256": null,
+      "after_sha256": "890a3028b44c2dca2bf630d01a1062e41c4ad2ad2689b9339b6aeae2809cab8e"
+    }
+  },
+  "reason": "Confirmed NFS st_dev differs across hosts (worker61/login76) for the same canonical inode/size/mtime. Compare canonical path plus inode/size/mtime across hosts; recompute device/inode pairs locally for each worker alias exclusion.",
+  "numerical_objective_data_split_and_gates_unchanged": true,
+  "identity_regression_test": "PASSED"
+}

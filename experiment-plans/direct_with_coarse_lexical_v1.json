@@ -1,0 +1,73 @@
+{
+  "status": "PLANNED_NOT_REGISTERED_NOT_LAUNCHED",
+  "prepared_at_utc": "2026-11-04T14:15:40.123199+00:00",
+  "user_request": "Can we start from direct and apply the decoding tricks that improved lexical60k?",
+  "question": "Does direct generation benefit from the same candidate expansion and lexical selection, separating generator training from decoding/scoring effects?",
+  "direct_parent_available": {
+    "experiment_id": "NCM-069",
+    "epoch": 50,
+    "update": 70750,
+    "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-069/resume.pt",
+    "sha256": "c02fbd4ff23c7d27ef12a2dc8b1855f9606e0a665619dc347131b619b682f4b5"
+  },
+  "best_direct44_reference": {
+    "weights_available": false,
+    "saved_generation_reference": {
+      "path": "artifacts/NCM-089/input_ncm069_full400_epoch044.json",
+      "sha256": "1c002b55f8dcba9d2e759fcaaaf40c22d59b427a275c5db6c58f59fff70c68c2",
+      "generation_manifest_sha256": "9314708827660e3e9329e179c46498c84516913bc66de06a0f77a89b4a56d40b",
+      "epoch": 44,
+      "update": 62260
+    },
+    "metrics": {
+      "f1_content": 0.015223861442396916,
+      "rows_hit": 24,
+      "words_hit": 28,
+      "different_words_hit": 16
+    },
+    "policy": "Never call an epoch50 comparison an epoch44 replay. Any reconstruction of44 from retained055 requires a separate exact-lineage protocol and successful output replay."
+  },
+  "required_gate": {
+    "experiment_id": "NCM-127",
+    "job_id": 9226395,
+    "hardware": "H100/94GB hardware-matched replay",
+    "status_at_preparation": "PENDING_PRIORITY",
+    "requirement": "Exact all-condition scale0 parent-output replay. Prior five matched-row mismatch and permutation counterparts remain unresolved; no threshold waiver or new direct-held decoding before resolving it."
+  },
+  "proposed_factorial": [
+    {
+      "name": "direct4_code_repeat",
+      "change": "Four CFG candidates, code/repetition selection, exact same direct parent."
+    },
+    {
+      "name": "direct12_code_repeat",
+      "change": "Add original eight rank2/3 first-code branches relative to direct4; selector unchanged."
+    },
+    {
+      "name": "direct4_meg_lexical",
+      "change": "Same direct4 pool, add exact frozen content60k MEG-word evidence."
+    },
+    {
+      "name": "direct12_meg_lexical",
+      "change": "Same direct12 pool, add identical word evidence; completes2x2."
+    }
+  ],
+  "lexical_evidence_source": {
+    "parent": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/meg_lexical_rerank_v1/update_060000/parent.pt",
+      "sha256": "bfe91484ec135b783e2b9fa91a116f6cb101e225d78305174d5d219a29a61786",
+      "update": 60000,
+      "source_experiment_id": "NCM-124"
+    },
+    "components": "Frozen content124 conformer + bridge + content_head, applied to the same raw MEG as a parallel predictor. Do not attach the head to direct prefix features; feature spaces differ. The content NCM generator is not used in this arm.",
+    "new_training": false,
+    "label": "Direct generation plus external MEG-lexical evidence, not pure-direct model."
+  },
+  "controls": "Same input reassignment in BOTH the direct generator and lexical predictor. Matched/circular/shuffled/absent/training-mean/frequency prior plus frozen duration map. No reference-derived input, retrieval, target ADA/code or final-test use.",
+  "gates_before_new_development": "Registered scientific manifests/parent/source/data hashes and W&B identities; resolve original replay;32 training-only dual-path all-condition checkpoint replay; baseline/anchor equality; frozen parent checksums.",
+  "goals": "Strict contentF1 relative to strongest control, hit rows/tokens/types, sentence-mode collapse and adjacent repetition. Same400/71/329 scoring; no71-derived fitting/selection. Full WER/BLEU/ROUGE/BERT-control report.",
+  "new_jobs": 0,
+  "new_optimizer_updates": 0,
+  "new_wandb_entries": 0,
+  "final_test_opened": false
+}

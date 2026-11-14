@@ -1,0 +1,130 @@
+{
+  "artifact_root": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-095",
+  "baseline": "Immutable registered validation JSON artifacts from the active direct, temporal cross-attention, temporal-prefix, and pooled bilateral-5s trajectories",
+  "campaign": "unified_ncm_validation_wandb_v1",
+  "data_policy": "Read only previously generated historical-development artifacts. Target text is used only by the frozen scorer. No generation, training, selection, calibration, or prospective-test access.",
+  "experiment_id": "NCM-095",
+  "metric_schema": {
+    "axis": "epoch",
+    "panels": [
+      "validation400",
+      "validation94"
+    ],
+    "primary_alias": "validation400/content_match_f1",
+    "content_counts": [
+      "content_hit_rows",
+      "content_hit_rate",
+      "content_overlap_tokens",
+      "content_overlap_unique_words",
+      "target_content_tokens",
+      "generated_content_tokens",
+      "content_token_precision_micro",
+      "content_token_recall_micro"
+    ],
+    "collapse": [
+      "unique_output_count",
+      "unique_output_fraction",
+      "effective_modes",
+      "top1_output_fraction",
+      "top5_output_fraction",
+      "top10_output_fraction",
+      "adjacent_token_repetition_fraction",
+      "empty_output_fraction"
+    ],
+    "controls": [
+      "matched",
+      "circular",
+      "shuffled",
+      "absent",
+      "mean_prediction",
+      "frequency_prior"
+    ]
+  },
+  "no_exact_generation": true,
+  "no_training_or_generation": true,
+  "parents": {
+    "collapse_diagnostics": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/brainncm/collapse_diagnostics.py",
+      "sha256": "ed1bf507f58ac50b426b063b8762a0a523b230229b4a7c0dc603c1faf19ab081"
+    },
+    "launcher": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/sync_ncm_unified_validation_wandb.sbatch",
+      "sha256": "7169931963fe605c6ef40c7fdf9e1ee76e49dc6317771238043e9b827a9a2b1b"
+    },
+    "source_ncm055": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/experiment-manifests/NCM-055.json",
+      "sha256": "f95208ba1f6991f5b8d85adb18881308ea36b65205bdd3cce0433bd0f2fbc06d"
+    },
+    "source_ncm064": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/experiment-manifests/NCM-064.json",
+      "sha256": "f6476abbbbb1762c9c0db676397c1b5bf3134ab8e56265b68e20164b35f677d8"
+    },
+    "source_ncm069": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/experiment-manifests/NCM-069.json",
+      "sha256": "9314708827660e3e9329e179c46498c84516913bc66de06a0f77a89b4a56d40b"
+    },
+    "source_ncm075": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/experiment-manifests/NCM-075.json",
+      "sha256": "fb183fc0d098ce818287004295c1b7d2cc46c849f656f0c3e59c56633a5ae65a"
+    },
+    "source_ncm087": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/experiment-manifests/NCM-087.json",
+      "sha256": "e7e12b384e140d4d30f6177593d9c92505143c30fbe42ced09b70b61a597980d"
+    },
+    "source_ncm094": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/experiment-manifests/NCM-094.json",
+      "sha256": "12fd7b5d205098a29a4bab77ee4e7e837999443ab91579ef21de53f5bbe6e407"
+    },
+    "strict_metric": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/brainncm/strict_content_words.py",
+      "sha256": "576e7f52b475b7dbca1267616103ce8dbae5c74db35438628db291775ba3624c"
+    },
+    "uploader": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/scripts/sync_ncm_unified_validation_wandb.py",
+      "sha256": "d04c63c690c989775e67bec59d014df196f3fb09d0870a4d446be59fd508514d"
+    }
+  },
+  "principal_change": "Visualization only: publish every active trajectory under one epoch-indexed W&B schema, adding exact matched content-token totals, distinct matched content-word types, and uniform collapse diagnostics.",
+  "question": "How do all active NCM-MEG validation trajectories compare under identical content and collapse metric names?",
+  "registration_date": "2026-10-30",
+  "schema": "brainncm_experiment_v1",
+  "selection_role": "visualization_only_never_selects_stops_or_changes_training",
+  "series": [
+    "direct60k_corrected_eval",
+    "direct60k_archived_dropout",
+    "temporal_cross_attention",
+    "temporal_soft_prefix",
+    "pooled_bilateral5s"
+  ],
+  "source_policy": {
+    "direct60k_archived_dropout": "NCM-055 epochs1-42, explicitly marked invalid for deterministic-greedy claims because generation-time NCM dropout was active.",
+    "direct60k_corrected_eval": "NCM-069 deterministic eval-mode epochs43-50 only; never splice the archived dropout-active trajectory into it.",
+    "pooled_bilateral5s": "NCM-087 epochs1-2 followed only by the exact registered NCM-088 duration continuation when its controller creates that manifest.",
+    "temporal_cross_attention": "NCM-064 epochs1-2 followed by exact NCM-075 continuation epochs3-50.",
+    "temporal_soft_prefix": "NCM-094 epochs1-50."
+  },
+  "stage": "metric-visualization-only",
+  "status": "REGISTERED",
+  "sync_policy": {
+    "append_only": true,
+    "artifact_hashes_preserved": true,
+    "future_sync": "Run immediately and after active scheduler segments; dynamically admit only NCM-088 whose registered parent hash is the frozen NCM-087 manifest.",
+    "metric_names_identical_across_runs": true,
+    "step_metric": "epoch"
+  },
+  "test_lock_state": "LOCKED_UNAVAILABLE",
+  "trainable_parameter_groups": [],
+  "user_authorization": "User requests identical W&B content-match, repetition, and matched-content-word count trajectories across all active runs.",
+  "wandb": {
+    "entity": "giladland-university-of-oxford",
+    "group": "ncm095-unified-validation-trajectories",
+    "project": "Principled_BrainNCM",
+    "runs": {
+      "direct60k_archived_dropout": "ncm095-direct60k-archived-dropout",
+      "direct60k_corrected_eval": "ncm095-direct60k-corrected-eval",
+      "pooled_bilateral5s": "ncm095-pooled-bilateral5s",
+      "temporal_cross_attention": "ncm095-temporal-cross-attention",
+      "temporal_soft_prefix": "ncm095-temporal-soft-prefix"
+    }
+  }
+}

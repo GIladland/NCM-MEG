@@ -1,0 +1,281 @@
+{
+  "campaign": "sherlock_moth_indicator_v1",
+  "jobs": [
+    {
+      "arm": "interleaved",
+      "dependency": "afterany:9209426",
+      "experiment_id": "NCM-113",
+      "job_id": 9211640,
+      "stage": "smoke",
+      "target_update": null
+    },
+    {
+      "arm": "interleaved",
+      "dependency": "afterok:9211640",
+      "experiment_id": "NCM-114",
+      "job_id": 9211641,
+      "stage": "capacity4",
+      "target_update": null
+    },
+    {
+      "arm": "interleaved",
+      "dependency": "afterok:9211641",
+      "experiment_id": "NCM-115",
+      "job_id": 9211642,
+      "stage": "capacity32",
+      "target_update": null
+    },
+    {
+      "arm": "interleaved",
+      "dependency": "afterok:9211642",
+      "experiment_id": "NCM-116",
+      "job_id": 9211643,
+      "stage": "full",
+      "target_update": 5000
+    },
+    {
+      "arm": "interleaved",
+      "dependency": "afterok:9211643",
+      "experiment_id": "NCM-116",
+      "job_id": 9211644,
+      "stage": "full",
+      "target_update": 10000
+    },
+    {
+      "arm": "interleaved",
+      "dependency": "afterok:9211644",
+      "experiment_id": "NCM-116",
+      "job_id": 9211645,
+      "stage": "full",
+      "target_update": 15000
+    },
+    {
+      "arm": "interleaved",
+      "dependency": "afterok:9211645",
+      "experiment_id": "NCM-116",
+      "job_id": 9211646,
+      "stage": "full",
+      "target_update": 20000
+    },
+    {
+      "arm": "interleaved",
+      "dependency": "afterok:9211646",
+      "experiment_id": "NCM-116",
+      "job_id": 9211647,
+      "stage": "full",
+      "target_update": 25000
+    },
+    {
+      "arm": "interleaved",
+      "dependency": "afterok:9211647",
+      "experiment_id": "NCM-116",
+      "job_id": 9211648,
+      "stage": "full",
+      "target_update": 30000
+    },
+    {
+      "arm": "interleaved",
+      "dependency": "afterok:9211648",
+      "experiment_id": "NCM-116",
+      "job_id": 9211649,
+      "stage": "full",
+      "target_update": 35000
+    },
+    {
+      "arm": "interleaved",
+      "dependency": "afterok:9211649",
+      "experiment_id": "NCM-116",
+      "job_id": 9211650,
+      "stage": "full",
+      "target_update": 40000
+    },
+    {
+      "arm": "interleaved",
+      "dependency": "afterok:9211650",
+      "experiment_id": "NCM-116",
+      "job_id": 9211651,
+      "stage": "full",
+      "target_update": 45000
+    },
+    {
+      "arm": "interleaved",
+      "dependency": "afterok:9211651",
+      "experiment_id": "NCM-116",
+      "job_id": 9211652,
+      "stage": "full",
+      "target_update": 50000
+    },
+    {
+      "arm": "interleaved",
+      "dependency": "afterok:9211652",
+      "experiment_id": "NCM-116",
+      "job_id": 9211653,
+      "stage": "full",
+      "target_update": 55000
+    },
+    {
+      "arm": "interleaved",
+      "dependency": "afterok:9211653",
+      "experiment_id": "NCM-116",
+      "job_id": 9211654,
+      "stage": "full",
+      "target_update": 60000
+    },
+    {
+      "arm": "indicator",
+      "dependency": "afterany:9209412",
+      "experiment_id": "NCM-117",
+      "job_id": 9211655,
+      "stage": "smoke",
+      "target_update": null
+    },
+    {
+      "arm": "indicator",
+      "dependency": "afterok:9211655",
+      "experiment_id": "NCM-118",
+      "job_id": 9211656,
+      "stage": "capacity4",
+      "target_update": null
+    },
+    {
+      "arm": "indicator",
+      "dependency": "afterok:9211656",
+      "experiment_id": "NCM-119",
+      "job_id": 9211657,
+      "stage": "capacity32",
+      "target_update": null
+    },
+    {
+      "arm": "indicator",
+      "dependency": "afterok:9211657",
+      "experiment_id": "NCM-120",
+      "job_id": 9211658,
+      "stage": "full",
+      "target_update": 5000
+    },
+    {
+      "arm": "indicator",
+      "dependency": "afterok:9211658",
+      "experiment_id": "NCM-120",
+      "job_id": 9211659,
+      "stage": "full",
+      "target_update": 10000
+    },
+    {
+      "arm": "indicator",
+      "dependency": "afterok:9211659",
+      "experiment_id": "NCM-120",
+      "job_id": 9211660,
+      "stage": "full",
+      "target_update": 15000
+    },
+    {
+      "arm": "indicator",
+      "dependency": "afterok:9211660",
+      "experiment_id": "NCM-120",
+      "job_id": 9211661,
+      "stage": "full",
+      "target_update": 20000
+    },
+    {
+      "arm": "indicator",
+      "dependency": "afterok:9211661",
+      "experiment_id": "NCM-120",
+      "job_id": 9211662,
+      "stage": "full",
+      "target_update": 25000
+    },
+    {
+      "arm": "indicator",
+      "dependency": "afterok:9211662",
+      "experiment_id": "NCM-120",
+      "job_id": 9211663,
+      "stage": "full",
+      "target_update": 30000
+    },
+    {
+      "arm": "indicator",
+      "dependency": "afterok:9211663",
+      "experiment_id": "NCM-120",
+      "job_id": 9211664,
+      "stage": "full",
+      "target_update": 35000
+    },
+    {
+      "arm": "indicator",
+      "dependency": "afterok:9211664",
+      "experiment_id": "NCM-120",
+      "job_id": 9211665,
+      "stage": "full",
+      "target_update": 40000
+    },
+    {
+      "arm": "indicator",
+      "dependency": "afterok:9211665",
+      "experiment_id": "NCM-120",
+      "job_id": 9211666,
+      "stage": "full",
+      "target_update": 45000
+    },
+    {
+      "arm": "indicator",
+      "dependency": "afterok:9211666",
+      "experiment_id": "NCM-120",
+      "job_id": 9211667,
+      "stage": "full",
+      "target_update": 50000
+    },
+    {
+      "arm": "indicator",
+      "dependency": "afterok:9211667",
+      "experiment_id": "NCM-120",
+      "job_id": 9211668,
+      "stage": "full",
+      "target_update": 55000
+    },
+    {
+      "arm": "indicator",
+      "dependency": "afterok:9211668",
+      "experiment_id": "NCM-120",
+      "job_id": 9211669,
+      "stage": "full",
+      "target_update": 60000
+    }
+  ],
+  "manifests": {
+    "NCM-113": "41b33a8417395d17815f0eee70a27d114e70d73b7dc65367ac1d58f5906e682a",
+    "NCM-114": "6c105f562d67087104819e0fac833f034ace9ba9cdf55ef7c5ee4f2b67dabe76",
+    "NCM-115": "debb8e92b964ea8bf69733d7f270f137203ee7b7dd5ab1baa3ae837826905e36",
+    "NCM-116": "b9e0f8a9466515d7ec96d256f726f5db50fb11e6ac21dc2fd5bb7051cae58894",
+    "NCM-117": "9340be9a9afb66bd92b5aa04d15566796f61ce220a6a312f3da4ab0d8f3ad876",
+    "NCM-118": "89bb8f384ea5b9511e3c07201d4ca9da70d830900f041a58ea1ab985333874ab",
+    "NCM-119": "65f999152de8e2aab0d421babd759c57bbb3a5315d40b56a495e9960dce9ec4c",
+    "NCM-120": "c6c1f9037f6285362b258b230ece8de2ab69c0a5aec025cb3a5c09b44c0e14dd"
+  },
+  "prelaunch_revision": "prelaunch_revision.json",
+  "qos": "standard",
+  "released": true,
+  "submission_complete": true,
+  "superseded_jobs_canceled": true,
+  "superseded_unstarted_jobs": [
+    9211132,
+    9211133,
+    9211134,
+    9211135,
+    9211136,
+    9211137,
+    9211138,
+    9211139,
+    9211140,
+    9211141,
+    9211142,
+    9211143,
+    9211144,
+    9211145,
+    9211146
+  ],
+  "wandb_runs": {
+    "indicator": "ncm120-sherlock-moth-indicator-s82",
+    "interleaved": "ncm116-sherlock-moth-interleaved-s82"
+  }
+}

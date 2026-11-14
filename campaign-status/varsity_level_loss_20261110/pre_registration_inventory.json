@@ -1,0 +1,136 @@
+{
+  "NCM206_exact_parent60000": {
+    "name": "NCM206_exact_parent60000",
+    "ready": true,
+    "parent_id": 204,
+    "update": 60000,
+    "epoch_cursor": 43,
+    "cursor": {
+      "manifest_sha256": "31804f0b2c7f106d3d7dfd67aaf106e4751ddb751eba6822967e6fa3d5543752",
+      "update": 60000,
+      "epoch": 43,
+      "cursor": 4560
+    },
+    "exact_varsity_point": true,
+    "manifest": "/data/engs-pnpl/glandau/BrainNCM/experiment-manifests/NCM-204.json",
+    "manifest_sha256": "31804f0b2c7f106d3d7dfd67aaf106e4751ddb751eba6822967e6fa3d5543752",
+    "checkpoint": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-204/resume.pt",
+    "checkpoint_sha256": "349276080be6640cb761746a41ee836b5c7bec46a2e820bd1fd23267477c5a72",
+    "native_panel": "artifacts/NCM-204/held_full_400.json",
+    "native_panel_sha256": "1d5ae03d7cc3a255b4d6ed3e02ff8d0a3a1cfb126779576d230aba15a132d301",
+    "lineage_audit": {
+      "status": "PASSED",
+      "experiment_id": "NCM-204",
+      "manifest_sha256": "31804f0b2c7f106d3d7dfd67aaf106e4751ddb751eba6822967e6fa3d5543752",
+      "train_rows": 11315,
+      "development_rows": 400,
+      "normalization_training_recordings": 105,
+      "row_group_and_canonical_recording_overlap": 0,
+      "foreign_fitted_initializers": [],
+      "public_pretraining_text_exposure": "UNKNOWN",
+      "final_test_opened": false,
+      "distinct_training_raw_paths": 105,
+      "distinct_development_raw_paths": 3
+    }
+  },
+  "NCM192_retained60000": {
+    "name": "NCM192_retained60000",
+    "ready": true,
+    "parent_id": 192,
+    "update": 60000,
+    "epoch_cursor": 43,
+    "cursor": {
+      "manifest_sha256": "279d93894b458708aa4387eccdf9ba52f7db568310e980469119cce7b21fe4ff",
+      "update": 60000,
+      "epoch": 43,
+      "cursor": 4560
+    },
+    "exact_varsity_point": false,
+    "manifest": "/data/engs-pnpl/glandau/BrainNCM/experiment-manifests/NCM-192.json",
+    "manifest_sha256": "279d93894b458708aa4387eccdf9ba52f7db568310e980469119cce7b21fe4ff",
+    "checkpoint": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-192/resume.pt",
+    "checkpoint_sha256": "34840c04bf752faaea77b00c561c61537980befdad1efcd7b302ef93eeb31cbd",
+    "native_panel": "artifacts/NCM-192/held_full_400.json",
+    "native_panel_sha256": "8c17d3ba8f5b40ec8c7ad75565d832ef7e1f938504074a9feec1f017b39f5027",
+    "lineage_audit": {
+      "status": "PASSED",
+      "experiment_id": "NCM-192",
+      "manifest_sha256": "279d93894b458708aa4387eccdf9ba52f7db568310e980469119cce7b21fe4ff",
+      "train_rows": 11315,
+      "development_rows": 400,
+      "normalization_training_recordings": 105,
+      "row_group_and_canonical_recording_overlap": 0,
+      "foreign_fitted_initializers": [],
+      "public_pretraining_text_exposure": "UNKNOWN",
+      "final_test_opened": false,
+      "distinct_training_raw_paths": 105,
+      "distinct_development_raw_paths": 3
+    }
+  },
+  "NCM205_retained_epoch60": {
+    "name": "NCM205_retained_epoch60",
+    "ready": true,
+    "parent_id": 205,
+    "update": 84900,
+    "epoch_cursor": 60,
+    "cursor": {
+      "manifest_sha256": "bda380cc12cb814591e4cb6539e7c46234a7377b42048c30bf73928568080f87",
+      "update": 84900,
+      "epoch": 60,
+      "cursor": 0
+    },
+    "exact_varsity_point": false,
+    "manifest": "/data/engs-pnpl/glandau/BrainNCM/experiment-manifests/NCM-205.json",
+    "manifest_sha256": "bda380cc12cb814591e4cb6539e7c46234a7377b42048c30bf73928568080f87",
+    "checkpoint": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-205/resume.pt",
+    "checkpoint_sha256": "5c6196889d2bbbc54510ef8712f2bface0d46c749bb0ac09c0e63a58783af734",
+    "native_panel": "artifacts/NCM-205/held_full_400.json",
+    "native_panel_sha256": "064a7cbd5c4418339d880124b75b227c2ae9df733e22303539ec638f1a56820f",
+    "lineage_audit": {
+      "status": "PASSED",
+      "experiment_id": "NCM-204",
+      "manifest_sha256": "31804f0b2c7f106d3d7dfd67aaf106e4751ddb751eba6822967e6fa3d5543752",
+      "train_rows": 11315,
+      "development_rows": 400,
+      "normalization_training_recordings": 105,
+      "row_group_and_canonical_recording_overlap": 0,
+      "foreign_fitted_initializers": [],
+      "public_pretraining_text_exposure": "UNKNOWN",
+      "final_test_opened": false,
+      "distinct_training_raw_paths": 105,
+      "distinct_development_raw_paths": 3
+    }
+  },
+  "ordered768_retained60000": {
+    "name": "ordered768_retained60000",
+    "ready": false,
+    "required_update": 60000,
+    "observed_cursor": {
+      "manifest_sha256": "113916e537ecaaf1754dc0d5b53b5dc874196e0001d2705ad29d3b83216a82eb",
+      "update": 58500,
+      "epoch": 42,
+      "cursor": 3880
+    },
+    "lineage_audit": {
+      "status": "PASSED",
+      "experiment_id": "NCM-237",
+      "manifest_sha256": "113916e537ecaaf1754dc0d5b53b5dc874196e0001d2705ad29d3b83216a82eb",
+      "train_rows": 11315,
+      "development_rows": 400,
+      "normalization_training_recordings": 105,
+      "row_group_and_canonical_recording_overlap": 0,
+      "foreign_fitted_initializers": [],
+      "public_pretraining_text_exposure": "UNKNOWN",
+      "final_test_opened": false,
+      "distinct_training_raw_paths": 105,
+      "distinct_development_raw_paths": 3,
+      "architecture": {
+        "mode": "ordered",
+        "side_width": 768
+      },
+      "cached_MEG_derivatives_loaded": [],
+      "fresh_semantic_branch": true,
+      "both_generation_branches_MEG_only": true
+    }
+  }
+}

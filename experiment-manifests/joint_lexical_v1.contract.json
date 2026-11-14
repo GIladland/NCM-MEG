@@ -1,0 +1,133 @@
+{
+  "registered_at_utc": "2026-11-04T23:33:01.881029+00:00",
+  "authorization": "User requests experiments to beat content words, all words, and collapse in the same run; go.",
+  "arms": {
+    "clean_content": {
+      "experiments": [
+        "NCM-189",
+        "NCM-190",
+        "NCM-191",
+        "NCM-192"
+      ],
+      "baseline": "NCM124 recipe with contaminated initialization removed; historical numbers are descriptive only.",
+      "principal_change": "Released-XSum initialization, fresh bridge and conformer, purged training text: new adaptation reference, no inherited local fitted weights.",
+      "objective": {
+        "strict_word_weight": 0.2,
+        "all_word_weight": 0.0,
+        "margin_weight": 0.0,
+        "margin_nll_gap": 0.2
+      }
+    },
+    "balanced_words": {
+      "experiments": [
+        "NCM-193",
+        "NCM-194",
+        "NCM-195",
+        "NCM-196"
+      ],
+      "baseline": "NCM192 clean content reference",
+      "principal_change": "Add weight.10 balanced all-word presence supervision to the same strict-word/code/semantic objective.",
+      "objective": {
+        "strict_word_weight": 0.2,
+        "all_word_weight": 0.1,
+        "margin_weight": 0.0,
+        "margin_nll_gap": 0.2
+      }
+    },
+    "balanced_margin": {
+      "experiments": [
+        "NCM-197",
+        "NCM-198",
+        "NCM-199",
+        "NCM-200"
+      ],
+      "baseline": "NCM196 balanced all/strict-word arm",
+      "principal_change": "Add weight.10 teacher-forced correct-versus-shifted-MEG NLL margin with fixed.20 gap; same dual-word objective.",
+      "objective": {
+        "strict_word_weight": 0.2,
+        "all_word_weight": 0.1,
+        "margin_weight": 0.1,
+        "margin_nll_gap": 0.2
+      }
+    }
+  },
+  "initialization": {
+    "ncm_vq": "Released XSum matching generator/tokenizer pair only; pinned original release bytes.",
+    "conformer_bridge": "Fresh parameter seed82 every stage; no fitted local checkpoint.",
+    "strict_head": "Fresh local CPU seed10082; global model RNG unchanged.",
+    "all_word_head": "Fresh local CPU seed10083 when enabled; same strict-head initialization.",
+    "public_pretraining_sherlock_exposure": "UNKNOWN; adaptation exclusions do not establish absence from public pretraining."
+  },
+  "optimizer": {
+    "batch_size": 8,
+    "bridge_learning_rate": 0.0003,
+    "condition_dropout": 0.1,
+    "conformer_learning_rate": 0.0001,
+    "contrastive_temperature": 0.07,
+    "eval_batch_size": 16,
+    "gradient_clip_norm": 1.0,
+    "minimum_lr_ratio": 0.1,
+    "name": "AdamW",
+    "ncm_learning_rate": 1e-05,
+    "num_workers": 4,
+    "schedule": "cosine",
+    "semantic_contrastive_weight": 2.0,
+    "semantic_cosine_weight": 3.0,
+    "weight_decay": 0.01
+  },
+  "data_audit": "NCM-188",
+  "data_audit_sha256": "4cc0d1af6b51a635cfd5ac2c564bb9bef0367a826ae666577e395feb019fdd21",
+  "text_boundary_detail": "NCM188 finds0 exact or >=.8 fivegram-Jaccard near duplicates, hence removes0 rows. Earlier24-row shared-fivegram diagnostic uses a different, weaker overlap definition; no claim that every phrase is disjoint.",
+  "gates": {
+    "smoke_updates": 2,
+    "capacity4_updates": 5000,
+    "capacity4_f1_min": 0.8,
+    "capacity4_margin_min": 0.5,
+    "capacity32_updates": 10000,
+    "capacity32_f1_min": 0.5,
+    "capacity32_margin_min": 0.25,
+    "full_updates": 60000,
+    "independent_restart_each_stage": true,
+    "capacity_entire_panel_per_update": true,
+    "microbatch_max": 8
+  },
+  "formal_primary": "Generated strict content F1 relative to strongest registered control. Existing scientific gates remain unchanged; no final test authorized.",
+  "joint_descriptive_challenge": {
+    "all_word_f1_gt": 0.08974706935072102,
+    "strict_content_f1_gt": 0.023220598845598843,
+    "unique_outputs_min": 277,
+    "adjacent_repeat_fraction_max": 0.01,
+    "effective_modes_min": 200.2101735544143,
+    "top1_fraction_max": 0.0475,
+    "empty_fraction_max": 0.0,
+    "same_completed_epoch_required": true
+  },
+  "challenge_source": "artifacts/NCM-186/result.json",
+  "challenge_source_sha256": "65eaee98467ffa657f850a57238ebb446a729f3ae76102c98a074b5356f52109",
+  "controls": [
+    "matched",
+    "within_recording_circular",
+    "within_recording_shuffled",
+    "absent",
+    "train_prediction_mean",
+    "frequency_prior",
+    "duration_matched_on_frozen_NCM172_mapping"
+  ],
+  "reporting": "Both row-macro F1s, every control and paired uplift, counts/types/WER, unique outputs/effective modes/top-mode/repetition/empties; joint wins at same completed epoch only.",
+  "wandb": "No audit, smoke or capacity entries. One actual full-training entry per arm, stable across12 exact-state allocations. Every complete epoch on identical400; no partial points.",
+  "execution": {
+    "new_serial_gpu_lanes": 1,
+    "campaign_gpu_cap": 4,
+    "max_infrastructure_retries_per_allocation": 1,
+    "retry_states": [
+      "TIMEOUT",
+      "NODE_FAIL",
+      "PREEMPTED",
+      "BOOT_FAIL"
+    ],
+    "no_retry_scientific_or_implementation_failure": true,
+    "previous_budgets_unchanged": true
+  },
+  "evidence": "Adaptation-disjoint but extensively development-exposed400; public pretraining text exposure unknown. Historical contaminated points are descriptive challenges, not clean causal comparators.",
+  "final_test_opened": false
+}

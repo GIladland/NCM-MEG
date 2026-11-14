@@ -1,0 +1,66 @@
+{
+  "analysis": "Report feature summaries and recording-conditioned midrank differences;5000 within-recording label permutations preserving71-set counts, seed82. Descriptive only; no causal/bad-signal claim.",
+  "artifact_root": "/Users/gilad/Desktop/Projects/BrainNCM/artifacts/NCM-157",
+  "completion_gate": "Exactly400 metadata rows align by recording/target; all frozen summaries reconcile; all features and original controls preserved; HTML and JSON report.",
+  "controls": [
+    "matched",
+    "circular",
+    "shuffled",
+    "absent",
+    "mean_prediction",
+    "frequency_prior"
+  ],
+  "data_fingerprint": "fed62e6d2e13a75dfaf05e897c8e9fdc6840646f5f7c54bde5269bddc3d1634f",
+  "experiment_id": "NCM-157",
+  "features": [
+    "duration_seconds",
+    "padding_fraction",
+    "voiced_fraction_of_window"
+  ],
+  "final_test_opened": false,
+  "lineage": [
+    "NCM-138",
+    "NCM-139 fixed30000",
+    "NCM-140 frozen cutoff",
+    "NCM-141 training probe"
+  ],
+  "no_exact_generation": true,
+  "optimizer": {
+    "optimizer_updates": 0
+  },
+  "parents": {
+    "raw_signals_manifest": {
+      "path": "/data/engs-pnpl/glandau/elf-cache/pbd001_simple_sentence_meg2sem_20261018/signals.json",
+      "required_now": true,
+      "sha256": "f468cf391250d9b797505d0357c55b9c8f5d06423e87b2ea39fce2b4b7c9f8be"
+    },
+    "raw_validation_indices": {
+      "path": "/data/engs-pnpl/glandau/elf-cache/pbd001_simple_sentence_meg2sem_20261018/validation_indices.npy",
+      "required_now": true,
+      "sha256": "8532e9df02c862af231adac067f729dd4ec5c489ab0ec1972bb944e7d8581beb"
+    }
+  },
+  "population": "Identical400 development-exposed rows; frozen71 versus other329; training512 summarized separately.",
+  "primary_metric": "Original strict content F1 minus strongest registered control unchanged; metadata association is diagnostic only.",
+  "principal_change": "Metadata/scorer-only diagnosis; no change to any model, conditioning, training, decoding or selection.",
+  "question": "Do cached window duration/padding/voiced-span metadata distinguish the already frozen71 persistent collapse rows, conditional on recording?",
+  "registration_date": "2026-11-02T23:01:35.575439+00:00",
+  "schema": "brainncm_experiment_v1",
+  "selection_rule": "Never fit from development IDs/references; no dropping rows, sampler weights, target prompts, generation or model selection.",
+  "sources": {
+    "artifacts/NCM-138/result.json": "fed62e6d2e13a75dfaf05e897c8e9fdc6840646f5f7c54bde5269bddc3d1634f",
+    "artifacts/NCM-139/update_030000/result.json": "0d5b6ee3e7d38217c87700818611fe0d36f4075442c923c2c671fd2780db1f17",
+    "artifacts/NCM-140/result.json": "5e43fb655432c94b4c5932cfeaba69b4f6020a3a0d162d903055f367cb66236b",
+    "artifacts/NCM-141/result.json": "e996bf8f3cda6b552bc2e1eb9121a880932607c0da00e55231e2d6faa1e049a5",
+    "scripts/analyze_persistent_meg_windows.py": "9d964f1c1c4db89fb6ea3c691dc0b65a16cc648d145021027ee319be0eee85d6"
+  },
+  "stage": "metadata-only-frozen-collapse-followup",
+  "status": "REGISTERED",
+  "test_lock_state": "LOCKED_UNAVAILABLE",
+  "trainable_parameters": [],
+  "user_authorization": "User asks whether specific MEGs consistently collapse and what to do about them.",
+  "wandb": {
+    "entry_role": "disabled",
+    "reason": "Offline diagnostic; existing one-entry-per-experiment identities remain unchanged."
+  }
+}

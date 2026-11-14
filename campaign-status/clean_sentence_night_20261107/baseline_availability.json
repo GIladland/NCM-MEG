@@ -1,0 +1,532 @@
+{
+  "checkpoint_update": 60000,
+  "completed_epochs": 42,
+  "current_epoch": 43,
+  "rows": 400,
+  "development_exposed": true,
+  "final_test_opened": false,
+  "baseline_sha256": "51f2f3b8725545cd75f9481b76fe4f475d55c16d3080ef01c55c76fd4661bda1",
+  "NCM-206": {
+    "matched": {
+      "bleu1_sentence": 0.0674536410726198,
+      "rouge1_precision": 0.08606150997695121,
+      "rouge1_recall": 0.07677077348391198,
+      "rouge1_f1": 0.07914945231097298,
+      "f1_words": 0.0789689468945081,
+      "f1_content": 0.016032793595293596,
+      "rows": 400,
+      "bleu1_corpus": 0.08079114383505946,
+      "rows_hit": 23,
+      "words_hit": 23,
+      "different_words_hit": 11,
+      "wer": 1.07103100980652,
+      "generated_words": 3648,
+      "reference_words": 3773,
+      "collapse": {
+        "rows": 400,
+        "unique_outputs": 254,
+        "unique_output_fraction": 0.635,
+        "effective_modes": 137.39218481737603,
+        "top1_fraction": 0.1175,
+        "top5_fraction": 0.2775,
+        "top10_fraction": 0.32,
+        "top100_fraction": 0.615,
+        "adjacent_repeat_row_fraction": 0.0175,
+        "empty_fraction": 0.0,
+        "most_common": [
+          [
+            "It is very clear",
+            47
+          ],
+          [
+            "That is very clear",
+            27
+          ],
+          [
+            "It is very clear Holmes",
+            21
+          ],
+          [
+            "It is clear said Holmes",
+            10
+          ],
+          [
+            "It is a very strong and very can as you can see you",
+            6
+          ],
+          [
+            "There was no kind of doubt and it is to my mind",
+            4
+          ],
+          [
+            "There was no danger risk",
+            4
+          ],
+          [
+            "That is very said Holmes",
+            3
+          ],
+          [
+            "There was no danger risk.",
+            3
+          ],
+          [
+            "Holmes shrugged his eyes and deep arms upon to his knees",
+            3
+          ]
+        ]
+      },
+      "distinct_generated_words": 400,
+      "distinct_generated_content_words": 322,
+      "correct_content_overlap_counts": {
+        "said": 2,
+        "handed": 1,
+        "clear": 1,
+        "sherlock": 1,
+        "holmes": 10,
+        "know": 1,
+        "end": 2,
+        "thin": 1,
+        "see": 2,
+        "way": 1,
+        "doubt": 1
+      },
+      "correct_all_word_tokens": 305,
+      "distinct_correct_all_word_types": 36,
+      "matched_minus_this_control": {
+        "f1_content": 0.0,
+        "f1_words": 0.0
+      }
+    },
+    "circular": {
+      "bleu1_sentence": 0.05168837277858868,
+      "rouge1_precision": 0.07074067456236569,
+      "rouge1_recall": 0.06852748735827298,
+      "rouge1_f1": 0.0649619511865578,
+      "f1_words": 0.06449474413291605,
+      "f1_content": 0.006275668775668775,
+      "rows": 400,
+      "bleu1_corpus": 0.06860625001075542,
+      "rows_hit": 8,
+      "words_hit": 8,
+      "different_words_hit": 5,
+      "wer": 1.1547839915186855,
+      "generated_words": 3648,
+      "reference_words": 3773,
+      "collapse": {
+        "rows": 400,
+        "unique_outputs": 254,
+        "unique_output_fraction": 0.635,
+        "effective_modes": 137.3921848173759,
+        "top1_fraction": 0.1175,
+        "top5_fraction": 0.2775,
+        "top10_fraction": 0.32,
+        "top100_fraction": 0.615,
+        "adjacent_repeat_row_fraction": 0.0175,
+        "empty_fraction": 0.0,
+        "most_common": [
+          [
+            "It is very clear",
+            47
+          ],
+          [
+            "That is very clear",
+            27
+          ],
+          [
+            "It is very clear Holmes",
+            21
+          ],
+          [
+            "It is clear said Holmes",
+            10
+          ],
+          [
+            "It is a very strong and very can as you can see you",
+            6
+          ],
+          [
+            "There was no kind of doubt and it is to my mind",
+            4
+          ],
+          [
+            "There was no danger risk",
+            4
+          ],
+          [
+            "That is very said Holmes",
+            3
+          ],
+          [
+            "There was no danger risk.",
+            3
+          ],
+          [
+            "Holmes shrugged his eyes and deep arms upon to his knees",
+            3
+          ]
+        ]
+      },
+      "distinct_generated_words": 400,
+      "distinct_generated_content_words": 322,
+      "correct_content_overlap_counts": {
+        "clear": 1,
+        "quick": 1,
+        "opened": 1,
+        "holmes": 4,
+        "see": 1
+      },
+      "correct_all_word_tokens": 259,
+      "distinct_correct_all_word_types": 33,
+      "matched_minus_this_control": {
+        "f1_content": 0.009757124819624822,
+        "f1_words": 0.014474202761592059
+      }
+    },
+    "shuffled": {
+      "bleu1_sentence": 0.04959174141899489,
+      "rouge1_precision": 0.07311537278081391,
+      "rouge1_recall": 0.06779785963735266,
+      "rouge1_f1": 0.06495895906615687,
+      "f1_words": 0.06464395822438095,
+      "f1_content": 0.005989267676767677,
+      "rows": 400,
+      "bleu1_corpus": 0.06887113900693594,
+      "rows_hit": 9,
+      "words_hit": 10,
+      "different_words_hit": 7,
+      "wer": 1.1868539623641665,
+      "generated_words": 3648,
+      "reference_words": 3773,
+      "collapse": {
+        "rows": 400,
+        "unique_outputs": 254,
+        "unique_output_fraction": 0.635,
+        "effective_modes": 137.39218481737603,
+        "top1_fraction": 0.1175,
+        "top5_fraction": 0.2775,
+        "top10_fraction": 0.32,
+        "top100_fraction": 0.615,
+        "adjacent_repeat_row_fraction": 0.0175,
+        "empty_fraction": 0.0,
+        "most_common": [
+          [
+            "It is very clear",
+            47
+          ],
+          [
+            "That is very clear",
+            27
+          ],
+          [
+            "It is very clear Holmes",
+            21
+          ],
+          [
+            "It is clear said Holmes",
+            10
+          ],
+          [
+            "It is a very strong and very can as you can see you",
+            6
+          ],
+          [
+            "There was no kind of doubt and it is to my mind",
+            4
+          ],
+          [
+            "There was no danger risk",
+            4
+          ],
+          [
+            "Holmes shrugged his eyes and deep arms upon to his knees",
+            3
+          ],
+          [
+            "There was no danger risk.",
+            3
+          ],
+          [
+            "That is very said Holmes",
+            3
+          ]
+        ]
+      },
+      "distinct_generated_words": 400,
+      "distinct_generated_content_words": 322,
+      "correct_content_overlap_counts": {
+        "holmes": 3,
+        "clear": 1,
+        "said": 1,
+        "see": 2,
+        "opened": 1,
+        "way": 1,
+        "long": 1
+      },
+      "correct_all_word_tokens": 260,
+      "distinct_correct_all_word_types": 35,
+      "matched_minus_this_control": {
+        "f1_content": 0.01004352591852592,
+        "f1_words": 0.014324988670127159
+      }
+    },
+    "absent": {
+      "bleu1_sentence": 0.0618365708761365,
+      "rouge1_precision": 0.0668749999999999,
+      "rouge1_recall": 0.08860627458411914,
+      "rouge1_f1": 0.07350307129899282,
+      "f1_words": 0.07341642962625562,
+      "f1_content": 0.0015476190476190477,
+      "rows": 400,
+      "bleu1_corpus": 0.06666666666666667,
+      "rows_hit": 2,
+      "words_hit": 2,
+      "different_words_hit": 2,
+      "wer": 1.3034720381659157,
+      "generated_words": 4800,
+      "reference_words": 3773,
+      "collapse": {
+        "rows": 400,
+        "unique_outputs": 1,
+        "unique_output_fraction": 0.0025,
+        "effective_modes": 1.0,
+        "top1_fraction": 1.0,
+        "top5_fraction": 1.0,
+        "top10_fraction": 1.0,
+        "top100_fraction": 1.0,
+        "adjacent_repeat_row_fraction": 0.0,
+        "empty_fraction": 0.0,
+        "most_common": [
+          [
+            "It is very simple well and is very best to my lawyer",
+            400
+          ]
+        ]
+      },
+      "distinct_generated_words": 10,
+      "distinct_generated_content_words": 3,
+      "correct_content_overlap_counts": {
+        "best": 1,
+        "simple": 1
+      },
+      "correct_all_word_tokens": 320,
+      "distinct_correct_all_word_types": 9,
+      "matched_minus_this_control": {
+        "f1_content": 0.014485174547674548,
+        "f1_words": 0.005552517268252483
+      }
+    },
+    "mean_prediction": {
+      "bleu1_sentence": 0.0686221019698724,
+      "rouge1_precision": 0.075625,
+      "rouge1_recall": 0.09440237554198476,
+      "rouge1_f1": 0.08109081563693359,
+      "f1_words": 0.08049554623729006,
+      "f1_content": 0.006201950826950828,
+      "rows": 400,
+      "bleu1_corpus": 0.075,
+      "rows_hit": 11,
+      "words_hit": 11,
+      "different_words_hit": 1,
+      "wer": 1.3085078187119004,
+      "generated_words": 4800,
+      "reference_words": 3773,
+      "collapse": {
+        "rows": 400,
+        "unique_outputs": 1,
+        "unique_output_fraction": 0.0025,
+        "effective_modes": 1.0,
+        "top1_fraction": 1.0,
+        "top5_fraction": 1.0,
+        "top10_fraction": 1.0,
+        "top100_fraction": 1.0,
+        "adjacent_repeat_row_fraction": 0.0,
+        "empty_fraction": 0.0,
+        "most_common": [
+          [
+            "It was a very strong powerful door and I and my client",
+            400
+          ]
+        ]
+      },
+      "distinct_generated_words": 11,
+      "distinct_generated_content_words": 4,
+      "correct_content_overlap_counts": {
+        "door": 11
+      },
+      "correct_all_word_tokens": 360,
+      "distinct_correct_all_word_types": 8,
+      "matched_minus_this_control": {
+        "f1_content": 0.009830842768342767,
+        "f1_words": -0.001526599342781959
+      }
+    },
+    "frequency_prior": {
+      "bleu1_sentence": 0.015272332277490065,
+      "rouge1_precision": 0.0475,
+      "rouge1_recall": 0.022114995706907482,
+      "rouge1_f1": 0.0293356711958492,
+      "f1_words": 0.028031966786223737,
+      "f1_content": 0.04134955322455322,
+      "rows": 400,
+      "bleu1_corpus": 0.011410696988832595,
+      "rows_hit": 64,
+      "words_hit": 71,
+      "different_words_hit": 4,
+      "wer": 0.9893983567452955,
+      "generated_words": 1600,
+      "reference_words": 3773,
+      "collapse": {
+        "rows": 400,
+        "unique_outputs": 1,
+        "unique_output_fraction": 0.0025,
+        "effective_modes": 1.0,
+        "top1_fraction": 1.0,
+        "top5_fraction": 1.0,
+        "top10_fraction": 1.0,
+        "top100_fraction": 1.0,
+        "adjacent_repeat_row_fraction": 0.0,
+        "empty_fraction": 0.0,
+        "most_common": [
+          [
+            "holmes said one man",
+            400
+          ]
+        ]
+      },
+      "distinct_generated_words": 4,
+      "distinct_generated_content_words": 4,
+      "correct_content_overlap_counts": {
+        "holmes": 28,
+        "said": 13,
+        "one": 13,
+        "man": 17
+      },
+      "correct_all_word_tokens": 71,
+      "distinct_correct_all_word_types": 4,
+      "matched_minus_this_control": {
+        "f1_content": -0.025316759629259625,
+        "f1_words": 0.05093698010828437
+      }
+    },
+    "duration_matched": {
+      "bleu1_sentence": 0.06116727502849264,
+      "rouge1_precision": 0.07599201003245114,
+      "rouge1_recall": 0.06978640362260713,
+      "rouge1_f1": 0.07103291478285287,
+      "f1_words": 0.07106514835905331,
+      "f1_content": 0.007944826007326006,
+      "rows": 400,
+      "bleu1_corpus": 0.07443380792672691,
+      "rows_hit": 11,
+      "words_hit": 11,
+      "different_words_hit": 5,
+      "wer": 1.0829578584680626,
+      "generated_words": 3648,
+      "reference_words": 3773,
+      "collapse": {
+        "rows": 400,
+        "unique_outputs": 254,
+        "unique_output_fraction": 0.635,
+        "effective_modes": 137.3921848173759,
+        "top1_fraction": 0.1175,
+        "top5_fraction": 0.2775,
+        "top10_fraction": 0.32,
+        "top100_fraction": 0.615,
+        "adjacent_repeat_row_fraction": 0.0175,
+        "empty_fraction": 0.0,
+        "most_common": [
+          [
+            "It is very clear",
+            47
+          ],
+          [
+            "That is very clear",
+            27
+          ],
+          [
+            "It is very clear Holmes",
+            21
+          ],
+          [
+            "It is clear said Holmes",
+            10
+          ],
+          [
+            "It is a very strong and very can as you can see you",
+            6
+          ],
+          [
+            "There was no danger risk",
+            4
+          ],
+          [
+            "There was no kind of doubt and it is to my mind",
+            4
+          ],
+          [
+            "There was no danger risk.",
+            3
+          ],
+          [
+            "That is very said Holmes",
+            3
+          ],
+          [
+            "Holmes shrugged his eyes and deep arms upon to his knees",
+            3
+          ]
+        ]
+      },
+      "distinct_generated_words": 400,
+      "distinct_generated_content_words": 322,
+      "correct_content_overlap_counts": {
+        "holmes": 6,
+        "clear": 1,
+        "sherlock": 2,
+        "end": 1,
+        "door": 1
+      },
+      "correct_all_word_tokens": 281,
+      "distinct_correct_all_word_types": 32,
+      "matched_minus_this_control": {
+        "f1_content": 0.00808796758796759,
+        "f1_words": 0.007903798535454795
+      }
+    }
+  },
+  "baseline_pool_availability": {
+    "scorer_only_not_a_generation_or_selection_method": true,
+    "candidate_count": 12,
+    "conditions": {
+      "matched": {
+        "rows_with_any_candidate_content_hit": 43,
+        "union_distinct_correct_content_types": 22,
+        "reference_oracle_max_f1_NOT_MODEL_PERFORMANCE": 0.029773254523254536
+      },
+      "circular": {
+        "rows_with_any_candidate_content_hit": 23,
+        "union_distinct_correct_content_types": 15,
+        "reference_oracle_max_f1_NOT_MODEL_PERFORMANCE": 0.016315712065712064
+      },
+      "shuffled": {
+        "rows_with_any_candidate_content_hit": 44,
+        "union_distinct_correct_content_types": 22,
+        "reference_oracle_max_f1_NOT_MODEL_PERFORMANCE": 0.03243890831390833
+      },
+      "absent": {
+        "rows_with_any_candidate_content_hit": 27,
+        "union_distinct_correct_content_types": 7,
+        "reference_oracle_max_f1_NOT_MODEL_PERFORMANCE": 0.01938479575979576
+      },
+      "mean_prediction": {
+        "rows_with_any_candidate_content_hit": 14,
+        "union_distinct_correct_content_types": 4,
+        "reference_oracle_max_f1_NOT_MODEL_PERFORMANCE": 0.008255522255522254
+      }
+    }
+  },
+  "frequency_prior_role": "lexical_reference_only",
+  "arms": {},
+  "conclusion_policy": "Report all tradeoffs; no statistical significance or formal promotion claim."
+}

@@ -1,0 +1,11 @@
+{
+  "candidate": "NCM-137 lexical reranking at NCM124 update30000",
+  "user_designated": "One of the best development candidates, 2026-11-02",
+  "retain_checkpoint_path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/meg_lexical_rerank_v1/update_030000/parent.pt",
+  "retain_checkpoint_sha256": "3565f2ed16c7d7760fbbd92e4bd98068513809a6720a7d5ea7c74aa6cdadb784",
+  "retain_generations": "artifacts/NCM-137/update_030000/",
+  "retain_all_candidate_pools": "artifacts/meg_lexical_rerank_v1/update_030000/paired_decoding/",
+  "keep_for_baseline_comparison": true,
+  "joint_direct_win_claimed": false,
+  "formal_scientific_pass": false
+}

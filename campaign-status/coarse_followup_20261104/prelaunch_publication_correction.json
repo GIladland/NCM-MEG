@@ -1,0 +1,7 @@
+{
+  "registered_at_utc": "2026-11-04T07:31:32.365122+00:00",
+  "status": "PRELAUNCH_NO_JOBS_SUBMITTED",
+  "change": "Use the existing validation400/f1_all_words key when adding completed semantic summaries; no new wordF1 alias. Numeric/scientific recipe unchanged.",
+  "originals": "prelaunch_publication_v1/",
+  "new180_manifest_sha256": "5d4fd18e9308b3576be3404da2e31a77b9021df727834bec374af59e6dc57b7e"
+}

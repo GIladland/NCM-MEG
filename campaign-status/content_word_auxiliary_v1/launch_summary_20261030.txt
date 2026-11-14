@@ -1,0 +1,44 @@
+Verified at2026-10-30 17:44 UTC /19:44 Asia/Jerusalem.
+
+User request: recover blocked runs, prioritize both MOTH arms, compare strict
+content F1/hit rows/matched words/collapse against direct epoch44, and start one
+new content/anti-collapse-loss experiment with clear one-entry W&B trajectories.
+
+Recovery:
+- NCM-113 plain interleaving retry9216452 COMPLETED; SMOKE_PASSED; identical
+  checkpoint replay. Capacity4 job9211641 RUNNING at12m35s.
+- NCM-117 dataset-indicator retry9216453 COMPLETED; SMOKE_PASSED; identical
+  checkpoint replay. Capacity4 job9211656 RUNNING at8m35s.
+- Original failed attempts, logs and all original scientific hashes preserved.
+- Margin/context continuations9209410/9209417 are reconnected and pending their
+  existing lane prerequisites. Their full optimizer/RNG resume states remain.
+
+New objective:
+- NCM-121--124: Sherlock-only weight.20 balanced strict-word presence loss from
+  the MEG prefix, using4454 training-only vocabulary words. The auxiliary head
+  never enters generation. Fresh seed82 conformer; fixed NCM-034 bridge/NCM.
+- Real-model smoke9216599 COMPLETED/SMOKE_PASSED, identical replay, finite
+  nonzero content-head first gradient1.3447757876.
+- Independent4-row5000-update and32-row10000-update gates; fixed60000-update full
+  path in twelve segments. All15 jobs released; own-arm gates remain afterok.
+- Existing two campaign GPU lanes, standard QoS, MOTH fitting/first full segment
+  take precedence. No extra sweep, seed, data balancing or protected-panel use.
+- Twelve focused local tests and synthetic CPU checks passed; worker repeated
+  preflight/checks before the successful real-model smoke.
+
+View:
+https://forge.coreweave.com/wandb/giladland-university-of-oxford/Principled_BrainNCM/reports/MOTH-and-content-word-loss-vs-direct-epoch44-Sherlock400--VmlldzoxODIxMDQyNg
+- Exactly four selected entries: existing fixed direct reference, plain MOTH,
+  indicator MOTH, and content-word loss. No duplicate experiment entry created.
+- Ten native live metric panels, epoch axis, no smoothing or seed aggregation.
+- Fixed baseline400 namespace preserves the original direct trajectory. All50
+  reference points across35 metrics checked against the immutable epoch44 file.
+- SDK-generated Forge URL omitted /wandb/; the above link was opened through
+  the actual project Reports list and browser-verified, including collapse panels.
+- Report publication failures were operational only (login memory; optional SDK
+  home-cache quota). Reference recovery deduplicated epochs; final verification
+  used the original read-only SDK. History and scientific metrics were preserved.
+
+No new400-row arm outcome exists yet. These rows are development-exposed.
+All six controls and the strongest-control margin remain binding. No final test
+or MOTH val/test data opened. At the final check122GiB was available on /data.

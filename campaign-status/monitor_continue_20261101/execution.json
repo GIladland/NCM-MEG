@@ -1,0 +1,58 @@
+{
+  "authorization": "2026-11-01 user: monitor and continue",
+  "monitor_job": 9224252,
+  "monitor_mode": "read-only scheduler/artifact snapshots with initial read-only W&B history audit",
+  "observations": 60,
+  "interval_seconds": 600,
+  "gpu_count": 0,
+  "monitor_state_verified": "RUNNING",
+  "first_wandb_audit": {
+    "margin_epoch": 43,
+    "plain_moth_epoch": 28,
+    "indicator_moth_epoch": 28,
+    "all_latest_saved_epochs_found": true,
+    "metric_discrepancies": 0
+  },
+  "continuations": {
+    "content_capacity32": {
+      "job_id": 9224116,
+      "from_update": 9648,
+      "target_update": 10000,
+      "next_job": 9216602
+    },
+    "new_loss_pair": {
+      "first_job_id": 9224117,
+      "last_job_id": 9224146,
+      "lane_after_job": 9211654,
+      "submission_receipt": "campaign-status/soft_prefix_loss_pair_v1/submission_20261101.json"
+    },
+    "cfg_replay_audit": {
+      "job_id": 9224151,
+      "lane_after_job": 9211669,
+      "exact_scale0_replay_gate_retained": true
+    },
+    "prefix10_context": {
+      "job_id": 9224259,
+      "prerequisites": "afterok:9211654:9211669,afterany:9224151",
+      "checkpoint_sha256": "782348d8546fd0a3a2793742ee95b5ee9f5dc8bec855e7ca3d1be4112b99747c",
+      "manifest_sha256": "150cbb0059d7c794176fa11cffead59e5210c3cb09fb4f1136ce25438dc788b7",
+      "from_update": 19750,
+      "epoch_cursor": 14,
+      "row_cursor": 10840,
+      "target_complete_epoch": 15,
+      "next_job": 9209419,
+      "wall_time": "03:00:00"
+    }
+  },
+  "scheduler_only_time_corrections": {
+    "9209419": "06:00:00",
+    "9209421": "08:00:00",
+    "9209422": "12:00:00",
+    "9209423": "06:00:00",
+    "9209424": "06:00:00",
+    "9209425": "06:00:00",
+    "9209426": "06:00:00"
+  },
+  "scientific_recipe_changes": false,
+  "protected_test_opened": false
+}

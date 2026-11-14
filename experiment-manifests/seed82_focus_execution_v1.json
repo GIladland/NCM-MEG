@@ -1,0 +1,27 @@
+{
+  "registered_at_utc": "2026-11-12T11:32:18.474574+00:00",
+  "user_authorization": "2026-11-12: Do not run seed83 replication yet; focus on improving NCM against T5.",
+  "allowed_training_seeds": [
+    82
+  ],
+  "deferred_training_seeds": [
+    83
+  ],
+  "resume_replication_requires_explicit_user_instruction": true,
+  "seed82_budgets_gates_and_controls_changed": false,
+  "scientific_manifests_and_registered_sources_modified": false,
+  "replication_and_final_test_prerequisites_waived": false,
+  "confirmation_automation": false,
+  "final_test_access": false,
+  "maximum_GPU_jobs": 4,
+  "maximum_ablation_GPU_jobs": 1,
+  "sources": {
+    "scripts/dispatch_seed82_focus.py": "1262bff6de0e48fea732ee6134eefa5cbab1acc76d2b6359f07edca526e905ba",
+    "scripts/activate_seed82_focus.py": "532661a22940f6e65af02f7a04bad83c2e6d53d73786d49e5d844f007909fc29",
+    "submit-jobs/seed82_focus_route.sbatch": "d3a6130e3bc6db8b1ee384f59feea4ad7d8c6acdf539a9eba21037de2e0e6900",
+    "tests/test_seed82_focus.py": "bbbb43564697d88c4337ddba49001cbd9862ebed4da33ce299d1ae5a91cb1323",
+    "scripts/dispatch_no_ada.py": "a306301a00feb6b811fbefa5f37cfc036c2f9e190ef2113b53aae26553463d0f",
+    "scripts/dispatch_ada_ablation_v2.py": "7fb751573682d1f010cc7b8107129fd142769b78ad75d2685b405ec2625e2beb"
+  },
+  "policy": "Continue exact registered seed82 stages/resumes; at terminal seed82 full endpoint or failed stage do not start seed83. Reject any non82 model submission. Preserve seed83 registrations/history as deferred, not completed or failed."
+}

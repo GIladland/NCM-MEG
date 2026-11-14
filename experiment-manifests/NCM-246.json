@@ -1,0 +1,93 @@
+{
+  "experiment_id": "NCM-246",
+  "registered_at_utc": "2026-11-08T14:19:36.347683+00:00",
+  "authorization": "User2026-11-08 requests varsity matched-minus-duration-noise uplift on all metrics.",
+  "stage": "posthoc_frozen_metric_diagnostic",
+  "candidate": "NCM-206 parent60000,42complete epochs partway43",
+  "principal_change": "Score the fixed NCM245 matched and duration-stat-matched Gaussian-noise generations with the already registered frozen semantic recipes.",
+  "trainable_parameter_groups": [],
+  "optimizer_updates": 0,
+  "new_generations": 0,
+  "controls": [
+    "matched",
+    "duration_stat_matched_gaussian_noise"
+  ],
+  "fixed_inputs": {
+    "artifacts/NCM-245/generations.json": "5fa61d70e393f629fb336ea10a16ad604e67d62b0f39288a8eb73ca6785a398f",
+    "artifacts/NCM-245/result.json": "6dcba9c661aa93d2e107f23441fd6e0e9f7085bcf8138ddd92cd6e923375199f",
+    "artifacts/NCM-245/worker_preflight.json": "70e793cfdc04cb2d36b76022c64b1ed2a89979533f8ded67b057ef68ab68f1d1",
+    "experiment-manifests/NCM-245.json": "146b70dbeba4bfe216fbb32ace9d99d100bd98d69e403b328b349a49d2bb15bf",
+    "artifacts/NCM-229/result.json": "cb2748dcbfe88c6486c46fea2e3486c4fa9858b1e4b00f00790ab56dcaf26006",
+    "artifacts/NCM-229/scorer_seal.json": "104de4497bc322bdf88571ab818f38666051e8b58cfbcbfe606cda7cda527c3a",
+    "experiment-manifests/NCM-229.json": "87de27f5e868e58aaac93595f20dd5f141d0d3d925be8aa1ba4cfd78f4f75495",
+    "artifacts/NCM-244/result.json": "f3c7c98c700145b75217a898c77c4c740c8bba7e5eebfea77a2cc2d9b40ac9b0",
+    "experiment-manifests/NCM-244.json": "3365a515841b6cf17f45327392960b95017066d402f2346887e83dc395a3a499"
+  },
+  "sources": {
+    "scripts/score_ncm245_noise_semantics.py": "57bc62c0ddc26473c79f1c3c0fb7940065fcb7e0a11705309d4bf7b5a29e3f6e"
+  },
+  "implementation_amendment": {
+    "timestamp_utc": "2026-11-08T14:22:00+00:00",
+    "reason": "The first scorer invocation failed before scoring because bert-score cannot locate its packaged English rescaling baseline when model_type is an absolute snapshot path.",
+    "repair": "Use canonical model_type roberta-large while retaining offline mode and the already pinned local revision/assets. No generation, fitting, row, control, metric, or selection rule changed."
+  },
+  "metrics": {
+    "bertscore": {
+      "model_id": "roberta-large",
+      "revision": "722cf37b1afa9454edce342e7895e588b6ff1d59",
+      "snapshot": "/Users/gilad/.cache/huggingface/hub/models--roberta-large/snapshots/722cf37b1afa9454edce342e7895e588b6ff1d59",
+      "asset_sha256": {
+        "config.json": "82ba49810e6441735e696033ac2512ee09da555507b2917ac3865b202d592cc3",
+        "model.safetensors": "047c85f0b96269cd62e6f732644f067004eebd95af5b5d35965ae2528f13bf38",
+        "merges.txt": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5",
+        "vocab.json": "9e7f63c2d15d666b52e21d250d2e513b87c9b713cfa6987a82ed89e5e6e50655",
+        "tokenizer.json": "847bbeab6174d66a88898f729d52fa8d355fafe1bea101cf960dd404581df70e",
+        "tokenizer_config.json": "994f46754c5bf4014f1aa92d34b1374319c3a6b3f702105cd5b742beaecd18ce"
+      },
+      "layers": 17,
+      "idf": false,
+      "language": "en",
+      "rescale_with_baseline": true,
+      "report": [
+        "raw_F1",
+        "rescaled_F1"
+      ],
+      "batch_size": 32
+    },
+    "sentence_cosine": {
+      "model_id": "sentence-transformers/all-MiniLM-L6-v2",
+      "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "snapshot": "/Users/gilad/.cache/huggingface/hub/models--sentence-transformers--all-MiniLM-L6-v2/snapshots/1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "asset_sha256": {
+        "config.json": "953f9c0d463486b10a6871cc2fd59f223b2c70184f49815e7efbcab5d8908b41",
+        "model.safetensors": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db",
+        "tokenizer.json": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037",
+        "tokenizer_config.json": "acb92769e8195aabd29b7b2137a9e6d6e25c476a4f15aa4355c233426c61576b",
+        "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+        "1_Pooling/config.json": "4be450dde3b0273bb9787637cfbd28fe04a7ba6ab9d36ac48e92b11e350ffc23"
+      },
+      "pooling": "checkpoint-defined attention-mask mean pooling then L2 normalization",
+      "embedding_dimension": 384,
+      "batch_size": 32
+    }
+  },
+  "replay_gates": {
+    "bertscore_matched_raw_F1": "absolute error <=2e-6 from NCM229",
+    "minilm_matched_mean_cosine": "absolute error <=2e-6 from NCM244"
+  },
+  "primary_metric": "Strict content matched-minus-duration-noise remains primary; semantic scores are diagnostic.",
+  "resources": {
+    "cpus": 4,
+    "gpus": 0,
+    "network": "OFFLINE",
+    "execution": "local frozen CPU scorers"
+  },
+  "artifact_root": "artifacts/NCM-246",
+  "wandb": {
+    "entry_role": "no_new_run_scorer_only"
+  },
+  "completion_gate": "All400 rows in both fixed conditions; finite row scores; frozen assets; matched replay within tolerance; no truncation.",
+  "test_lock_state": "CLOSED",
+  "final_test_opened": false,
+  "public_pretraining_text_exposure": "UNKNOWN"
+}

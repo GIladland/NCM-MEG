@@ -1,0 +1,10 @@
+{
+  "scientific_change": false,
+  "chart_or_history_change": false,
+  "source_sha256": "b32d6cd93cf2922cc1cac47fedf228e52c0da0855c698e3992facdcd4f322594",
+  "old_prose_sha256": "94fd58e299f5eb94eb48f148a98796a2cec303f76c68d73ee332971c59147d19",
+  "new_prose_sha256": "363b18b3a770cb429a12837d22128a16de155543d8c109ae5c651ce99c17bc70",
+  "browser_url": "https://forge.coreweave.com/wandb/giladland-university-of-oxford/Principled_BrainNCM/reports/MOTH-and-content-word-loss-vs-direct-epoch44-Sherlock400--VmlldzoxODIxMDQyNg",
+  "ui_observation": "Report list and report page loaded; four selected runs, fixed reference lines and all ten metric titles observed.",
+  "applied": true
+}

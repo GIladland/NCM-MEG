@@ -1,0 +1,48 @@
+{
+  "recorded_at_utc": "2026-11-04T09:54:51.541753+00:00",
+  "status": "COMPLETED_FROZEN_PAIR_COMPARISON_AND_WANDB_VERIFIED",
+  "science_arms": [
+    "NCM-178",
+    "NCM-179"
+  ],
+  "analyses": [
+    "NCM-180",
+    "NCM-181"
+  ],
+  "gpu_attempt_job": 9256217,
+  "infra_only_retry_or_skip_job": 9256218,
+  "guarded_analysis_job": 9256219,
+  "terminal_lane_predecessor": 9238294,
+  "gpu_cap": 4,
+  "active_writers_interrupted": 0,
+  "new_optimizer_updates": 0,
+  "new32_training_replay": "PASSED_ALL_CONDITION_RELOAD",
+  "all400_all_controls_retained": true,
+  "word_types_and_sentence_mode_collapse_retained": true,
+  "duration_matched_control_visible": true,
+  "scientific_results": "TRADEOFFS_NO_JOINT_DIRECT_WINNER",
+  "software_tests_passed": 4,
+  "source_parent_preflights": "PASS",
+  "renewed_bounded_observer_windows": 8,
+  "native_wandb_entries": "Two actual arms verified, one60000 core-history point each; no smoke/scorer entries.",
+  "report_mirror": "report_sync_registration.json",
+  "final_test_opened": false,
+  "source_sha256": {
+    "PROJECT_NCM_EXPERIMENT_HARNESS.md": "985f3860b609604629de098fa07b5e752c4b70fb18d8cbac9c3cdd0b34af6447",
+    "EXPERIMENT_REGISTRY.md": "3111836080102cd69f24ce1ea3c7acc9beafe3ccf59b79597d9daf9876d6f25e",
+    "scripts/run_coarse_followups.py": "a76674f57cccff52e17b4fa9564d11e53c69811d67a567069e7f0edc577daddc",
+    "brainncm/coarse_followup.py": "e7d5b07f9b3b29f159889301274a0bccecad800038a734d37edf6d684a08fc7f",
+    "scripts/submit_coarse_followup_campaign.py": "d7ce08fe784c3a69bbe02af2105ea5e63b39a9c4c3ecfbcc046335a003cc9768",
+    "scripts/watch_coarse_followup_reports.py": "211d216e250033a51ee4399c3b2199b777abd17278d65fdce2c2b5560579514e"
+  },
+  "previous_pacing_predecessor": 9224145,
+  "resource_lane_amendment": "lane_reassignment_registration.json",
+  "release_audit": "lane_reassignment.json",
+  "current_status": "current_status.json",
+  "health_check": "health_check.json",
+  "results_comparison": "artifacts/NCM-180/result.json",
+  "coverage": "artifacts/NCM-181/result.json",
+  "margin_updates_completed": 60000,
+  "latest_training_status": "latest_training_status.json",
+  "observer_extension": "campaign-status/monitor_continue_20261104_afternoon/"
+}

@@ -1,0 +1,18 @@
+{
+  "authorization": "2026-11-02 user asks us to decide the next experiments and execute toward strict content matches and non-collapse",
+  "campaign_gpu_cap": 4,
+  "audit": "NCM-141 frozen512-row training-only probe, direct50 and content30k",
+  "new_arms": {
+    "trainable_ncm_decoder_words": "NCM-142 through145",
+    "frozen_ncm_decoder_words": "NCM-146 through149"
+  },
+  "scope": "Move strict-word supervision to target-free first-level NCM query features; compare trainable versus frozen NCM weights. Preserve active writers and existing scientific budgets.",
+  "scheduler_preparation": {
+    "temporarily_hold_pending_cfg": 9226395,
+    "reason": "Prevent a fifth GPU while inserting training audit and two new smokes in the otherwise idle fourth lane; CFG keeps its H100 replay gate and is reconnected after smokes.",
+    "temporarily_hold_pending_content40k": 9216610,
+    "reason_content": "Insert new fitted stages between complete existing content segments, retaining scientific prerequisites and exact resume."
+  },
+  "no_validation_row_ids_used_for_training": true,
+  "final_test_opened": false
+}

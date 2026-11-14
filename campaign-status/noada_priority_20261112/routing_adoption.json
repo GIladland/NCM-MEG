@@ -1,0 +1,71 @@
+{
+  "status": "APPLIED_VERIFIED",
+  "at_utc": "2026-11-12T13:06:11.151823+00:00",
+  "deferred_zero_runtime_O3072_job": 9345844,
+  "preserved_request": {
+    "experiment_id": "NCM-273",
+    "end_update": 45000,
+    "attempt": 1
+  },
+  "retry_attempt_consumed": false,
+  "old_controllers": [
+    {
+      "ledger_path": "/data/engs-pnpl/glandau/BrainNCM/campaign-status/principled_start_20261110/lane_O3072.json",
+      "family": "O3072",
+      "model_job": 9345844,
+      "old_controller": 9346472,
+      "old_details": "JobId=9346472 JobName=PNT_ada_priority_route UserId=glandau(7962) GroupId=internal(1001) MCS_label=N/A Priority=1682 Nice=0 Account=engs-pnpl QOS=standard JobState=PENDING Reason=Dependency Dependency=afterany:9345844(unfulfilled) Requeue=1 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=00:10:00 TimeMin=N/A SubmitTime=2026-11-12T12:05:31 EligibleTime=Unknown AccrueTime=Unknown StartTime=Unknown EndTime=Unknown Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-12T12:05:31 Partition=short,interactive AllocNode:Sid=arc-login01:2875469 ReqNodeList=(null) ExcNodeList=(null) NodeList=(null) NumNodes=1 NumCPUs=1 NumTasks=1 CPUs/Task=1 ReqB:S:C:T=0:0:*:* TRES=cpu=1,mem=2G,node=1,billing=1 Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=1 MinMemoryNode=2G MinTmpDiskNode=0 Features=cpu&os:redhat9&os_version:9.4&os_flavour:AlmaLinux DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) Network=(null) Command=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/ada_priority_route.sbatch WorkDir=/data/engs-pnpl/glandau/BrainNCM StdErr=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/PNT_ada_priority_route-9346472.err StdIn=/dev/null StdOut=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/PNT_ada_priority_route-9346472.out Power= NtasksPerTRES:0"
+    },
+    {
+      "ledger_path": "/data/engs-pnpl/glandau/BrainNCM/campaign-status/principled_start_20261110/lane_O768.json",
+      "family": "O768",
+      "model_job": 9345534,
+      "old_controller": 9346473,
+      "old_details": "JobId=9346473 JobName=PNT_ada_priority_route UserId=glandau(7962) GroupId=internal(1001) MCS_label=N/A Priority=1682 Nice=0 Account=engs-pnpl QOS=standard JobState=PENDING Reason=Dependency Dependency=afterany:9345534(unfulfilled) Requeue=1 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=00:10:00 TimeMin=N/A SubmitTime=2026-11-12T12:05:33 EligibleTime=Unknown AccrueTime=Unknown StartTime=Unknown EndTime=Unknown Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-12T12:05:33 Partition=short,interactive AllocNode:Sid=arc-login01:2875469 ReqNodeList=(null) ExcNodeList=(null) NodeList=(null) NumNodes=1 NumCPUs=1 NumTasks=1 CPUs/Task=1 ReqB:S:C:T=0:0:*:* TRES=cpu=1,mem=2G,node=1,billing=1 Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=1 MinMemoryNode=2G MinTmpDiskNode=0 Features=cpu&os:redhat9&os_version:9.4&os_flavour:AlmaLinux DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) Network=(null) Command=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/ada_priority_route.sbatch WorkDir=/data/engs-pnpl/glandau/BrainNCM StdErr=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/PNT_ada_priority_route-9346473.err StdIn=/dev/null StdOut=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/PNT_ada_priority_route-9346473.out Power= NtasksPerTRES:0"
+    },
+    {
+      "ledger_path": "/data/engs-pnpl/glandau/BrainNCM/campaign-status/no_ada_20261111/lane_NAD_COMBINED.json",
+      "family": "NAD_COMBINED",
+      "model_job": 9346493,
+      "old_controller": 9346494,
+      "old_details": "JobId=9346494 JobName=PNT_ada_priority_route UserId=glandau(7962) GroupId=internal(1001) MCS_label=N/A Priority=1682 Nice=0 Account=engs-pnpl QOS=standard JobState=PENDING Reason=Dependency Dependency=afterany:9346493(unfulfilled) Requeue=1 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=00:10:00 TimeMin=N/A SubmitTime=2026-11-12T12:07:06 EligibleTime=Unknown AccrueTime=Unknown StartTime=Unknown EndTime=Unknown Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-12T12:07:06 Partition=short,interactive AllocNode:Sid=arc-login01:2878785 ReqNodeList=(null) ExcNodeList=(null) NodeList=(null) NumNodes=1 NumCPUs=1 NumTasks=1 CPUs/Task=1 ReqB:S:C:T=0:0:*:* TRES=cpu=1,mem=2G,node=1,billing=1 Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=1 MinMemoryNode=2G MinTmpDiskNode=0 Features=cpu&os:redhat9&os_version:9.4&os_flavour:AlmaLinux DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) Network=(null) Command=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/ada_priority_route.sbatch WorkDir=/data/engs-pnpl/glandau/BrainNCM StdErr=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/PNT_ada_priority_route-9346494.err StdIn=/dev/null StdOut=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/PNT_ada_priority_route-9346494.out Power= NtasksPerTRES:0"
+    },
+    {
+      "ledger_path": "/data/engs-pnpl/glandau/BrainNCM/campaign-status/no_ada_20261111/lane_NAD_POOLED.json",
+      "family": "NAD_POOLED",
+      "model_job": 9345580,
+      "old_controller": 9346474,
+      "old_details": "JobId=9346474 JobName=PNT_ada_priority_route UserId=glandau(7962) GroupId=internal(1001) MCS_label=N/A Priority=1682 Nice=0 Account=engs-pnpl QOS=standard JobState=PENDING Reason=Dependency Dependency=afterany:9345580(unfulfilled) Requeue=1 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=00:10:00 TimeMin=N/A SubmitTime=2026-11-12T12:05:34 EligibleTime=Unknown AccrueTime=Unknown StartTime=Unknown EndTime=Unknown Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-12T12:05:34 Partition=short,interactive AllocNode:Sid=arc-login01:2875469 ReqNodeList=(null) ExcNodeList=(null) NodeList=(null) NumNodes=1 NumCPUs=1 NumTasks=1 CPUs/Task=1 ReqB:S:C:T=0:0:*:* TRES=cpu=1,mem=2G,node=1,billing=1 Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=1 MinMemoryNode=2G MinTmpDiskNode=0 Features=cpu&os:redhat9&os_version:9.4&os_flavour:AlmaLinux DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) Network=(null) Command=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/ada_priority_route.sbatch WorkDir=/data/engs-pnpl/glandau/BrainNCM StdErr=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/PNT_ada_priority_route-9346474.err StdIn=/dev/null StdOut=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/PNT_ada_priority_route-9346474.out Power= NtasksPerTRES:0"
+    }
+  ],
+  "running_model_jobs_cancelled": 0,
+  "confirmation_opened": false,
+  "replacement_controllers": [
+    {
+      "family": "O768",
+      "model_job": 9345534,
+      "controller": 9346859
+    },
+    {
+      "family": "NAD_COMBINED",
+      "model_job": 9346493,
+      "controller": 9346860
+    },
+    {
+      "family": "NAD_POOLED",
+      "model_job": 9345580,
+      "controller": 9346861
+    }
+  ],
+  "verified_at_utc": "2026-11-12T13:06:45.041785+00:00",
+  "post_queue": [
+    "9345580|NAD_NAD_POOLED_s82_capacity32_10000_a1|RUNNING|/data/engs-pnpl/glandau/BrainNCM",
+    "9345534|PNT_O768_s82_full_45000_a1|RUNNING|/data/engs-pnpl/glandau/BrainNCM",
+    "9346493|NAD_NAD_COMBINED_s82_full_5000_a1|PENDING|/data/engs-pnpl/glandau/BrainNCM",
+    "9346863|NAD_NAD_TEMPORAL_s82_capacity32_10000_a1|PENDING|/data/engs-pnpl/glandau/BrainNCM",
+    "9346865|PNT_noada_priority_v3|PENDING|/data/engs-pnpl/glandau/BrainNCM",
+    "9346861|PNT_noada_priority_v3|PENDING|/data/engs-pnpl/glandau/BrainNCM",
+    "9346860|PNT_noada_priority_v3|PENDING|/data/engs-pnpl/glandau/BrainNCM",
+    "9346859|PNT_noada_priority_v3|PENDING|/data/engs-pnpl/glandau/BrainNCM"
+  ]
+}

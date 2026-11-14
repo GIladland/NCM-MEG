@@ -1,0 +1,71 @@
+{
+  "study": "joint_lexical_v1",
+  "arms": [
+    {
+      "name": "clean_content",
+      "stages": [
+        "NCM-189",
+        "NCM-190",
+        "NCM-191",
+        "NCM-192"
+      ],
+      "principal_change": "Released-XSum initialization, fresh bridge and conformer, purged training text: new adaptation reference, no inherited local fitted weights.",
+      "objective": {
+        "strict_word_weight": 0.2,
+        "all_word_weight": 0.0,
+        "margin_weight": 0.0,
+        "margin_nll_gap": 0.2
+      }
+    },
+    {
+      "name": "balanced_words",
+      "stages": [
+        "NCM-193",
+        "NCM-194",
+        "NCM-195",
+        "NCM-196"
+      ],
+      "principal_change": "Add weight.10 balanced all-word presence supervision to the same strict-word/code/semantic objective.",
+      "objective": {
+        "strict_word_weight": 0.2,
+        "all_word_weight": 0.1,
+        "margin_weight": 0.0,
+        "margin_nll_gap": 0.2
+      }
+    },
+    {
+      "name": "balanced_margin",
+      "stages": [
+        "NCM-197",
+        "NCM-198",
+        "NCM-199",
+        "NCM-200"
+      ],
+      "principal_change": "Add weight.10 teacher-forced correct-versus-shifted-MEG NLL margin with fixed.20 gap; same dual-word objective.",
+      "objective": {
+        "strict_word_weight": 0.2,
+        "all_word_weight": 0.1,
+        "margin_weight": 0.1,
+        "margin_nll_gap": 0.2
+      }
+    }
+  ],
+  "audit": "NCM-188 PASSED",
+  "training_rows": 11315,
+  "development_rows": 400,
+  "fitted_local_initialization": false,
+  "public_pretraining_sherlock_exposure": "unknown",
+  "primary_endpoint": "Generated strict content F1 versus strongest control; unchanged",
+  "reporting": "Both F1s and all collapse operands at the same complete epoch; no mixed checkpoints",
+  "full_training_auto_starts_only_after_own_gates": true,
+  "capacity_budget_updates": [
+    5000,
+    10000
+  ],
+  "full_budget_updates": 60000,
+  "wandb_gate_entries": 0,
+  "wandb_full_entry_per_arm": 1,
+  "gpu_lane_count": 1,
+  "campaign_gpu_cap": 4,
+  "test_opened": false
+}

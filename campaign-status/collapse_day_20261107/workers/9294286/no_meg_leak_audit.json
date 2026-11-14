@@ -1,0 +1,13 @@
+{
+  "status": "PASSED",
+  "experiment_id": "NCM-209",
+  "manifest_sha256": "410fa3a6836f5c6ec334d5b5316aae3f07a497811a9b58c9d1b7587b40881edd",
+  "data_identical_to_audited_NCM196": true,
+  "foreign_fitted_initializers": [],
+  "row_group_and_canonical_recording_overlap": 0,
+  "normalization_training_recordings": 105,
+  "train_rows": 11315,
+  "development_rows": 400,
+  "public_pretraining_text_exposure": "UNKNOWN",
+  "final_test_opened": false
+}

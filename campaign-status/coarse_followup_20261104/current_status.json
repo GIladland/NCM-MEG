@@ -1,0 +1,150 @@
+{
+  "observed_at_utc": "2026-11-04T08:54:17.744729+00:00",
+  "jobs": [
+    {
+      "JobId": "9256217",
+      "JobName": "NCM178_coarse_followups",
+      "JobState": "RUNNING",
+      "Reason": "None",
+      "Dependency": "(null)",
+      "RunTime": "00:00:31",
+      "StartTime": "2026-11-04T08:53:41",
+      "TRES": "cpu=4,mem=24G,node=1,billing=4,gres/gpu=1"
+    },
+    {
+      "JobId": "9256218",
+      "JobName": "NCM178_infra_retry_only",
+      "JobState": "PENDING",
+      "Reason": "Dependency",
+      "Dependency": "afterany:9256217(unfulfilled)",
+      "RunTime": "00:00:00",
+      "StartTime": "Unknown",
+      "TRES": "cpu=4,mem=24G,node=1,billing=4,gres/gpu=1"
+    },
+    {
+      "JobId": "9256219",
+      "JobName": "NCM180_181_comparison",
+      "JobState": "PENDING",
+      "Reason": "Dependency",
+      "Dependency": "afterany:9256218(unfulfilled)",
+      "RunTime": "00:00:00",
+      "StartTime": "Unknown",
+      "TRES": "cpu=4,mem=24G,node=1,billing=4"
+    },
+    {
+      "JobId": "9256222",
+      "JobName": "NCM_observe_bundle_02",
+      "JobState": "RUNNING",
+      "Reason": "None",
+      "Dependency": "(null)",
+      "RunTime": "00:00:31",
+      "StartTime": "2026-11-04T08:53:41",
+      "TRES": "cpu=1,mem=8G,node=1,billing=1"
+    },
+    {
+      "JobId": "9226395",
+      "JobName": "NCM127_H100_parent_replay",
+      "JobState": "PENDING",
+      "Reason": "Dependency",
+      "Dependency": "afterany:9256218(unfulfilled)",
+      "RunTime": "00:00:00",
+      "StartTime": "Unknown",
+      "TRES": "cpu=4,mem=32G,node=1,billing=4,gres/gpu=1"
+    }
+  ],
+  "latest_training_snapshots": {
+    "131": {
+      "source": "artifacts/NCM-131/held_full_400_epoch_042.json",
+      "sha256": "07bcab2a1a9226ec9f3889fa535369c9564d440aab95e6254ee36bc36256d0bf",
+      "epoch": 42,
+      "update": 59430,
+      "f1_content": 0.0097639652014652,
+      "rows_hit": 13,
+      "words_hit": 14,
+      "different_words_hit": 8,
+      "unique_outputs": 272,
+      "repetitive_rows_fraction": 0.42
+    },
+    "135": {
+      "source": "artifacts/NCM-135/held_full_400_epoch_021.json",
+      "sha256": "1f0076c7ba802537d90b077e096cc4c73e5a4b3fd505fbba26e985082141dbc5",
+      "epoch": 21,
+      "update": 29715,
+      "f1_content": 0.014123196248196246,
+      "rows_hit": 18,
+      "words_hit": 18,
+      "different_words_hit": 11,
+      "unique_outputs": 187,
+      "repetitive_rows_fraction": 0.5325
+    },
+    "145": {
+      "source": "artifacts/NCM-145/held_full_400_epoch_021.json",
+      "sha256": "f0fbbe4bee701056d97080ae513b2cb3fc17cf2eeb0694004e7335d21f3ce8f0",
+      "epoch": 21,
+      "update": 29715,
+      "f1_content": 0.010698412698412698,
+      "rows_hit": 12,
+      "words_hit": 13,
+      "different_words_hit": 10,
+      "unique_outputs": 171,
+      "repetitive_rows_fraction": 0.455
+    },
+    "149": {
+      "source": "artifacts/NCM-149/held_full_400_epoch_021.json",
+      "sha256": "701e7a9d62e91e42346bb750692a36c2213322daa30cbb8342333c3c6c36b8b6",
+      "epoch": 21,
+      "update": 29715,
+      "f1_content": 0.010546502109002109,
+      "rows_hit": 16,
+      "words_hit": 19,
+      "different_words_hit": 11,
+      "unique_outputs": 202,
+      "repetitive_rows_fraction": 0.545
+    },
+    "154": {
+      "source": "artifacts/NCM-154/held_full_400.json",
+      "sha256": "592d159ffe30ffbd0bef84e7a68902ecf957051e6e4e03dee4ed9751828d3c0d",
+      "epoch": 35,
+      "update": 60000,
+      "f1_content": 0.006878357753357754,
+      "rows_hit": 8,
+      "words_hit": 8,
+      "different_words_hit": 5,
+      "unique_outputs": 55,
+      "repetitive_rows_fraction": 0.505
+    },
+    "156": {
+      "source": "artifacts/NCM-156/update_060000/validation400.json",
+      "sha256": "4dee449794277f830c1644fe4c503ef54b5af70089fc23f2ddd0efe6df9c5bfb",
+      "epoch": null,
+      "update": 60000,
+      "f1_content": 0.009298687423687424,
+      "rows_hit": 12,
+      "words_hit": 12,
+      "different_words_hit": 6,
+      "unique_outputs": 73,
+      "repetitive_rows_fraction": 0.35
+    },
+    "166": {
+      "source": "artifacts/NCM-166/held_full_400_epoch_010.json",
+      "sha256": "2021535a7693027e22d85a806a9bcf20f0367c4ed162dc6dc312640fc80d0ef2",
+      "epoch": 10,
+      "update": 14150,
+      "f1_content": 0.007501984126984127,
+      "rows_hit": 8,
+      "words_hit": 10,
+      "different_words_hit": 8,
+      "unique_outputs": 71,
+      "repetitive_rows_fraction": 0.33
+    }
+  },
+  "active_gpu_jobs": [
+    "9256217|NCM178_coarse_followups|gpu:1",
+    "9237805|NCM145_35000|gpu:1",
+    "9224136|NCM135u035000|gpu:1",
+    "9224145|NCM131u060000|gpu:1"
+  ],
+  "max_campaign_gpus": 4,
+  "scientific_sources_changed": false,
+  "final_test_opened": false
+}

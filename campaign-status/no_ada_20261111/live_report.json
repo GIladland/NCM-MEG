@@ -1,0 +1,160 @@
+{
+  "campaign": "principledNCMtests_v1",
+  "confirmation_opened": false,
+  "families": {
+    "NAD_COMBINED": {
+      "seeds": {
+        "82": [
+          {
+            "experiment": "NCM-295",
+            "result": {
+              "confirmation_opened": false,
+              "epoch": 2,
+              "experiment_id": "NCM-295",
+              "final_test_opened": false,
+              "gradient_seen": {
+                "bridge": true,
+                "conformer": true,
+                "decoder": true,
+                "head": true
+              },
+              "manifest_sha256": "546597565030f78f17e406d73c6e24bb37f53207923a8a874e9e81fe295bcc97",
+              "phase": "smoke",
+              "profile_metrics": {
+                "coarse12": {
+                  "margin": -0.25,
+                  "matched": 0.0
+                },
+                "native": {
+                  "margin": -0.25,
+                  "matched": 0.0
+                }
+              },
+              "reload_identical": true,
+              "runtime_seconds": 6.982629763893783,
+              "status": "PASSED",
+              "update": 2,
+              "updates_this_allocation": 2
+            }
+          },
+          {
+            "experiment": "NCM-296",
+            "result": null
+          },
+          {
+            "experiment": "NCM-297",
+            "result": null
+          },
+          {
+            "experiment": "NCM-298",
+            "result": null
+          }
+        ],
+        "83": [
+          {
+            "experiment": "NCM-299",
+            "result": null
+          },
+          {
+            "experiment": "NCM-300",
+            "result": null
+          },
+          {
+            "experiment": "NCM-301",
+            "result": null
+          },
+          {
+            "experiment": "NCM-302",
+            "result": null
+          }
+        ]
+      },
+      "profiles": {},
+      "status": "NOT_ALL_FULL_RUNS_COMPLETE"
+    },
+    "NAD_POOLED": {
+      "seeds": {
+        "82": [
+          {
+            "experiment": "NCM-303",
+            "result": null
+          },
+          {
+            "experiment": "NCM-304",
+            "result": null
+          },
+          {
+            "experiment": "NCM-305",
+            "result": null
+          },
+          {
+            "experiment": "NCM-306",
+            "result": null
+          }
+        ],
+        "83": [
+          {
+            "experiment": "NCM-307",
+            "result": null
+          },
+          {
+            "experiment": "NCM-308",
+            "result": null
+          },
+          {
+            "experiment": "NCM-309",
+            "result": null
+          },
+          {
+            "experiment": "NCM-310",
+            "result": null
+          }
+        ]
+      },
+      "profiles": {},
+      "status": "NOT_ALL_FULL_RUNS_COMPLETE"
+    },
+    "NAD_TEMPORAL": {
+      "seeds": {
+        "82": [
+          {
+            "experiment": "NCM-311",
+            "result": null
+          },
+          {
+            "experiment": "NCM-312",
+            "result": null
+          },
+          {
+            "experiment": "NCM-313",
+            "result": null
+          },
+          {
+            "experiment": "NCM-314",
+            "result": null
+          }
+        ],
+        "83": [
+          {
+            "experiment": "NCM-315",
+            "result": null
+          },
+          {
+            "experiment": "NCM-316",
+            "result": null
+          },
+          {
+            "experiment": "NCM-317",
+            "result": null
+          },
+          {
+            "experiment": "NCM-318",
+            "result": null
+          }
+        ]
+      },
+      "profiles": {},
+      "status": "NOT_ALL_FULL_RUNS_COMPLETE"
+    }
+  }
+}

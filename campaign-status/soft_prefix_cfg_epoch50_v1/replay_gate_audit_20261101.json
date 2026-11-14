@@ -1,0 +1,21 @@
+{
+  "classification": "SCALE_ZERO_REPLAY_GATE_UNRESOLVED",
+  "dependency": "afterany:9211669",
+  "earlier_batch_size_cause_confirmed": false,
+  "failed_artifacts_preserved": "artifacts/NCM-127-failed-job9223321",
+  "final_test_opened": false,
+  "guidance_grid_changed": false,
+  "manifest_sha256": "e82207845a1c3195be670f8522516f53be0567eea635546dae969c67fc12ff73",
+  "next_job": 9224151,
+  "previous_job": 9223321,
+  "previous_mismatches": {
+    "absent": 0,
+    "circular": 5,
+    "frequency_prior": 0,
+    "matched": 5,
+    "mean_prediction": 0,
+    "shuffled": 5
+  },
+  "registered_at_utc": "2026-11-01T14:16:34.556904+00:00",
+  "repair": "Record parent-helper versus CFG-helper comparisons, row-level changed strings, and numerical environment before aborting on replay mismatch. Preserve exact replay gate. Serialize groups explicitly as a JSON list."
+}

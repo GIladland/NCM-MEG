@@ -1,0 +1,341 @@
+{
+  "artifact_root": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-294",
+  "campaign": "meg_properties_to_refinement_v1",
+  "completion_gate": "Training32 reload predictions/per-level loss identical; intact55 per-level replay to NCM260 within1e-4; every25 condition/seed setting, all55rows/all9levels/all5routes finite; fixed labels; unchanged hashes before/after; preserve all negative and null effects",
+  "conditions": [
+    {
+      "name": "intact",
+      "seed": 49
+    },
+    {
+      "name": "channel_shuffle",
+      "seed": 101
+    },
+    {
+      "name": "channel_shuffle",
+      "seed": 102
+    },
+    {
+      "name": "channel_shuffle",
+      "seed": 103
+    },
+    {
+      "name": "time_shift",
+      "seed": 101
+    },
+    {
+      "name": "time_shift",
+      "seed": 102
+    },
+    {
+      "name": "time_shift",
+      "seed": 103
+    },
+    {
+      "name": "phase_randomized",
+      "seed": 101
+    },
+    {
+      "name": "phase_randomized",
+      "seed": 102
+    },
+    {
+      "name": "phase_randomized",
+      "seed": 103
+    },
+    {
+      "name": "phase_common",
+      "seed": 101
+    },
+    {
+      "name": "phase_common",
+      "seed": 102
+    },
+    {
+      "name": "phase_common",
+      "seed": 103
+    },
+    {
+      "name": "remove_alpha",
+      "seed": 49
+    },
+    {
+      "name": "energy_alpha",
+      "seed": 49
+    },
+    {
+      "name": "remove_beta",
+      "seed": 49
+    },
+    {
+      "name": "energy_beta",
+      "seed": 49
+    },
+    {
+      "name": "remove_gamma",
+      "seed": 49
+    },
+    {
+      "name": "energy_gamma",
+      "seed": 49
+    },
+    {
+      "name": "mask_early",
+      "seed": 49
+    },
+    {
+      "name": "energy_early",
+      "seed": 49
+    },
+    {
+      "name": "mask_middle",
+      "seed": 49
+    },
+    {
+      "name": "energy_middle",
+      "seed": 49
+    },
+    {
+      "name": "mask_late",
+      "seed": 49
+    },
+    {
+      "name": "energy_late",
+      "seed": 49
+    }
+  ],
+  "confirmation_opened": false,
+  "controls": [
+    "matched",
+    "shuffled",
+    "circular",
+    "duration_matched",
+    "absent"
+  ],
+  "data": {
+    "fingerprints": {
+      "artifacts/NCM-294/data/NCM206_exact_parent60000_archived_matched55.json": "7e00541ec0fca63898967ae211cf3ccff73c72b620608b27501c097be77cd309",
+      "artifacts/NCM-294/data/ordered768_retained60000_archived_matched55.json": "4646f39784c7c408f73ebfbe9e08f5c4298b456e645a894040fc2b4b088b0d20",
+      "artifacts/NCM-294/data/panel.json": "46f52c2cde90c427b3150132d2ea797a7a867bc38505e5201e9ee1ff0b831bb2",
+      "artifacts/NCM-294/data/signals.json": "dc8b71aedfe3243afd11242b370b13734bc9dd572383aa769febe2977a4a4e0b"
+    },
+    "group": "0:11:Sherlock1:2",
+    "locked_confirmation_groups_excluded": [
+      "0:12:Sherlock1:2",
+      "0:6:Sherlock8:1"
+    ],
+    "normalization": "Original frozen-varsity training-only105-recording normalizer, unchanged; not the new trials normalizer",
+    "old188_excluded": "0:11:Sherlock9:1",
+    "reason_not_all400": "345 old development rows are now in the closed trials confirmation panel",
+    "root": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-294/data",
+    "rows": 55
+  },
+  "experiment_id": "NCM-294",
+  "final_test_opened": false,
+  "fitted_artifacts_loaded": "Only hash-bound NCM-260 frozen parent states and their originally audited preprocessing; no MEG2SEM/ELF fitted weights reused",
+  "legacy_reference": {
+    "path": "/data/engs-pnpl/glandau/BrainDiffusion/ELF/scripts/export_qc4wyals_signal_ablation.py",
+    "sha256": "c37989c52b4d00b68d1bd59be55409b3570b447c9a1c7882fe76bdbbea6b1a81"
+  },
+  "limitations": [
+    "One development recording only; not cross-session evidence",
+    "Perturbations measure frozen-model sensitivity conditional on correct earlier codes, not word-level causal attribution",
+    "Input perturbations can be out of distribution; energy and common-phase controls help interpret but do not eliminate this",
+    "NCM206 uses exact weights but inherits recorded capacity32-incomplete early-transition status; ordered768 uses later endpoint, not epoch16",
+    "Phase randomization with independent channels disrupts cross-channel phase as well as temporal phase",
+    "Band effects overlap and are not additive information fractions; spectral filters act on already standardized/clipped model inputs"
+  ],
+  "measurement": {
+    "alignment_benefit": "control_NLL-minus-matched_NLL",
+    "levels": [
+      4,
+      6,
+      10,
+      14,
+      20,
+      26,
+      32,
+      40,
+      48
+    ],
+    "loss": "Unsmoothed mean cross entropy over every true code position; row means at each level; eval mode; identical target teacher codes across all conditions",
+    "property_effect": "intact_alignment_benefit-minus-perturbed_alignment_benefit; paired by target row",
+    "stochastic_seed_aggregation": "Mean over101,102,103; deterministic filters/windows evaluated once at49",
+    "uncertainty": "Paired row bootstrap2000, seed820294; pointwise95percent intervals conditional on this single recording and fixed perturbation seeds; no population-level or multiplicity-adjusted significance claims"
+  },
+  "models": {
+    "NCM206_exact_parent60000": {
+      "checkpoint": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-204/resume.pt",
+      "checkpoint_sha256": "349276080be6640cb761746a41ee836b5c7bec46a2e820bd1fd23267477c5a72",
+      "cursor": {
+        "cursor": 4560,
+        "epoch": 43,
+        "manifest_sha256": "31804f0b2c7f106d3d7dfd67aaf106e4751ddb751eba6822967e6fa3d5543752",
+        "update": 60000
+      },
+      "diagnostic_manifest_sha256": "74217db988c3bb69b19ce7b77c59147ad3716969e9519d3b34448a6d118945c7",
+      "epoch_cursor": 43,
+      "exact_varsity_point": true,
+      "fresh_lineage_audit": {
+        "development_rows": 400,
+        "distinct_development_raw_paths": 3,
+        "distinct_training_raw_paths": 105,
+        "experiment_id": "NCM-204",
+        "final_test_opened": false,
+        "foreign_fitted_initializers": [],
+        "manifest_sha256": "31804f0b2c7f106d3d7dfd67aaf106e4751ddb751eba6822967e6fa3d5543752",
+        "normalization_training_recordings": 105,
+        "public_pretraining_text_exposure": "UNKNOWN",
+        "row_group_and_canonical_recording_overlap": 0,
+        "status": "PASSED",
+        "train_rows": 11315
+      },
+      "lineage_audit": {
+        "development_rows": 400,
+        "distinct_development_raw_paths": 3,
+        "distinct_training_raw_paths": 105,
+        "experiment_id": "NCM-204",
+        "final_test_opened": false,
+        "foreign_fitted_initializers": [],
+        "manifest_sha256": "31804f0b2c7f106d3d7dfd67aaf106e4751ddb751eba6822967e6fa3d5543752",
+        "normalization_training_recordings": 105,
+        "public_pretraining_text_exposure": "UNKNOWN",
+        "row_group_and_canonical_recording_overlap": 0,
+        "status": "PASSED",
+        "train_rows": 11315
+      },
+      "manifest": "/data/engs-pnpl/glandau/BrainNCM/experiment-manifests/NCM-204.json",
+      "manifest_sha256": "31804f0b2c7f106d3d7dfd67aaf106e4751ddb751eba6822967e6fa3d5543752",
+      "name": "NCM206_exact_parent60000",
+      "native_panel": "artifacts/NCM-204/held_full_400.json",
+      "native_panel_sha256": "1d5ae03d7cc3a255b4d6ed3e02ff8d0a3a1cfb126779576d230aba15a132d301",
+      "parent_id": 204,
+      "ready": true,
+      "slurm_job_id": "9320956",
+      "update": 60000
+    },
+    "ordered768_retained60000": {
+      "checkpoint": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-237/resume.pt",
+      "checkpoint_sha256": "4649a3acfa5c15fbfc164cc0032ef04a6d7466523507d89c76c1685da78bd991",
+      "cursor": {
+        "cursor": 4560,
+        "epoch": 43,
+        "manifest_sha256": "113916e537ecaaf1754dc0d5b53b5dc874196e0001d2705ad29d3b83216a82eb",
+        "update": 60000
+      },
+      "diagnostic_manifest_sha256": "74217db988c3bb69b19ce7b77c59147ad3716969e9519d3b34448a6d118945c7",
+      "epoch_cursor": 43,
+      "exact_varsity_point": false,
+      "fresh_lineage_audit": {
+        "architecture": {
+          "mode": "ordered",
+          "side_width": 768
+        },
+        "both_generation_branches_MEG_only": true,
+        "cached_MEG_derivatives_loaded": [],
+        "development_rows": 400,
+        "distinct_development_raw_paths": 3,
+        "distinct_training_raw_paths": 105,
+        "experiment_id": "NCM-237",
+        "final_test_opened": false,
+        "foreign_fitted_initializers": [],
+        "fresh_semantic_branch": true,
+        "manifest_sha256": "113916e537ecaaf1754dc0d5b53b5dc874196e0001d2705ad29d3b83216a82eb",
+        "normalization_training_recordings": 105,
+        "public_pretraining_text_exposure": "UNKNOWN",
+        "row_group_and_canonical_recording_overlap": 0,
+        "status": "PASSED",
+        "train_rows": 11315
+      },
+      "lineage_audit": {
+        "architecture": {
+          "mode": "ordered",
+          "side_width": 768
+        },
+        "both_generation_branches_MEG_only": true,
+        "cached_MEG_derivatives_loaded": [],
+        "development_rows": 400,
+        "distinct_development_raw_paths": 3,
+        "distinct_training_raw_paths": 105,
+        "experiment_id": "NCM-237",
+        "final_test_opened": false,
+        "foreign_fitted_initializers": [],
+        "fresh_semantic_branch": true,
+        "manifest_sha256": "113916e537ecaaf1754dc0d5b53b5dc874196e0001d2705ad29d3b83216a82eb",
+        "normalization_training_recordings": 105,
+        "public_pretraining_text_exposure": "UNKNOWN",
+        "row_group_and_canonical_recording_overlap": 0,
+        "status": "PASSED",
+        "train_rows": 11315
+      },
+      "manifest": "/data/engs-pnpl/glandau/BrainNCM/experiment-manifests/NCM-237.json",
+      "manifest_sha256": "113916e537ecaaf1754dc0d5b53b5dc874196e0001d2705ad29d3b83216a82eb",
+      "name": "ordered768_retained60000",
+      "native_panel": "artifacts/NCM-237/held_full_400.json",
+      "native_panel_sha256": "1831a1daf03a24882689624db0056c09da81a64aaedc3ca5a8ad645e948705ad",
+      "parent_id": 237,
+      "ready": true,
+      "slurm_job_id": "9320959",
+      "update": 60000
+    }
+  },
+  "new_generations": 0,
+  "optimizer_updates": 0,
+  "original_source_fingerprints": {
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-172/result.json": "2fea8d6b1a1cd5517d2ce811d9b1830a62025ad5afecf9c048a7aafd5f290dab",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-261/READY.json": "128222859e1f42d0282b8327db75b2569c66b405c6caeb0f36ea467bfe5326ee",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-261/validation/metadata.npz": "1d5f82beeacc3495d263b7f8c51d612f457313e353648bbb58a190257ac66b1b",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-261/validation/signals.json": "3c24310f47e4374552c656815a1b5bf6d7cd12446b6dcc11c20a68d106d0a80b",
+    "/data/engs-pnpl/glandau/BrainNCM/experiment-manifests/NCM-260.json": "74217db988c3bb69b19ce7b77c59147ad3716969e9519d3b34448a6d118945c7",
+    "/data/engs-pnpl/glandau/elf-cache/pbd001_simple_sentence_meg2sem_20261018/signals.json": "f468cf391250d9b797505d0357c55b9c8f5d06423e87b2ea39fce2b4b7c9f8be"
+  },
+  "perturbation_policy": "Apply to standardized/clipped true samples only, preserve zero pads; one global sensor permutation per seed; stable row-specific randomness; early/middle/late thirds; original SOS bandstop definitions; matched per-channel mean/RMS broadband controls; independent-phase and cross-spectrum-preserving common-phase contrasts",
+  "preparation_sha256": "24cf606951130905552d491350c656d9dbb5c528e4a7aa7972756d048196f39b",
+  "primary_metric": "Generated strict content F1 relative to strongest registered control remains scientific primary; this diagnostic measures loss dependence only and cannot promote a model",
+  "principal_change": "Perturb only MEG properties before the frozen encoder and decompose the alignment benefit by refinement level.",
+  "public_pretraining_text_exposure": "UNKNOWN",
+  "registered_at_utc": "2026-11-10 17:15:24.827670+00:00",
+  "resources": {
+    "GPUs": 0,
+    "auto_retry": false,
+    "cpus_each": 8,
+    "hours_each": 3,
+    "jobs": 2,
+    "maximum_concurrent_jobs": 2,
+    "memory_GiB_each": 24
+  },
+  "schema": "brainncm_experiment_v1",
+  "sources": {
+    "artifacts/NCM-172/result.json": "2fea8d6b1a1cd5517d2ce811d9b1830a62025ad5afecf9c048a7aafd5f290dab",
+    "brainncm/meg_property_perturbations.py": "f9f3689be412c502d67af176feb9801ffe3ab9f79c8dfb6208e09ad0158ccf74",
+    "brainncm/ordered_prefix.py": "1b116ea819ca523bd757dfc0d4f99006fe5c99f5402350c657b185273cfccce9",
+    "brainncm/soft_prefix.py": "bf1dfb65c73a53adce02c11922ab59882a2107356c74aa3245cf9aa4b858ab6b",
+    "experiment-plans/meg_properties_to_refinement_v1.md": "170b1b78ed8ec9eda9eb591f55811ea5c9f374b580b3979a8b285687c590804c",
+    "scripts/clean_contender_support.py": "868ff133a2a098bdfcd316ae9840602977dab31dd6f766cd56a34b094d3fdfbf",
+    "scripts/clean_direct_extension_support.py": "f2b8a75d55d1a3ee01040c7f3f4a0320d8ce871b31bea9bb47b066aeeb90a1b8",
+    "scripts/diagnose_meg_properties.py": "6bc44bf7570c9b8d5940cd04185bdbf49fe86735292ac8c78b9888587095b219",
+    "scripts/diagnose_varsity_level_loss.py": "850a8343cdae78205936764f99fb601b03894df54626884270835fc9f3ce31d3",
+    "scripts/prepare_meg_property_study.py": "0318998036b7ccb5ef258d1a00fedf42c7a11c96da945a9ac0ae21f25c5fb294",
+    "scripts/report_meg_properties.py": "b899e70b9de9fdf689fa3beaaf5c51eb98db0907a26c24591741e89c23fa1ee0",
+    "scripts/submit_meg_property_study.py": "2413e01e982e953ac79b5fcb29d6946c6a2cc3a9c24b4496555df6263642faa0",
+    "scripts/supervise_registered_overnight.py": "5531596e38c1c72be2b9e3f4498a67095ac565262ae3a509cb6b6904fd8aad03",
+    "scripts/train_capacity.py": "e5819b6b465a8acc63bbd8d1b279dcbd2507be6484600c88ff32c390ab83bdfb",
+    "scripts/train_validation_pilot.py": "83076c9dc6d539924141e09022e060f392cc480f2475bdc8f220bd5ef5c7150b",
+    "scripts/validate_no_meg_leak.py": "5940eecb3aeea797e48e72ccc2e4c5efc1067f4777dbc8214442fa82d8e8c554",
+    "scripts/validate_ordered_prefix.py": "6bb7712e01989a84573049b6f257935caae142ba0132df79219feb8747abab6d",
+    "submit-jobs/meg_properties.sbatch": "e1229a7e15aaf47315459b35688a0d3b6d654f5fcb8d93b9d0c42ddee443e619",
+    "submit-jobs/varsity_level_loss.sbatch": "695cbcb9825b4fcdc318e23a999a0d1c9af8d7c3e26dc7ccd98ae119e66f48d5",
+    "tests/test_meg_property_aggregation.py": "b3dc2b18910f4472ea2c22dae738dcd0af5fd0d20493ccfa348c55ea163de881",
+    "tests/test_meg_property_perturbations.py": "135c4370edcb57b8d6fa3aad83d9d4b95558b5458b1acdba2bfc14ddaed0cd19",
+    "tests/test_varsity_level_loss.py": "71c7f85bb2573540a5284eb4a8ff3c53d02b5fb6ea0c71e118b34422442395d9",
+    "vendor/ncm/models/common.py": "41b7c2c653d7ba312d583caca878ea3708d83da1a770b0b39651dbfd19754b73",
+    "vendor/ncm/models/next_concept.py": "4a1c483ca3b3522adb5ee754db4917c96ce08a82e992679ad7ed79e8f8c8da9b"
+  },
+  "stage": "frozen_development55_teacher_forced_diagnostic",
+  "status": "REGISTERED",
+  "trainable_parameter_groups": [],
+  "user_authorization": "User requests carrying out MEG-property contributions to refinement levels using the prior MEG2SEM analysis.",
+  "wandb": {
+    "entry_role": "disabled_frozen_loss_diagnostic_no_training_or_new_epoch_trajectory"
+  }
+}

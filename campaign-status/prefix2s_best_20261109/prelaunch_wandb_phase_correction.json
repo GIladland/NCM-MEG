@@ -1,0 +1,12 @@
+{
+  "status": "PRELAUNCH_REGISTRATION_CORRECTION",
+  "experiment_id": "NCM-256",
+  "initial_manifest_sha256": "dd64780f30f5c3f61e420e3724a94b58dfca35364e2c6b82c306f312434f7506",
+  "corrected_manifest_sha256": "d9075cef187fd0da888214f89bbd4473aaa0e7cb9ebdceca78402c3e516495f8",
+  "reason": "The NCM-113+ W&B validator accepts audit/smoke/capacity4/capacity32/full, not the historical NCM-206 label frozen_decoding_snapshots.",
+  "change": "W&B phase only: frozen_decoding_snapshots -> audit.",
+  "scientific_model_data_controls_budgets_unchanged": true,
+  "jobs_launched_before_correction": 0,
+  "asset_prepared_before_correction": false,
+  "final_test_opened": false
+}

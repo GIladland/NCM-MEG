@@ -1,0 +1,11 @@
+{
+  "registered_at_utc": "2026-11-04T07:35:10.047527+00:00",
+  "source": "scripts/watch_coarse_followup_reports.py",
+  "source_sha256": "211d216e250033a51ee4399c3b2199b777abd17278d65fdce2c2b5560579514e",
+  "iterations": 48,
+  "interval_seconds": 600,
+  "per_transfer_timeout_seconds": 180,
+  "checkpoint_or_signal_transfer": false,
+  "scope": "Only NCM178/179 result/example HTML and NCM180/181 reports/publication/cache-audit artifacts; no signals, checkpoints or full candidate-code caches.",
+  "scientific_state_mutations": 0
+}

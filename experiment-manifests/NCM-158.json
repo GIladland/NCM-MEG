@@ -1,0 +1,115 @@
+{
+  "artifact_root": "/Users/gilad/Desktop/Projects/BrainNCM/artifacts/NCM-158",
+  "completion_gate": "Both frozen models, both modes and envelopes, repeated original replay, exact state restoration and raw training-prefix identity; store scalar diagnostics only.",
+  "conditions": [
+    "original2500 zero-padded samples",
+    "same valid signals/masks; maximum true length rounded to8 plus256 zero samples"
+  ],
+  "controls": [
+    "identical valid samples",
+    "identical true lengths",
+    "identical checkpoint state before each forward",
+    "exact state/buffer restoration after every forward",
+    "repeated original-padding forward"
+  ],
+  "data": {
+    "assets": "/data/engs-pnpl/glandau/elf-cache/pbd001_simple_sentence_meg2sem_20261018",
+    "role": "training only",
+    "rows": 8,
+    "selection": "From the frozen outcome-independent512 probe, choose first source-index candidate per sorted recording with valid length<=750 samples; first eight recordings. No development loader or targets."
+  },
+  "experiment_id": "NCM-158",
+  "final_test_opened": false,
+  "lineage": [
+    "NCM-141 fixed training probe",
+    "NCM-069 direct50",
+    "NCM-124 content30000",
+    "NCM-157 metadata hypothesis"
+  ],
+  "model_config": {
+    "aggregation": "attention",
+    "attention_heads": 4,
+    "conformer_conv_kernel": 31,
+    "conformer_dim": 192,
+    "conformer_downsample": 8,
+    "conformer_ff_mult": 4,
+    "conformer_layers": 3,
+    "dropout": 0.3,
+    "in_channels": 306,
+    "n_subjects": 1,
+    "norm_type": "batch",
+    "out_channels": 1536,
+    "use_project_head": true
+  },
+  "models": {
+    "content30k": {
+      "checkpoint": {
+        "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/meg_lexical_rerank_v1/update_030000/parent.pt",
+        "required_now": true,
+        "sha256": "3565f2ed16c7d7760fbbd92e4bd98068513809a6720a7d5ea7c74aa6cdadb784"
+      },
+      "parent_manifest_sha256": "7851c6689a1d0e3c67a1089a57245b401c556231f544f8f8cb8c3af43b9624de",
+      "update": 30000
+    },
+    "direct50": {
+      "checkpoint": {
+        "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-069/resume.pt",
+        "sha256": "c02fbd4ff23c7d27ef12a2dc8b1855f9606e0a665619dc347131b619b682f4b5"
+      },
+      "parent_manifest_sha256": "9314708827660e3e9329e179c46498c84516913bc66de06a0f77a89b4a56d40b",
+      "update": 70750
+    }
+  },
+  "modes": [
+    "all modules eval",
+    "dropout off; only frontend and conformer temporal BatchNorm in train mode"
+  ],
+  "no_exact_generation": true,
+  "numerical_tolerance_l2": 1e-05,
+  "optimizer": {
+    "optimizer_updates": 0
+  },
+  "parents": {
+    "conformer_source": {
+      "path": "/data/engs-pnpl/glandau/MEG2SEM/MEG2SEM/brainmagick/brain_model.py",
+      "required_now": true,
+      "sha256": "130b5ff689fb0e567eb44ea6b7f68f21c276a2ac27c4e6469e3c49b295baba4d"
+    },
+    "raw_signals_manifest": {
+      "path": "/data/engs-pnpl/glandau/elf-cache/pbd001_simple_sentence_meg2sem_20261018/signals.json",
+      "required_now": true,
+      "sha256": "f468cf391250d9b797505d0357c55b9c8f5d06423e87b2ea39fce2b4b7c9f8be"
+    },
+    "raw_train_indices": {
+      "path": "/data/engs-pnpl/glandau/elf-cache/pbd001_simple_sentence_meg2sem_20261018/train_indices.npy",
+      "required_now": true,
+      "sha256": "9e7f1a533144244a044a5ea265427b46e16ba2dc645d5a2bc69d5c0fe8def36b"
+    }
+  },
+  "primary_metric": "Per-row normalized predicted-ADA L2 difference and cosine, with full BatchNorm running-stat differences; diagnostic only, original generated strict-content endpoint unchanged.",
+  "principal_change": "Diagnostic padding envelope only; no optimizer, training, text generation, target conditioning or model selection.",
+  "question": "Does changing only trailing zero padding alter fixed encoder predictions or isolated training-mode temporal BatchNorm statistics on identical training MEG?",
+  "registration_date": "2026-11-03T06:31:30.691544+00:00",
+  "resources": {
+    "cpus": 4,
+    "gpu_count": 0,
+    "maximum_walltime_minutes": 30,
+    "memory_gb": 24
+  },
+  "schema": "brainncm_experiment_v1",
+  "selection_rule": "Report both models/modes/envelopes and all8 rows; no row removal, fitting or checkpoint promotion.",
+  "sources": {
+    "artifacts/NCM-141/probe_selection.json": "3c427c79de5fdb21fd5d3dcc3b608e8e57b7d3f157ac4079410a96f573d69983",
+    "experiment-manifests/NCM-141.json": "dc74f8ba959bc42ac94e20c273bb028cead7c9a2a9fe6a26a669f436068d66e1",
+    "scripts/probe_training_padding.py": "1154f5a9e98deab98d3fdb2b819a1a8aa536bd84f3548bc45a5fa8779725e90c"
+  },
+  "stage": "training-only-encoder-padding-diagnostic",
+  "status": "REGISTERED",
+  "test_lock_state": "LOCKED_UNAVAILABLE",
+  "trainable_parameters": [],
+  "user_authorization": "Monitor, report and decide next; investigate the persistent short-MEG collapse mechanism.",
+  "wandb": {
+    "entry_role": "disabled",
+    "reason": "Encoder-only technical diagnostic; no generation, smoke entry or learning curve."
+  }
+}

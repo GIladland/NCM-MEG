@@ -1,0 +1,57 @@
+{
+  "artifact_root": "/Users/gilad/Desktop/Projects/BrainNCM/artifacts/NCM-140",
+  "completion_gate": "All eligible frozen8-epoch windows, all controls, exact400 and separate94 alignment, overlap nulls, fixed examples and explicit unavailable arms.",
+  "controls": [
+    "matched",
+    "circular",
+    "shuffled",
+    "absent",
+    "mean_prediction",
+    "frequency_prior"
+  ],
+  "experiment_id": "NCM-140",
+  "final_test_opened": false,
+  "inventory_sha256": "35bb4e695530d5227a1eea04b2502f14635fd06b8a011a1e3d2586fc98f24406",
+  "no_exact_generation": true,
+  "optimizer": {
+    "optimizer_updates": 0
+  },
+  "policy": {
+    "caveats": "Shared initialization/decoder, different optimization budgets and correlated checkpoints prevent causal attribution or independent-recording claims.",
+    "content_recovery": "Report hits on>=1 and>=2 epochs; clean recovery requires content hit, no mode collision and no adjacent repetition on>=2 epochs.",
+    "degenerate_runs": "A run with all rows persistent carries no row-specific overlap evidence; observed overlap is interpreted against its baseline rate.",
+    "direct_error_slice": "The exact71 rows from frozen NCM-138, used for scoring only.",
+    "legacy_controls": "Retain each lineage\u2019s original control assignments; only matched row identities are directly aligned across different source panels.",
+    "legacy_population": "Separate exact94 (group,target) projection for all runs including legacy425; never mix425/400 denominators.",
+    "mode_collision_400": "Exact output shared by>=5 rows within that400-row panel.",
+    "mode_collision_94": "Exact output shared by>=2 rows within the identical94-row projection for every compared run.",
+    "null": "5000 seed82 independent per-run within-recording row permutations, preserving each run\u2019s persistent-set size within recording; descriptive only.",
+    "output_comparison": "Exact string agreement primary; sorted unique strict generated-word signatures supplementary, with empty signatures separate.",
+    "persistence": "Mode collision on>=6 of8 epochs. Repetition, no-content-hit and stable exact strings reported separately.",
+    "primary_population": "Identical ordered400 development-exposed rows; legacy excluded from this matrix.",
+    "windows": "Latest8 complete consecutive epoch panels per run at the frozen inventory cutoff; different budgets/stages remain descriptive."
+  },
+  "primary_metric": "Original full-population generated strict F1 minus strongest control unchanged; overlap is descriptive.",
+  "principal_change": "CPU-only aligned longitudinal scoring of saved generations across runs; no model/training/decoding change.",
+  "question": "Are the same input rows and generic generated defaults persistently wrong across the registered methods?",
+  "reference_audit_sha256": "fed62e6d2e13a75dfaf05e897c8e9fdc6840646f5f7c54bde5269bddc3d1634f",
+  "registration_date": "2026-11-02",
+  "schema": "brainncm_experiment_v1",
+  "selection_rule": "No generation/model selection, row filtering or adaptive training from these development identities.",
+  "sources": {
+    "brainncm/collapse_diagnostics.py": "ed1bf507f58ac50b426b063b8762a0a523b230229b4a7c0dc603c1faf19ab081",
+    "brainncm/strict_content_words.py": "576e7f52b475b7dbca1267616103ce8dbae5c74db35438628db291775ba3624c",
+    "brainncm/wandb_validation_contract.py": "32338e7b6b7305a45c101abac580d78dabf66fabb6e624ee66ee4a6c15a4f352",
+    "scripts/compare_cross_run_persistence.py": "f10fc42b6cdb40a7b5ed28f35cd488b41b822e8ec21e4e6c34384fa02bf8bae9",
+    "scripts/stage_cross_run_persistence.py": "4a6d06e55e0df0ec9cb46b5388c59d1f1c403ecf53a38336be9fc9cc1660a304"
+  },
+  "stage": "scorer-only-cross-run-persistence",
+  "status": "REGISTERED",
+  "test_lock_state": "LOCKED_UNAVAILABLE",
+  "trainable_parameters": [],
+  "user_authorization": "User asks to check other runs for the same collapse.",
+  "wandb": {
+    "entry_role": "disabled",
+    "reason": "Scorer-only analysis; retain existing one-entry-per-arm W&B identities."
+  }
+}

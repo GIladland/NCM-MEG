@@ -1,0 +1,47 @@
+{
+  "registered_at_utc": "2026-11-06T05:13:34.446330+00:00",
+  "authorization": "Start NCM-204 now; explicitly amend the capacity prerequisite and preserve NCM-203 as incomplete.",
+  "classification": "Explicit scientific prerequisite amendment; original capacity32 incomplete, full recipe unchanged.",
+  "amendment": {
+    "id": "NCM204_EARLY_FULL_20261106",
+    "registered_at_utc": "2026-11-06T05:13:05.548623+00:00",
+    "authorization": "Start NCM-204 now; explicitly amend the capacity prerequisite and preserve NCM-203 as incomplete.",
+    "original_manifest_sha256": "cccb0893045769433b2ccf46f0fecfee9b3e188703b12f2a6c09b364215c3cea",
+    "original_capacity32_manifest_sha256": "5684a860a8cb6159b6fdf367f98a6c93d65c203030258812bfedba772c88b5b1",
+    "original_capacity32_budget": 10000,
+    "capacity32_gate_waived": true,
+    "capacity32_status": "INCOMPLETE_USER_EARLY_TRANSITION",
+    "score_inspection_before_amendment": true,
+    "rationale": "User-directed early full-training transition after viewing interim fitted capacity; not a completed capacity pass.",
+    "training_recipe_changed": false,
+    "capacity_weights_promoted": false,
+    "final_test_opened": false,
+    "registration": "campaign-status/clean_direct_overnight_20261106/early_transition_20261106/registration.json"
+  },
+  "source_sha256": {
+    "scripts/start_ncm204_early_transition.py": "09ab397261651adf29c27bda9357df5ef80a8cb707014670fd788300388a23f7",
+    "scripts/run_clean_direct_guarded.py": "c4bf9f75d2ac964a7659fde7b0997ca4ee5f7129d1cba985a62e6e552b127466",
+    "submit-jobs/clean_direct_guarded.sbatch": "5a614608286ebe8a492a6bfbf55bb761310bcc7432768efdfc174176864b8d94",
+    "scripts/validate_no_meg_leak.py": "5940eecb3aeea797e48e72ccc2e4c5efc1067f4777dbc8214442fa82d8e8c554",
+    "scripts/submit_joint_lexical.py": "4fe32de9b3827366a8e379edd445ae22278eb9bb141bd49c5d4ca06315e6ffba"
+  },
+  "manifest_and_guard_sha256": {
+    "experiment-manifests/NCM-204.json": "31804f0b2c7f106d3d7dfd67aaf106e4751ddb751eba6822967e6fa3d5543752",
+    "campaign-status/clean_direct_overnight_20261106/registration.json": "8f5941cb6d7463b45bbef550f07d3ae18476df9253a611e6b9caf81c3e5fcacc"
+  },
+  "capacity_manifest_sha256": "5684a860a8cb6159b6fdf367f98a6c93d65c203030258812bfedba772c88b5b1",
+  "original_full_manifest_sha256": "cccb0893045769433b2ccf46f0fecfee9b3e188703b12f2a6c09b364215c3cea",
+  "old_jobs": [
+    9275086,
+    9275087
+  ],
+  "successors_to_rewire": [
+    9274879,
+    9224146
+  ],
+  "hardware": "One GPU; standard QoS; original compatible40/48/80/94GB pool;6h per first5000 allocation;4CPU/32GiB",
+  "retry_rule": "One exact infrastructure-only continuation after TIMEOUT/NODE_FAIL/PREEMPTED/BOOT_FAIL; no scientific failure retry.",
+  "maximum_gpu_lanes": 4,
+  "final_test_opened": false,
+  "verification": "Only prerequisite and explicit protocol metadata differ from the archived original manifest."
+}

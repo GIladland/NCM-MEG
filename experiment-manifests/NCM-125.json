@@ -1,0 +1,126 @@
+{
+  "artifact_root": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-125",
+  "baseline_source": {
+    "epoch": 44,
+    "metrics": {
+      "validation400/collapse_effective_modes": 168.187197432887,
+      "validation400/collapse_empty_outputs_fraction": 0.0,
+      "validation400/collapse_repetitive_rows_fraction": 0.4125,
+      "validation400/collapse_top10_outputs_fraction": 0.2375,
+      "validation400/collapse_top_output_fraction": 0.0725,
+      "validation400/collapse_unique_outputs": 250,
+      "validation400/collapse_unique_outputs_fraction": 0.625,
+      "validation400/different_words_hit": 16,
+      "validation400/f1_all_words": 0.08974706935072102,
+      "validation400/f1_content": 0.015223861442396916,
+      "validation400/f1_content_absent": 0.003371212121212121,
+      "validation400/f1_content_circular": 0.00201010101010101,
+      "validation400/f1_content_frequency_prior": 0.04134955322455322,
+      "validation400/f1_content_matched": 0.015223861442396916,
+      "validation400/f1_content_mean_prediction": 0.011504148629148631,
+      "validation400/f1_content_shuffled": 0.006540674603174605,
+      "validation400/margin_vs_strongest_control": -0.026125691782156304,
+      "validation400/precision_content": 0.018125,
+      "validation400/recall_content": 0.014053571428571427,
+      "validation400/rows_hit": 24,
+      "validation400/rows_hit_absent": 4,
+      "validation400/rows_hit_circular": 3,
+      "validation400/rows_hit_fraction": 0.06,
+      "validation400/rows_hit_frequency_prior": 64,
+      "validation400/rows_hit_matched": 24,
+      "validation400/rows_hit_mean_prediction": 16,
+      "validation400/rows_hit_shuffled": 9,
+      "validation400/wer": 1.0893188444208852,
+      "validation400/words_hit": 28,
+      "validation400/words_hit_absent": 4,
+      "validation400/words_hit_circular": 3,
+      "validation400/words_hit_frequency_prior": 71,
+      "validation400/words_hit_matched": 28,
+      "validation400/words_hit_mean_prediction": 17,
+      "validation400/words_hit_shuffled": 10
+    },
+    "panel": "development-exposed validation400",
+    "source": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-069/held_full_400_epoch_044.json",
+    "source_sha256": "1c002b55f8dcba9d2e759fcaaaf40c22d59b427a275c5db6c58f59fff70c68c2"
+  },
+  "campaign": "moth_baseline_comparison_v1",
+  "experiment_id": "NCM-125",
+  "no_exact_generation": true,
+  "no_training_or_generation": true,
+  "panels": [
+    [
+      "f1_content",
+      "Strict content F1 \u2014 higher"
+    ],
+    [
+      "rows_hit",
+      "Rows with content hits /400 \u2014 higher"
+    ],
+    [
+      "words_hit",
+      "Matched content-word tokens \u2014 higher"
+    ],
+    [
+      "different_words_hit",
+      "Distinct matched content words \u2014 higher"
+    ],
+    [
+      "collapse_unique_outputs_fraction",
+      "Unique-output fraction \u2014 higher"
+    ],
+    [
+      "collapse_effective_modes",
+      "Effective output modes \u2014 higher"
+    ],
+    [
+      "collapse_top_output_fraction",
+      "Most-common output fraction \u2014 lower"
+    ],
+    [
+      "collapse_repetitive_rows_fraction",
+      "Adjacent-repetitive rows \u2014 lower"
+    ],
+    [
+      "wer",
+      "Word error rate \u2014 lower"
+    ],
+    [
+      "margin_vs_strongest_control",
+      "Strict F1 margin over strongest control \u2014 higher"
+    ]
+  ],
+  "parents": {
+    "canonical_metrics": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/brainncm/wandb_validation_contract.py",
+      "sha256": "32338e7b6b7305a45c101abac580d78dabf66fabb6e624ee66ee4a6c15a4f352"
+    },
+    "publisher": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/scripts/publish_moth_baseline_comparison.py",
+      "sha256": "d5515b2699b6ae0196bb9d18b0501be302b378fff84a0764bd05affe90654270"
+    },
+    "reference": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/content_word_auxiliary_v1/direct_epoch44_reference.json",
+      "sha256": "0e1e08bca5c9c7a167f34a137d6925536a50724734d357c8f783647e21c8c83f"
+    },
+    "source": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-069/held_full_400_epoch_044.json",
+      "sha256": "1c002b55f8dcba9d2e759fcaaaf40c22d59b427a275c5db6c58f59fff70c68c2"
+    }
+  },
+  "policy": "Never put smoke/capacity curves in these panels; all400 development rows and registered controls remain unchanged.",
+  "principal_change": "Presentation only: fixed reference curves beside native canonical arm trajectories; no score/model changes.",
+  "question": "Can MOTH or strict-word auxiliary training exceed the fixed direct epoch44 development baseline?",
+  "registration_date": "2026-10-30",
+  "run_ids": [
+    "ncm095-direct60k-corrected-eval",
+    "ncm116-sherlock-moth-interleaved-s82",
+    "ncm120-sherlock-moth-indicator-s82",
+    "ncm124-content-word-auxiliary-s82"
+  ],
+  "stage": "metric-visualization-only",
+  "test_lock_state": "LOCKED_UNAVAILABLE",
+  "wandb": {
+    "entry_role": "disabled",
+    "reason": "No new experiment run: reuse the existing baseline comparison entry and native arm IDs."
+  }
+}

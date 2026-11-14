@@ -1,0 +1,19 @@
+{
+  "registered_at_utc": "2026-11-04T13:59:02.632598+00:00",
+  "source": "scripts/watch_registered_reports.py",
+  "source_sha256": "a75fffa5128bae784947441bdf27df3895efc8dfe3ad25da40feff0fe615b926",
+  "arguments": {
+    "arms": [
+      183,
+      184,
+      185
+    ],
+    "comparison": 186,
+    "coverage": 187
+  },
+  "iterations": 48,
+  "interval_seconds": 600,
+  "per_transfer_timeout_seconds": 180,
+  "checkpoint_or_signal_transfer": false,
+  "new_scientific_state": false
+}

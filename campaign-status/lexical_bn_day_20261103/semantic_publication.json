@@ -1,0 +1,41 @@
+{
+  "at_utc": "2026-11-03T07:01:45.488828+00:00",
+  "existing_entries_only": true,
+  "training_history_modified": false,
+  "new_wandb_entries": 0,
+  "runs": {
+    "137": {
+      "run_url": "https://wandb.ai/giladland-university-of-oxford/Principled_BrainNCM/runs/ncm137-meg-lexical-rank-s82",
+      "summary_values": {
+        "semantic60k/bertscore_raw_f1": 0.8285796581282802,
+        "semantic60k/bertscore_rescaled_f1": -0.01567830843036063,
+        "semantic60k/uplift_vs_circular": 0.00261848345500039,
+        "semantic60k/uplift_vs_shuffle": 0.003164201386708665,
+        "semantic60k/ci_circular_low": 0.0007628915133955302,
+        "semantic60k/ci_circular_high": 0.00453072958117496,
+        "semantic60k/ci_shuffle_low": 0.00124057375288814,
+        "semantic60k/ci_shuffle_high": 0.0050942655067626645,
+        "semantic60k/wer": 1.074476543864299,
+        "semantic60k/f1_all_words": 0.08310726958897441,
+        "semantic60k/bertscore_uplift_vs_direct44": 0.0001398894206350326
+      },
+      "verified": true
+    },
+    "136": {
+      "run_url": "https://wandb.ai/giladland-university-of-oxford/Principled_BrainNCM/runs/ncm136-code-repeat-rank-s82",
+      "summary_values": {
+        "semantic60k/bertscore_raw_f1": 0.8292844606898189,
+        "semantic60k/bertscore_rescaled_f1": -0.011502300696010935,
+        "semantic60k/uplift_vs_circular": 0.0028132720355593262,
+        "semantic60k/uplift_vs_shuffle": 0.0031091015119227984,
+        "semantic60k/ci_circular_low": 0.000988113727650717,
+        "semantic60k/ci_circular_high": 0.004702698788015726,
+        "semantic60k/ci_shuffle_low": 0.00121511633422768,
+        "semantic60k/ci_shuffle_high": 0.005050000593066048,
+        "semantic60k/wer": 1.0739464617015637,
+        "semantic60k/f1_all_words": 0.08331851492251426
+      },
+      "verified": true
+    }
+  }
+}

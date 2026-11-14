@@ -1,0 +1,49 @@
+{
+  "recorded_at_utc": "2026-11-04T22:50:45.129293+00:00",
+  "status": "COMPLETED_THREE_ARMS_COMPARISON_COVERAGE_AND_PUBLICATION",
+  "word_audit": "artifacts/NCM-182/report.html",
+  "word_audit_tokens": 30,
+  "word_audit_rows": 26,
+  "word_audit_types": 11,
+  "all_generated_uses_of_these_words": 453,
+  "scientific_arms": [
+    "NCM-183 IDF12",
+    "NCM-184 ordinary20",
+    "NCM-185 IDF20"
+  ],
+  "gpu_attempt": 9259504,
+  "infra_only_retry_or_skip": 9259505,
+  "guarded_comparison_coverage_publication": 9259506,
+  "new_optimizer_updates": 0,
+  "campaign_gpu_cap": 4,
+  "new32_training_replay": "PASSED_ALL_CONDITION_CHECKPOINT_RELOAD",
+  "software_checks": {
+    "focused_tests_passed": 5,
+    "python_compile": "PASS",
+    "sbatch_syntax": "PASS",
+    "git_diff_check": "PASS"
+  },
+  "actual_preflight": "VALID NCM183/184/185",
+  "known_prelaunch_operational_correction": "Purged completed scheduler predecessor; accounting/result/manifest verified. No scientific source/gate change.",
+  "every_model_arm_retained": true,
+  "all400_all_controls_retained": true,
+  "reference_audit_never_used_for_training_or_selection": true,
+  "one_wandb_entry_per_real_arm": true,
+  "report_mirror": "report_sync_registration.json",
+  "final_test_opened": false,
+  "source_sha256": {
+    "PROJECT_NCM_EXPERIMENT_HARNESS.md": "acd56de0ee451a92468f430d303b47db76b768d16bbd9add3d80ae15587301d0",
+    "EXPERIMENT_REGISTRY.md": "7839ab86e5b9a9346e564977691d9b91386bbd399e71219739d2089c98f970b3",
+    "brainncm/lexical_variety.py": "e1babb087ea77540aa07e8df8250bdb22538e794a4a54b3717d78e0c1f6707b8",
+    "scripts/run_lexical_variety.py": "c7d8635f4955afcca854ee6ac75ad0aefac2d4dc28490b37c2080b69d5ef4b9a",
+    "scripts/submit_lexical_variety.py": "2a7fc9f1def6d53733ec8b2991971bb2aa2a4e09e9fce4aec916cc4938e9a36e",
+    "scripts/watch_registered_reports.py": "a75fffa5128bae784947441bdf27df3895efc8dfe3ad25da40feff0fe615b926"
+  },
+  "primary_strict_leader": "NCM-175 original coarse lexical12",
+  "additional_tradeoff": "NCM-183 IDF12:13 correct types,27% token repetition,F1 .0213099; no joint-direct win",
+  "scientific_results": "MODEST_VARIETY_REPETITION_GAIN_WITH_CONTENT_TRADEOFF",
+  "clean71_hits": 0,
+  "results_report": "artifacts/NCM-186/report.html",
+  "observer_renewal": "campaign-status/monitor_continue_20261105/",
+  "latest_training_status": "latest_training_status_20261105.json"
+}

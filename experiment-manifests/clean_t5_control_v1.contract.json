@@ -1,0 +1,66 @@
+{
+  "authorization": "2026-11-08: user requests the new T5 control recipe: a bridge from MEG-predicted semantic vectors into a T5 autoregressive text decoder.",
+  "campaign": "clean_t5_control_v1",
+  "experiments": ["NCM-247", "NCM-248", "NCM-249", "NCM-250"],
+  "scientific_question": "Does replacing the NCM/VQ generator with a released T5-small autoregressive decoder reduce whole-sentence repetition while preserving MEG-conditioned lexical uplift?",
+  "principal_change": "Relative to clean strict-word NCM-192, replace the released XSum NCM/VQ generator and code loss with released T5-small, a fresh 1536D-to-16x512 bridge, and teacher-forced token cross-entropy. Keep the fresh raw-MEG conformer, semantic losses, strict-word auxiliary loss, data, controls, seeds, and fixed update gates.",
+  "data_audit": "NCM-188",
+  "data": {
+    "train_rows": 11315,
+    "development_rows": 400,
+    "development_status": "historically development-exposed",
+    "remaining_normalized_exact_overlap": 0,
+    "remaining_registered_strong_fivegram_overlap": 0,
+    "final_test_opened": false
+  },
+  "initialization": {
+    "conformer": "fresh parameter seed82 independently at each stage",
+    "bridge": "fresh ADAT5Prefix independently at each stage",
+    "t5": "released t5-small revision df1b051c49625cf57a3d0d8d3863ed4d13564fe4; fully trainable; independently reloaded at each stage",
+    "strict_word_head": "fresh local CPU seed10082 independently at each stage",
+    "fitted_local_parent": null,
+    "public_pretraining_sherlock_exposure": "UNKNOWN"
+  },
+  "model": {
+    "semantic_dimension": 1536,
+    "prefix_tokens": 16,
+    "t5_dimension": 512,
+    "maximum_target_tokens": 128,
+    "maximum_generation_tokens": 128,
+    "decoding": "greedy; one beam; no sampling; no reranking; no target length"
+  },
+  "objective": {
+    "teacher_forced_t5_token_cross_entropy_weight": 1.0,
+    "semantic_cosine_weight": 3.0,
+    "semantic_contrastive_weight": 2.0,
+    "strict_word_presence_weight": 0.2,
+    "strict_word_head_generation_access": false
+  },
+  "gates": {
+    "smoke_updates": 2,
+    "capacity4_updates": 5000,
+    "capacity4_f1_min": 0.8,
+    "capacity4_margin_min": 0.5,
+    "capacity32_updates": 10000,
+    "capacity32_f1_min": 0.5,
+    "capacity32_margin_min": 0.25,
+    "full_updates": 60000,
+    "full_segment_updates": 5000,
+    "capacity_entire_panel_per_optimizer_update": true,
+    "t5_microbatch_max": 8,
+    "early_stopping": false
+  },
+  "controls": [
+    "matched",
+    "within_recording_circular",
+    "within_recording_shuffled",
+    "absent_learned_null",
+    "train_prediction_mean",
+    "frequency_prior"
+  ],
+  "primary_metric": "Generated row-macro strict content-word F1, matched minus the strongest registered negative control.",
+  "collapse_priority": "Lead with raw and case/whitespace-normalized most-repeated sentences and counts, top1/top5/top10 shares, and fraction of rows sharing an output with another MEG input; then unique sentences/effective modes; adjacent word repetition is secondary.",
+  "interpretation": "Capacity passes are fitted technical gates only. Full historical400 trajectories are development diagnostics. Public T5 pretraining exposure is unknown. Diversity is interpreted jointly with lexical uplift and does not itself promote a model.",
+  "wandb": "Only NCM-250 owns one stable full-run W&B entry across exact-state segment resumes; gates are disabled. Every complete historical400 epoch is logged with validation400_simple_v1.",
+  "test_lock_state": "LOCKED_UNAVAILABLE"
+}

@@ -1,0 +1,13 @@
+{
+  "campaign": "lexical_bn_day_20261103",
+  "authorization": "User requests lexical60k semantic uplift, continued BatchNorm investigation, possible further lexical training and autonomous day scheduling.",
+  "extension": {"parent": "NCM-124 exact60000", "additional_updates": 20000, "endpoint": 80000, "segments": [65000, 70000, 75000, 80000], "cosine_horizon_unchanged": 60000, "lr_floor_unchanged": 0.1, "frozen_ranking_checkpoints": [70000, 80000], "same_wandb_identities": true},
+  "masked_bn": {"principal_change": "Exclude padded temporal positions from frontend/conformer BatchNorm batch and running statistics only.", "recipe": "Unchanged content-only NCM121--124 comparator, including .20 word supervision and independent fresh stage initialization.", "gates": [2, 5000, 10000], "full_updates": 60000, "rank_checkpoints": [30000, 60000]},
+  "controls": ["matched", "circular", "shuffled", "absent", "mean_prediction", "frequency_prior"],
+  "selection": "Original generated strict content F1 minus strongest control on the complete development400; report hit rows/tokens/types and all collapse operands. Fixed71 is scorer-only.",
+  "capacity_weights_promoted": false,
+  "max_campaign_gpus": 4,
+  "protected_tests": "LOCKED_UNAVAILABLE",
+  "scheduling": "Use the combined-loss lane at complete segment boundaries; preserve its remaining budget, existing MOTH/decoder lanes, and healthy writers. Register every own scientific and optional pacing edge before release.",
+  "failure_policy": "Completed failed gates stop only their own branch; relax declared optional pacing only. Infrastructure exact resumption remains bounded. Preserve every negative result."
+}

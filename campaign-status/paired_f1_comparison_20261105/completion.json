@@ -1,0 +1,18 @@
+{
+  "source_sha256": "65eaee98467ffa657f850a57238ebb446a729f3ae76102c98a074b5356f52109",
+  "status": "VERIFIED_EXISTING_SCORE_PRESENTATION",
+  "comparison_points": 25,
+  "distinct_points_after_identical_anchor_replays": 23,
+  "all_available_controls_preserved": true,
+  "new_scoring": false,
+  "new_generations": 0,
+  "optimizer_updates": 0,
+  "wandb_history_mutations": 0,
+  "final_test_opened": false,
+  "git_diff_check": "PASS",
+  "artifact_sha256": {
+    "build_report.py": "12bb8484df57cd0f2ad3efca296ea81cb3eb13e8a51780bc8e368152b6c0dc34",
+    "summary.json": "f2c2adcea2047d5049a6281b811f7e3f35c2714c9984dd361ee2797f25cb286a",
+    "report.html": "f5df6d936cac6dcf12ab292b8c20b3891c3cc67cfa4915c9cee6d1e597c2ce8f"
+  }
+}

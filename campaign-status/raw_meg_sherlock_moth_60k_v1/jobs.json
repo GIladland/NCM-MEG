@@ -1,0 +1,126 @@
+{
+  "campaign": "raw_meg_sherlock_moth_60k_v1",
+  "jobs": [
+    {
+      "afterok": null,
+      "experiment_id": "NCM-108",
+      "job_id": 9211131,
+      "stage": "audit"
+    },
+    {
+      "afterok": "afterok:9211131,afterany:9209426",
+      "experiment_id": "NCM-109",
+      "job_id": 9211132,
+      "stage": "1-mixed-training-smoke"
+    },
+    {
+      "afterok": "afterok:9211132",
+      "experiment_id": "NCM-110",
+      "job_id": 9211133,
+      "stage": "2a-mixed-training-capacity4"
+    },
+    {
+      "afterok": "afterok:9211133",
+      "experiment_id": "NCM-111",
+      "job_id": 9211134,
+      "stage": "2b-mixed-training-capacity32"
+    },
+    {
+      "afterok": "afterok:9211134",
+      "experiment_id": "NCM-112",
+      "job_id": 9211135,
+      "stage": "full60k",
+      "target_update": 5000
+    },
+    {
+      "afterok": "afterok:9211135",
+      "experiment_id": "NCM-112",
+      "job_id": 9211136,
+      "stage": "full60k",
+      "target_update": 10000
+    },
+    {
+      "afterok": "afterok:9211136",
+      "experiment_id": "NCM-112",
+      "job_id": 9211137,
+      "stage": "full60k",
+      "target_update": 15000
+    },
+    {
+      "afterok": "afterok:9211137",
+      "experiment_id": "NCM-112",
+      "job_id": 9211138,
+      "stage": "full60k",
+      "target_update": 20000
+    },
+    {
+      "afterok": "afterok:9211138",
+      "experiment_id": "NCM-112",
+      "job_id": 9211139,
+      "stage": "full60k",
+      "target_update": 25000
+    },
+    {
+      "afterok": "afterok:9211139",
+      "experiment_id": "NCM-112",
+      "job_id": 9211140,
+      "stage": "full60k",
+      "target_update": 30000
+    },
+    {
+      "afterok": "afterok:9211140",
+      "experiment_id": "NCM-112",
+      "job_id": 9211141,
+      "stage": "full60k",
+      "target_update": 35000
+    },
+    {
+      "afterok": "afterok:9211141",
+      "experiment_id": "NCM-112",
+      "job_id": 9211142,
+      "stage": "full60k",
+      "target_update": 40000
+    },
+    {
+      "afterok": "afterok:9211142",
+      "experiment_id": "NCM-112",
+      "job_id": 9211143,
+      "stage": "full60k",
+      "target_update": 45000
+    },
+    {
+      "afterok": "afterok:9211143",
+      "experiment_id": "NCM-112",
+      "job_id": 9211144,
+      "stage": "full60k",
+      "target_update": 50000
+    },
+    {
+      "afterok": "afterok:9211144",
+      "experiment_id": "NCM-112",
+      "job_id": 9211145,
+      "stage": "full60k",
+      "target_update": 55000
+    },
+    {
+      "afterok": "afterok:9211145",
+      "experiment_id": "NCM-112",
+      "job_id": 9211146,
+      "stage": "full60k",
+      "target_update": 60000
+    }
+  ],
+  "manifests": {
+    "NCM-108": "30258259829f374fd97c5c849fe71cb8927a55d4f77a766a46ec60bc5494c522",
+    "NCM-109": "094d7c75abae84ed5f425869b155ff8f03b4301dbf5c14bada84ade92a6f0de1",
+    "NCM-110": "5916be0f55513fd85215fa1b8622c0b238d28a45d4c05d8ba588f58b59513cbc",
+    "NCM-111": "5255dad9c4b4a7f5665427e04d9263e008641d03c0732fbadfe72640319f361a",
+    "NCM-112": "ae5547a8f002bf5335ef75c8c676764ebc5dfea69f140a472062357f5bc3a72f"
+  },
+  "moth_test26_opened": false,
+  "moth_validation_rows_used": 0,
+  "new_gpu_lanes": 1,
+  "qos": "standard",
+  "released": true,
+  "starts_after_existing_context_endpoint": 9209426
+}

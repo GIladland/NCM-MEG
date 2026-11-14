@@ -1,0 +1,26 @@
+{
+  "status": "PRELAUNCH_SOURCE_HASH_CORRECTION",
+  "reason": "Strengthen every training-worker preflight to recompute row, recording-group, canonical file-identity and capacity-subset separation from the prepared prefix asset, rather than trusting only the stage-0 audit record.",
+  "old_validator_sha256": "8004dbc4eac3378291475695c5fe6a7840577c5a80cf1602921bea867ddd3dc0",
+  "new_validator_sha256": "a5a008e20b082818d631ec41ee8ea8cff8ad19b7488e911c11fb0480f11b969c",
+  "initial_manifest_sha256": {
+    "NCM-251": "c072c0d7c7827a1df5e38d9daa57d38dc7d7c8845df3129eddf977a80e474cd1",
+    "NCM-252": "443f39b6ebbe61de31a101b432af91f56d167b4ffea20daa483af0217a34012a",
+    "NCM-253": "8e8df6bfc49cb80efe6a70f5d78d73445ce28dbe90e096e6df8225a4eb55e8eb",
+    "NCM-254": "5012f3c4e121dbfc29a2f905e10b905775f6b5ef9bee4684a1e606aaff0b71e6",
+    "NCM-255": "01d8e0ebc6f86a5f302f1ea676ecf5634e13fd121e95d93c45f0b8add065b4bd",
+    "NCM-256_after_wandb_label_correction": "d9075cef187fd0da888214f89bbd4473aaa0e7cb9ebdceca78402c3e516495f8"
+  },
+  "corrected_manifest_sha256": {
+    "NCM-251": "a3ce10b8e94d86c6eafbd9cdd90d39ae7ffafbcd00354e264e525a5628fca469",
+    "NCM-252": "ed5af3164a9c77d551bfdb233b2170b1f1fbec41c30bd9a72cf1c795a5d7e0a0",
+    "NCM-253": "34b76ab903cea6ae2449738751ab961f3a73a5d0dbf2659578ecd1a818716b17",
+    "NCM-254": "d81ccb8c01c28f889e0484db4995b237d7e5f66b466082b725d6bb246899da79",
+    "NCM-255": "cdb815ca7fcf9f9b1ef9a228c9e361c01c4ddd5e2de6cea2a661507888199d16",
+    "NCM-256": "55704febad5974891b8339023fabd1ae0b92897ac13cbeb8afdd77e2f8defb69"
+  },
+  "scientific_model_data_controls_budgets_unchanged": true,
+  "jobs_launched_before_correction": 0,
+  "asset_prepared_before_correction": false,
+  "final_test_opened": false
+}

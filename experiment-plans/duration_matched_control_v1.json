@@ -1,0 +1,25 @@
+{
+  "status": "PLANNED_NOT_REGISTERED_NOT_LAUNCHED",
+  "prepared_at_utc": "2026-11-03T23:05:04.509226+00:00",
+  "question": "Does the shortlisted lexical60k generation depend on MEG content beyond duration/padding metadata?",
+  "motivation": "NCM171 finds fewer strict reference words on frozen71 and a duration association that persists within coarse recording/content-count/prior-hit strata. Existing circular/shuffle controls can change duration.",
+  "principal_change": "One additional registered MEG negative-control assignment matched closely on true window duration within recording; same fixed model, decoding and references.",
+  "model": "Immutable content60000 parent and original lexical137 ranking rule; preserve direct44 and all original conditions/outcomes.",
+  "mapping": "Deterministic within-recording minimum-cost derangement using signal duration alone; fixed tie-breaking by original row order; no references, target ADA, target codes, retrieved targets or held-fitted normalization. Specify feasibility/tie rules before generation.",
+  "gates": [
+    "Audit exact row/group identity, derangement/no-fixed-points, duration distances and all original maps unchanged",
+    "Repeat original32-row training-only all-condition/candidate/decision checkpoint-reload replay; exercise new duration control separately",
+    "Only after technical checks, complete all400 development-exposed rows with original controls retained; no prospective/protected panels"
+  ],
+  "metrics": [
+    "strict content F1 and matched-minus-duration-control",
+    "hit rows, matched words/types, all original controls",
+    "shared modes, adjacent repetition, unique/effective outputs, frozen71 and329 regressions"
+  ],
+  "inference": "Exposed-development diagnostic only; a length-matched control cannot establish independent recording replication. Do not alter historical primary-control denominators or silently replace registered maps.",
+  "training_updates": 0,
+  "additional_training_arm": false,
+  "resources": "One bounded GPU evaluation on an existing lane at a completed segment boundary; four-GPU maximum; source/manifest/W&B policy registered before launch.",
+  "test_lock_state": "LOCKED_UNAVAILABLE",
+  "final_test_opened": false
+}

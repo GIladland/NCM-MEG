@@ -1,0 +1,36 @@
+{
+  "registered_at_utc": "2026-11-04T23:36:59.406087+00:00",
+  "authorization": "Observe progress of the newly authorized three-arm experiment campaign.",
+  "source": "scripts/observe_joint_lexical.py",
+  "source_sha256": "746aabe8d7cf227082338d4d67f2560bcd394df7c33c41ccbd5c868821ea9855",
+  "observations": 36,
+  "interval_seconds": 600,
+  "walltime": "06:00:00",
+  "cpu_count": 1,
+  "memory_gb": 8,
+  "gpu_count": 0,
+  "modifies_existing_jobs": false,
+  "training_or_generation": false,
+  "test_access": false,
+  "wandb_entries": 0,
+  "wandb_writes": 0,
+  "boundary": "Read-only job states and registered gate/epoch artifacts; never load a checkpoint or raw signals.",
+  "start_pacing_amendment": {
+    "registered_at_utc": "2026-11-04T23:44:41.548382+00:00",
+    "reason": "FirstGPU allocation is waiting on cluster priority. Observe six hours from actual scientific startup rather than consume the window while idle.",
+    "pending_job_id": 9265477,
+    "start_dependency": "after:9265335",
+    "cpu_constraint": "os:redhat9&os_version:9.4&os_flavour:AlmaLinux",
+    "gpu_request": 0,
+    "observation_count_interval_wall_budget_unchanged": true,
+    "scientific_changes": false,
+    "status": "NOT_APPLIED: observer already RUNNING when checked; no active process or scheduler record mutated"
+  },
+  "actual_window": {
+    "job_id": 9265477,
+    "start_utc": "2026-11-04T23:41:57",
+    "scheduler_end_utc": "2026-11-05T05:41:59",
+    "observations": 36,
+    "interval_seconds": 600
+  }
+}

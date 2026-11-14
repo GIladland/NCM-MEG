@@ -1,0 +1,36 @@
+{
+  "classification": "Bounded CPU-only backfill housekeeping; no scientific experiment, model update, restart, gate change or GPU job creation.",
+  "experiments": {
+    "NCM-143": {
+      "manifest_sha256": "1557c5c58309bdad8700c4e290a3b3c524c8096511aa3264e831064025b858c4",
+      "maximum_walltime": "04:00:00"
+    },
+    "NCM-152": {
+      "manifest_sha256": "00284192eb6fdb31d939d6d80737ee4a71e1084b01bd0047bc2a1f3a24030f2b",
+      "maximum_walltime": "06:00:00"
+    }
+  },
+  "gpu_count": 0,
+  "interval_seconds": 600,
+  "iterations_per_window": 6,
+  "jobs": [
+    9241256,
+    9241257,
+    9241258,
+    9241259,
+    9241260,
+    9241261,
+    9241262,
+    9241263,
+    9241264,
+    9241265,
+    9241266,
+    9241267
+  ],
+  "minimum_allocation": "one hour, allowing Slurm to backfill while preserving the full5000-update target and existing bounded exact recovery after TIMEOUT",
+  "registered_at_utc": "2026-11-02T22:45:28.305220+00:00",
+  "released": true,
+  "source_sha256": "4df4eb28808137d0b03ebdb25867e9c9768a6283bfd8690fb80d8f37adbbf2d1",
+  "test_opened": false,
+  "windows": 12
+}

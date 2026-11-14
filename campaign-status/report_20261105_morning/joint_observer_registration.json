@@ -1,0 +1,18 @@
+{
+  "registered_at_utc": "2026-11-05T06:52:59.779252+00:00",
+  "authorization": "Continue observing the already-authorized running joint-F1/collapse experiments after the original bounded observer ended normally.",
+  "wrapper_sha256": "aa1e9d5a66a4f2641adadd61a37a727e147c67fba3e427659e0b17ee8b3c495d",
+  "observer_sha256": "746aabe8d7cf227082338d4d67f2560bcd394df7c33c41ccbd5c868821ea9855",
+  "previous_observer_job": 9265477,
+  "require_previous_completed": true,
+  "observations": 36,
+  "interval_seconds": 600,
+  "walltime": "06:00:00",
+  "window_key": "window_20261105_morning",
+  "cpu_count": 1,
+  "memory_gb": 8,
+  "gpu_count": 0,
+  "scientific_source_or_budget_changes": false,
+  "wandb_writes": 0,
+  "final_test_opened": false
+}

@@ -1,0 +1,48 @@
+{
+  "status": "FORWARD_TELEMETRY_CONTRACT_DEFINED_NOT_A_SCIENTIFIC_RUN",
+  "effective_from_experiment_number": 335,
+  "reason": "Make objective-component dynamics visible beside development matched CE when CE plateaus.",
+  "active_registered_sources_modified": false,
+  "scientific_objective_modified": false,
+  "launch_authorized": false,
+  "wandb": {
+    "complete_epoch_namespace": "loss_dynamics",
+    "sampled_minibatch_namespace": "loss_sampled",
+    "sample_every_updates": 50,
+    "separate_axes": {
+      "loss_dynamics": "epoch",
+      "loss_sampled": "optimizer_update"
+    }
+  },
+  "complete_epoch_series": [
+    "train_total",
+    "train_prediction_CE_raw",
+    "train_prediction_CE_weighted",
+    "train_cosine_raw",
+    "train_cosine_weighted",
+    "train_contrastive_raw",
+    "train_contrastive_weighted",
+    "train_strict_presence_raw",
+    "train_strict_presence_weighted",
+    "raw and weighted values for every additional registered objective component",
+    "objective weights and weighted shares",
+    "validation CE for matched and every registered MEG control",
+    "control-minus-matched CE gaps",
+    "training32 eval CE and train-development gap",
+    "all nine NCM-level absolute CEs and gaps"
+  ],
+  "interpretation": {
+    "loss_is_diagnostic_not_selection": true,
+    "generated_strict_content_f1_remains_primary": true,
+    "sampled_minibatches_are_not_epoch_means": true,
+    "zero_weight_components_are_logged_explicitly": true,
+    "confirmation_opened": false,
+    "final_test_opened": false
+  },
+  "implementation": {
+    "contract": "brainncm/loss_dynamics_v2.py",
+    "source_instrumentation": "brainncm/loss_dynamics_source.py",
+    "base_entry_point": "scripts/train_principled_loss_v2.py",
+    "tests": "tests/test_loss_dynamics_v2.py"
+  }
+}

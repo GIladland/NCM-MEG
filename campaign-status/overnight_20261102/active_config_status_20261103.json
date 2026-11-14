@@ -1,0 +1,1929 @@
+{
+  "authorization": "2026-11-02 user requests reliable overnight continuation; margin+content if useful",
+  "campaign_cap": 4,
+  "checkpoint_cadence_registration": "/data/engs-pnpl/glandau/BrainNCM/campaign-status/capacity_checkpoint_cadence_v1/registration.json",
+  "cpu_allocation_policy": "Twelve one-hour allocations chained afterany; six ten-minute observations per chunk; shared exact-recovery ledger and single-controller lock.",
+  "decoder_word_registration": "/data/engs-pnpl/glandau/BrainNCM/campaign-status/decoder_lexical_v1/jobs.json",
+  "extra_dependency_jobs": [
+    9226395,
+    9234591,
+    9234592,
+    9234593,
+    9234594,
+    9237676,
+    9238285,
+    9238286,
+    9238293,
+    9238294
+  ],
+  "final_test_opened": false,
+  "independent_lanes": [
+    "content_words",
+    "context_then_H100_CFG_then_suffix",
+    "soft_prefix_margin",
+    "soft_prefix_margin_content"
+  ],
+  "jobs": [
+    {
+      "attempts": [],
+      "completion_updates": 5000,
+      "environment": {
+        "NCM_LOSS_END_UPDATE": "",
+        "NCM_LOSS_ID": "NCM-129"
+      },
+      "experiment_id": "NCM-129",
+      "job_id": 9224119,
+      "launcher": "submit-jobs/soft_prefix_loss_pair.sbatch",
+      "manifest_sha256": "0388161b14ae2ada59e7362e7cdfa4493cc90be5f0dfddc1da22dcb8e554391e",
+      "phase": "capacity4",
+      "preflight": [
+        "scripts/validate_soft_prefix_loss_pair.py",
+        "--manifest",
+        "experiment-manifests/NCM-129.json"
+      ],
+      "target": 5000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 5000,
+      "environment": {
+        "NCM_LOSS_END_UPDATE": "",
+        "NCM_LOSS_ID": "NCM-133"
+      },
+      "experiment_id": "NCM-133",
+      "job_id": 9224120,
+      "launcher": "submit-jobs/soft_prefix_loss_pair.sbatch",
+      "manifest_sha256": "db22c616229eddd5ec31520e7e605aebaee25c90d14adb9791aebfe677b72e24",
+      "phase": "capacity4",
+      "preflight": [
+        "scripts/validate_soft_prefix_loss_pair.py",
+        "--manifest",
+        "experiment-manifests/NCM-133.json"
+      ],
+      "target": 5000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 10000,
+      "environment": {
+        "NCM_LOSS_END_UPDATE": "",
+        "NCM_LOSS_ID": "NCM-130"
+      },
+      "experiment_id": "NCM-130",
+      "job_id": 9224121,
+      "launcher": "submit-jobs/soft_prefix_loss_pair.sbatch",
+      "manifest_sha256": "c0a735ec7551f080ed45853c09b352901d2df04739df733af86988257ebc3632",
+      "phase": "capacity32",
+      "preflight": [
+        "scripts/validate_soft_prefix_loss_pair.py",
+        "--manifest",
+        "experiment-manifests/NCM-130.json"
+      ],
+      "target": 10000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 10000,
+      "environment": {
+        "NCM_LOSS_END_UPDATE": "",
+        "NCM_LOSS_ID": "NCM-134"
+      },
+      "experiment_id": "NCM-134",
+      "job_id": 9224122,
+      "launcher": "submit-jobs/soft_prefix_loss_pair.sbatch",
+      "manifest_sha256": "d8c4e05f6e31ffb9c166f7e3c1f0ef608f3f8fd8bf514adccbe515460cc551f4",
+      "phase": "capacity32",
+      "preflight": [
+        "scripts/validate_soft_prefix_loss_pair.py",
+        "--manifest",
+        "experiment-manifests/NCM-134.json"
+      ],
+      "target": 10000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 5000,
+      "environment": {
+        "NCM_LOSS_END_UPDATE": "5000",
+        "NCM_LOSS_ID": "NCM-131"
+      },
+      "experiment_id": "NCM-131",
+      "job_id": 9224123,
+      "launcher": "submit-jobs/soft_prefix_loss_pair.sbatch",
+      "manifest_sha256": "f6fb2d37b1435e1f35afe563cbf938c03a46b2ab9c47d3d536eff7cc75740fc5",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_soft_prefix_loss_pair.py",
+        "--manifest",
+        "experiment-manifests/NCM-131.json"
+      ],
+      "target": 5000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 5000,
+      "environment": {
+        "NCM_LOSS_END_UPDATE": "5000",
+        "NCM_LOSS_ID": "NCM-135"
+      },
+      "experiment_id": "NCM-135",
+      "job_id": 9224124,
+      "launcher": "submit-jobs/soft_prefix_loss_pair.sbatch",
+      "manifest_sha256": "3396e25899c0378fe31ddeed8c251c4db84fe5940ad753df4c6930695c226556",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_soft_prefix_loss_pair.py",
+        "--manifest",
+        "experiment-manifests/NCM-135.json"
+      ],
+      "target": 5000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 10000,
+      "environment": {
+        "NCM_LOSS_END_UPDATE": "10000",
+        "NCM_LOSS_ID": "NCM-131"
+      },
+      "experiment_id": "NCM-131",
+      "job_id": 9224125,
+      "launcher": "submit-jobs/soft_prefix_loss_pair.sbatch",
+      "manifest_sha256": "f6fb2d37b1435e1f35afe563cbf938c03a46b2ab9c47d3d536eff7cc75740fc5",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_soft_prefix_loss_pair.py",
+        "--manifest",
+        "experiment-manifests/NCM-131.json"
+      ],
+      "target": 10000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 10000,
+      "environment": {
+        "NCM_LOSS_END_UPDATE": "10000",
+        "NCM_LOSS_ID": "NCM-135"
+      },
+      "experiment_id": "NCM-135",
+      "job_id": 9224126,
+      "launcher": "submit-jobs/soft_prefix_loss_pair.sbatch",
+      "manifest_sha256": "3396e25899c0378fe31ddeed8c251c4db84fe5940ad753df4c6930695c226556",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_soft_prefix_loss_pair.py",
+        "--manifest",
+        "experiment-manifests/NCM-135.json"
+      ],
+      "target": 10000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 15000,
+      "environment": {
+        "NCM_LOSS_END_UPDATE": "15000",
+        "NCM_LOSS_ID": "NCM-131"
+      },
+      "experiment_id": "NCM-131",
+      "job_id": 9224127,
+      "launcher": "submit-jobs/soft_prefix_loss_pair.sbatch",
+      "manifest_sha256": "f6fb2d37b1435e1f35afe563cbf938c03a46b2ab9c47d3d536eff7cc75740fc5",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_soft_prefix_loss_pair.py",
+        "--manifest",
+        "experiment-manifests/NCM-131.json"
+      ],
+      "target": 15000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 15000,
+      "environment": {
+        "NCM_LOSS_END_UPDATE": "15000",
+        "NCM_LOSS_ID": "NCM-135"
+      },
+      "experiment_id": "NCM-135",
+      "job_id": 9224128,
+      "launcher": "submit-jobs/soft_prefix_loss_pair.sbatch",
+      "manifest_sha256": "3396e25899c0378fe31ddeed8c251c4db84fe5940ad753df4c6930695c226556",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_soft_prefix_loss_pair.py",
+        "--manifest",
+        "experiment-manifests/NCM-135.json"
+      ],
+      "target": 15000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 20000,
+      "environment": {
+        "NCM_LOSS_END_UPDATE": "20000",
+        "NCM_LOSS_ID": "NCM-131"
+      },
+      "experiment_id": "NCM-131",
+      "job_id": 9224129,
+      "launcher": "submit-jobs/soft_prefix_loss_pair.sbatch",
+      "manifest_sha256": "f6fb2d37b1435e1f35afe563cbf938c03a46b2ab9c47d3d536eff7cc75740fc5",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_soft_prefix_loss_pair.py",
+        "--manifest",
+        "experiment-manifests/NCM-131.json"
+      ],
+      "target": 20000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 20000,
+      "environment": {
+        "NCM_LOSS_END_UPDATE": "20000",
+        "NCM_LOSS_ID": "NCM-135"
+      },
+      "experiment_id": "NCM-135",
+      "job_id": 9224130,
+      "launcher": "submit-jobs/soft_prefix_loss_pair.sbatch",
+      "manifest_sha256": "3396e25899c0378fe31ddeed8c251c4db84fe5940ad753df4c6930695c226556",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_soft_prefix_loss_pair.py",
+        "--manifest",
+        "experiment-manifests/NCM-135.json"
+      ],
+      "target": 20000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 25000,
+      "environment": {
+        "NCM_LOSS_END_UPDATE": "25000",
+        "NCM_LOSS_ID": "NCM-131"
+      },
+      "experiment_id": "NCM-131",
+      "job_id": 9224131,
+      "launcher": "submit-jobs/soft_prefix_loss_pair.sbatch",
+      "manifest_sha256": "f6fb2d37b1435e1f35afe563cbf938c03a46b2ab9c47d3d536eff7cc75740fc5",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_soft_prefix_loss_pair.py",
+        "--manifest",
+        "experiment-manifests/NCM-131.json"
+      ],
+      "target": 25000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 25000,
+      "environment": {
+        "NCM_LOSS_END_UPDATE": "25000",
+        "NCM_LOSS_ID": "NCM-135"
+      },
+      "experiment_id": "NCM-135",
+      "job_id": 9224132,
+      "launcher": "submit-jobs/soft_prefix_loss_pair.sbatch",
+      "manifest_sha256": "3396e25899c0378fe31ddeed8c251c4db84fe5940ad753df4c6930695c226556",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_soft_prefix_loss_pair.py",
+        "--manifest",
+        "experiment-manifests/NCM-135.json"
+      ],
+      "target": 25000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 30000,
+      "environment": {
+        "NCM_LOSS_END_UPDATE": "30000",
+        "NCM_LOSS_ID": "NCM-131"
+      },
+      "experiment_id": "NCM-131",
+      "job_id": 9224133,
+      "launcher": "submit-jobs/soft_prefix_loss_pair.sbatch",
+      "manifest_sha256": "f6fb2d37b1435e1f35afe563cbf938c03a46b2ab9c47d3d536eff7cc75740fc5",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_soft_prefix_loss_pair.py",
+        "--manifest",
+        "experiment-manifests/NCM-131.json"
+      ],
+      "target": 30000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 30000,
+      "environment": {
+        "NCM_LOSS_END_UPDATE": "30000",
+        "NCM_LOSS_ID": "NCM-135"
+      },
+      "experiment_id": "NCM-135",
+      "job_id": 9224134,
+      "launcher": "submit-jobs/soft_prefix_loss_pair.sbatch",
+      "manifest_sha256": "3396e25899c0378fe31ddeed8c251c4db84fe5940ad753df4c6930695c226556",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_soft_prefix_loss_pair.py",
+        "--manifest",
+        "experiment-manifests/NCM-135.json"
+      ],
+      "target": 30000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 35000,
+      "environment": {
+        "NCM_LOSS_END_UPDATE": "35000",
+        "NCM_LOSS_ID": "NCM-131"
+      },
+      "experiment_id": "NCM-131",
+      "job_id": 9224135,
+      "launcher": "submit-jobs/soft_prefix_loss_pair.sbatch",
+      "manifest_sha256": "f6fb2d37b1435e1f35afe563cbf938c03a46b2ab9c47d3d536eff7cc75740fc5",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_soft_prefix_loss_pair.py",
+        "--manifest",
+        "experiment-manifests/NCM-131.json"
+      ],
+      "target": 35000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 35000,
+      "environment": {
+        "NCM_LOSS_END_UPDATE": "35000",
+        "NCM_LOSS_ID": "NCM-135"
+      },
+      "experiment_id": "NCM-135",
+      "job_id": 9224136,
+      "launcher": "submit-jobs/soft_prefix_loss_pair.sbatch",
+      "manifest_sha256": "3396e25899c0378fe31ddeed8c251c4db84fe5940ad753df4c6930695c226556",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_soft_prefix_loss_pair.py",
+        "--manifest",
+        "experiment-manifests/NCM-135.json"
+      ],
+      "target": 35000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 40000,
+      "environment": {
+        "NCM_LOSS_END_UPDATE": "40000",
+        "NCM_LOSS_ID": "NCM-131"
+      },
+      "experiment_id": "NCM-131",
+      "job_id": 9224137,
+      "launcher": "submit-jobs/soft_prefix_loss_pair.sbatch",
+      "manifest_sha256": "f6fb2d37b1435e1f35afe563cbf938c03a46b2ab9c47d3d536eff7cc75740fc5",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_soft_prefix_loss_pair.py",
+        "--manifest",
+        "experiment-manifests/NCM-131.json"
+      ],
+      "target": 40000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 40000,
+      "environment": {
+        "NCM_LOSS_END_UPDATE": "40000",
+        "NCM_LOSS_ID": "NCM-135"
+      },
+      "experiment_id": "NCM-135",
+      "job_id": 9224138,
+      "launcher": "submit-jobs/soft_prefix_loss_pair.sbatch",
+      "manifest_sha256": "3396e25899c0378fe31ddeed8c251c4db84fe5940ad753df4c6930695c226556",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_soft_prefix_loss_pair.py",
+        "--manifest",
+        "experiment-manifests/NCM-135.json"
+      ],
+      "target": 40000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 45000,
+      "environment": {
+        "NCM_LOSS_END_UPDATE": "45000",
+        "NCM_LOSS_ID": "NCM-131"
+      },
+      "experiment_id": "NCM-131",
+      "job_id": 9224139,
+      "launcher": "submit-jobs/soft_prefix_loss_pair.sbatch",
+      "manifest_sha256": "f6fb2d37b1435e1f35afe563cbf938c03a46b2ab9c47d3d536eff7cc75740fc5",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_soft_prefix_loss_pair.py",
+        "--manifest",
+        "experiment-manifests/NCM-131.json"
+      ],
+      "target": 45000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 45000,
+      "environment": {
+        "NCM_LOSS_END_UPDATE": "45000",
+        "NCM_LOSS_ID": "NCM-135"
+      },
+      "experiment_id": "NCM-135",
+      "job_id": 9224140,
+      "launcher": "submit-jobs/soft_prefix_loss_pair.sbatch",
+      "manifest_sha256": "3396e25899c0378fe31ddeed8c251c4db84fe5940ad753df4c6930695c226556",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_soft_prefix_loss_pair.py",
+        "--manifest",
+        "experiment-manifests/NCM-135.json"
+      ],
+      "target": 45000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 50000,
+      "environment": {
+        "NCM_LOSS_END_UPDATE": "50000",
+        "NCM_LOSS_ID": "NCM-131"
+      },
+      "experiment_id": "NCM-131",
+      "job_id": 9224141,
+      "launcher": "submit-jobs/soft_prefix_loss_pair.sbatch",
+      "manifest_sha256": "f6fb2d37b1435e1f35afe563cbf938c03a46b2ab9c47d3d536eff7cc75740fc5",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_soft_prefix_loss_pair.py",
+        "--manifest",
+        "experiment-manifests/NCM-131.json"
+      ],
+      "target": 50000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 50000,
+      "environment": {
+        "NCM_LOSS_END_UPDATE": "50000",
+        "NCM_LOSS_ID": "NCM-135"
+      },
+      "experiment_id": "NCM-135",
+      "job_id": 9224142,
+      "launcher": "submit-jobs/soft_prefix_loss_pair.sbatch",
+      "manifest_sha256": "3396e25899c0378fe31ddeed8c251c4db84fe5940ad753df4c6930695c226556",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_soft_prefix_loss_pair.py",
+        "--manifest",
+        "experiment-manifests/NCM-135.json"
+      ],
+      "target": 50000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 55000,
+      "environment": {
+        "NCM_LOSS_END_UPDATE": "55000",
+        "NCM_LOSS_ID": "NCM-131"
+      },
+      "experiment_id": "NCM-131",
+      "job_id": 9224143,
+      "launcher": "submit-jobs/soft_prefix_loss_pair.sbatch",
+      "manifest_sha256": "f6fb2d37b1435e1f35afe563cbf938c03a46b2ab9c47d3d536eff7cc75740fc5",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_soft_prefix_loss_pair.py",
+        "--manifest",
+        "experiment-manifests/NCM-131.json"
+      ],
+      "target": 55000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 55000,
+      "environment": {
+        "NCM_LOSS_END_UPDATE": "55000",
+        "NCM_LOSS_ID": "NCM-135"
+      },
+      "experiment_id": "NCM-135",
+      "job_id": 9224144,
+      "launcher": "submit-jobs/soft_prefix_loss_pair.sbatch",
+      "manifest_sha256": "3396e25899c0378fe31ddeed8c251c4db84fe5940ad753df4c6930695c226556",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_soft_prefix_loss_pair.py",
+        "--manifest",
+        "experiment-manifests/NCM-135.json"
+      ],
+      "target": 55000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 60000,
+      "environment": {
+        "NCM_LOSS_END_UPDATE": "60000",
+        "NCM_LOSS_ID": "NCM-131"
+      },
+      "experiment_id": "NCM-131",
+      "job_id": 9224145,
+      "launcher": "submit-jobs/soft_prefix_loss_pair.sbatch",
+      "manifest_sha256": "f6fb2d37b1435e1f35afe563cbf938c03a46b2ab9c47d3d536eff7cc75740fc5",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_soft_prefix_loss_pair.py",
+        "--manifest",
+        "experiment-manifests/NCM-131.json"
+      ],
+      "target": 60000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 60000,
+      "environment": {
+        "NCM_LOSS_END_UPDATE": "60000",
+        "NCM_LOSS_ID": "NCM-135"
+      },
+      "experiment_id": "NCM-135",
+      "job_id": 9224146,
+      "launcher": "submit-jobs/soft_prefix_loss_pair.sbatch",
+      "manifest_sha256": "3396e25899c0378fe31ddeed8c251c4db84fe5940ad753df4c6930695c226556",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_soft_prefix_loss_pair.py",
+        "--manifest",
+        "experiment-manifests/NCM-135.json"
+      ],
+      "target": 60000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 5000,
+      "environment": {
+        "NCM_CONTENT_END_UPDATE": "5000",
+        "NCM_CONTENT_ID": "NCM-124"
+      },
+      "experiment_id": "NCM-124",
+      "job_id": 9216602,
+      "launcher": "submit-jobs/content_word_auxiliary.sbatch",
+      "manifest_sha256": "7851c6689a1d0e3c67a1089a57245b401c556231f544f8f8cb8c3af43b9624de",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_content_word_auxiliary.py",
+        "--manifest",
+        "experiment-manifests/NCM-124.json"
+      ],
+      "target": 5000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 10000,
+      "environment": {
+        "NCM_CONTENT_END_UPDATE": "10000",
+        "NCM_CONTENT_ID": "NCM-124"
+      },
+      "experiment_id": "NCM-124",
+      "job_id": 9216603,
+      "launcher": "submit-jobs/content_word_auxiliary.sbatch",
+      "manifest_sha256": "7851c6689a1d0e3c67a1089a57245b401c556231f544f8f8cb8c3af43b9624de",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_content_word_auxiliary.py",
+        "--manifest",
+        "experiment-manifests/NCM-124.json"
+      ],
+      "target": 10000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 15000,
+      "environment": {
+        "NCM_CONTENT_END_UPDATE": "15000",
+        "NCM_CONTENT_ID": "NCM-124"
+      },
+      "experiment_id": "NCM-124",
+      "job_id": 9216604,
+      "launcher": "submit-jobs/content_word_auxiliary.sbatch",
+      "manifest_sha256": "7851c6689a1d0e3c67a1089a57245b401c556231f544f8f8cb8c3af43b9624de",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_content_word_auxiliary.py",
+        "--manifest",
+        "experiment-manifests/NCM-124.json"
+      ],
+      "target": 15000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 20000,
+      "environment": {
+        "NCM_CONTENT_END_UPDATE": "20000",
+        "NCM_CONTENT_ID": "NCM-124"
+      },
+      "experiment_id": "NCM-124",
+      "job_id": 9216605,
+      "launcher": "submit-jobs/content_word_auxiliary.sbatch",
+      "manifest_sha256": "7851c6689a1d0e3c67a1089a57245b401c556231f544f8f8cb8c3af43b9624de",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_content_word_auxiliary.py",
+        "--manifest",
+        "experiment-manifests/NCM-124.json"
+      ],
+      "target": 20000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 25000,
+      "environment": {
+        "NCM_CONTENT_END_UPDATE": "25000",
+        "NCM_CONTENT_ID": "NCM-124"
+      },
+      "experiment_id": "NCM-124",
+      "job_id": 9216606,
+      "launcher": "submit-jobs/content_word_auxiliary.sbatch",
+      "manifest_sha256": "7851c6689a1d0e3c67a1089a57245b401c556231f544f8f8cb8c3af43b9624de",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_content_word_auxiliary.py",
+        "--manifest",
+        "experiment-manifests/NCM-124.json"
+      ],
+      "target": 25000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 30000,
+      "environment": {
+        "NCM_CONTENT_END_UPDATE": "30000",
+        "NCM_CONTENT_ID": "NCM-124"
+      },
+      "experiment_id": "NCM-124",
+      "job_id": 9216607,
+      "launcher": "submit-jobs/content_word_auxiliary.sbatch",
+      "manifest_sha256": "7851c6689a1d0e3c67a1089a57245b401c556231f544f8f8cb8c3af43b9624de",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_content_word_auxiliary.py",
+        "--manifest",
+        "experiment-manifests/NCM-124.json"
+      ],
+      "target": 30000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 35000,
+      "environment": {
+        "NCM_CONTENT_END_UPDATE": "35000",
+        "NCM_CONTENT_ID": "NCM-124"
+      },
+      "experiment_id": "NCM-124",
+      "job_id": 9216608,
+      "launcher": "submit-jobs/content_word_auxiliary.sbatch",
+      "manifest_sha256": "7851c6689a1d0e3c67a1089a57245b401c556231f544f8f8cb8c3af43b9624de",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_content_word_auxiliary.py",
+        "--manifest",
+        "experiment-manifests/NCM-124.json"
+      ],
+      "target": 35000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 40000,
+      "environment": {
+        "NCM_CONTENT_END_UPDATE": "40000",
+        "NCM_CONTENT_ID": "NCM-124"
+      },
+      "experiment_id": "NCM-124",
+      "job_id": 9216610,
+      "launcher": "submit-jobs/content_word_auxiliary.sbatch",
+      "manifest_sha256": "7851c6689a1d0e3c67a1089a57245b401c556231f544f8f8cb8c3af43b9624de",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_content_word_auxiliary.py",
+        "--manifest",
+        "experiment-manifests/NCM-124.json"
+      ],
+      "target": 40000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 45000,
+      "environment": {
+        "NCM_CONTENT_END_UPDATE": "45000",
+        "NCM_CONTENT_ID": "NCM-124"
+      },
+      "experiment_id": "NCM-124",
+      "job_id": 9216611,
+      "launcher": "submit-jobs/content_word_auxiliary.sbatch",
+      "manifest_sha256": "7851c6689a1d0e3c67a1089a57245b401c556231f544f8f8cb8c3af43b9624de",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_content_word_auxiliary.py",
+        "--manifest",
+        "experiment-manifests/NCM-124.json"
+      ],
+      "target": 45000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 50000,
+      "environment": {
+        "NCM_CONTENT_END_UPDATE": "50000",
+        "NCM_CONTENT_ID": "NCM-124"
+      },
+      "experiment_id": "NCM-124",
+      "job_id": 9216612,
+      "launcher": "submit-jobs/content_word_auxiliary.sbatch",
+      "manifest_sha256": "7851c6689a1d0e3c67a1089a57245b401c556231f544f8f8cb8c3af43b9624de",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_content_word_auxiliary.py",
+        "--manifest",
+        "experiment-manifests/NCM-124.json"
+      ],
+      "target": 50000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 55000,
+      "environment": {
+        "NCM_CONTENT_END_UPDATE": "55000",
+        "NCM_CONTENT_ID": "NCM-124"
+      },
+      "experiment_id": "NCM-124",
+      "job_id": 9216613,
+      "launcher": "submit-jobs/content_word_auxiliary.sbatch",
+      "manifest_sha256": "7851c6689a1d0e3c67a1089a57245b401c556231f544f8f8cb8c3af43b9624de",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_content_word_auxiliary.py",
+        "--manifest",
+        "experiment-manifests/NCM-124.json"
+      ],
+      "target": 55000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 60000,
+      "environment": {
+        "NCM_CONTENT_END_UPDATE": "60000",
+        "NCM_CONTENT_ID": "NCM-124"
+      },
+      "experiment_id": "NCM-124",
+      "job_id": 9216614,
+      "launcher": "submit-jobs/content_word_auxiliary.sbatch",
+      "manifest_sha256": "7851c6689a1d0e3c67a1089a57245b401c556231f544f8f8cb8c3af43b9624de",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_content_word_auxiliary.py",
+        "--manifest",
+        "experiment-manifests/NCM-124.json"
+      ],
+      "target": 60000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [
+        9209419
+      ],
+      "completion_updates": 28300,
+      "environment": {
+        "NCM_OVERNIGHT_END_EPOCH": "20",
+        "NCM_OVERNIGHT_ID": "NCM-103"
+      },
+      "experiment_id": "NCM-103",
+      "job_id": 9234501,
+      "launcher": "submit-jobs/overnight_content20.sbatch",
+      "manifest_sha256": "150cbb0059d7c794176fa11cffead59e5210c3cb09fb4f1136ce25438dc788b7",
+      "manual_completion_receipt": "campaign-status/overnight_20261102/prefix20_completion_recovery.json",
+      "phase": "full",
+      "preflight": [
+        "scripts/train_overnight_content20.py",
+        "--manifest",
+        "experiment-manifests/NCM-103.json",
+        "--preflight-only"
+      ],
+      "target": 20,
+      "target_kind": "epochs"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 2,
+      "environment": {
+        "NCM_OVERNIGHT_END_EPOCH": "",
+        "NCM_OVERNIGHT_ID": "NCM-104"
+      },
+      "experiment_id": "NCM-104",
+      "job_id": 9209420,
+      "launcher": "submit-jobs/overnight_content20.sbatch",
+      "manifest_sha256": "40d5480da8246f3fe4c2d328d55e1902bfeff8f8d39ef91f981934f01bcc0565",
+      "phase": "smoke",
+      "preflight": [
+        "scripts/train_overnight_content20.py",
+        "--manifest",
+        "experiment-manifests/NCM-104.json",
+        "--preflight-only"
+      ],
+      "target": 2,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 5000,
+      "environment": {
+        "NCM_OVERNIGHT_END_EPOCH": "",
+        "NCM_OVERNIGHT_ID": "NCM-105"
+      },
+      "experiment_id": "NCM-105",
+      "job_id": 9209421,
+      "launcher": "submit-jobs/overnight_content20.sbatch",
+      "manifest_sha256": "0b0b3030c7503d28d71f203bf67815c4c6f8957aa03e19fcc35ddc8d654865d2",
+      "phase": "capacity4",
+      "preflight": [
+        "scripts/train_overnight_content20.py",
+        "--manifest",
+        "experiment-manifests/NCM-105.json",
+        "--preflight-only"
+      ],
+      "target": 5000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 10000,
+      "environment": {
+        "NCM_OVERNIGHT_END_EPOCH": "",
+        "NCM_OVERNIGHT_ID": "NCM-106"
+      },
+      "experiment_id": "NCM-106",
+      "job_id": 9209422,
+      "launcher": "submit-jobs/overnight_content20.sbatch",
+      "manifest_sha256": "239648fccd2f4b166f07818f099aef3628794c27e6e501ba9f6f9f59ee704a13",
+      "phase": "capacity32",
+      "preflight": [
+        "scripts/train_overnight_content20.py",
+        "--manifest",
+        "experiment-manifests/NCM-106.json",
+        "--preflight-only"
+      ],
+      "target": 10000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 7075,
+      "environment": {
+        "NCM_OVERNIGHT_END_EPOCH": "5",
+        "NCM_OVERNIGHT_ID": "NCM-107"
+      },
+      "experiment_id": "NCM-107",
+      "job_id": 9209423,
+      "launcher": "submit-jobs/overnight_content20.sbatch",
+      "manifest_sha256": "8fdf97ec4c29b7cd248c99dc94f73aace6705c48d5da29d665b580366347a73d",
+      "phase": "full",
+      "preflight": [
+        "scripts/train_overnight_content20.py",
+        "--manifest",
+        "experiment-manifests/NCM-107.json",
+        "--preflight-only"
+      ],
+      "target": 5,
+      "target_kind": "epochs"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 14150,
+      "environment": {
+        "NCM_OVERNIGHT_END_EPOCH": "10",
+        "NCM_OVERNIGHT_ID": "NCM-107"
+      },
+      "experiment_id": "NCM-107",
+      "job_id": 9209424,
+      "launcher": "submit-jobs/overnight_content20.sbatch",
+      "manifest_sha256": "8fdf97ec4c29b7cd248c99dc94f73aace6705c48d5da29d665b580366347a73d",
+      "phase": "full",
+      "preflight": [
+        "scripts/train_overnight_content20.py",
+        "--manifest",
+        "experiment-manifests/NCM-107.json",
+        "--preflight-only"
+      ],
+      "target": 10,
+      "target_kind": "epochs"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 21225,
+      "environment": {
+        "NCM_OVERNIGHT_END_EPOCH": "15",
+        "NCM_OVERNIGHT_ID": "NCM-107"
+      },
+      "experiment_id": "NCM-107",
+      "job_id": 9209425,
+      "launcher": "submit-jobs/overnight_content20.sbatch",
+      "manifest_sha256": "8fdf97ec4c29b7cd248c99dc94f73aace6705c48d5da29d665b580366347a73d",
+      "phase": "full",
+      "preflight": [
+        "scripts/train_overnight_content20.py",
+        "--manifest",
+        "experiment-manifests/NCM-107.json",
+        "--preflight-only"
+      ],
+      "target": 15,
+      "target_kind": "epochs"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 28300,
+      "environment": {
+        "NCM_OVERNIGHT_END_EPOCH": "20",
+        "NCM_OVERNIGHT_ID": "NCM-107"
+      },
+      "experiment_id": "NCM-107",
+      "job_id": 9209426,
+      "launcher": "submit-jobs/overnight_content20.sbatch",
+      "manifest_sha256": "8fdf97ec4c29b7cd248c99dc94f73aace6705c48d5da29d665b580366347a73d",
+      "phase": "full",
+      "preflight": [
+        "scripts/train_overnight_content20.py",
+        "--manifest",
+        "experiment-manifests/NCM-107.json",
+        "--preflight-only"
+      ],
+      "target": 20,
+      "target_kind": "epochs"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 2,
+      "environment": {
+        "NCM_DECODER_END_UPDATE": "",
+        "NCM_DECODER_ID": "NCM-142"
+      },
+      "experiment_id": "NCM-142",
+      "job_id": 9237787,
+      "launcher": "submit-jobs/decoder_lexical.sbatch",
+      "manifest_sha256": "8fd09bf9426941da129a08727c9af9a89ecfcd73aa5683a0b6eee5d1b259d1d0",
+      "phase": "smoke",
+      "preflight": [
+        "scripts/validate_decoder_lexical.py",
+        "--manifest",
+        "experiment-manifests/NCM-142.json"
+      ],
+      "target": 2,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 2,
+      "environment": {
+        "NCM_DECODER_END_UPDATE": "",
+        "NCM_DECODER_ID": "NCM-146"
+      },
+      "experiment_id": "NCM-146",
+      "job_id": 9237788,
+      "launcher": "submit-jobs/decoder_lexical.sbatch",
+      "manifest_sha256": "7ac4201c3b157d192d42bcc1de6c7956e5346f787bf1904bc9fcd29ed848b358",
+      "phase": "smoke",
+      "preflight": [
+        "scripts/validate_decoder_lexical.py",
+        "--manifest",
+        "experiment-manifests/NCM-146.json"
+      ],
+      "target": 2,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [
+        9237789
+      ],
+      "completion_updates": 5000,
+      "environment": {
+        "NCM_CADENCE_EXPERIMENT_ID": "NCM-143"
+      },
+      "experiment_id": "NCM-143",
+      "job_id": 9241046,
+      "launcher": "submit-jobs/capacity_checkpoint_cadence.sbatch",
+      "manifest_sha256": "1557c5c58309bdad8700c4e290a3b3c524c8096511aa3264e831064025b858c4",
+      "operational_amendment": "/data/engs-pnpl/glandau/BrainNCM/campaign-status/capacity_checkpoint_cadence_v1/registration.json",
+      "phase": "capacity4",
+      "preflight": [
+        "scripts/run_capacity_checkpoint_cadence.py",
+        "--manifest",
+        "experiment-manifests/NCM-143.json",
+        "--preflight-only"
+      ],
+      "target": 5000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [
+        9237790
+      ],
+      "completion_updates": 5000,
+      "environment": {
+        "NCM_CADENCE_EXPERIMENT_ID": "NCM-147"
+      },
+      "experiment_id": "NCM-147",
+      "job_id": 9241047,
+      "launcher": "submit-jobs/capacity_checkpoint_cadence.sbatch",
+      "manifest_sha256": "6c619c16c5fc53b66affaff8bf6e40418f078478fc48c36dfd1ed7b5c7812878",
+      "operational_amendment": "/data/engs-pnpl/glandau/BrainNCM/campaign-status/capacity_checkpoint_cadence_v1/registration.json",
+      "phase": "capacity4",
+      "preflight": [
+        "scripts/run_capacity_checkpoint_cadence.py",
+        "--manifest",
+        "experiment-manifests/NCM-147.json",
+        "--preflight-only"
+      ],
+      "target": 5000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [
+        9237791
+      ],
+      "completion_updates": 10000,
+      "environment": {
+        "NCM_CADENCE_EXPERIMENT_ID": "NCM-144"
+      },
+      "experiment_id": "NCM-144",
+      "job_id": 9241048,
+      "launcher": "submit-jobs/capacity_checkpoint_cadence.sbatch",
+      "manifest_sha256": "af308c064c14b228b1723e6f8d44450bff7c5ca286c8adc6d52a3e54bc165f48",
+      "operational_amendment": "/data/engs-pnpl/glandau/BrainNCM/campaign-status/capacity_checkpoint_cadence_v1/registration.json",
+      "phase": "capacity32",
+      "preflight": [
+        "scripts/run_capacity_checkpoint_cadence.py",
+        "--manifest",
+        "experiment-manifests/NCM-144.json",
+        "--preflight-only"
+      ],
+      "target": 10000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [
+        9237792
+      ],
+      "completion_updates": 10000,
+      "environment": {
+        "NCM_CADENCE_EXPERIMENT_ID": "NCM-148"
+      },
+      "experiment_id": "NCM-148",
+      "job_id": 9241049,
+      "launcher": "submit-jobs/capacity_checkpoint_cadence.sbatch",
+      "manifest_sha256": "efe29d3eecec75c09d0f6e827858df6e9068224f451d348aba63e9fd4dbaedbc",
+      "operational_amendment": "/data/engs-pnpl/glandau/BrainNCM/campaign-status/capacity_checkpoint_cadence_v1/registration.json",
+      "phase": "capacity32",
+      "preflight": [
+        "scripts/run_capacity_checkpoint_cadence.py",
+        "--manifest",
+        "experiment-manifests/NCM-148.json",
+        "--preflight-only"
+      ],
+      "target": 10000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 5000,
+      "environment": {
+        "NCM_DECODER_END_UPDATE": "5000",
+        "NCM_DECODER_ID": "NCM-145"
+      },
+      "experiment_id": "NCM-145",
+      "job_id": 9237793,
+      "launcher": "submit-jobs/decoder_lexical.sbatch",
+      "manifest_sha256": "8d82698ed242ea6e8614933158dfef3af157c969dc82d8e10fdf9411a794d112",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_decoder_lexical.py",
+        "--manifest",
+        "experiment-manifests/NCM-145.json"
+      ],
+      "target": 5000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 5000,
+      "environment": {
+        "NCM_DECODER_END_UPDATE": "5000",
+        "NCM_DECODER_ID": "NCM-149"
+      },
+      "experiment_id": "NCM-149",
+      "job_id": 9237794,
+      "launcher": "submit-jobs/decoder_lexical.sbatch",
+      "manifest_sha256": "022ceb50b8eb17c905e1fa04bc14be9266722a3e092e49428637addc7cd6d462",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_decoder_lexical.py",
+        "--manifest",
+        "experiment-manifests/NCM-149.json"
+      ],
+      "target": 5000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 10000,
+      "environment": {
+        "NCM_DECODER_END_UPDATE": "10000",
+        "NCM_DECODER_ID": "NCM-145"
+      },
+      "experiment_id": "NCM-145",
+      "job_id": 9237795,
+      "launcher": "submit-jobs/decoder_lexical.sbatch",
+      "manifest_sha256": "8d82698ed242ea6e8614933158dfef3af157c969dc82d8e10fdf9411a794d112",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_decoder_lexical.py",
+        "--manifest",
+        "experiment-manifests/NCM-145.json"
+      ],
+      "target": 10000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 10000,
+      "environment": {
+        "NCM_DECODER_END_UPDATE": "10000",
+        "NCM_DECODER_ID": "NCM-149"
+      },
+      "experiment_id": "NCM-149",
+      "job_id": 9237796,
+      "launcher": "submit-jobs/decoder_lexical.sbatch",
+      "manifest_sha256": "022ceb50b8eb17c905e1fa04bc14be9266722a3e092e49428637addc7cd6d462",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_decoder_lexical.py",
+        "--manifest",
+        "experiment-manifests/NCM-149.json"
+      ],
+      "target": 10000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 15000,
+      "environment": {
+        "NCM_DECODER_END_UPDATE": "15000",
+        "NCM_DECODER_ID": "NCM-145"
+      },
+      "experiment_id": "NCM-145",
+      "job_id": 9237797,
+      "launcher": "submit-jobs/decoder_lexical.sbatch",
+      "manifest_sha256": "8d82698ed242ea6e8614933158dfef3af157c969dc82d8e10fdf9411a794d112",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_decoder_lexical.py",
+        "--manifest",
+        "experiment-manifests/NCM-145.json"
+      ],
+      "target": 15000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 15000,
+      "environment": {
+        "NCM_DECODER_END_UPDATE": "15000",
+        "NCM_DECODER_ID": "NCM-149"
+      },
+      "experiment_id": "NCM-149",
+      "job_id": 9237798,
+      "launcher": "submit-jobs/decoder_lexical.sbatch",
+      "manifest_sha256": "022ceb50b8eb17c905e1fa04bc14be9266722a3e092e49428637addc7cd6d462",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_decoder_lexical.py",
+        "--manifest",
+        "experiment-manifests/NCM-149.json"
+      ],
+      "target": 15000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 20000,
+      "environment": {
+        "NCM_DECODER_END_UPDATE": "20000",
+        "NCM_DECODER_ID": "NCM-145"
+      },
+      "experiment_id": "NCM-145",
+      "job_id": 9237799,
+      "launcher": "submit-jobs/decoder_lexical.sbatch",
+      "manifest_sha256": "8d82698ed242ea6e8614933158dfef3af157c969dc82d8e10fdf9411a794d112",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_decoder_lexical.py",
+        "--manifest",
+        "experiment-manifests/NCM-145.json"
+      ],
+      "target": 20000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 20000,
+      "environment": {
+        "NCM_DECODER_END_UPDATE": "20000",
+        "NCM_DECODER_ID": "NCM-149"
+      },
+      "experiment_id": "NCM-149",
+      "job_id": 9237800,
+      "launcher": "submit-jobs/decoder_lexical.sbatch",
+      "manifest_sha256": "022ceb50b8eb17c905e1fa04bc14be9266722a3e092e49428637addc7cd6d462",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_decoder_lexical.py",
+        "--manifest",
+        "experiment-manifests/NCM-149.json"
+      ],
+      "target": 20000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 25000,
+      "environment": {
+        "NCM_DECODER_END_UPDATE": "25000",
+        "NCM_DECODER_ID": "NCM-145"
+      },
+      "experiment_id": "NCM-145",
+      "job_id": 9237801,
+      "launcher": "submit-jobs/decoder_lexical.sbatch",
+      "manifest_sha256": "8d82698ed242ea6e8614933158dfef3af157c969dc82d8e10fdf9411a794d112",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_decoder_lexical.py",
+        "--manifest",
+        "experiment-manifests/NCM-145.json"
+      ],
+      "target": 25000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 25000,
+      "environment": {
+        "NCM_DECODER_END_UPDATE": "25000",
+        "NCM_DECODER_ID": "NCM-149"
+      },
+      "experiment_id": "NCM-149",
+      "job_id": 9237802,
+      "launcher": "submit-jobs/decoder_lexical.sbatch",
+      "manifest_sha256": "022ceb50b8eb17c905e1fa04bc14be9266722a3e092e49428637addc7cd6d462",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_decoder_lexical.py",
+        "--manifest",
+        "experiment-manifests/NCM-149.json"
+      ],
+      "target": 25000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 30000,
+      "environment": {
+        "NCM_DECODER_END_UPDATE": "30000",
+        "NCM_DECODER_ID": "NCM-145"
+      },
+      "experiment_id": "NCM-145",
+      "job_id": 9237803,
+      "launcher": "submit-jobs/decoder_lexical.sbatch",
+      "manifest_sha256": "8d82698ed242ea6e8614933158dfef3af157c969dc82d8e10fdf9411a794d112",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_decoder_lexical.py",
+        "--manifest",
+        "experiment-manifests/NCM-145.json"
+      ],
+      "target": 30000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 30000,
+      "environment": {
+        "NCM_DECODER_END_UPDATE": "30000",
+        "NCM_DECODER_ID": "NCM-149"
+      },
+      "experiment_id": "NCM-149",
+      "job_id": 9237804,
+      "launcher": "submit-jobs/decoder_lexical.sbatch",
+      "manifest_sha256": "022ceb50b8eb17c905e1fa04bc14be9266722a3e092e49428637addc7cd6d462",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_decoder_lexical.py",
+        "--manifest",
+        "experiment-manifests/NCM-149.json"
+      ],
+      "target": 30000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 35000,
+      "environment": {
+        "NCM_DECODER_END_UPDATE": "35000",
+        "NCM_DECODER_ID": "NCM-145"
+      },
+      "experiment_id": "NCM-145",
+      "job_id": 9237805,
+      "launcher": "submit-jobs/decoder_lexical.sbatch",
+      "manifest_sha256": "8d82698ed242ea6e8614933158dfef3af157c969dc82d8e10fdf9411a794d112",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_decoder_lexical.py",
+        "--manifest",
+        "experiment-manifests/NCM-145.json"
+      ],
+      "target": 35000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 35000,
+      "environment": {
+        "NCM_DECODER_END_UPDATE": "35000",
+        "NCM_DECODER_ID": "NCM-149"
+      },
+      "experiment_id": "NCM-149",
+      "job_id": 9237806,
+      "launcher": "submit-jobs/decoder_lexical.sbatch",
+      "manifest_sha256": "022ceb50b8eb17c905e1fa04bc14be9266722a3e092e49428637addc7cd6d462",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_decoder_lexical.py",
+        "--manifest",
+        "experiment-manifests/NCM-149.json"
+      ],
+      "target": 35000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 40000,
+      "environment": {
+        "NCM_DECODER_END_UPDATE": "40000",
+        "NCM_DECODER_ID": "NCM-145"
+      },
+      "experiment_id": "NCM-145",
+      "job_id": 9237807,
+      "launcher": "submit-jobs/decoder_lexical.sbatch",
+      "manifest_sha256": "8d82698ed242ea6e8614933158dfef3af157c969dc82d8e10fdf9411a794d112",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_decoder_lexical.py",
+        "--manifest",
+        "experiment-manifests/NCM-145.json"
+      ],
+      "target": 40000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 40000,
+      "environment": {
+        "NCM_DECODER_END_UPDATE": "40000",
+        "NCM_DECODER_ID": "NCM-149"
+      },
+      "experiment_id": "NCM-149",
+      "job_id": 9237808,
+      "launcher": "submit-jobs/decoder_lexical.sbatch",
+      "manifest_sha256": "022ceb50b8eb17c905e1fa04bc14be9266722a3e092e49428637addc7cd6d462",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_decoder_lexical.py",
+        "--manifest",
+        "experiment-manifests/NCM-149.json"
+      ],
+      "target": 40000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 45000,
+      "environment": {
+        "NCM_DECODER_END_UPDATE": "45000",
+        "NCM_DECODER_ID": "NCM-145"
+      },
+      "experiment_id": "NCM-145",
+      "job_id": 9237809,
+      "launcher": "submit-jobs/decoder_lexical.sbatch",
+      "manifest_sha256": "8d82698ed242ea6e8614933158dfef3af157c969dc82d8e10fdf9411a794d112",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_decoder_lexical.py",
+        "--manifest",
+        "experiment-manifests/NCM-145.json"
+      ],
+      "target": 45000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 45000,
+      "environment": {
+        "NCM_DECODER_END_UPDATE": "45000",
+        "NCM_DECODER_ID": "NCM-149"
+      },
+      "experiment_id": "NCM-149",
+      "job_id": 9237810,
+      "launcher": "submit-jobs/decoder_lexical.sbatch",
+      "manifest_sha256": "022ceb50b8eb17c905e1fa04bc14be9266722a3e092e49428637addc7cd6d462",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_decoder_lexical.py",
+        "--manifest",
+        "experiment-manifests/NCM-149.json"
+      ],
+      "target": 45000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 50000,
+      "environment": {
+        "NCM_DECODER_END_UPDATE": "50000",
+        "NCM_DECODER_ID": "NCM-145"
+      },
+      "experiment_id": "NCM-145",
+      "job_id": 9237811,
+      "launcher": "submit-jobs/decoder_lexical.sbatch",
+      "manifest_sha256": "8d82698ed242ea6e8614933158dfef3af157c969dc82d8e10fdf9411a794d112",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_decoder_lexical.py",
+        "--manifest",
+        "experiment-manifests/NCM-145.json"
+      ],
+      "target": 50000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 50000,
+      "environment": {
+        "NCM_DECODER_END_UPDATE": "50000",
+        "NCM_DECODER_ID": "NCM-149"
+      },
+      "experiment_id": "NCM-149",
+      "job_id": 9237812,
+      "launcher": "submit-jobs/decoder_lexical.sbatch",
+      "manifest_sha256": "022ceb50b8eb17c905e1fa04bc14be9266722a3e092e49428637addc7cd6d462",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_decoder_lexical.py",
+        "--manifest",
+        "experiment-manifests/NCM-149.json"
+      ],
+      "target": 50000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 55000,
+      "environment": {
+        "NCM_DECODER_END_UPDATE": "55000",
+        "NCM_DECODER_ID": "NCM-145"
+      },
+      "experiment_id": "NCM-145",
+      "job_id": 9237813,
+      "launcher": "submit-jobs/decoder_lexical.sbatch",
+      "manifest_sha256": "8d82698ed242ea6e8614933158dfef3af157c969dc82d8e10fdf9411a794d112",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_decoder_lexical.py",
+        "--manifest",
+        "experiment-manifests/NCM-145.json"
+      ],
+      "target": 55000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 55000,
+      "environment": {
+        "NCM_DECODER_END_UPDATE": "55000",
+        "NCM_DECODER_ID": "NCM-149"
+      },
+      "experiment_id": "NCM-149",
+      "job_id": 9237814,
+      "launcher": "submit-jobs/decoder_lexical.sbatch",
+      "manifest_sha256": "022ceb50b8eb17c905e1fa04bc14be9266722a3e092e49428637addc7cd6d462",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_decoder_lexical.py",
+        "--manifest",
+        "experiment-manifests/NCM-149.json"
+      ],
+      "target": 55000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 60000,
+      "environment": {
+        "NCM_DECODER_END_UPDATE": "60000",
+        "NCM_DECODER_ID": "NCM-145"
+      },
+      "experiment_id": "NCM-145",
+      "job_id": 9237815,
+      "launcher": "submit-jobs/decoder_lexical.sbatch",
+      "manifest_sha256": "8d82698ed242ea6e8614933158dfef3af157c969dc82d8e10fdf9411a794d112",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_decoder_lexical.py",
+        "--manifest",
+        "experiment-manifests/NCM-145.json"
+      ],
+      "target": 60000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 60000,
+      "environment": {
+        "NCM_DECODER_END_UPDATE": "60000",
+        "NCM_DECODER_ID": "NCM-149"
+      },
+      "experiment_id": "NCM-149",
+      "job_id": 9237816,
+      "launcher": "submit-jobs/decoder_lexical.sbatch",
+      "manifest_sha256": "022ceb50b8eb17c905e1fa04bc14be9266722a3e092e49428637addc7cd6d462",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_decoder_lexical.py",
+        "--manifest",
+        "experiment-manifests/NCM-149.json"
+      ],
+      "target": 60000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 2,
+      "environment": {
+        "NCM_MOTH_CONTENT_END_UPDATE": "",
+        "NCM_MOTH_CONTENT_ID": "NCM-151"
+      },
+      "experiment_id": "NCM-151",
+      "job_id": 9238276,
+      "launcher": "submit-jobs/moth_content.sbatch",
+      "manifest_sha256": "57677d07229e7591269c50cf7857ea059ac8eae78b42ddfb2f94b8c1642d1d14",
+      "phase": "smoke",
+      "preflight": [
+        "scripts/validate_moth_content.py",
+        "--manifest",
+        "experiment-manifests/NCM-151.json"
+      ],
+      "target": 2,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [
+        9238277
+      ],
+      "completion_updates": 5000,
+      "environment": {
+        "NCM_CADENCE_EXPERIMENT_ID": "NCM-152"
+      },
+      "experiment_id": "NCM-152",
+      "job_id": 9241050,
+      "launcher": "submit-jobs/capacity_checkpoint_cadence.sbatch",
+      "manifest_sha256": "00284192eb6fdb31d939d6d80737ee4a71e1084b01bd0047bc2a1f3a24030f2b",
+      "operational_amendment": "/data/engs-pnpl/glandau/BrainNCM/campaign-status/capacity_checkpoint_cadence_v1/registration.json",
+      "phase": "capacity4",
+      "preflight": [
+        "scripts/run_capacity_checkpoint_cadence.py",
+        "--manifest",
+        "experiment-manifests/NCM-152.json",
+        "--preflight-only"
+      ],
+      "target": 5000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [
+        9238278
+      ],
+      "completion_updates": 10000,
+      "environment": {
+        "NCM_CADENCE_EXPERIMENT_ID": "NCM-153"
+      },
+      "experiment_id": "NCM-153",
+      "job_id": 9241051,
+      "launcher": "submit-jobs/capacity_checkpoint_cadence.sbatch",
+      "manifest_sha256": "4346b61432d0a29e66144434718e4beb1f1fce67a492235b5e34ad7f558a9a3f",
+      "operational_amendment": "/data/engs-pnpl/glandau/BrainNCM/campaign-status/capacity_checkpoint_cadence_v1/registration.json",
+      "phase": "capacity32",
+      "preflight": [
+        "scripts/run_capacity_checkpoint_cadence.py",
+        "--manifest",
+        "experiment-manifests/NCM-153.json",
+        "--preflight-only"
+      ],
+      "target": 10000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 5000,
+      "environment": {
+        "NCM_MOTH_CONTENT_END_UPDATE": "5000",
+        "NCM_MOTH_CONTENT_ID": "NCM-154"
+      },
+      "experiment_id": "NCM-154",
+      "job_id": 9238279,
+      "launcher": "submit-jobs/moth_content.sbatch",
+      "manifest_sha256": "43f57c262be085ff26425252e4413aff7071c4972d905e273cb3a2d5e5ac8d7c",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_moth_content.py",
+        "--manifest",
+        "experiment-manifests/NCM-154.json"
+      ],
+      "target": 5000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 10000,
+      "environment": {
+        "NCM_MOTH_CONTENT_END_UPDATE": "10000",
+        "NCM_MOTH_CONTENT_ID": "NCM-154"
+      },
+      "experiment_id": "NCM-154",
+      "job_id": 9238280,
+      "launcher": "submit-jobs/moth_content.sbatch",
+      "manifest_sha256": "43f57c262be085ff26425252e4413aff7071c4972d905e273cb3a2d5e5ac8d7c",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_moth_content.py",
+        "--manifest",
+        "experiment-manifests/NCM-154.json"
+      ],
+      "target": 10000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 15000,
+      "environment": {
+        "NCM_MOTH_CONTENT_END_UPDATE": "15000",
+        "NCM_MOTH_CONTENT_ID": "NCM-154"
+      },
+      "experiment_id": "NCM-154",
+      "job_id": 9238281,
+      "launcher": "submit-jobs/moth_content.sbatch",
+      "manifest_sha256": "43f57c262be085ff26425252e4413aff7071c4972d905e273cb3a2d5e5ac8d7c",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_moth_content.py",
+        "--manifest",
+        "experiment-manifests/NCM-154.json"
+      ],
+      "target": 15000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 20000,
+      "environment": {
+        "NCM_MOTH_CONTENT_END_UPDATE": "20000",
+        "NCM_MOTH_CONTENT_ID": "NCM-154"
+      },
+      "experiment_id": "NCM-154",
+      "job_id": 9238282,
+      "launcher": "submit-jobs/moth_content.sbatch",
+      "manifest_sha256": "43f57c262be085ff26425252e4413aff7071c4972d905e273cb3a2d5e5ac8d7c",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_moth_content.py",
+        "--manifest",
+        "experiment-manifests/NCM-154.json"
+      ],
+      "target": 20000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 25000,
+      "environment": {
+        "NCM_MOTH_CONTENT_END_UPDATE": "25000",
+        "NCM_MOTH_CONTENT_ID": "NCM-154"
+      },
+      "experiment_id": "NCM-154",
+      "job_id": 9238283,
+      "launcher": "submit-jobs/moth_content.sbatch",
+      "manifest_sha256": "43f57c262be085ff26425252e4413aff7071c4972d905e273cb3a2d5e5ac8d7c",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_moth_content.py",
+        "--manifest",
+        "experiment-manifests/NCM-154.json"
+      ],
+      "target": 25000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 30000,
+      "environment": {
+        "NCM_MOTH_CONTENT_END_UPDATE": "30000",
+        "NCM_MOTH_CONTENT_ID": "NCM-154"
+      },
+      "experiment_id": "NCM-154",
+      "job_id": 9238284,
+      "launcher": "submit-jobs/moth_content.sbatch",
+      "manifest_sha256": "43f57c262be085ff26425252e4413aff7071c4972d905e273cb3a2d5e5ac8d7c",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_moth_content.py",
+        "--manifest",
+        "experiment-manifests/NCM-154.json"
+      ],
+      "target": 30000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 35000,
+      "environment": {
+        "NCM_MOTH_CONTENT_END_UPDATE": "35000",
+        "NCM_MOTH_CONTENT_ID": "NCM-154"
+      },
+      "experiment_id": "NCM-154",
+      "job_id": 9238287,
+      "launcher": "submit-jobs/moth_content.sbatch",
+      "manifest_sha256": "43f57c262be085ff26425252e4413aff7071c4972d905e273cb3a2d5e5ac8d7c",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_moth_content.py",
+        "--manifest",
+        "experiment-manifests/NCM-154.json"
+      ],
+      "target": 35000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 40000,
+      "environment": {
+        "NCM_MOTH_CONTENT_END_UPDATE": "40000",
+        "NCM_MOTH_CONTENT_ID": "NCM-154"
+      },
+      "experiment_id": "NCM-154",
+      "job_id": 9238288,
+      "launcher": "submit-jobs/moth_content.sbatch",
+      "manifest_sha256": "43f57c262be085ff26425252e4413aff7071c4972d905e273cb3a2d5e5ac8d7c",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_moth_content.py",
+        "--manifest",
+        "experiment-manifests/NCM-154.json"
+      ],
+      "target": 40000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 45000,
+      "environment": {
+        "NCM_MOTH_CONTENT_END_UPDATE": "45000",
+        "NCM_MOTH_CONTENT_ID": "NCM-154"
+      },
+      "experiment_id": "NCM-154",
+      "job_id": 9238289,
+      "launcher": "submit-jobs/moth_content.sbatch",
+      "manifest_sha256": "43f57c262be085ff26425252e4413aff7071c4972d905e273cb3a2d5e5ac8d7c",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_moth_content.py",
+        "--manifest",
+        "experiment-manifests/NCM-154.json"
+      ],
+      "target": 45000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 50000,
+      "environment": {
+        "NCM_MOTH_CONTENT_END_UPDATE": "50000",
+        "NCM_MOTH_CONTENT_ID": "NCM-154"
+      },
+      "experiment_id": "NCM-154",
+      "job_id": 9238290,
+      "launcher": "submit-jobs/moth_content.sbatch",
+      "manifest_sha256": "43f57c262be085ff26425252e4413aff7071c4972d905e273cb3a2d5e5ac8d7c",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_moth_content.py",
+        "--manifest",
+        "experiment-manifests/NCM-154.json"
+      ],
+      "target": 50000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 55000,
+      "environment": {
+        "NCM_MOTH_CONTENT_END_UPDATE": "55000",
+        "NCM_MOTH_CONTENT_ID": "NCM-154"
+      },
+      "experiment_id": "NCM-154",
+      "job_id": 9238291,
+      "launcher": "submit-jobs/moth_content.sbatch",
+      "manifest_sha256": "43f57c262be085ff26425252e4413aff7071c4972d905e273cb3a2d5e5ac8d7c",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_moth_content.py",
+        "--manifest",
+        "experiment-manifests/NCM-154.json"
+      ],
+      "target": 55000,
+      "target_kind": "updates"
+    },
+    {
+      "attempts": [],
+      "completion_updates": 60000,
+      "environment": {
+        "NCM_MOTH_CONTENT_END_UPDATE": "60000",
+        "NCM_MOTH_CONTENT_ID": "NCM-154"
+      },
+      "experiment_id": "NCM-154",
+      "job_id": 9238292,
+      "launcher": "submit-jobs/moth_content.sbatch",
+      "manifest_sha256": "43f57c262be085ff26425252e4413aff7071c4972d905e273cb3a2d5e5ac8d7c",
+      "phase": "full",
+      "preflight": [
+        "scripts/validate_moth_content.py",
+        "--manifest",
+        "experiment-manifests/NCM-154.json"
+      ],
+      "target": 60000,
+      "target_kind": "updates"
+    }
+  ],
+  "manual_handoff_registration": "/data/engs-pnpl/glandau/BrainNCM/campaign-status/meg_lexical_rerank_v1/jobs.json",
+  "max_exact_retries": 2,
+  "moth_content_registration": "/data/engs-pnpl/glandau/BrainNCM/campaign-status/moth_content_v1/jobs.json",
+  "recovery_only_states": [
+    "TIMEOUT",
+    "NODE_FAIL",
+    "PREEMPTED",
+    "BOOT_FAIL"
+  ],
+  "registered_at_utc": "2026-11-01T22:25:58.641594+00:00",
+  "scientific_failures": "preserve result and alert; never retry or weaken gate",
+  "source_sha256": "5531596e38c1c72be2b9e3f4498a67095ac565262ae3a509cb6b6904fd8aad03"
+}

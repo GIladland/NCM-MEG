@@ -1,0 +1,19 @@
+{
+  "experiment_id": "NCM-120",
+  "job_id": 9211658,
+  "observed_utc": "2026-10-31T14:29:52Z",
+  "before": {
+    "state": "PENDING",
+    "reason": "Priority",
+    "scheduled_start_utc": "2026-10-31T16:33:00Z",
+    "time_limit": "12:00:00"
+  },
+  "change": {
+    "time_limit": "02:00:00"
+  },
+  "reason": "Permit backfill on the currently idle fourth GPU; the identical plain-interleaved 5000-update segment completed in 01:13:21.",
+  "scientific_change": false,
+  "fixed_segment_endpoint_updates": 5000,
+  "exact_resume_preserved": true,
+  "later_segment_time_limits_unchanged": true
+}

@@ -1,0 +1,15 @@
+{
+  "status": "REGISTERED_RELEASED_AND_GRAPH_VERIFIED",
+  "full_remote_preflight": "PASSED_ALL_SIX",
+  "registered_jobs": 19,
+  "training_stages_and_segments": 15,
+  "frozen_paired_ranking_jobs": 2,
+  "snapshot_jobs": 2,
+  "acyclic_queue": true,
+  "cfg_waits_for_every_mixed_allocation": true,
+  "active_writers_interrupted": false,
+  "campaign_gpu_cap": 4,
+  "handoff_job": 9238295,
+  "new_smoke_job": 9238276,
+  "final_test_opened": false
+}

@@ -1,0 +1,20 @@
+{
+  "recorded_at_utc": "2026-11-04T13:37:08.199087+00:00",
+  "status": "BOUNDED_OBSERVERS_RELEASED_SERIAL_AFTER_EXISTING_WINDOW",
+  "source_sha256": "ba76beef027c96385360d0b45bd59e9521b2a9de55d10d992b1f93930247797d",
+  "after_job": 9256227,
+  "jobs": [
+    9259007,
+    9259008,
+    9259009,
+    9259010,
+    9259011,
+    9259012,
+    9259013,
+    9259014
+  ],
+  "new_scientific_runs": 0,
+  "new_model_updates": 0,
+  "new_gpu_jobs": 0,
+  "final_test_opened": false
+}

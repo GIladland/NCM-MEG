@@ -1,0 +1,30 @@
+{
+  "status": "REGISTERED_AND_RELEASED",
+  "registered_scientific_jobs": 30,
+  "cpu_handoff_job": 9237835,
+  "additional_hourly_supervision_windows": 12,
+  "additional_hourly_metric_windows": 12,
+  "audit_job": 9237676,
+  "smoke_jobs": [
+    9237787,
+    9237788
+  ],
+  "initial_verified_state": {
+    "audit": "RUNNING",
+    "new_smoke": "PENDING_PRIORITY",
+    "existing_direct_margin_full": "RUNNING",
+    "existing_combined_capacity32": "RUNNING",
+    "content_updates_completed": 45000
+  },
+  "local_checks": {
+    "focused_tests_passed": 14,
+    "git_diff_check": "PASSED",
+    "new_queue_acyclic": true,
+    "all_new_full_jobs_wait_content60k_ranking": true
+  },
+  "remote_checks": {
+    "all_eight_full_preflights": "PASSED"
+  },
+  "scientific_results": "No new arm has completed a gate or demonstrated a joint direct win.",
+  "final_test_opened": false
+}

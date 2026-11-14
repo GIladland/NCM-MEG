@@ -1,0 +1,36 @@
+{
+  "checkpoint_reload_identical": true,
+  "endpoint_metrics": {
+    "margin": -0.25,
+    "matched": 0.0,
+    "update": 2
+  },
+  "epochs_traversed": 2,
+  "experiment_id": "NCM-121",
+  "first_grad_norms": {
+    "bridge": 2.366918113912863,
+    "conformer": 49.25799109505333,
+    "content_head": 1.3447757876337316,
+    "ncm": 12.390221169141986
+  },
+  "fixed_endpoint": false,
+  "fixed_endpoint_update": 2,
+  "held_epoch_trajectory": [],
+  "held_rows": 0,
+  "held_selection_role": "diagnostic_only_never_selects_or_stops",
+  "held_subset_rows": 0,
+  "manifest_sha256": "bb82d9a3851c4bee398b0731c8d692e44c8265c9ea5c893e0af87b34c7088ca4",
+  "no_exact_generation": true,
+  "slurm_job_id": "9216599",
+  "stage": "1-content-word-smoke",
+  "status": "SMOKE_PASSED",
+  "train_rows": 4,
+  "trainable_parameters": {
+    "bridge": 11813376,
+    "conformer": 6882362,
+    "content_head": 1714790,
+    "ncm": 88015881
+  },
+  "updates_completed": 2,
+  "wandb_url": "https://wandb.ai/giladland-university-of-oxford/Principled_BrainNCM/runs/ncm124-content-word-auxiliary-s82"
+}

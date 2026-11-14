@@ -48,3 +48,27 @@ submit-jobs/*.err
 # Upstream NCM is pinned by revision and cloned separately.
 /vendor/ncm/
 
+# Local scheduler state and captured process output.
+/campaign-status/**/*.lock
+/campaign-status/**/*.out
+/campaign-status/**/*.err
+
+# Corpus text, reference/generation examples and full saved evaluation inputs.
+# Keep the original files locally; publish their audit receipts and aggregates.
+/campaign-status/idf_leakage_audit_20261105/parent_rows.json
+/campaign-status/ordered768_semantics_20261109/inputs/
+/campaign-status/candidate_epoch_review_20261107/distinct_overlap_candidate_review.json
+/campaign-status/candidate_epoch_review_20261107/ncm206_candidate_retention.json
+/campaign-status/candidate_epoch_review_20261107/ncm206_saved_cfg_audit.json
+/campaign-status/ncm204_206_controls_20261107/analysis.json
+/campaign-status/ncm204_206_examples_20261107/examples.json
+/campaign-status/overnight_results_20261108/generations_epoch80.json
+/campaign-status/varsity_level_loss_20261110/results_review.json
+
+# Redundant source-transfer bundles; the actual sources are versioned directly.
+/campaign-status/principled_start_20261110/asset_sync_bundle.json
+/campaign-status/principled_start_20261110/model_sync_bundle.json
+
+# Empty output from an interrupted read-only status collection (not a result).
+/campaign-status/principled_start_20261110/status_review_20261111_retry.json
+

@@ -1,0 +1,767 @@
+{
+  "authorization": "2026-11-01 user: monitor and continue",
+  "campaign_cap": 4,
+  "final_test_opened": false,
+  "full_remote_preflight": "PASSED",
+  "jobs": [
+    {
+      "actual_dependency": "afterany:9211654",
+      "dependencies": [
+        {
+          "existing_job_id": 9211654,
+          "kind": "afterany"
+        }
+      ],
+      "environment": {
+        "NCM_LOSS_END_UPDATE": "",
+        "NCM_LOSS_ID": "NCM-128"
+      },
+      "experiment_id": "NCM-128",
+      "job_id": 9224117,
+      "key": "NCM-128",
+      "launcher": "submit-jobs/soft_prefix_loss_pair.sbatch",
+      "manifest_sha256": "3245f44627f61112c6e98f7488177778f125c5aa772ea9a57fb498a7ef871dde",
+      "phase": "smoke",
+      "target_update": 2,
+      "wall_time": "00:30:00"
+    },
+    {
+      "actual_dependency": "afterany:9224117",
+      "dependencies": [
+        {
+          "kind": "afterany",
+          "step": "NCM-128"
+        }
+      ],
+      "environment": {
+        "NCM_LOSS_END_UPDATE": "",
+        "NCM_LOSS_ID": "NCM-132"
+      },
+      "experiment_id": "NCM-132",
+      "job_id": 9224118,
+      "key": "NCM-132",
+      "launcher": "submit-jobs/soft_prefix_loss_pair.sbatch",
+      "manifest_sha256": "ef6300972839c1585522d5be5c77a3ff3be7bd8564b243143181204b52f7910b",
+      "phase": "smoke",
+      "target_update": 2,
+      "wall_time": "00:30:00"
+    },
+    {
+      "actual_dependency": "afterok:9224117,afterany:9224118",
+      "dependencies": [
+        {
+          "kind": "afterok",
+          "step": "NCM-128"
+        },
+        {
+          "kind": "afterany",
+          "step": "NCM-132"
+        }
+      ],
+      "environment": {
+        "NCM_LOSS_END_UPDATE": "",
+        "NCM_LOSS_ID": "NCM-129"
+      },
+      "experiment_id": "NCM-129",
+      "job_id": 9224119,
+      "key": "NCM-129",
+      "launcher": "submit-jobs/soft_prefix_loss_pair.sbatch",
+      "manifest_sha256": "0388161b14ae2ada59e7362e7cdfa4493cc90be5f0dfddc1da22dcb8e554391e",
+      "phase": "capacity4",
+      "target_update": 5000,
+      "wall_time": "12:00:00"
+    },
+    {
+      "actual_dependency": "afterok:9224118,afterany:9224119",
+      "dependencies": [
+        {
+          "kind": "afterok",
+          "step": "NCM-132"
+        },
+        {
+          "kind": "afterany",
+          "step": "NCM-129"
+        }
+      ],
+      "environment": {
+        "NCM_LOSS_END_UPDATE": "",
+        "NCM_LOSS_ID": "NCM-133"
+      },
+      "experiment_id": "NCM-133",
+      "job_id": 9224120,
+      "key": "NCM-133",
+      "launcher": "submit-jobs/soft_prefix_loss_pair.sbatch",
+      "manifest_sha256": "db22c616229eddd5ec31520e7e605aebaee25c90d14adb9791aebfe677b72e24",
+      "phase": "capacity4",
+      "target_update": 5000,
+      "wall_time": "12:00:00"
+    },
+    {
+      "actual_dependency": "afterok:9224119,afterany:9224120",
+      "dependencies": [
+        {
+          "kind": "afterok",
+          "step": "NCM-129"
+        },
+        {
+          "kind": "afterany",
+          "step": "NCM-133"
+        }
+      ],
+      "environment": {
+        "NCM_LOSS_END_UPDATE": "",
+        "NCM_LOSS_ID": "NCM-130"
+      },
+      "experiment_id": "NCM-130",
+      "job_id": 9224121,
+      "key": "NCM-130",
+      "launcher": "submit-jobs/soft_prefix_loss_pair.sbatch",
+      "manifest_sha256": "c0a735ec7551f080ed45853c09b352901d2df04739df733af86988257ebc3632",
+      "phase": "capacity32",
+      "target_update": 10000,
+      "wall_time": "12:00:00"
+    },
+    {
+      "actual_dependency": "afterok:9224120,afterany:9224121",
+      "dependencies": [
+        {
+          "kind": "afterok",
+          "step": "NCM-133"
+        },
+        {
+          "kind": "afterany",
+          "step": "NCM-130"
+        }
+      ],
+      "environment": {
+        "NCM_LOSS_END_UPDATE": "",
+        "NCM_LOSS_ID": "NCM-134"
+      },
+      "experiment_id": "NCM-134",
+      "job_id": 9224122,
+      "key": "NCM-134",
+      "launcher": "submit-jobs/soft_prefix_loss_pair.sbatch",
+      "manifest_sha256": "d8c4e05f6e31ffb9c166f7e3c1f0ef608f3f8fd8bf514adccbe515460cc551f4",
+      "phase": "capacity32",
+      "target_update": 10000,
+      "wall_time": "12:00:00"
+    },
+    {
+      "actual_dependency": "afterok:9224121,afterany:9224122",
+      "dependencies": [
+        {
+          "kind": "afterok",
+          "step": "NCM-130"
+        },
+        {
+          "kind": "afterany",
+          "step": "NCM-134"
+        }
+      ],
+      "environment": {
+        "NCM_LOSS_END_UPDATE": "5000",
+        "NCM_LOSS_ID": "NCM-131"
+      },
+      "experiment_id": "NCM-131",
+      "job_id": 9224123,
+      "key": "NCM-131-u005000",
+      "launcher": "submit-jobs/soft_prefix_loss_pair.sbatch",
+      "manifest_sha256": "f6fb2d37b1435e1f35afe563cbf938c03a46b2ab9c47d3d536eff7cc75740fc5",
+      "phase": "full",
+      "target_update": 5000,
+      "wall_time": "06:00:00"
+    },
+    {
+      "actual_dependency": "afterok:9224122,afterany:9224123",
+      "dependencies": [
+        {
+          "kind": "afterok",
+          "step": "NCM-134"
+        },
+        {
+          "kind": "afterany",
+          "step": "NCM-131-u005000"
+        }
+      ],
+      "environment": {
+        "NCM_LOSS_END_UPDATE": "5000",
+        "NCM_LOSS_ID": "NCM-135"
+      },
+      "experiment_id": "NCM-135",
+      "job_id": 9224124,
+      "key": "NCM-135-u005000",
+      "launcher": "submit-jobs/soft_prefix_loss_pair.sbatch",
+      "manifest_sha256": "3396e25899c0378fe31ddeed8c251c4db84fe5940ad753df4c6930695c226556",
+      "phase": "full",
+      "target_update": 5000,
+      "wall_time": "06:00:00"
+    },
+    {
+      "actual_dependency": "afterok:9224123,afterany:9224124",
+      "dependencies": [
+        {
+          "kind": "afterok",
+          "step": "NCM-131-u005000"
+        },
+        {
+          "kind": "afterany",
+          "step": "NCM-135-u005000"
+        }
+      ],
+      "environment": {
+        "NCM_LOSS_END_UPDATE": "10000",
+        "NCM_LOSS_ID": "NCM-131"
+      },
+      "experiment_id": "NCM-131",
+      "job_id": 9224125,
+      "key": "NCM-131-u010000",
+      "launcher": "submit-jobs/soft_prefix_loss_pair.sbatch",
+      "manifest_sha256": "f6fb2d37b1435e1f35afe563cbf938c03a46b2ab9c47d3d536eff7cc75740fc5",
+      "phase": "full",
+      "target_update": 10000,
+      "wall_time": "06:00:00"
+    },
+    {
+      "actual_dependency": "afterok:9224124,afterany:9224125",
+      "dependencies": [
+        {
+          "kind": "afterok",
+          "step": "NCM-135-u005000"
+        },
+        {
+          "kind": "afterany",
+          "step": "NCM-131-u010000"
+        }
+      ],
+      "environment": {
+        "NCM_LOSS_END_UPDATE": "10000",
+        "NCM_LOSS_ID": "NCM-135"
+      },
+      "experiment_id": "NCM-135",
+      "job_id": 9224126,
+      "key": "NCM-135-u010000",
+      "launcher": "submit-jobs/soft_prefix_loss_pair.sbatch",
+      "manifest_sha256": "3396e25899c0378fe31ddeed8c251c4db84fe5940ad753df4c6930695c226556",
+      "phase": "full",
+      "target_update": 10000,
+      "wall_time": "06:00:00"
+    },
+    {
+      "actual_dependency": "afterok:9224125,afterany:9224126",
+      "dependencies": [
+        {
+          "kind": "afterok",
+          "step": "NCM-131-u010000"
+        },
+        {
+          "kind": "afterany",
+          "step": "NCM-135-u010000"
+        }
+      ],
+      "environment": {
+        "NCM_LOSS_END_UPDATE": "15000",
+        "NCM_LOSS_ID": "NCM-131"
+      },
+      "experiment_id": "NCM-131",
+      "job_id": 9224127,
+      "key": "NCM-131-u015000",
+      "launcher": "submit-jobs/soft_prefix_loss_pair.sbatch",
+      "manifest_sha256": "f6fb2d37b1435e1f35afe563cbf938c03a46b2ab9c47d3d536eff7cc75740fc5",
+      "phase": "full",
+      "target_update": 15000,
+      "wall_time": "06:00:00"
+    },
+    {
+      "actual_dependency": "afterok:9224126,afterany:9224127",
+      "dependencies": [
+        {
+          "kind": "afterok",
+          "step": "NCM-135-u010000"
+        },
+        {
+          "kind": "afterany",
+          "step": "NCM-131-u015000"
+        }
+      ],
+      "environment": {
+        "NCM_LOSS_END_UPDATE": "15000",
+        "NCM_LOSS_ID": "NCM-135"
+      },
+      "experiment_id": "NCM-135",
+      "job_id": 9224128,
+      "key": "NCM-135-u015000",
+      "launcher": "submit-jobs/soft_prefix_loss_pair.sbatch",
+      "manifest_sha256": "3396e25899c0378fe31ddeed8c251c4db84fe5940ad753df4c6930695c226556",
+      "phase": "full",
+      "target_update": 15000,
+      "wall_time": "06:00:00"
+    },
+    {
+      "actual_dependency": "afterok:9224127,afterany:9224128",
+      "dependencies": [
+        {
+          "kind": "afterok",
+          "step": "NCM-131-u015000"
+        },
+        {
+          "kind": "afterany",
+          "step": "NCM-135-u015000"
+        }
+      ],
+      "environment": {
+        "NCM_LOSS_END_UPDATE": "20000",
+        "NCM_LOSS_ID": "NCM-131"
+      },
+      "experiment_id": "NCM-131",
+      "job_id": 9224129,
+      "key": "NCM-131-u020000",
+      "launcher": "submit-jobs/soft_prefix_loss_pair.sbatch",
+      "manifest_sha256": "f6fb2d37b1435e1f35afe563cbf938c03a46b2ab9c47d3d536eff7cc75740fc5",
+      "phase": "full",
+      "target_update": 20000,
+      "wall_time": "06:00:00"
+    },
+    {
+      "actual_dependency": "afterok:9224128,afterany:9224129",
+      "dependencies": [
+        {
+          "kind": "afterok",
+          "step": "NCM-135-u015000"
+        },
+        {
+          "kind": "afterany",
+          "step": "NCM-131-u020000"
+        }
+      ],
+      "environment": {
+        "NCM_LOSS_END_UPDATE": "20000",
+        "NCM_LOSS_ID": "NCM-135"
+      },
+      "experiment_id": "NCM-135",
+      "job_id": 9224130,
+      "key": "NCM-135-u020000",
+      "launcher": "submit-jobs/soft_prefix_loss_pair.sbatch",
+      "manifest_sha256": "3396e25899c0378fe31ddeed8c251c4db84fe5940ad753df4c6930695c226556",
+      "phase": "full",
+      "target_update": 20000,
+      "wall_time": "06:00:00"
+    },
+    {
+      "actual_dependency": "afterok:9224129,afterany:9224130",
+      "dependencies": [
+        {
+          "kind": "afterok",
+          "step": "NCM-131-u020000"
+        },
+        {
+          "kind": "afterany",
+          "step": "NCM-135-u020000"
+        }
+      ],
+      "environment": {
+        "NCM_LOSS_END_UPDATE": "25000",
+        "NCM_LOSS_ID": "NCM-131"
+      },
+      "experiment_id": "NCM-131",
+      "job_id": 9224131,
+      "key": "NCM-131-u025000",
+      "launcher": "submit-jobs/soft_prefix_loss_pair.sbatch",
+      "manifest_sha256": "f6fb2d37b1435e1f35afe563cbf938c03a46b2ab9c47d3d536eff7cc75740fc5",
+      "phase": "full",
+      "target_update": 25000,
+      "wall_time": "06:00:00"
+    },
+    {
+      "actual_dependency": "afterok:9224130,afterany:9224131",
+      "dependencies": [
+        {
+          "kind": "afterok",
+          "step": "NCM-135-u020000"
+        },
+        {
+          "kind": "afterany",
+          "step": "NCM-131-u025000"
+        }
+      ],
+      "environment": {
+        "NCM_LOSS_END_UPDATE": "25000",
+        "NCM_LOSS_ID": "NCM-135"
+      },
+      "experiment_id": "NCM-135",
+      "job_id": 9224132,
+      "key": "NCM-135-u025000",
+      "launcher": "submit-jobs/soft_prefix_loss_pair.sbatch",
+      "manifest_sha256": "3396e25899c0378fe31ddeed8c251c4db84fe5940ad753df4c6930695c226556",
+      "phase": "full",
+      "target_update": 25000,
+      "wall_time": "06:00:00"
+    },
+    {
+      "actual_dependency": "afterok:9224131,afterany:9224132",
+      "dependencies": [
+        {
+          "kind": "afterok",
+          "step": "NCM-131-u025000"
+        },
+        {
+          "kind": "afterany",
+          "step": "NCM-135-u025000"
+        }
+      ],
+      "environment": {
+        "NCM_LOSS_END_UPDATE": "30000",
+        "NCM_LOSS_ID": "NCM-131"
+      },
+      "experiment_id": "NCM-131",
+      "job_id": 9224133,
+      "key": "NCM-131-u030000",
+      "launcher": "submit-jobs/soft_prefix_loss_pair.sbatch",
+      "manifest_sha256": "f6fb2d37b1435e1f35afe563cbf938c03a46b2ab9c47d3d536eff7cc75740fc5",
+      "phase": "full",
+      "target_update": 30000,
+      "wall_time": "06:00:00"
+    },
+    {
+      "actual_dependency": "afterok:9224132,afterany:9224133",
+      "dependencies": [
+        {
+          "kind": "afterok",
+          "step": "NCM-135-u025000"
+        },
+        {
+          "kind": "afterany",
+          "step": "NCM-131-u030000"
+        }
+      ],
+      "environment": {
+        "NCM_LOSS_END_UPDATE": "30000",
+        "NCM_LOSS_ID": "NCM-135"
+      },
+      "experiment_id": "NCM-135",
+      "job_id": 9224134,
+      "key": "NCM-135-u030000",
+      "launcher": "submit-jobs/soft_prefix_loss_pair.sbatch",
+      "manifest_sha256": "3396e25899c0378fe31ddeed8c251c4db84fe5940ad753df4c6930695c226556",
+      "phase": "full",
+      "target_update": 30000,
+      "wall_time": "06:00:00"
+    },
+    {
+      "actual_dependency": "afterok:9224133,afterany:9224134",
+      "dependencies": [
+        {
+          "kind": "afterok",
+          "step": "NCM-131-u030000"
+        },
+        {
+          "kind": "afterany",
+          "step": "NCM-135-u030000"
+        }
+      ],
+      "environment": {
+        "NCM_LOSS_END_UPDATE": "35000",
+        "NCM_LOSS_ID": "NCM-131"
+      },
+      "experiment_id": "NCM-131",
+      "job_id": 9224135,
+      "key": "NCM-131-u035000",
+      "launcher": "submit-jobs/soft_prefix_loss_pair.sbatch",
+      "manifest_sha256": "f6fb2d37b1435e1f35afe563cbf938c03a46b2ab9c47d3d536eff7cc75740fc5",
+      "phase": "full",
+      "target_update": 35000,
+      "wall_time": "06:00:00"
+    },
+    {
+      "actual_dependency": "afterok:9224134,afterany:9224135",
+      "dependencies": [
+        {
+          "kind": "afterok",
+          "step": "NCM-135-u030000"
+        },
+        {
+          "kind": "afterany",
+          "step": "NCM-131-u035000"
+        }
+      ],
+      "environment": {
+        "NCM_LOSS_END_UPDATE": "35000",
+        "NCM_LOSS_ID": "NCM-135"
+      },
+      "experiment_id": "NCM-135",
+      "job_id": 9224136,
+      "key": "NCM-135-u035000",
+      "launcher": "submit-jobs/soft_prefix_loss_pair.sbatch",
+      "manifest_sha256": "3396e25899c0378fe31ddeed8c251c4db84fe5940ad753df4c6930695c226556",
+      "phase": "full",
+      "target_update": 35000,
+      "wall_time": "06:00:00"
+    },
+    {
+      "actual_dependency": "afterok:9224135,afterany:9224136",
+      "dependencies": [
+        {
+          "kind": "afterok",
+          "step": "NCM-131-u035000"
+        },
+        {
+          "kind": "afterany",
+          "step": "NCM-135-u035000"
+        }
+      ],
+      "environment": {
+        "NCM_LOSS_END_UPDATE": "40000",
+        "NCM_LOSS_ID": "NCM-131"
+      },
+      "experiment_id": "NCM-131",
+      "job_id": 9224137,
+      "key": "NCM-131-u040000",
+      "launcher": "submit-jobs/soft_prefix_loss_pair.sbatch",
+      "manifest_sha256": "f6fb2d37b1435e1f35afe563cbf938c03a46b2ab9c47d3d536eff7cc75740fc5",
+      "phase": "full",
+      "target_update": 40000,
+      "wall_time": "06:00:00"
+    },
+    {
+      "actual_dependency": "afterok:9224136,afterany:9224137",
+      "dependencies": [
+        {
+          "kind": "afterok",
+          "step": "NCM-135-u035000"
+        },
+        {
+          "kind": "afterany",
+          "step": "NCM-131-u040000"
+        }
+      ],
+      "environment": {
+        "NCM_LOSS_END_UPDATE": "40000",
+        "NCM_LOSS_ID": "NCM-135"
+      },
+      "experiment_id": "NCM-135",
+      "job_id": 9224138,
+      "key": "NCM-135-u040000",
+      "launcher": "submit-jobs/soft_prefix_loss_pair.sbatch",
+      "manifest_sha256": "3396e25899c0378fe31ddeed8c251c4db84fe5940ad753df4c6930695c226556",
+      "phase": "full",
+      "target_update": 40000,
+      "wall_time": "06:00:00"
+    },
+    {
+      "actual_dependency": "afterok:9224137,afterany:9224138",
+      "dependencies": [
+        {
+          "kind": "afterok",
+          "step": "NCM-131-u040000"
+        },
+        {
+          "kind": "afterany",
+          "step": "NCM-135-u040000"
+        }
+      ],
+      "environment": {
+        "NCM_LOSS_END_UPDATE": "45000",
+        "NCM_LOSS_ID": "NCM-131"
+      },
+      "experiment_id": "NCM-131",
+      "job_id": 9224139,
+      "key": "NCM-131-u045000",
+      "launcher": "submit-jobs/soft_prefix_loss_pair.sbatch",
+      "manifest_sha256": "f6fb2d37b1435e1f35afe563cbf938c03a46b2ab9c47d3d536eff7cc75740fc5",
+      "phase": "full",
+      "target_update": 45000,
+      "wall_time": "06:00:00"
+    },
+    {
+      "actual_dependency": "afterok:9224138,afterany:9224139",
+      "dependencies": [
+        {
+          "kind": "afterok",
+          "step": "NCM-135-u040000"
+        },
+        {
+          "kind": "afterany",
+          "step": "NCM-131-u045000"
+        }
+      ],
+      "environment": {
+        "NCM_LOSS_END_UPDATE": "45000",
+        "NCM_LOSS_ID": "NCM-135"
+      },
+      "experiment_id": "NCM-135",
+      "job_id": 9224140,
+      "key": "NCM-135-u045000",
+      "launcher": "submit-jobs/soft_prefix_loss_pair.sbatch",
+      "manifest_sha256": "3396e25899c0378fe31ddeed8c251c4db84fe5940ad753df4c6930695c226556",
+      "phase": "full",
+      "target_update": 45000,
+      "wall_time": "06:00:00"
+    },
+    {
+      "actual_dependency": "afterok:9224139,afterany:9224140",
+      "dependencies": [
+        {
+          "kind": "afterok",
+          "step": "NCM-131-u045000"
+        },
+        {
+          "kind": "afterany",
+          "step": "NCM-135-u045000"
+        }
+      ],
+      "environment": {
+        "NCM_LOSS_END_UPDATE": "50000",
+        "NCM_LOSS_ID": "NCM-131"
+      },
+      "experiment_id": "NCM-131",
+      "job_id": 9224141,
+      "key": "NCM-131-u050000",
+      "launcher": "submit-jobs/soft_prefix_loss_pair.sbatch",
+      "manifest_sha256": "f6fb2d37b1435e1f35afe563cbf938c03a46b2ab9c47d3d536eff7cc75740fc5",
+      "phase": "full",
+      "target_update": 50000,
+      "wall_time": "06:00:00"
+    },
+    {
+      "actual_dependency": "afterok:9224140,afterany:9224141",
+      "dependencies": [
+        {
+          "kind": "afterok",
+          "step": "NCM-135-u045000"
+        },
+        {
+          "kind": "afterany",
+          "step": "NCM-131-u050000"
+        }
+      ],
+      "environment": {
+        "NCM_LOSS_END_UPDATE": "50000",
+        "NCM_LOSS_ID": "NCM-135"
+      },
+      "experiment_id": "NCM-135",
+      "job_id": 9224142,
+      "key": "NCM-135-u050000",
+      "launcher": "submit-jobs/soft_prefix_loss_pair.sbatch",
+      "manifest_sha256": "3396e25899c0378fe31ddeed8c251c4db84fe5940ad753df4c6930695c226556",
+      "phase": "full",
+      "target_update": 50000,
+      "wall_time": "06:00:00"
+    },
+    {
+      "actual_dependency": "afterok:9224141,afterany:9224142",
+      "dependencies": [
+        {
+          "kind": "afterok",
+          "step": "NCM-131-u050000"
+        },
+        {
+          "kind": "afterany",
+          "step": "NCM-135-u050000"
+        }
+      ],
+      "environment": {
+        "NCM_LOSS_END_UPDATE": "55000",
+        "NCM_LOSS_ID": "NCM-131"
+      },
+      "experiment_id": "NCM-131",
+      "job_id": 9224143,
+      "key": "NCM-131-u055000",
+      "launcher": "submit-jobs/soft_prefix_loss_pair.sbatch",
+      "manifest_sha256": "f6fb2d37b1435e1f35afe563cbf938c03a46b2ab9c47d3d536eff7cc75740fc5",
+      "phase": "full",
+      "target_update": 55000,
+      "wall_time": "06:00:00"
+    },
+    {
+      "actual_dependency": "afterok:9224142,afterany:9224143",
+      "dependencies": [
+        {
+          "kind": "afterok",
+          "step": "NCM-135-u050000"
+        },
+        {
+          "kind": "afterany",
+          "step": "NCM-131-u055000"
+        }
+      ],
+      "environment": {
+        "NCM_LOSS_END_UPDATE": "55000",
+        "NCM_LOSS_ID": "NCM-135"
+      },
+      "experiment_id": "NCM-135",
+      "job_id": 9224144,
+      "key": "NCM-135-u055000",
+      "launcher": "submit-jobs/soft_prefix_loss_pair.sbatch",
+      "manifest_sha256": "3396e25899c0378fe31ddeed8c251c4db84fe5940ad753df4c6930695c226556",
+      "phase": "full",
+      "target_update": 55000,
+      "wall_time": "06:00:00"
+    },
+    {
+      "actual_dependency": "afterok:9224143,afterany:9224144",
+      "dependencies": [
+        {
+          "kind": "afterok",
+          "step": "NCM-131-u055000"
+        },
+        {
+          "kind": "afterany",
+          "step": "NCM-135-u055000"
+        }
+      ],
+      "environment": {
+        "NCM_LOSS_END_UPDATE": "60000",
+        "NCM_LOSS_ID": "NCM-131"
+      },
+      "experiment_id": "NCM-131",
+      "job_id": 9224145,
+      "key": "NCM-131-u060000",
+      "launcher": "submit-jobs/soft_prefix_loss_pair.sbatch",
+      "manifest_sha256": "f6fb2d37b1435e1f35afe563cbf938c03a46b2ab9c47d3d536eff7cc75740fc5",
+      "phase": "full",
+      "target_update": 60000,
+      "wall_time": "06:00:00"
+    },
+    {
+      "actual_dependency": "afterok:9224144,afterany:9224145",
+      "dependencies": [
+        {
+          "kind": "afterok",
+          "step": "NCM-135-u055000"
+        },
+        {
+          "kind": "afterany",
+          "step": "NCM-131-u060000"
+        }
+      ],
+      "environment": {
+        "NCM_LOSS_END_UPDATE": "60000",
+        "NCM_LOSS_ID": "NCM-135"
+      },
+      "experiment_id": "NCM-135",
+      "job_id": 9224146,
+      "key": "NCM-135-u060000",
+      "launcher": "submit-jobs/soft_prefix_loss_pair.sbatch",
+      "manifest_sha256": "3396e25899c0378fe31ddeed8c251c4db84fe5940ad753df4c6930695c226556",
+      "phase": "full",
+      "target_update": 60000,
+      "wall_time": "06:00:00"
+    }
+  ],
+  "lane_after_job": 9211654,
+  "lane_parent_state": "JobId=9211654 JobName=NCM116_interleaved_60000 UserId=glandau(7962) GroupId=internal(1001) MCS_label=N/A Priority=1715 Nice=0 Account=engs-pnpl QOS=standard JobState=PENDING Reason=Dependency Dependency=afterok:9211653(unfulfilled) Requeue=1 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=12:00:00 TimeMin=N/A SubmitTime=2026-10-30T09:59:11 EligibleTime=Unknown AccrueTime=Unknown StartTime=Unknown EndTime=Unknown Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-10-30T09:59:11 Partition=interactive,short AllocNode:Sid=arc-login01:2624379 ReqNodeList=(null) ExcNodeList=htc-g010 NodeList=(null) NumNodes=1 NumCPUs=4 NumTasks=1 CPUs/Task=4 ReqB:S:C:T=0:0:*:* TRES=cpu=4,mem=24G,node=1,billing=4,gres/gpu=1 Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=4 MinMemoryNode=24G MinTmpDiskNode=0 Features=gpu_mem:40GB|gpu_mem:48GB|gpu_mem:80GB|gpu_mem:94GB&os:redhat9&os_version:9.4&os_flavour:AlmaLinux DelayBoot=00:00:00 OverSubscribe=YES Contiguous=0 Licenses=(null) Network=(null) Command=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/dataset_indicator.sbatch WorkDir=/data/engs-pnpl/glandau/BrainNCM StdErr=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM116_interleaved_60000-9211654.err StdIn=/dev/null StdOut=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM116_interleaved_60000-9211654.out Power= TresPerNode=gpu:1 NtasksPerTRES:0",
+  "manifest_sha256": {
+    "NCM-128": "3245f44627f61112c6e98f7488177778f125c5aa772ea9a57fb498a7ef871dde",
+    "NCM-129": "0388161b14ae2ada59e7362e7cdfa4493cc90be5f0dfddc1da22dcb8e554391e",
+    "NCM-130": "c0a735ec7551f080ed45853c09b352901d2df04739df733af86988257ebc3632",
+    "NCM-131": "f6fb2d37b1435e1f35afe563cbf938c03a46b2ab9c47d3d536eff7cc75740fc5",
+    "NCM-132": "ef6300972839c1585522d5be5c77a3ff3be7bd8564b243143181204b52f7910b",
+    "NCM-133": "db22c616229eddd5ec31520e7e605aebaee25c90d14adb9791aebfe677b72e24",
+    "NCM-134": "d8c4e05f6e31ffb9c166f7e3c1f0ef608f3f8fd8bf514adccbe515460cc551f4",
+    "NCM-135": "3396e25899c0378fe31ddeed8c251c4db84fe5940ad753df4c6930695c226556"
+  },
+  "new_gpu_lanes": 1,
+  "qos": "standard",
+  "registered_at_utc": "2026-11-01T14:13:50.556494+00:00",
+  "released": true,
+  "released_at_utc": "2026-11-01T14:13:54.601580+00:00"
+}

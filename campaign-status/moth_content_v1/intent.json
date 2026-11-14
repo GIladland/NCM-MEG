@@ -1,0 +1,11 @@
+{
+  "authorization": "2026-11-02 user explicitly requests further training and interleaving MOTH, recognizing lexical30k as a strongest development candidate.",
+  "content_continuation": "Preserve existing NCM124 fixed60k and NCM136/137 frozen60k reranking.",
+  "new_arm": "Natural Sherlock11315 + MOTH2652 interleaving with identical .20 content loss and frozen4454-word Sherlock vocabulary; fresh independent stages.",
+  "campaign_gpu_cap": 4,
+  "context_lane_reservation": {
+    "pending_job": 9226395,
+    "action": "Temporarily hold CFG while placing the newly requested mixed-content experiment in that otherwise idle lane; preserve all scientific gates and active writers."
+  },
+  "test_opened": false
+}

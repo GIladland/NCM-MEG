@@ -1,0 +1,259 @@
+{
+  "artifact_root": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-248",
+  "baseline": "NCM-192 clean strict-word recipe",
+  "campaign": "clean_t5_control_v1",
+  "checkpoint_interval_updates": 250,
+  "collapse_priority": "Lead with raw and case/whitespace-normalized most-repeated sentences and counts, top1/top5/top10 shares, and fraction of rows sharing an output with another MEG input; then unique sentences/effective modes; adjacent word repetition is secondary.",
+  "completion_gate": {
+    "early_stopping": false,
+    "evaluation_updates": [
+      500,
+      1000,
+      1500,
+      2000,
+      2500,
+      3000,
+      3500,
+      4000,
+      4500,
+      5000
+    ],
+    "optimizer_updates": 5000
+  },
+  "controls": [
+    "matched",
+    "within_recording_circular",
+    "within_recording_shuffled",
+    "absent_learned_null",
+    "train_prediction_mean",
+    "frequency_prior"
+  ],
+  "data": {
+    "assets": "/data/engs-pnpl/glandau/elf-cache/pbd001_simple_sentence_meg2sem_20261018",
+    "final_test_path": null,
+    "moth_rows": 0,
+    "normalization_source": "105 original training recordings only",
+    "selection_root": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-188",
+    "text_overlap_audit": {
+      "policy": "NCM188 pre-fitting exact and >=.8 fivegram-Jaccard purge; retain all400 evaluation rows.",
+      "remaining_exact_train_text_overlap_rows": 0,
+      "remaining_strong_train_text_overlap_rows": 0,
+      "strong_definition": "fivegram Jaccard>=.8 and both sentences>=8 words; shorter shared phrases may remain"
+    },
+    "train_rows": 11315,
+    "validation_rows": 400,
+    "vocabulary_path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-188/vocabulary.json"
+  },
+  "evidence_label": "ADAPTATION_DISJOINT_DEVELOPMENT_EXPOSED_PUBLIC_T5_PRETRAINING_UNKNOWN",
+  "experiment_id": "NCM-248",
+  "final_test_opened": false,
+  "frozen_parameters": [],
+  "initialization": {
+    "bridge": "fresh ADAT5Prefix independently at each stage",
+    "conformer": "fresh parameter seed82 independently at each stage",
+    "fitted_local_parent": null,
+    "public_pretraining_sherlock_exposure": "UNKNOWN",
+    "strict_word_head": "fresh local CPU seed10082 independently at each stage",
+    "t5": "released t5-small revision df1b051c49625cf57a3d0d8d3863ed4d13564fe4; fully trainable; independently reloaded at each stage"
+  },
+  "model": {
+    "decoding": "greedy_one_beam_no_target_length",
+    "maximum_generation_tokens": 128,
+    "maximum_target_tokens": 128,
+    "model_dim": 512,
+    "name": "t5-small",
+    "prefix_tokens": 16,
+    "revision": "df1b051c49625cf57a3d0d8d3863ed4d13564fe4"
+  },
+  "no_exact_generation": true,
+  "objective": {
+    "semantic_contrastive_weight": 2.0,
+    "semantic_cosine_weight": 3.0,
+    "strict_word_head_generation_access": false,
+    "strict_word_weight": 0.2,
+    "teacher_forced_t5_weight": 1.0
+  },
+  "optimizer": {
+    "batch_size": 4,
+    "bridge_learning_rate": 0.0003,
+    "condition_dropout": 0.1,
+    "conformer_learning_rate": 0.0001,
+    "contrastive_temperature": 0.07,
+    "eval_batch_size": 16,
+    "gradient_clip_norm": 1.0,
+    "microbatch_size": 4,
+    "minimum_lr_ratio": 0.1,
+    "name": "AdamW",
+    "num_workers": 4,
+    "schedule": "cosine",
+    "semantic_contrastive_weight": 2.0,
+    "semantic_cosine_weight": 3.0,
+    "t5_learning_rate": 1e-05,
+    "weight_decay": 0.01
+  },
+  "parents": {
+    "audit188_READY.json": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-188/READY.json",
+      "sha256": "4cc0d1af6b51a635cfd5ac2c564bb9bef0367a826ae666577e395feb019fdd21"
+    },
+    "audit188_audit.json": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-188/audit.json",
+      "sha256": "060a81347b79d5502feecab9538b588469991330282a10e560756af088d0b7a4"
+    },
+    "audit188_capacity32_indices.npy": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-188/capacity32_indices.npy",
+      "sha256": "1817956916ba0dccffe7a7f3e7559a7716be9f235ccfdac90ffd33f9939ec3ab"
+    },
+    "audit188_capacity4_indices.npy": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-188/capacity4_indices.npy",
+      "sha256": "90272a439e4d74f06cacf56d1fdfbd5e2d63a4761dbd6871f36426fd0d298b28"
+    },
+    "audit188_removed_training_rows.json": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-188/removed_training_rows.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "audit188_train_indices.npy": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-188/train_indices.npy",
+      "sha256": "9e7f1a533144244a044a5ea265427b46e16ba2dc645d5a2bc69d5c0fe8def36b"
+    },
+    "audit188_vocabulary.json": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-188/vocabulary.json",
+      "sha256": "32c342e7e179c9a8d036d551f1083a77cec7c6ea3926f43dfe7911f7b8924db0"
+    },
+    "conformer_source": {
+      "path": "/data/engs-pnpl/glandau/MEG2SEM/MEG2SEM/brainmagick/brain_model.py",
+      "required_now": true,
+      "sha256": "130b5ff689fb0e567eb44ea6b7f68f21c276a2ac27c4e6469e3c49b295baba4d"
+    },
+    "duration_control": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-172/result.json",
+      "sha256": "2fea8d6b1a1cd5517d2ce811d9b1830a62025ad5afecf9c048a7aafd5f290dab"
+    },
+    "normalization_preparation_source": {
+      "path": "/data/engs-pnpl/glandau/BrainDiffusion/ELF/scripts/prepare_sherlock_simple_sentence_meg2sem.py",
+      "sha256": "9b0ea290d5ba523121e3d24e9ff4fc06c2ae0064487bb790a9e1ecb2d0127975"
+    },
+    "raw_asset_audit": {
+      "path": "/data/engs-pnpl/glandau/elf-cache/pbd001_simple_sentence_meg2sem_20261018/audit.json",
+      "required_now": true,
+      "sha256": "44004812655eace435660a9c5740c71a60dd1e75ebc6adfe77483b149196ddcf"
+    },
+    "raw_metadata": {
+      "path": "/data/engs-pnpl/glandau/elf-cache/pbd001_simple_sentence_meg2sem_20261018/metadata.npz",
+      "required_now": true,
+      "sha256": "ec857fb37236c60b1502fcd74ff9a571b85548432ec0fc13e81432ee811b9daa"
+    },
+    "raw_signals_manifest": {
+      "path": "/data/engs-pnpl/glandau/elf-cache/pbd001_simple_sentence_meg2sem_20261018/signals.json",
+      "required_now": true,
+      "sha256": "f468cf391250d9b797505d0357c55b9c8f5d06423e87b2ea39fce2b4b7c9f8be"
+    },
+    "raw_train_indices": {
+      "path": "/data/engs-pnpl/glandau/elf-cache/pbd001_simple_sentence_meg2sem_20261018/train_indices.npy",
+      "required_now": true,
+      "sha256": "9e7f1a533144244a044a5ea265427b46e16ba2dc645d5a2bc69d5c0fe8def36b"
+    },
+    "raw_validation_indices": {
+      "path": "/data/engs-pnpl/glandau/elf-cache/pbd001_simple_sentence_meg2sem_20261018/validation_indices.npy",
+      "required_now": true,
+      "sha256": "8532e9df02c862af231adac067f729dd4ec5c489ab0ec1972bb944e7d8581beb"
+    },
+    "released_t5_asset_manifest": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/t5-small/manifest.json",
+      "required_now": true,
+      "sha256": "9f70024186a4afa4d178f86f66d37410a8fd9cd4db5fdf225a494d5336eadeb1"
+    },
+    "released_t5_config.json": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/t5-small/config.json",
+      "required_now": true,
+      "sha256": "530e25060e3a8d5f7b0fcf53bfea9f3601165161f3b1914676e98d97cf07bcf1"
+    },
+    "released_t5_model.safetensors": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/t5-small/model.safetensors",
+      "required_now": true,
+      "sha256": "bd944e5f1b3ad9b70dd9d00010a517059e19265671076b8b0a4a58d9491842bc"
+    },
+    "released_t5_spiece.model": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/t5-small/spiece.model",
+      "required_now": true,
+      "sha256": "d60acb128cf7b7f2536e8f38a5b18a05535c9e14c7a355904270e15b0945ea86"
+    },
+    "released_t5_tokenizer.json": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/t5-small/tokenizer.json",
+      "required_now": true,
+      "sha256": "d2acde0d8d71dd30a711834b07781b9c89feaac33fd332f60507699282740066"
+    },
+    "released_t5_tokenizer_config.json": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/t5-small/tokenizer_config.json",
+      "required_now": true,
+      "sha256": "d1e7146101aa96282057f374aa9c3b260fba2109e5990edb1775d6efc70ffa3c"
+    }
+  },
+  "primary_metric": "Generated row-macro strict content-word F1, matched minus the strongest registered negative control.",
+  "principal_change": "Relative to clean strict-word NCM-192, replace the released XSum NCM/VQ generator and code loss with released T5-small, a fresh 1536D-to-16x512 bridge, and teacher-forced token cross-entropy. Keep the fresh raw-MEG conformer, semantic losses, strict-word auxiliary loss, data, controls, seeds, and fixed update gates.",
+  "registration_date": "2026-11-08T22:19:08.514433+00:00",
+  "runtime_prerequisite": {
+    "allowed_status": [
+      "SMOKE_PASSED"
+    ],
+    "experiment_id": "NCM-247",
+    "marker": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-247/SMOKE_PASSED.json"
+  },
+  "scheduler_segments": {
+    "max_campaign_gpus": 4,
+    "qos": "standard",
+    "segment_end_updates": []
+  },
+  "schema": "brainncm_experiment_v1",
+  "scientific_question": "Does replacing the NCM/VQ generator with a released T5-small autoregressive decoder reduce whole-sentence repetition while preserving MEG-conditioned lexical uplift?",
+  "seeds": {
+    "bootstrap_seed": 82,
+    "decoding": "greedy_one_beam_no_target_length",
+    "parameter_seed": 82,
+    "permutation_seed": 82
+  },
+  "selection_rule": "Fixed registered endpoint; preserve all epochs, controls, failures, and sentence-collapse outputs; no outcome-dependent stopping.",
+  "sources": {
+    "brainncm/checkpoint_io.py": "6b0e1243e19b4362d3382a383dc6f923688d54901207f543803b17987dacaec7",
+    "brainncm/collapse_diagnostics.py": "ed1bf507f58ac50b426b063b8762a0a523b230229b4a7c0dc603c1faf19ab081",
+    "brainncm/content_word_auxiliary.py": "b55c74fafdd22661906d27ba21a65634dec878a787e55c386ce27a25a5fa2901",
+    "brainncm/generation_diagnostics.py": "9d024a1475193a33c2a9bfd04b4d951507803a9fe6ed6d37ac9e30bdf0a65fe4",
+    "brainncm/strict_content_words.py": "576e7f52b475b7dbca1267616103ce8dbae5c74db35438628db291775ba3624c",
+    "brainncm/t5_collapse.py": "0bd8ec0cc476da77ac32d65e7055656e81cf5fc166b68eaf489591d5217f4e48",
+    "brainncm/t5_prefix.py": "6bd6a7b4b85fc63ffca6cf75089288729340ff0c2bc0b8e26eff7be1205f3ba2",
+    "brainncm/wandb_validation_contract.py": "32338e7b6b7305a45c101abac580d78dabf66fabb6e624ee66ee4a6c15a4f352",
+    "experiment-manifests/NCM-188.json": "46e28e3de68176a6e36d5b03e656c203286e4c0aff2611df6c825031c6352bd6",
+    "experiment-manifests/clean_t5_control_v1.contract.json": "20635c85601b93fb5ccc67e34f0f2020faa1db961240013a2db0b5b23344ff88",
+    "scripts/audit_legacy56_corpus.py": "3e310882127c8d1f23f87be6d1045f53d69f513d495c15e804b762ad68b72e28",
+    "scripts/dispatch_clean_t5.py": "585582d0e6dbb1fa5ef009911343685c0989ba38451060d286a926925f912a01",
+    "scripts/register_clean_t5.py": "b8f7cf368ca6c2a46ad1a4b6bfcb6c3d1655c7e2b90c573c073e09b1c09b9089",
+    "scripts/train_capacity.py": "e5819b6b465a8acc63bbd8d1b279dcbd2507be6484600c88ff32c390ab83bdfb",
+    "scripts/train_clean_t5.py": "2551535b10e49d51067855bb1f5401bf05de9582bb18418baf6835f0d8200a3d",
+    "scripts/train_dataset_indicator.py": "eb6f1392a94008a1d2ece6762ee7c8036cccaff0322ab8e9785872bf33ca8407",
+    "scripts/train_validation_pilot.py": "83076c9dc6d539924141e09022e060f392cc480f2475bdc8f220bd5ef5c7150b",
+    "scripts/validate_clean_t5.py": "77a55830e20194feb98388be234118d898a18e922598f0d5ffd861962b8fbd72",
+    "submit-jobs/clean_t5.sbatch": "d9296eb04f235deebefc7ad0a3abfebee933694a30faea363cb6ece0d75f5986",
+    "tests/test_t5_collapse.py": "ffc7a25af10f798d80cfa7598a92ebf2ab05424c3cf2482c8c935f76b7bf2552"
+  },
+  "stage": "2a-clean-t5-capacity4",
+  "status": "REGISTERED",
+  "success_gate": {
+    "matched_strict_f1_min": 0.8,
+    "worst_control_margin_min": 0.5
+  },
+  "teacher_forced_labels_are_generation_inputs": false,
+  "test_lock_state": "LOCKED_UNAVAILABLE",
+  "trainable_parameters": [
+    "fresh conformer",
+    "fresh ADAT5Prefix bridge",
+    "released T5-small encoder-decoder",
+    "training-only strict-word head"
+  ],
+  "user_authorization": "2026-11-08: user requests the new T5 control recipe: a bridge from MEG-predicted semantic vectors into a T5 autoregressive text decoder.",
+  "wandb": {
+    "entry_role": "disabled",
+    "phase": "capacity4",
+    "reason": "Independent technical/fitted gate; no W&B trajectory entry.",
+    "schema": "validation400_simple_v1"
+  }
+}

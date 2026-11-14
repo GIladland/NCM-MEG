@@ -1,0 +1,15 @@
+{
+  "campaign": "principled_contrastive_only_v1",
+  "authorization": "User2026-11-11 explicitly selects ADA contrastive only; cosine off. Prioritize alongside no-ADA; cosine-only later.",
+  "architecture": "Exact current O768: fresh shared Conformer,16 pooled1536-derived prefix tokens plus8 ordered8x192-derived tokens,768-hidden side bridge,384-dimensional NCM input. Released XSum VQ/codebooks frozen.",
+  "objective": {"NCM_code_CE_weight":1,"ADA_cosine_weight":0,"ADA_contrastive_weight":2,"strict_content_presence_weight":0.2,"condition_dropout":0.1,"contrastive_temperature":0.07},
+  "ADA_scope": "Training ADA is retained solely as the symmetric in-batch contrastive target of the pooled1536-D encoder output. No exact ADA, text target, VQ target or target length enters generation. The temporal route shares encoder gradients but has no direct ADA target.",
+  "initialization": "Independent released XSum and fresh encoder/bridge/head in every stage and seed. No fitted capacity, varsity, or ADA-trained MEG ancestor initializes full training. Public pretraining text exposure UNKNOWN.",
+  "data": "Same audited NCM261 split:11092 training,278 validation,104 training recordings; training-only normalization/eligibility/frequency prior. Recheck complete fitted/source ancestry, canonical raw recordings/windows/caches and fingerprints at worker start.345 retrospective confirmation and every final panel remain closed.",
+  "seeds": [82,83],
+  "budgets": {"smoke":2,"capacity4":5000,"capacity32":10000,"full_epochs":60,"full_updates":83220,"segment_updates":5000},
+  "gates": "Unchanged PNT smoke/reload/gradient and both-profile fitted gates (.8/+.5 then.5/+.25). Independent fresh restarts, exact resume, bounded infrastructure retry. Preserve failed gates and both seeds.",
+  "metrics": "Same complete native/coarse12 validation278 controls, strict-content/all-word F1 absolute/uplift, raw/normalized whole-sentence collapse, vocabulary recovery, all9-level loss/control gaps and training32 probe. Log contrastive raw/weighted, cosine explicitly zero, total and full-epoch means. Fixed validation-only two-seed epoch selection.",
+  "comparison": "Against guided O768 isolates removal of cosine; against no-ADA combined isolates addition of ADA contrastive2. Existing all-guided and no-ADA outcomes remain preserved. No cosine-only arm authorized for immediate priority.",
+  "scheduling": "Shared ablation lane with three no-ADA arms: at most1 ablation GPU job and4 total BrainNCM GPU jobs. Existing trials rotate remaining slots without changed budgets. Start seed82 smoke stages before capacity/full stages, then round robin at exact boundaries. Cosine-only deferred. Timing not guaranteed."
+}

@@ -1,0 +1,52 @@
+{
+  "schema": "brainncm_ncm_vs_t5_capability_matched_v1",
+  "registered_date": "2026-11-12",
+  "user_direction": "NCM should improve absolute matched content and all-word F1 and produce larger matched-minus-control uplift than T5 for shuffled, circular, duration-matched and absent conditions.",
+  "comparison_scope": "Development-only seed82 provisional comparison on the identical278 validation rows. No confirmation or final-test access.",
+  "primary_compute_match": "NCM native versus T5 native. NCM coarse12 remains a separately labelled additional-inference-compute secondary profile.",
+  "frozen_T5_comparator": {
+    "experiment": "NCM-289",
+    "family": "T5O768",
+    "profile": "native",
+    "seed": 82,
+    "epoch": 34,
+    "update": 47158,
+    "manifest_sha256": "98e45275d27af68f8ffc3ebbfcd93f0a1464e3d347caa997e4babe1ed3a20eb8",
+    "model_state_sha256": "904d20a75e62b35e8e7e2cdc41f6288d638aa821c6e837f33e4a7eb178be0017",
+    "panel_sha256": "72e64fac1fd908cf7c1206895910ed50ddd6ae07179180f8548890773ed66279"
+  },
+  "T5_thresholds": {
+    "strict_content_F1": {
+      "matched_absolute": 0.013786892563870981,
+      "matched_minus_shuffled": 0.005907481806762382,
+      "matched_minus_circular": 0.004231420058758189,
+      "matched_minus_duration_matched": 0.010690798010941896,
+      "matched_minus_absent": 0.009870026057076417
+    },
+    "all_word_F1": {
+      "matched_absolute": 0.09195077447201426,
+      "matched_minus_shuffled": 0.018301207378753653,
+      "matched_minus_circular": 0.00675491119168703,
+      "matched_minus_duration_matched": 0.0208659511395453,
+      "matched_minus_absent": 0.02512384437936785
+    }
+  },
+  "provisional_NCM_win_definition": {
+    "required": "At one prespecified validation checkpoint/window, NCM native must exceed every listed T5 strict-content and all-word threshold using identical metric definitions and rows.",
+    "each_recording": "Report every operand and uplift separately for both validation recordings; pooled improvement cannot hide a negative recording.",
+    "collapse": "Retain the existing practical screen: normalized top1<=0.15, top10<=0.40 and empty fraction=0 at the endpoint and selection window. Lead reports with repeated sentences/counts and top1/top5/top10.",
+    "frequency_prior": "Report separately as a privileged training-corpus-statistics lexical reference; never include it in this win definition."
+  },
+  "reporting": {
+    "absolute_values_required": true,
+    "matched_and_every_control_required": true,
+    "uplift_definition": "matched F1 minus the same metric under the named control",
+    "generated_vocabulary_separate_from_correct_recovery": true,
+    "loss_cannot_replace_generation_endpoint": true
+  },
+  "training_changed": false,
+  "epoch_budget_changed": false,
+  "seed83_replication_requirement_waived": false,
+  "confirmation_opened": false,
+  "final_test_opened": false
+}

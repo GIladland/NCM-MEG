@@ -1,0 +1,60 @@
+{
+  "observed_at_utc": "2026-11-11T10:13:06.973671+00:00",
+  "access": "SSH IPv4 restored; no VPN change made",
+  "all_four_seed82_jobs_running": true,
+  "all_manifest_hashes_match": true,
+  "failure_rows": [],
+  "families": {
+    "O768": {
+      "job_id": 9340121,
+      "controller_job_id": 9340122,
+      "latest_sample_update": 20800,
+      "current_training_epoch": 15,
+      "completed_training_epoch": 15,
+      "latest_validation_epochs": {
+        "native": 14,
+        "coarse12": 14
+      },
+      "seed83_started": false
+    },
+    "O3072": {
+      "job_id": 9339737,
+      "controller_job_id": 9339739,
+      "latest_sample_update": 19550,
+      "current_training_epoch": 15,
+      "completed_training_epoch": 14,
+      "latest_validation_epochs": {
+        "native": 14,
+        "coarse12": 14
+      },
+      "seed83_started": false
+    },
+    "DIRECT": {
+      "job_id": 9339736,
+      "controller_job_id": 9339738,
+      "latest_sample_update": 19550,
+      "current_training_epoch": 15,
+      "completed_training_epoch": 14,
+      "latest_validation_epochs": {
+        "native": 14,
+        "coarse12": 14
+      },
+      "seed83_started": false
+    },
+    "T5O768": {
+      "job_id": 9340051,
+      "controller_job_id": 9340052,
+      "latest_sample_update": 27950,
+      "current_training_epoch": 21,
+      "completed_training_epoch": 20,
+      "latest_validation_epochs": {
+        "native": 20
+      },
+      "seed83_started": false
+    }
+  },
+  "wandb_reporting_note": "T5 cloud state reported crashed; local epoch20 validation/loss/checkpoint and epoch21 progress plus advancing process CPU/I/O prove training continued. No restart or manual cloud-state change performed.",
+  "model_or_budget_changes": false,
+  "confirmation_opened": false,
+  "all_four_processes_advancing": true
+}

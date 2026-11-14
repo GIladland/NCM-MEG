@@ -1,0 +1,8 @@
+{
+  "status": "REGISTERED_NOT_LAUNCHED_IMPLEMENTATION_STORAGE_FAILURE",
+  "reason": "ARC home quota exceeded despite filesystem free space. Replace with project storage after narrowly scoped redundant-export cleanup.",
+  "scientific_updates": 0,
+  "development_generations": 0,
+  "scientific_gates_unchanged": true,
+  "final_test_opened": false
+}

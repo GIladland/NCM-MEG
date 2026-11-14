@@ -1,0 +1,34 @@
+{
+  "checkpoint_reload_identical": true,
+  "endpoint_metrics": {
+    "margin": -0.29305555555555557,
+    "matched": 0.0,
+    "update": 2
+  },
+  "epochs_traversed": 2,
+  "experiment_id": "NCM-113",
+  "first_grad_norms": {
+    "bridge": 2.6869604143177024,
+    "conformer": 66.08556119381831,
+    "ncm": 11.552425333770683
+  },
+  "fixed_endpoint": false,
+  "fixed_endpoint_update": 2,
+  "held_epoch_trajectory": [],
+  "held_rows": 0,
+  "held_selection_role": "diagnostic_only_never_selects_or_stops",
+  "held_subset_rows": 0,
+  "manifest_sha256": "41b33a8417395d17815f0eee70a27d114e70d73b7dc65367ac1d58f5906e682a",
+  "no_exact_generation": true,
+  "slurm_job_id": "9216452",
+  "stage": "1-mixed-training-smoke",
+  "status": "SMOKE_PASSED",
+  "train_rows": 4,
+  "trainable_parameters": {
+    "bridge": 11813376,
+    "conformer": 6882362,
+    "ncm": 88015881
+  },
+  "updates_completed": 2,
+  "wandb_url": "https://wandb.ai/giladland-university-of-oxford/Principled_BrainNCM/runs/ncm116-sherlock-moth-interleaved-s82"
+}

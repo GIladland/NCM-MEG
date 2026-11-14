@@ -1,0 +1,301 @@
+{
+  "schema": "brainncm_experiment_v1",
+  "experiment_id": "NCM-186",
+  "status": "REGISTERED",
+  "registration_date": "2026-11-04T13:50:17.052660+00:00",
+  "stage": "frozen25-panel-variety-comparison",
+  "user_authorization": "User requests more lexical60k word-variety ideas and explicitly instructs implementing them.",
+  "principal_change": "Scorer-only complete frozen contender comparison; no model or generation change.",
+  "sources": {
+    "scripts/score_frozen_contender_tournament.py": "a135246b56a15a890ebd1fb1115d695077a76d4d601fb894660028f392eee363",
+    "brainncm/frozen_text_metrics.py": "7b93dd75d0c29331b6e0a10d19abb9184475cc3dcaa75f79eb6210e211058622",
+    "brainncm/generation_diagnostics.py": "9d024a1475193a33c2a9bfd04b4d951507803a9fe6ed6d37ac9e30bdf0a65fe4",
+    "brainncm/collapse_diagnostics.py": "ed1bf507f58ac50b426b063b8762a0a523b230229b4a7c0dc603c1faf19ab081",
+    "brainncm/strict_content_words.py": "576e7f52b475b7dbca1267616103ce8dbae5c74db35438628db291775ba3624c",
+    "scripts/score_lexical_variety.py": "83244f7fd48477d9827e0208dfc0cb942a3da0a45e5ff3894abf6c4798c77c5f",
+    "scripts/publish_lexical_variety.py": "97702ae0a3d2df16048414b1436b01c321bd82075c53b38200d909b81d204353",
+    "submit-jobs/lexical_variety_metrics.sbatch": "9faf675fe5650cb608983be3df61f13c749325f35728069597da0bebb3b24213"
+  },
+  "fixed_inputs": {
+    "artifacts/NCM-172/result.json": "2fea8d6b1a1cd5517d2ce811d9b1830a62025ad5afecf9c048a7aafd5f290dab",
+    "artifacts/NCM-138/result.json": "fed62e6d2e13a75dfaf05e897c8e9fdc6840646f5f7c54bde5269bddc3d1634f",
+    "artifacts/NCM-089/result.json": "357fa7c1752ec9bbf8cebc67d7ff2ed9851b394f81b04ed70a686f96dc51a988",
+    "artifacts/NCM-150/result.json": "4eed6cd7c1ca13365d7fc936e6ddbacf3d4472d2f781324007a991e283133675",
+    "artifacts/NCM-159/result.json": "6bcd2cf79e507cb7bf609fbe1725338c731f69da30ff827f829bf7741e5adac3",
+    "experiment-manifests/NCM-183.json": "67f51b0a9b269dac526cf4a5289bbbc3b8b6a016d1367f9846d34bf2b0d5353f",
+    "experiment-manifests/NCM-184.json": "55fb286a7db5b7511a129b68b008dffacc0894c62453c88841a1b3ac361a12df",
+    "experiment-manifests/NCM-185.json": "5778d4117f0546d2bd32e37d54d575b636b2c38651496b2f75862d71dd8b02d9"
+  },
+  "panels": {
+    "direct44": {
+      "path": "artifacts/NCM-089/input_ncm069_full400_epoch044.json",
+      "sha256": "1c002b55f8dcba9d2e759fcaaaf40c22d59b427a275c5db6c58f59fff70c68c2",
+      "generation_manifest_sha256": "9314708827660e3e9329e179c46498c84516913bc66de06a0f77a89b4a56d40b",
+      "epoch": 44,
+      "update": 62260
+    },
+    "lexical30k": {
+      "path": "artifacts/NCM-150/content_lexical_30k_input.json",
+      "sha256": "fec744167e53fa6c55517d67075f00b2ccb4cf242aab04f9e78fa5199b4293d6",
+      "generation_manifest_sha256": "1e2d0caf0fe29b961770f3ce73c43dbe2ad5b07832756487f7d46a9760f7048b",
+      "epoch": null,
+      "update": 30000
+    },
+    "temporal_prefix50": {
+      "path": "artifacts/NCM-150/temporal_prefix_e50_input.json",
+      "sha256": "067b646c664a48e67bd02ee191ae0a46ae32158b905b266688b13352e2c62a9c",
+      "generation_manifest_sha256": "12fd7b5d205098a29a4bab77ee4e7e837999443ab91579ef21de53f5bbe6e407",
+      "epoch": 50,
+      "update": 70750
+    },
+    "lexical60k": {
+      "path": "artifacts/NCM-137/update_060000/validation400.json",
+      "sha256": "3ca781e26894955e0d14eb8556cdcfd92924923458e6543392fdf5b0c367fdcf",
+      "generation_manifest_sha256": "1e2d0caf0fe29b961770f3ce73c43dbe2ad5b07832756487f7d46a9760f7048b",
+      "epoch": null,
+      "update": 60000
+    },
+    "code60k": {
+      "path": "artifacts/NCM-136/update_060000/validation400.json",
+      "sha256": "d2651184f32a4acff33af275a74d41e80d9da201d6ceb44aada91ca6ac10187d",
+      "generation_manifest_sha256": "8b529895e69af0033f9c7b4eb3946e73d2c3334428b192b1fdb055f6bfed5092",
+      "epoch": null,
+      "update": 60000
+    },
+    "lexical70k": {
+      "path": "artifacts/NCM-162/update_070000/validation400.json",
+      "sha256": "f226f03f5ffab2e87383b10d0446495e00d2516f4ed0f862d8c040708fcf7fd2",
+      "generation_manifest_sha256": "af7745cd01bfef0b3c697290ecc050b1310a3f5474e95c18c2875e4c0415944e",
+      "epoch": null,
+      "update": 70000
+    },
+    "content80k_greedy": {
+      "path": "artifacts/NCM-160/held_full_400.json",
+      "sha256": "13b8c6fe7f314498779c268edfa3407e875be201a8201758989a77c7c817ba09",
+      "generation_manifest_sha256": "de6abdc93deda65e3e51bb673f4536502942b8281b1cf0f518f3ce4093138332",
+      "epoch": 57,
+      "update": 80000
+    },
+    "moth_lexical30k": {
+      "path": "artifacts/NCM-156/update_030000/validation400.json",
+      "sha256": "c4291a8319eb3adc97086983db34ef891be02c2619271ed83e962b62b26569ab",
+      "generation_manifest_sha256": "8664f6ce13773da177c69f4dbbbcd9aee7d4538d5e164fe6bc0d17c0ddabbe9c",
+      "epoch": null,
+      "update": 30000
+    },
+    "moth_content_e18": {
+      "path": "artifacts/NCM-154/held_full_400_epoch_018.json",
+      "sha256": "339a9d5a3c8ac802733675cd7a8f305e418b17a5c93a73f82e35052fe141d332",
+      "generation_manifest_sha256": "43f57c262be085ff26425252e4413aff7071c4972d905e273cb3a2d5e5ac8d7c",
+      "epoch": 18,
+      "update": 31428
+    },
+    "margin_e28": {
+      "path": "artifacts/NCM-131/held_full_400_epoch_028.json",
+      "sha256": "6d200c8c9e697b7db48b34ac507a3ee3482b25106d5d5d5ee7b6aac95288b1c1",
+      "generation_manifest_sha256": "f6fb2d37b1435e1f35afe563cbf938c03a46b2ab9c47d3d536eff7cc75740fc5",
+      "epoch": 28,
+      "update": 39620
+    },
+    "margin_content_e14": {
+      "path": "artifacts/NCM-135/held_full_400_epoch_014.json",
+      "sha256": "1eefe6a6813143ffad0f3fcf11b27f82c420ca3d9b0432d79881b761276b356e",
+      "generation_manifest_sha256": "3396e25899c0378fe31ddeed8c251c4db84fe5940ad753df4c6930695c226556",
+      "epoch": 14,
+      "update": 19810
+    },
+    "decoder_words_e10": {
+      "path": "artifacts/NCM-145/held_full_400_epoch_010.json",
+      "sha256": "8de86d07609907d4ee36ce820f8b6a99ac04b783aad7468aa34459a1d894cf33",
+      "generation_manifest_sha256": "8d82698ed242ea6e8614933158dfef3af157c969dc82d8e10fdf9411a794d112",
+      "epoch": 10,
+      "update": 14150
+    },
+    "frozen_decoder_e7": {
+      "path": "artifacts/NCM-149/held_full_400_epoch_007.json",
+      "sha256": "9f035b4bcc3840b222bd50aceaa8a8fdb6c76ef2792a8602e856def484cda254",
+      "generation_manifest_sha256": "022ceb50b8eb17c905e1fa04bc14be9266722a3e092e49428637addc7cd6d462",
+      "epoch": 7,
+      "update": 9905
+    },
+    "masked_bn_e3": {
+      "path": "artifacts/NCM-166/held_full_400_epoch_003.json",
+      "sha256": "5ebeefa75f08bdb5ae5a817b53797287cb22a5fd0dca5dc105e98407d3e4bf99",
+      "generation_manifest_sha256": "46d1ef2b742b75c2b750b48070ae46b8b3ae7c0a66419fcfff50fd3ee7989936",
+      "epoch": 3,
+      "update": 4245
+    },
+    "lexical80k": {
+      "path": "artifacts/NCM-162/update_080000/validation400.json",
+      "sha256": "b21ba56f2eb33b1b854e8d9473a46659896302c796e46987fd00135a3bf80d87",
+      "generation_manifest_sha256": "af7745cd01bfef0b3c697290ecc050b1310a3f5474e95c18c2875e4c0415944e",
+      "epoch": null,
+      "update": 80000
+    },
+    "code80k": {
+      "path": "artifacts/NCM-161/update_080000/validation400.json",
+      "sha256": "2401e56c3117a671967b14f501464b2747b9b83bb8bed6836f25bb6c3363eeb5",
+      "generation_manifest_sha256": "4d9b0d9a2d9657f289d0e1043394832be4a872a2b3fb313c3684e38561d2de20",
+      "epoch": null,
+      "update": 80000
+    },
+    "coarse_code60k": {
+      "path": "artifacts/NCM-174/update_060000/validation400.json",
+      "sha256": "447c22da41fda9490eefd87134a2f87665215991ef521818797bd07563b0b6f1",
+      "generation_manifest_sha256": "c1578c80f6d51939d71b7541d3a2ac58a4257d53bf8d0bb31547f94bf7845ef2",
+      "epoch": null,
+      "update": 60000
+    },
+    "coarse_lexical60k": {
+      "path": "artifacts/NCM-175/update_060000/validation400.json",
+      "sha256": "d60bdf92456c545a90d9722b527621bc09bb7d248869d822b9a25f981edaf0dc",
+      "generation_manifest_sha256": "5dd9442ef85145979d3cb41248eeb6f50f4664b83a90840987e1f49f6fba88ca",
+      "epoch": null,
+      "update": 60000
+    },
+    "coarse_anchor_code60k": {
+      "path": "artifacts/coarse_branch_night_v1/anchor_control_full400.json",
+      "sha256": "9ce1a46098f38a97e2f1c59fa01f682fe6be55c585cd413fe6a19f25cbee581f",
+      "generation_manifest_sha256": "c1578c80f6d51939d71b7541d3a2ac58a4257d53bf8d0bb31547f94bf7845ef2",
+      "epoch": null,
+      "update": 60000
+    },
+    "coarse_anchor_lexical60k": {
+      "path": "artifacts/coarse_branch_night_v1/anchor_lexical_full400.json",
+      "sha256": "d06f3869fe8082f81512b341620561c46161e3fd6020e5517eb0f3a7b05a2944",
+      "generation_manifest_sha256": "5dd9442ef85145979d3cb41248eeb6f50f4664b83a90840987e1f49f6fba88ca",
+      "epoch": null,
+      "update": 60000
+    },
+    "conditional_code12": {
+      "path": "artifacts/NCM-178/update_060000/validation400.json",
+      "sha256": "381f11adc4b0e7178f052c77901a0144bbf7dbea68142d390d3143887d9de032",
+      "generation_manifest_sha256": "79ade8b95ac5afb905dc62612763947396658c3f49c05648e0a8dd3d39f3e428",
+      "epoch": null,
+      "update": 60000
+    },
+    "coarse_guidance14": {
+      "path": "artifacts/NCM-179/update_060000/validation400.json",
+      "sha256": "c23fac6dc1b76dff22dcac61ce16f3f2450be222660fdbc6c1605a82de14e4e1",
+      "generation_manifest_sha256": "a612eaea1b2760be46f98d15df87b46964f5d055c96f61040aadbe63484ab97b",
+      "epoch": null,
+      "update": 60000
+    },
+    "idf_lexical12": {
+      "path": "artifacts/NCM-183/update_060000/validation400.json",
+      "sha256": null,
+      "generation_manifest_sha256": "67f51b0a9b269dac526cf4a5289bbbc3b8b6a016d1367f9846d34bf2b0d5353f",
+      "update": 60000,
+      "binding": "Fixed preregistered arm; actual bytes sealed before scoring; no favorable substitution or omission."
+    },
+    "lexical20": {
+      "path": "artifacts/NCM-184/update_060000/validation400.json",
+      "sha256": null,
+      "generation_manifest_sha256": "55fb286a7db5b7511a129b68b008dffacc0894c62453c88841a1b3ac361a12df",
+      "update": 60000,
+      "binding": "Fixed preregistered arm; actual bytes sealed before scoring; no favorable substitution or omission."
+    },
+    "idf_lexical20": {
+      "path": "artifacts/NCM-185/update_060000/validation400.json",
+      "sha256": null,
+      "generation_manifest_sha256": "5778d4117f0546d2bd32e37d54d575b636b2c38651496b2f75862d71dd8b02d9",
+      "update": 60000,
+      "binding": "Fixed preregistered arm; actual bytes sealed before scoring; no favorable substitution or omission."
+    }
+  },
+  "row_caches": {
+    "direct44": {
+      "path": "artifacts/NCM-089/row_scores.json",
+      "sha256": "bebc893be43c38441f8c343fe1dd96d588e94533676e5c13bd8f58aa291188d0"
+    },
+    "lexical30k": {
+      "path": "artifacts/NCM-150/content_lexical_30k_row_scores.json",
+      "sha256": "9de5b6412f2d0ceec070ad3fadf39fa0ce8cb69c76fa1f5b71755534adf5179d"
+    },
+    "temporal_prefix50": {
+      "path": "artifacts/NCM-150/temporal_prefix_e50_row_scores.json",
+      "sha256": "9f500256d2b368388755113898befb98f8c1c0e7595b57c59b27b4778792b089"
+    },
+    "lexical60k": {
+      "path": "artifacts/NCM-159/lexical60k_row_scores.json",
+      "sha256": "2da1902bed0eb8805227534591802cbabb2238ff23d62ff18dde699a82eea881"
+    },
+    "code60k": {
+      "path": "artifacts/NCM-159/code_control60k_row_scores.json",
+      "sha256": "66cdcb8c11c3056238b495b21696265066c3435f636dfccd12d0f64c3e13dcd9"
+    }
+  },
+  "metric": {
+    "model_type": "roberta-large",
+    "model_revision": "722cf37b1afa9454edce342e7895e588b6ff1d59",
+    "model_snapshot": "/home/glandau/.cache/huggingface/hub/models--roberta-large/snapshots/722cf37b1afa9454edce342e7895e588b6ff1d59",
+    "config_sha256": "82ba49810e6441735e696033ac2512ee09da555507b2917ac3865b202d592cc3",
+    "num_layers": 17,
+    "idf": false,
+    "rescale_with_baseline": true,
+    "cpu_threads": 4,
+    "cache_probe_rows": [
+      0,
+      50,
+      100,
+      150,
+      200,
+      250,
+      300,
+      350
+    ],
+    "cache_tolerance": 2e-05,
+    "cache_policy": "Reuse pinned raw row scores only if fixed fresh8-pair probe and duplicate-pair consistency pass; otherwise recompute every pair under one runtime. Partial caches bind manifest and runtime.",
+    "bleu": "Lowercase canonical word-regex unigram precision with brevity penalty; corpus and mean sentence versions; no smoothing.",
+    "rouge": "Lowercase alphanumeric unigram multiset P/R/F1, no stemming.",
+    "bootstrap": "20000 seed82 paired-row draws per400/71/329 slice; descriptive exposed rows, not recording replication."
+  },
+  "original_controls": [
+    "matched",
+    "circular",
+    "shuffled",
+    "absent",
+    "mean_prediction",
+    "frequency_prior"
+  ],
+  "additional_control": "Frozen NCM172 duration-matched map; original controls/endpoints retained.",
+  "data_fingerprints": {
+    "targets": "0a6a45251fd8eee9218dbaed6082f49a91c27ca0004f0152da911cb060756009",
+    "groups": "6e6745315edd0c624c2d68582e3e386423c225e1b00e88adbf172c03a722af7f"
+  },
+  "qualitative_rows": [
+    0,
+    5,
+    68,
+    111,
+    145,
+    192,
+    194,
+    204,
+    256,
+    275,
+    379,
+    399
+  ],
+  "qualitative_selection": "Same fixed frozen71/complement first-middle-last rows plus six original cross-run core IDs; all methods and circular/shuffle shown, no cherry-picking after metric inspection.",
+  "primary_metric": "Whole400 strict contentF1 relative to strongest of all7 controls. Preserve original endpoints and Pareto operands;71 never selects or fits a model.",
+  "completion_gate": "All25 fixed panels/all7 controls and400/71/329/recording slices; WER visible; complete factorial marker with final parent checksum required.",
+  "upstream_wait_seconds": 30,
+  "output_relative": "artifacts/NCM-186",
+  "artifact_root": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-186",
+  "trainable_parameters": [],
+  "optimizer": null,
+  "wandb": {
+    "entry_role": "disabled",
+    "reason": "No new smoke or scorer entry; existing model identities retained."
+  },
+  "no_exact_generation": true,
+  "test_lock_state": "LOCKED_UNAVAILABLE",
+  "final_test_opened": false,
+  "resources": {
+    "gpu_count": 0,
+    "cpus": 4,
+    "memory_gb": 24,
+    "walltime_hours": 4
+  }
+}

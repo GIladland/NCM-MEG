@@ -1,0 +1,17 @@
+{
+  "observed_at_israel_time": "2026-11-06T01:11:27+02:00",
+  "policy": "NO_MEG_LEAK_POLICY.md; enforced additional direct-lineage worker audit",
+  "focused_tests_passed": 25,
+  "production_audit": "PASSED: released weights, no local fitted initialization, row/group/canonical recording exclusion, training-only normalization",
+  "running": {"job_id": 9274874, "experiment": "NCM-202", "node": "htc-g011", "gpu": "Quadro RTX 8000", "restored_update": 2311, "latest_update": 2725, "target": 5000, "redundant_full_checkpoint_writes_suppressed": 413, "serializer_rng_neutral": true},
+  "next_allocation": {"primary": 9275086, "infrastructure_retry_or_skip": 9275087, "order": "NCM-203 full10000-update gate; only after pass, independently initialized NCM-204 first5000 updates on the same allocation", "full_complete_epochs_in_first_segment": 3},
+  "remaining_full_chain": {"first_job": 9274879, "last_job": 9274900, "scientific_endpoint": 60000},
+  "cpu_observers": [9274921, 9274922, 9274923, 9274924, 9274925, 9274926, 9274927, 9274928, 9274929, 9274930],
+  "cpu_queue_managers": [9274974, 9274975, 9274978, 9274980, 9274981, 9274982, 9274983, 9274984],
+  "gpu_dependency_width_max": 4,
+  "science_or_gate_budgets_changed": false,
+  "NCM204_started_at_observation": false,
+  "final_test_opened": false,
+  "public_pretraining_text_exposure": "UNKNOWN",
+  "timing": "Overnight goal remains conditional on original capacity completion/pass and actual scheduler/GPU throughput; no completed full epochs claimed yet."
+}

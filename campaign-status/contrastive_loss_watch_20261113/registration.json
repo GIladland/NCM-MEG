@@ -1,0 +1,35 @@
+{
+  "status": "REGISTERED_BEFORE_MONITOR_SUBMISSION",
+  "registered_date_local": "2026-11-13",
+  "user_authorization": "Keep a look at the loss to ensure COMBINED contrastive-only training is going down healthily.",
+  "capacity": {
+    "experiment_id": "NCM-321",
+    "job_id": 9354606,
+    "phase": "capacity32"
+  },
+  "full": {
+    "experiment_id": "NCM-322",
+    "review_after_complete_epochs": 3
+  },
+  "expected_objective": {
+    "ADA_cosine_weight": 0,
+    "ADA_contrastive_weight": 2,
+    "strict_content_presence_weight": 0.2,
+    "decoder_code_CE_weight": 1
+  },
+  "monitor_policy": {
+    "read_only": true,
+    "poll_seconds": 60,
+    "cancel_or_modify_scientific_jobs": false,
+    "require_cosine_exactly_zero": true,
+    "require_finite_components": true,
+    "compare_early_and_recent_code_CE_contrastive_and_total": true,
+    "report_all_nine_level_CE_values": true,
+    "require_positive_logged_gradients_for_all_trainable_groups": true,
+    "stop_after_full_complete_epochs": 3
+  },
+  "protected_data": {
+    "confirmation_opened": false,
+    "final_test_opened": false
+  }
+}

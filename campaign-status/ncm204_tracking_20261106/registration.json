@@ -1,0 +1,56 @@
+{
+  "registered_at_utc": "2026-11-06T13:07:51.666771+00:00",
+  "expires_at_utc": "2026-11-07T13:07:51.666771+00:00",
+  "authorization": "User: ok, keep track.",
+  "classification": "CPU-only bounded observation of existing full-training artifacts; no new experiment or generation.",
+  "source_sha256": {
+    "scripts/watch_ncm204_tracking.py": "c5159c843cf432eb450a1db823555888849a7c63fc30b911b7077aca964aaf38",
+    "scripts/submit_ncm204_tracking.py": "ee24eecafcd425ebfa4820de0ac9cecd4cd8c6ef4256aaa0766675f02a9a54c9",
+    "scripts/submit_joint_lexical.py": "4fe32de9b3827366a8e379edd445ae22278eb9bb141bd49c5d4ca06315e6ffba",
+    "scripts/supervise_registered_overnight.py": "5531596e38c1c72be2b9e3f4498a67095ac565262ae3a509cb6b6904fd8aad03",
+    "brainncm/frozen_text_metrics.py": "7b93dd75d0c29331b6e0a10d19abb9184475cc3dcaa75f79eb6210e211058622",
+    "brainncm/strict_content_words.py": "576e7f52b475b7dbca1267616103ce8dbae5c74db35438628db291775ba3624c"
+  },
+  "manifest_sha256": {
+    "experiment-manifests/NCM-055.json": "f95208ba1f6991f5b8d85adb18881308ea36b65205bdd3cce0433bd0f2fbc06d",
+    "experiment-manifests/NCM-204.json": "31804f0b2c7f106d3d7dfd67aaf106e4751ddb751eba6822967e6fa3d5543752"
+  },
+  "duration_control_sha256": "2fea8d6b1a1cd5517d2ce811d9b1830a62025ad5afecf9c048a7aafd5f290dab",
+  "windows": 30,
+  "observations_per_window": 6,
+  "interval_seconds": 600,
+  "wall_time_per_window": "01:10:00",
+  "gpus": 0,
+  "cpus_per_window": 1,
+  "memory_per_window": "2G",
+  "prior_observer_jobs": [
+    9274921,
+    9274922,
+    9274923,
+    9274924,
+    9274925,
+    9274926,
+    9274927,
+    9274928,
+    9274929,
+    9274930
+  ],
+  "protocol_status": "USER_AUTHORIZED_EARLY_FULL_TRAINING_CAPACITY32_INCOMPLETE",
+  "comparison_caveats": [
+    "Original NCM055 has inherited NCM034 contamination.",
+    "Original early generation has active NCM dropout; descriptive only, not deterministic-greedy evidence.",
+    "NCM204 bridge/NCM learning rates are10x the original; this is not a leakage-only ablation.",
+    "Same-update original comparisons require identical ordered400 references/groups; all400 remain development exposed."
+  ],
+  "tracked": [
+    "saved optimizer cursor and accounting",
+    "both matched F1 measures",
+    "paired uplift over every control including registered duration matching",
+    "all saved epochs and collapse operands",
+    "original direct60k at equal update when available",
+    "completed endpoint or interruption state"
+  ],
+  "scientific_job_mutations": 0,
+  "new_generations": 0,
+  "final_test_opened": false
+}

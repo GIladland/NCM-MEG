@@ -1,0 +1,14 @@
+{
+  "experiment_id": "NCM-243",
+  "job_id": "9299699",
+  "cluster": "htc",
+  "scheduler_state": "COMPLETED",
+  "exit_code": "0:0",
+  "elapsed": "00:04:59",
+  "manifest_sha256": "ca2e08e79b4d40bd52d8e24f880d089fa6b82522b0284e57a84365b08729ba99",
+  "result_sha256": "ad21d42649bad1f10ef93f486264131a35cd4137cd5dec503d1bc9526f46159a",
+  "status": "COMPLETED_EXPLORATORY_GLOBAL_CORPUS_PERMUTATION",
+  "all_artifact_hashes_verified": true,
+  "new_generations": 0,
+  "final_test_opened": false
+}

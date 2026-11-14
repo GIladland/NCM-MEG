@@ -1,0 +1,107 @@
+{
+  "experiment_id": "NCM-245",
+  "status": "REGISTERED",
+  "implementation_amendments": [
+    {
+      "at_utc": "2026-11-08T11:49:00+00:00",
+      "after_job": "9300497",
+      "classification": "FAILED_PREFLIGHT_NO_CONTROL_GENERATIONS",
+      "change": "Logging-only: expose the exact replay field/value before failing; no control, decoder, metric, seed, data, threshold, or budget change."
+    },
+    {
+      "at_utc": "2026-11-08T11:55:00+00:00",
+      "after_job": "9300497",
+      "classification": "REPLAY_IMPLEMENTATION_REPAIR_BEFORE_ANY_CONTROL_GENERATION",
+      "change": "Replay each fixed position within its original complete16-row inference batch, eliminating the unregistered batch-shape difference introduced by the failed four-row replay. Positions, equality criteria, control, decoder, metric, seed, data, threshold, and budget are unchanged."
+    }
+  ],
+  "registration_date": "2026-11-08T11:29:17+00:00",
+  "user_authorization": "User2026-11-08 requests testing the best candidates against the MEG2SEM-style duration-noise control over all400 generations.",
+  "stage": "registered_negative_control_generation",
+  "candidate": "NCM-206 parent60000,42complete epochs partway43",
+  "principal_change": "Replace each row's valid MEG crop with target-independent Gaussian noise parameterized by that crop's scalar mean and population standard deviation, retaining the exact duration/mask and zero padded tail; leave checkpoint, twelve-candidate decoder, and selector unchanged.",
+  "primary_metric": "Matched-minus-noise generated strict content-word F1 on the fixed400 development-exposed rows.",
+  "secondary_metrics": [
+    "all-word F1",
+    "content tokens/types and hit rows",
+    "WER",
+    "BLEU-1",
+    "ROUGE-1",
+    "whole-sentence collapse",
+    "distinct generated all/content words"
+  ],
+  "trainable_parameter_groups": [],
+  "optimizer_updates": 0,
+  "new_generations": 400,
+  "model_execution_seed": 82,
+  "control": {
+    "name": "duration_stat_matched_gaussian_noise",
+    "seed": 42,
+    "rng": "NumPy PCG64 with SeedSequence([base_seed, raw_row_index])",
+    "statistics": "One scalar mean and population standard deviation over all306 channels and only the row's valid, training-normalized MEG samples.",
+    "std_floor": 1e-06,
+    "duration": "Retain exact valid-sample count and pass it unchanged as segments_length.",
+    "padding": "Generate noise only within the valid crop; keep every padded-tail value exactly zero, matching the real-input padding path.",
+    "target_independence": "No target text, target word count, exact ADA, target codes, retrieved sentence, or target-derived seed/statistic is used.",
+    "meg2sem_precedent": "MEG2SEM evaluation.py control_mode=noise, noise_variant=matched uses per-window scalar mean/population-std Gaussian noise. BrainNCM deliberately adapts it by leaving the padded tail zero so duration masking and real-input padding remain exact.",
+    "not_output_shuffling": "This is a new generative negative control, distinct from the existing duration-matched permutation of generated sentences."
+  },
+  "generation_lineage_audit": {
+    "status": "PASSED",
+    "experiment_id": "NCM-204",
+    "manifest_sha256": "31804f0b2c7f106d3d7dfd67aaf106e4751ddb751eba6822967e6fa3d5543752",
+    "train_rows": 11315,
+    "development_rows": 400,
+    "normalization_training_recordings": 105,
+    "row_group_and_canonical_recording_overlap": 0,
+    "foreign_fitted_initializers": [],
+    "public_pretraining_text_exposure": "UNKNOWN",
+    "final_test_opened": false,
+    "distinct_training_raw_paths": 105,
+    "distinct_development_raw_paths": 3
+  },
+  "matched_replay_positions": [0, 212, 243, 399],
+  "validation_raw_indices": [491, 492, 493, 494, 495, 496, 497, 498, 499, 500, 501, 502, 503, 504, 505, 506, 507, 508, 509, 510, 511, 512, 513, 514, 515, 516, 517, 518, 519, 520, 521, 522, 523, 524, 525, 526, 527, 528, 529, 530, 531, 532, 533, 534, 535, 536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 547, 548, 549, 550, 551, 552, 553, 554, 555, 556, 557, 558, 559, 560, 561, 562, 563, 564, 565, 566, 567, 568, 569, 570, 571, 572, 573, 574, 575, 576, 577, 578, 579, 580, 581, 582, 583, 584, 585, 586, 587, 588, 589, 590, 591, 592, 593, 594, 595, 596, 597, 598, 599, 600, 601, 602, 603, 604, 605, 606, 607, 608, 609, 610, 611, 612, 613, 614, 615, 616, 617, 618, 619, 620, 621, 622, 623, 624, 625, 626, 627, 628, 629, 630, 631, 632, 633, 634, 635, 636, 637, 638, 639, 640, 641, 642, 643, 644, 645, 646, 647, 648, 649, 650, 651, 652, 653, 654, 655, 656, 657, 658, 659, 660, 661, 662, 663, 664, 665, 666, 667, 668, 669, 670, 671, 672, 673, 674, 675, 676, 677, 678, 679, 680, 681, 682, 683, 684, 685, 686, 687, 688, 689, 690, 691, 692, 693, 694, 695, 696, 697, 698, 699, 700, 701, 702, 2605, 2606, 2607, 2608, 2609, 2610, 2611, 2612, 2613, 2614, 2615, 2616, 2617, 2618, 2619, 2620, 2621, 2622, 2623, 2624, 2625, 2626, 2627, 2628, 2629, 2630, 2631, 2632, 2633, 2634, 2635, 2636, 2637, 2638, 2639, 2640, 2641, 2642, 2643, 2644, 2645, 2646, 2647, 2648, 2649, 2650, 2651, 2652, 2653, 2654, 2655, 2656, 2657, 2658, 2659, 2660, 8193, 8194, 8195, 8196, 8197, 8198, 8199, 8200, 8201, 8202, 8203, 8204, 8205, 8206, 8207, 8208, 8209, 8210, 8211, 8212, 8213, 8214, 8215, 8362, 8363, 8364, 8365, 8366, 9028, 9029, 9030, 9031, 9032, 9033, 9034, 9035, 9036, 9037, 9038, 9039, 9040, 9041, 9042, 9043, 9044, 9045, 9046, 9047, 9048, 9049, 9050, 9051, 9052, 9053, 9054, 9055, 9056, 9057, 9058, 9059, 9060, 9061, 9062, 9063, 9064, 9065, 9066, 9067, 9068, 9069, 9070, 9071, 9072, 9073, 9074, 9075, 9076, 9077, 9078, 9079, 9080, 9081, 9082, 9083, 9084, 9085, 9086, 9087, 9088, 9089, 9090, 9091, 9092, 9093, 9094, 9095, 9096, 9097, 9098, 9708, 9709, 9710, 9711, 9712, 9713, 9714, 9715, 9716, 9717, 9718, 9719, 9720, 9721, 9722, 9723, 9724, 9725, 9726, 9727, 9728, 9729, 9730, 9731, 9732, 9733, 9734, 9735, 9736, 9737, 9738, 9739, 9740],
+  "sources": {
+    "brainncm/duration_stat_noise.py": "77815629b6191a639e096a01de2cc14f3d8262d8f92801b28143624467e2329f",
+    "scripts/run_ncm245_duration_noise.py": "c5698bac82f899d5829fea9e266defc81a04cd42fb983acc10b17a241a457e80",
+    "submit-jobs/ncm245_duration_noise.sbatch": "fede2012528bc76d600a66e42d27ee79eb63e03b602b9b543e5d589e8a3909f5",
+    "tests/test_duration_stat_noise.py": "6d67e7711f13b38235fa9d9401d33c56f4f0b7e67dc1d878504be49a2a8726e9"
+  },
+  "fixed_inputs": {
+    "artifacts/NCM-206/validation400.json": "51f2f3b8725545cd75f9481b76fe4f475d55c16d3080ef01c55c76fd4661bda1",
+    "experiment-manifests/NCM-206.json": "6fab831b26e3864b8122b2e30be27a2373cc913e396f09aee9e0b832b7308b95",
+    "experiment-manifests/varsity_development_benchmarks_v1.json": "14d83beb8d9d1a2f1221a63aed71b5728d2dc2fc864cc550121fc5cbf3619e26"
+  },
+  "external_inputs": {
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-204/resume.pt": "349276080be6640cb761746a41ee836b5c7bec46a2e820bd1fd23267477c5a72",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/clean_coarse_direct_v1/seal.json": "fe87ac2ac3294c336c3f61a4fdb63fbf684d81422dc9b37b327861a3b2648c29",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/clean_coarse_direct_v1/candidate_pools.json": "356a39b8d80528d15c566e7f761018bf0a739e32e16809ef20e0cc2405c062ed",
+    "/data/engs-pnpl/glandau/MEG2SEM/MEG2SEM/evaluation.py": "2921cdd36733348a3738ce18cd3152c51fb44e02b7b9c19f08c651567844b92a"
+  },
+  "decoder": {
+    "checkpoint_update": 60000,
+    "proposals_per_row": 12,
+    "proposals": "CFG anchors 0,0.5,1,2 plus positions0-3 ranks1-2",
+    "selector": "0.25*code_mean_logp - 1.0*adjacent_repeat_fraction",
+    "lexical_weight": 0.0,
+    "same_weights_and_decoder_for_matched_and_noise": true
+  },
+  "storage": "Save selected400 generations, all12 candidate texts/proposal scores without redundant generated-code tensors, per-row noise diagnostics, and complete reports.",
+  "resources": {
+    "cpus": 4,
+    "memory_GiB": 32,
+    "gpus": 1,
+    "wall_hours": 4,
+    "network": "OFFLINE"
+  },
+  "artifact_root": "artifacts/NCM-245",
+  "wandb": {
+    "entry_role": "no_new_run_negative_control_evaluator",
+    "reason": "This is a frozen generative control for the existing NCM-206 arm, not a fitted experimental arm or epoch trajectory."
+  },
+  "completion_gate": "Worker complete-lineage re-audit; exact checkpoint/source hashes; replay positions0,212,243,399 in their original complete16-row inference batches; identical selected index/text, proposal text, proposal definition, and generated codes for all twelve candidates, with scalar-score absolute tolerance2e-6; exactly400 noise generations; unchanged valid durations; all padded tails zero; complete lexical/content/collapse reports; parent checkpoint unchanged after execution.",
+  "interpretation": "DEVELOPMENT_EXPOSED_NEGATIVE_CONTROL. Positive uplift tests whether matched MEG contains information beyond duration and row-level scalar distributional statistics under this frozen decoder. It is not an independent final-test claim and cannot promote the candidate alone.",
+  "final_test_opened": false,
+  "public_pretraining_text_exposure": "UNKNOWN"
+}

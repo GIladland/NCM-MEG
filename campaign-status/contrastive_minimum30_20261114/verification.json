@@ -1,0 +1,48 @@
+{
+  "status": "EXISTING_EXACT_CONTINUATION_THROUGH30_VERIFIED",
+  "observed_at_utc": "2026-11-14T10:14:52.341204+00:00",
+  "experiment_id": "NCM-322",
+  "manifest_sha256": "b6e8abc710d51af02b3b1028b3f8430a4c741b123fc034efaf472241fafaf383",
+  "registered_manifest_hash_matches": true,
+  "scientific_source_count": 110,
+  "scientific_source_mismatches": [],
+  "registered_full_epochs": 60,
+  "registered_updates": 83220,
+  "minimum30_update": 41610,
+  "latest_completed_training_epoch": 10,
+  "latest_completed_training_update": 13870,
+  "finite_epoch_mean_components": true,
+  "latest_complete_generated_validation_epoch": 9,
+  "latest_complete_loss_diagnostic_epoch": 9,
+  "epoch10_evaluation_still_in_progress_at_observation": true,
+  "model_job": {
+    "job_id": 9361765,
+    "state": "RUNNING",
+    "node": "htc-g011",
+    "name": "NAD_NAD_CONTRASTIVE_s82_full_15000_a1",
+    "segment_end_update": 15000,
+    "attempt": 1,
+    "QoS": "standard"
+  },
+  "controller_job": {
+    "job_id": 9361766,
+    "state": "PENDING",
+    "dependency": "afterany:9361765",
+    "name": "PNT_noada_priority_v3",
+    "command": "submit-jobs/noada_priority_v3.sbatch",
+    "next_request_is_null_because_current_job_is_active": true
+  },
+  "continuation_semantics_verified": "Successful manifest-bound segment completion advances to the next registered endpoint through83220; loss plateau is diagnostic only; bounded infrastructure retries and exact optimizer/RNG/cursor state remain unchanged.",
+  "parallel_dual_encoder": {
+    "smoke_passed_and_capacity4_started": true,
+    "model_job_id": 9364093,
+    "controller_job_id": 9364094,
+    "state": "RUNNING",
+    "phase": "capacity4",
+    "full_training_started": false
+  },
+  "scientific_jobs_submitted_or_modified": false,
+  "scientific_sources_or_manifests_modified": false,
+  "confirmation_opened": false,
+  "final_test_opened": false
+}

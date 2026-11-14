@@ -1,0 +1,65 @@
+{
+  "schema": "brainncm_experiment_v1",
+  "experiment_id": "NCM-169",
+  "stage": "scorer-only-fixed-candidate-content-coverage",
+  "status": "REGISTERED",
+  "registration_date": "2026-11-03T07:33:59.474636+00:00",
+  "user_authorization": "User asks to improve all runs and diagnose/fix the71 persistent failures.",
+  "question": "Do any of the four already generated CFG candidates contain strict reference content on the frozen71, and is that content missed by original reference-free ranking?",
+  "principal_change": "Scorer-only content availability analysis of fixed cached outputs; no new generation, selection, fitting or decoding change.",
+  "sources": {
+    "scripts/diagnose_candidate_content_coverage.py": "eceb3a4cc5b7bdfa169a6c61bc870d63bcb6beb6a46b07fc41d539569958e01d",
+    "brainncm/strict_content_words.py": "576e7f52b475b7dbca1267616103ce8dbae5c74db35438628db291775ba3624c"
+  },
+  "parents": {
+    "candidate_cache": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/meg_lexical_rerank_v1/update_060000/paired_decoding/candidate_pools.json",
+      "sha256": "97f1d00e0d9d118c4504a225815eaeec1b9f898bab400f78b29d2b093a6ede33",
+      "bytes": 35417095
+    },
+    "seal": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/meg_lexical_rerank_v1/update_060000/seal.json",
+      "sha256": "8cf1952dcb0c2b7f3a33295a5c93c97d881cea379706421f31a79cda63ca02a8",
+      "bytes": 890
+    },
+    "panel": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-137/update_060000/validation400.json",
+      "sha256": "3ca781e26894955e0d14eb8556cdcfd92924923458e6543392fdf5b0c367fdcf",
+      "bytes": 1032347
+    },
+    "audit": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-138/result.json",
+      "sha256": "fed62e6d2e13a75dfaf05e897c8e9fdc6840646f5f7c54bde5269bddc3d1634f",
+      "bytes": 862618
+    }
+  },
+  "artifact_root": "/Users/gilad/Desktop/Projects/BrainNCM/artifacts/NCM-169",
+  "data": {
+    "rows": 400,
+    "frozen_slice_rows": 71,
+    "other_rows": 329,
+    "role": "development-exposed; scorer-only"
+  },
+  "controls": [
+    "matched",
+    "circular",
+    "shuffled",
+    "absent",
+    "mean_prediction",
+    "frequency_prior"
+  ],
+  "primary_metric": "Original strictF1 versus strongest control unchanged; any-candidate hit availability is diagnostic only.",
+  "completion_gate": "All400 aligned rows; original4 candidates/decisions; all6 controls; fixed71/complement; repetitions separate from output-mode collisions.",
+  "selection_rule": "Never select or fit using references, change row weights, choose target-based outputs or pass references to generation. Candidate coverage is not model performance.",
+  "optimizer": {
+    "optimizer_updates": 0
+  },
+  "trainable_parameters": [],
+  "no_exact_generation": true,
+  "test_lock_state": "LOCKED_UNAVAILABLE",
+  "final_test_opened": false,
+  "wandb": {
+    "entry_role": "disabled",
+    "reason": "Scorer-only diagnostic; no entry/history changes."
+  }
+}

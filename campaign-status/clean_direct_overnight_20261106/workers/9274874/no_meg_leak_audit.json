@@ -1,0 +1,17 @@
+{
+  "status": "PASSED",
+  "experiment_id": "NCM-202",
+  "manifest_sha256": "b734ecbbd41448124471e67dfadbcc36cbf7ec00b3961904a1c1aa032c6c1195",
+  "train_rows": 11315,
+  "development_rows": 400,
+  "local_fitted_initialization_ancestors": [],
+  "released_weight_sha256": {
+    "generator.pt": "f152f390253de886e46303654f01b9e7a2586e609ba3d6b5e86d5969903b1fd4",
+    "tokenizer.pt": "1f806ddaf8e023d1933e95efeabcaaf99f795576c0a05045f1a0f9389ab34fa7"
+  },
+  "row_group_and_canonical_recording_overlap": 0,
+  "raw_signal_values_read_by_audit": false,
+  "normalization_training_recordings": 105,
+  "public_pretraining_text_exposure": "UNKNOWN",
+  "final_test_opened": false
+}

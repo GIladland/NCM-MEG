@@ -1,0 +1,9 @@
+{
+  "status": "STOPPED_BY_USER",
+  "receipt": "/data/engs-pnpl/glandau/BrainNCM/campaign-status/principled_start_20261110/stop_20261110T083844Z.json",
+  "running_jobs_stopped": 1,
+  "pending_jobs_cancelled": 147,
+  "remaining_scoped_jobs": [],
+  "other_project_jobs_preserved": 3,
+  "checkpoint_files_preserved": 21
+}

@@ -1,0 +1,136 @@
+{
+  "checked_at_utc": "2026-11-03T15:10:57.831403+00:00",
+  "health": "Four scientific GPU lanes active; existing recovery and metric monitors have no alerts/events",
+  "running_science_jobs": {
+    "decoder_words_trainable_full145": 9237793,
+    "masked_BN_capacity32_165": 9243380,
+    "MOTH_content_full154": 9238280,
+    "margin_full131": 9224133
+  },
+  "new_passed_gate": {
+    "experiment_id": "NCM-148",
+    "updates": 10000,
+    "strict_content_f1": 0.8881467490842493,
+    "margin_vs_strongest_control": 0.8227945665445667,
+    "evidence": "FITTED_CAPACITY_ONLY"
+  },
+  "lexical70000": {
+    "status": "COMPLETED_HISTORICAL_DIAGNOSTIC",
+    "f1_content": 0.009457282913165268,
+    "rows_hit": 9,
+    "words_hit": 13,
+    "different_words_hit": 9,
+    "unique_outputs": 223,
+    "repeat_fraction": 0.375,
+    "selection": "Preserve60000 shortlisted candidate; complete registered80000 without outcome-based changes"
+  },
+  "collapse_evidence": {
+    "frozen71_generic_modes_not_equivalent_to_adjacent_repetition": true,
+    "matched_four_candidate_hit_coverage_at60000": 0,
+    "short_duration_association": "Median2.032s versus3.312s; recording-conditioned descriptive association only",
+    "padding_probe": "Training-only samevalidsignals show strong temporal BatchNorm sensitivity; not proof of development-collapse cause",
+    "latest_tracker_margin_frozen71_hits": 1,
+    "latest_tracker_time": "2026-11-03T14:46:18.108429+00:00",
+    "recurrence_needs_followup": true
+  },
+  "next_discriminating_tests": [
+    "Complete maskedBN32 gate before independent full training",
+    "Compare independently initialized decoder-word trainable/frozen full arms",
+    "Track all400, frozen71 and other329, separating content hits, shared modes and adjacent repetition, all controls retained",
+    "Continue prescribed MOTH and80000 budgets; do not promote poor early snapshots"
+  ],
+  "observer_extension_registration": "campaign-status/persistent_failure_followup_v2/observer_extension_registration.json",
+  "scientific_recipes_modified": false,
+  "new_generation_conditioning": false,
+  "final_test_opened": false,
+  "observer_extension": {
+    "status": "RELEASED",
+    "jobs": [
+      9245902,
+      9245903,
+      9245904,
+      9245905,
+      9245906,
+      9245907,
+      9245908,
+      9245909
+    ],
+    "new_gpu_jobs": 0,
+    "new_scientific_recipe": false,
+    "current_first_window_state": "PENDING_RESOURCES",
+    "main_metric_and_recovery_monitors_active": true,
+    "manual_health_refresh": {
+      "status": "COMPLETED",
+      "observed_at_utc": "2026-11-03T15:14:27.331374+00:00",
+      "complete_panels": 165,
+      "alerts": []
+    },
+    "source_and_manifest_hashes_verified": true
+  },
+  "wandb_readback": {
+    "observed_at_utc": "2026-11-03T15:11:07.830589+00:00",
+    "error": null,
+    "arms_checked": 7,
+    "all_saved_epochs_found": true,
+    "metric_discrepancies": {}
+  },
+  "verification": "Extension source compiles; registered source hashes and all8 released job audits verified; git diff --check passed",
+  "fresh_frozen71": {
+    "code_control": {
+      "update": 70000,
+      "rows_hit": 0,
+      "clean_content_hit_rows": 0,
+      "mode_collision_rows": 49,
+      "adjacent_repetitive_rows": 18
+    },
+    "content_greedy": {
+      "update": 69335,
+      "rows_hit": 0,
+      "clean_content_hit_rows": 0,
+      "mode_collision_rows": 46,
+      "adjacent_repetitive_rows": 25
+    },
+    "direct_margin": {
+      "update": 29715,
+      "rows_hit": 0,
+      "clean_content_hit_rows": 0,
+      "mode_collision_rows": 56,
+      "adjacent_repetitive_rows": 33
+    },
+    "indicator_moth_completed": {
+      "update": 60000,
+      "rows_hit": 0,
+      "clean_content_hit_rows": 0,
+      "mode_collision_rows": 69,
+      "adjacent_repetitive_rows": 5
+    },
+    "lexical_rank": {
+      "update": 70000,
+      "rows_hit": 0,
+      "clean_content_hit_rows": 0,
+      "mode_collision_rows": 47,
+      "adjacent_repetitive_rows": 19
+    },
+    "margin_content": {
+      "update": 19810,
+      "rows_hit": 0,
+      "clean_content_hit_rows": 0,
+      "mode_collision_rows": 55,
+      "adjacent_repetitive_rows": 7
+    },
+    "moth_content": {
+      "update": 6984,
+      "rows_hit": 1,
+      "clean_content_hit_rows": 0,
+      "mode_collision_rows": 71,
+      "adjacent_repetitive_rows": 0
+    },
+    "plain_moth_completed": {
+      "update": 60000,
+      "rows_hit": 0,
+      "clean_content_hit_rows": 0,
+      "mode_collision_rows": 69,
+      "adjacent_repetitive_rows": 8
+    }
+  }
+}

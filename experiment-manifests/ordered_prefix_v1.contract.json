@@ -1,0 +1,93 @@
+{
+  "campaign": "ordered_prefix_v1",
+  "registered_at_utc": "2026-11-08T00:50:33.086979+00:00",
+  "arms": {
+    "pooled768": {
+      "experiments": [
+        "NCM-230",
+        "NCM-231",
+        "NCM-232",
+        "NCM-233"
+      ],
+      "architecture": {
+        "mode": "pooled",
+        "side_width": 768
+      },
+      "baseline": "NCM192; the pooled branch also supplies the24-token comparator for ordered768.",
+      "principal_change": "Concatenate8 pooled-MEG bypass prefix tokens to the ordinary16 predicted-semantic tokens."
+    },
+    "ordered768": {
+      "experiments": [
+        "NCM-234",
+        "NCM-235",
+        "NCM-236",
+        "NCM-237"
+      ],
+      "architecture": {
+        "mode": "ordered",
+        "side_width": 768
+      },
+      "baseline": "NCM233 pooled768: same24 tokens, parameter shapes, initialization, losses and budgets.",
+      "principal_change": "Replace8 copies of pooledMEG by8 ordered true-length-masked bin means before the identical side bridge."
+    },
+    "ordered3072": {
+      "experiments": [
+        "NCM-238",
+        "NCM-239",
+        "NCM-240",
+        "NCM-241"
+      ],
+      "architecture": {
+        "mode": "ordered",
+        "side_width": 3072
+      },
+      "baseline": "NCM237 ordered768; all inputs and prefix counts unchanged.",
+      "principal_change": "Widen only the temporal side-bridge hidden representation768 to3072; ADA supervision stays1536."
+    }
+  },
+  "authorization": "User2026-11-08: try alternative temporal capture without leaks, changed dimensionality and concatenatedMEG2SEM prefix tonight.",
+  "budgets": [
+    2,
+    5000,
+    10000,
+    60000
+  ],
+  "success_gates": [
+    {
+      "diagnostic_only": true
+    },
+    {
+      "matched_strict_f1_min": 0.8,
+      "worst_control_margin_min": 0.5
+    },
+    {
+      "matched_strict_f1_min": 0.5,
+      "worst_control_margin_min": 0.25
+    },
+    {
+      "diagnostic_only": true
+    }
+  ],
+  "initialization": "Released XSum NCM/VQ, fresh encoder and all bridges each stage; NO fittedMEG2SEM/055/034 weights; capacity weights never promoted.",
+  "shared_semantic_path": "Same normalized MEG prediction1536 and16-token ADASoftPrefix as192; supervised ADA is a training label only.",
+  "side_path": "Conformer pooling-input sequence192 features; pooled attention output repeated8 times or8 ordered means. Flatten1536 -> LayerNorm -> Linear(width) -> GELU -> Linear(8*384).",
+  "masking": "Contiguous true-length mask required; average only valid frames. Adaptive bin floor-start/ceil-end permits boundary overlap and short windows. No external context, target length, acquisition time or neighboring recording.",
+  "representation_limit": "3072 is a learned side hidden width, not added observations or guaranteed information gain; post-conformer channel width remains192. Ordered rows preserve multiple time locations before pooling.",
+  "controls": "Permute or circular-shift the complete packedMEG row, both branches together; training-only mean of complete packed rows; shared row dropout/null applies to both branches. Preserve duration control and every historical condition. Frequency strings retained as lexical reference; inherited conservative fitted gate unchanged.",
+  "selection": "Fixed60k and complete epoch trajectory; strict content uplift primary. Judge reduced whole-sentence collapse with content/all-word uplift, not unique sentences alone; no peak mixing.",
+  "reporting": "Both matched/shuffled F1s/uplifts, all conditions, unique/effective modes/top1/top10, repeats/empties, generated word/content types, correct content tokens/types/hit rows, examples.",
+  "execution": {
+    "max_campaign_gpus": 4,
+    "qos": "standard",
+    "smoke_wall": "00:45:00",
+    "capacity4_wall": "08:00:00",
+    "capacity32_wall": "12:00:00",
+    "full_segment_wall": "06:00:00",
+    "infrastructure_retries": 1,
+    "worker_free_floor_GiB": 5,
+    "overnight_scope": "Register all gates; launch smoke and capacity4 tonight on one serial lane. If repaired227/228 primary remains unstarted, put the3 short smokes before it, preserving existing dependencies; otherwise append smokes after its retry. Capacity4 follows both repair and new smokes. Later capacity32/full remain registered, not submitted until storage and completed capacity4 are reviewed.",
+    "retention": "Complete exact resume for each stage, omit redundant last.pt; no old records deleted."
+  },
+  "final_test_opened": false,
+  "public_pretraining_text_exposure": "UNKNOWN"
+}

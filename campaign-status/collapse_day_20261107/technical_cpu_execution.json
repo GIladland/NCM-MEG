@@ -1,0 +1,10 @@
+{
+  "registered_at_utc": "2026-11-07T07:56:57.027226+00:00",
+  "purpose": "SyntheticCPU numerical/runtime checks only; login node PyTorch CUDA library mapping unavailable",
+  "scientific_updates": 0,
+  "data_generations": 0,
+  "gpus": 0,
+  "wall_minutes": 10,
+  "source_sha256": "b3ad64550d7ac86d0b06850b9709cf701397d7d17db568334ca356dce9775571",
+  "job_id": 9293064
+}

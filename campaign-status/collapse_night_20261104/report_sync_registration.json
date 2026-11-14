@@ -1,0 +1,18 @@
+{
+  "registered_at_utc": "2026-11-03T23:52:30.476196+00:00",
+  "source_sha256": "d2b20d3511fd9c8720ae59a80e12897b2219239d663b056007cdfc9679be22ff",
+  "iterations": 48,
+  "interval_seconds": 600,
+  "maximum_hours": 8,
+  "source": "ARC BrainNCM artifacts/NCM173,NCM176,NCM177 and night report index only",
+  "include_files": [
+    "result.json",
+    "report.html",
+    "index.html",
+    "decision.json",
+    "wandb_publication.json",
+    "cache_audit.json"
+  ],
+  "transfer_checkpoints_or_raw_MEG": false,
+  "final_test_opened": false
+}

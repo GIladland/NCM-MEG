@@ -1,0 +1,12 @@
+{
+  "verified_at_utc": "2026-11-02T17:24:12.831143+00:00",
+  "new_and_reused_critical_checks": 20,
+  "compatible_numpy_torch_environment": "meg2sem Python3.10; pytest loaded as pure Python from base site-packages",
+  "initial_base_environment_failure": "Existing mixed-dataset from_numpy test could not run with base Python3.9 NumPy/PyTorch ABI; passed unchanged in compatible environment.",
+  "post_metadata_correction_registration_guards": 15,
+  "generated_train_and_rank_sources_match_guarded_templates": true,
+  "source_pycompile": "PASSED",
+  "git_diff_check": "PASSED",
+  "remote_gpu_smoke_required": true,
+  "final_test_opened": false
+}

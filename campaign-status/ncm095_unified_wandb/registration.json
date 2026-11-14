@@ -1,0 +1,53 @@
+{
+  "experiment_id": "NCM-095",
+  "initial_publication": {
+    "job_id": 9209338,
+    "partition": "interactive",
+    "qos": "standard",
+    "state": "COMPLETED",
+    "epochs_published": {
+      "direct60k_archived_dropout": [1, 42],
+      "direct60k_corrected_eval": [43, 50],
+      "pooled_bilateral5s": [1, 2],
+      "temporal_cross_attention": [1, 30],
+      "temporal_soft_prefix": [1, 10]
+    }
+  },
+  "manifest_sha256": "5e7271e324f761465fe91b2c805c94bbcb6851c3ad9c16796bf3db6f994ae797",
+  "metric_aliases": {
+    "primary": "validation400/content_match_f1",
+    "matched_content_tokens": "validation400/content_overlap_tokens",
+    "distinct_matched_content_words": "validation400/content_overlap_unique_words",
+    "rows_with_hits": "validation400/content_hit_rows",
+    "repetition": "validation400/adjacent_token_repetition_fraction",
+    "diversity": "validation400/unique_output_fraction"
+  },
+  "pooled_followup_controller": {
+    "afterok": 9206725,
+    "job_id": 9209358,
+    "qos": "standard"
+  },
+  "refresh_jobs": [
+    {"afterany": 9205354, "job_id": 9209342, "series": "temporal_cross_attention", "target_epoch": 32},
+    {"afterany": 9205355, "job_id": 9209344, "series": "temporal_cross_attention", "target_epoch": 37},
+    {"afterany": 9205356, "job_id": 9209347, "series": "temporal_cross_attention", "target_epoch": 42},
+    {"afterany": 9205357, "job_id": 9209348, "series": "temporal_cross_attention", "target_epoch": 47},
+    {"afterany": 9205358, "job_id": 9209349, "series": "temporal_cross_attention", "target_epoch": 50},
+    {"afterany": 9207273, "job_id": 9209350, "series": "temporal_soft_prefix", "target_epoch": 15},
+    {"afterany": 9207274, "job_id": 9209351, "series": "temporal_soft_prefix", "target_epoch": 20},
+    {"afterany": 9207275, "job_id": 9209352, "series": "temporal_soft_prefix", "target_epoch": 25},
+    {"afterany": 9207276, "job_id": 9209353, "series": "temporal_soft_prefix", "target_epoch": 30},
+    {"afterany": 9207277, "job_id": 9209354, "series": "temporal_soft_prefix", "target_epoch": 35},
+    {"afterany": 9207278, "job_id": 9209355, "series": "temporal_soft_prefix", "target_epoch": 40},
+    {"afterany": 9207279, "job_id": 9209356, "series": "temporal_soft_prefix", "target_epoch": 45},
+    {"afterany": 9207280, "job_id": 9209357, "series": "temporal_soft_prefix", "target_epoch": 50}
+  ],
+  "runs": {
+    "direct60k_archived_dropout": "https://wandb.ai/giladland-university-of-oxford/Principled_BrainNCM/runs/ncm095-direct60k-archived-dropout",
+    "direct60k_corrected_eval": "https://wandb.ai/giladland-university-of-oxford/Principled_BrainNCM/runs/ncm095-direct60k-corrected-eval",
+    "pooled_bilateral5s": "https://wandb.ai/giladland-university-of-oxford/Principled_BrainNCM/runs/ncm095-pooled-bilateral5s",
+    "temporal_cross_attention": "https://wandb.ai/giladland-university-of-oxford/Principled_BrainNCM/runs/ncm095-temporal-cross-attention",
+    "temporal_soft_prefix": "https://wandb.ai/giladland-university-of-oxford/Principled_BrainNCM/runs/ncm095-temporal-soft-prefix"
+  },
+  "test_lock_state": "LOCKED_UNAVAILABLE"
+}

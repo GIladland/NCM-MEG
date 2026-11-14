@@ -1,0 +1,12 @@
+{
+  "indicator_first_full_job": 9211658,
+  "indicator_state": "PENDING",
+  "indicator_state_reason": "Priority",
+  "observed_utc": "2026-10-31T12:23:37Z",
+  "plain_first_full_job": 9211643,
+  "plain_node": "htc-g011",
+  "plain_preflight": "VALID and CPU implementation checks passed",
+  "plain_started_first": true,
+  "plain_state": "RUNNING",
+  "scientific_classification": "user-authorized outcome-aware speculative full execution"
+}

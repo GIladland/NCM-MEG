@@ -1,0 +1,15 @@
+{
+  "confirmation_opened": false,
+  "delay_until": {
+    "complete_epoch": 30,
+    "exact_update": 41610,
+    "experiment_id": "NCM-298",
+    "require_native_coarse12_loss_and_checkpoint": true
+  },
+  "final_test_opened": false,
+  "monitor_job_id": 9358738,
+  "new_arm_full_experiment": "NCM-330",
+  "scheduler_detail": "JobId=9358738 JobName=NAD_epoch30_CC10_monitor UserId=glandau(7962) GroupId=internal(1001) MCS_label=N/A Priority=0 Nice=0 Account=engs-pnpl QOS=standard JobState=PENDING Reason=JobHeldUser Dependency=(null) Requeue=1 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=01:10:00 TimeMin=N/A SubmitTime=2026-11-13T19:01:37 EligibleTime=Unknown AccrueTime=Unknown StartTime=Unknown EndTime=Unknown Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-13T19:01:37 Partition=short,interactive AllocNode:Sid=arc-login02:3631495 ReqNodeList=(null) ExcNodeList=(null) NodeList=(null) NumNodes=1 NumCPUs=1 NumTasks=1 CPUs/Task=1 ReqB:S:C:T=0:0:*:* TRES=cpu=1,mem=4G,node=1,billing=1 Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=1 MinMemoryNode=4G MinTmpDiskNode=0 Features=cpu&os:redhat9&os_version:9.4&os_flavour:AlmaLinux&cpu DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) Network=(null) Command=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/epoch30_corruption_monitor.sbatch WorkDir=/data/engs-pnpl/glandau/BrainNCM StdErr=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NAD_epoch30_CC10_monitor-9358738.err StdIn=/dev/null StdOut=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NAD_epoch30_CC10_monitor-9358738.out Power= NtasksPerTRES:0",
+  "scientific_GPU_jobs_submitted": 0,
+  "status": "CPU_MONITOR_RELEASED_CC10_WAITING_FOR_EPOCH30"
+}

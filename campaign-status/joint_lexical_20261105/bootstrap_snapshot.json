@@ -1,0 +1,639 @@
+{
+  "observed_at_utc": "2026-11-04T23:43:42.828211+00:00",
+  "jobs": [
+    {
+      "job_id": "9265335",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265336",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265337",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265338",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265339",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265340",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265341",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265342",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265343",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265344",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265345",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265346",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265347",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265348",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265349",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265350",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265351",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265352",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265354",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265355",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265356",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265357",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265358",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265359",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265360",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265361",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265362",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265363",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265364",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265365",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265366",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265367",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265368",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265369",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265370",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265371",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265372",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265373",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265374",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265375",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265376",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265377",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265378",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265379",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265380",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265381",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265382",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265383",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265384",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265385",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265386",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265387",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265388",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265389",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265390",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265391",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265392",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265393",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265394",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265395",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265396",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265397",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265398",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265399",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265400",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265401",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265402",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265403",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265404",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265405",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265406",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265407",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265408",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265409",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265410",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265411",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265412",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265413",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265414",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265415",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265416",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265417",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265418",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265419",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265420",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265421",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265422",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265423",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265424",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    },
+    {
+      "job_id": "9265425",
+      "state": "PENDING",
+      "exit_code": "0:0",
+      "elapsed": "00:00:00"
+    }
+  ],
+  "arms": {
+    "clean_content": {
+      "stages": [
+        {
+          "experiment_id": "NCM-189",
+          "result": null,
+          "latest_fitted_evaluation": null,
+          "resumable_state_exists": false
+        },
+        {
+          "experiment_id": "NCM-190",
+          "result": null,
+          "latest_fitted_evaluation": null,
+          "resumable_state_exists": false
+        },
+        {
+          "experiment_id": "NCM-191",
+          "result": null,
+          "latest_fitted_evaluation": null,
+          "resumable_state_exists": false
+        },
+        {
+          "experiment_id": "NCM-192",
+          "result": null,
+          "latest_fitted_evaluation": null,
+          "resumable_state_exists": false
+        }
+      ],
+      "latest_complete_validation400": null
+    },
+    "balanced_words": {
+      "stages": [
+        {
+          "experiment_id": "NCM-193",
+          "result": null,
+          "latest_fitted_evaluation": null,
+          "resumable_state_exists": false
+        },
+        {
+          "experiment_id": "NCM-194",
+          "result": null,
+          "latest_fitted_evaluation": null,
+          "resumable_state_exists": false
+        },
+        {
+          "experiment_id": "NCM-195",
+          "result": null,
+          "latest_fitted_evaluation": null,
+          "resumable_state_exists": false
+        },
+        {
+          "experiment_id": "NCM-196",
+          "result": null,
+          "latest_fitted_evaluation": null,
+          "resumable_state_exists": false
+        }
+      ],
+      "latest_complete_validation400": null
+    },
+    "balanced_margin": {
+      "stages": [
+        {
+          "experiment_id": "NCM-197",
+          "result": null,
+          "latest_fitted_evaluation": null,
+          "resumable_state_exists": false
+        },
+        {
+          "experiment_id": "NCM-198",
+          "result": null,
+          "latest_fitted_evaluation": null,
+          "resumable_state_exists": false
+        },
+        {
+          "experiment_id": "NCM-199",
+          "result": null,
+          "latest_fitted_evaluation": null,
+          "resumable_state_exists": false
+        },
+        {
+          "experiment_id": "NCM-200",
+          "result": null,
+          "latest_fitted_evaluation": null,
+          "resumable_state_exists": false
+        }
+      ],
+      "latest_complete_validation400": null
+    }
+  },
+  "alerts": [],
+  "final_test_opened": false,
+  "new_generations": 0,
+  "optimizer_updates": 0,
+  "wandb_writes": 0
+}

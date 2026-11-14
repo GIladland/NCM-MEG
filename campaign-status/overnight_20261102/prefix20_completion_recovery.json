@@ -1,0 +1,21 @@
+{
+  "experiment_id": "NCM-103",
+  "classification": "COMPLETION_ONLY_INFRASTRUCTURE_RECOVERY",
+  "failed_job": 9209419,
+  "held_recovery_job": 9234501,
+  "scheduler_release_verified": true,
+  "successor_edges_verified": true,
+  "seal": "campaign-status/overnight_20261102/prefix20_completion_seal.json",
+  "optimizer_updates_permitted": 0,
+  "checkpoint_writes_permitted": false,
+  "original_manifest_and_generation_retained": true,
+  "required_endpoint": "Original all-condition reload replay, result.json and COMPLETED_EXPLORATORY",
+  "dependency_repairs": {
+    "9226395": {"before": "afterok:9209419", "after": "afterok:9234501"},
+    "9209420": {"before": "afterok:9209419,afterany:9226395", "after": "afterok:9234501,afterany:9226395"}
+  },
+  "campaign_gpu_lanes": 4,
+  "execution_scope": "Use the stopped context lane; preserve all other writers and all original scientific gates",
+  "verification": {"remote_seal_preflight": "VALID", "focused_tests_passed": 4},
+  "final_test_opened": false
+}

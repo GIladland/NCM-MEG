@@ -1,0 +1,32 @@
+{
+  "status": "REGISTERED_BEFORE_OPERATIONAL_LEDGER_UPDATE",
+  "registered_date_local": "2026-11-13",
+  "user_authorization": "PrincipledNCM noADA COMBINED native seed82 seems promising; make sure it gets to 30 epochs.",
+  "arm": {
+    "experiment_id": "NCM-298",
+    "family": "NAD_COMBINED",
+    "seed": 82,
+    "profile": "native",
+    "registered_full_budget_epochs": 60,
+    "registered_full_budget_updates": 83220
+  },
+  "minimum": {
+    "complete_epoch": 30,
+    "exact_update": 41610,
+    "required_segment_end_update": 45000,
+    "required_native_artifact": "artifacts/NCM-298/validation278_native_epoch_030.json",
+    "required_coarse12_artifact": "artifacts/NCM-298/validation278_coarse12_epoch_030.json"
+  },
+  "policy": {
+    "do_not_pause_before_minimum": true,
+    "do_not_change_registered_scientific_budget": true,
+    "continue_after_epoch30_under_existing_full60_registration": true,
+    "preserve_every_completed_epoch_and_segment": true,
+    "existing_exact_resume_and_retry_policy_unchanged": true,
+    "loss_monitoring_remains_required": true
+  },
+  "protected_data": {
+    "confirmation_opened": false,
+    "final_test_opened": false
+  }
+}

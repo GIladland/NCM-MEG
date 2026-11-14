@@ -1,0 +1,18 @@
+{
+  "recorded_at_utc": "2026-11-03T23:31:41.067913+00:00",
+  "old_manifest_sha256": {
+    "174": "0ab288bd900b504cd6ccff26f23aa5bbd6264d27467995b6bf8c65362abf5ca5",
+    "175": "15eb1c3483ed68c7bb27c6442092df73eaa59eb78d70e9336adf55e09ddec710",
+    "176": "e38bae6b9c460cf803e7b4e627fc758af08715bbf890d85a330c4d768081c297"
+  },
+  "new_manifest_sha256": {
+    "174": "c1578c80f6d51939d71b7541d3a2ac58a4257d53bf8d0bb31547f94bf7845ef2",
+    "175": "5dd9442ef85145979d3cb41248eeb6f50f4664b83a90840987e1f49f6fba88ca",
+    "176": "9cc53150b99558cbb5787aeaf093cfb0611a0f9fa65d4de142416163aea84c00"
+  },
+  "reason": "Before any174/175/176 job submission, reduce inherited continuation descriptor to exact immutable60000 parent; add explicit parent/W&B frozen-decoding runtime validation. Existing136/137 checkpoint_update specialization applies; generic epoch-phase validator does not describe this workflow.",
+  "scientific_source_proposal_change": false,
+  "weights_data_budget_gates_changed": false,
+  "any_scientific_jobs_started": false,
+  "original_registrations_preserved": "campaign-status/collapse_night_20261104/prelaunch_registration_v1"
+}

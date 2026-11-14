@@ -1,0 +1,47 @@
+{
+  "observed_at_utc": "2026-11-05T22:55:14.595594+00:00",
+  "accounting": "9274874|RUNNING|0:0|00:01:28\n9274875|PENDING|0:0|00:00:00\n9274876|PENDING|0:0|00:00:00\n9274877|PENDING|0:0|00:00:00\n9274878|PENDING|0:0|00:00:00\n9274879|PENDING|0:0|00:00:00\n9274880|PENDING|0:0|00:00:00\n9274881|PENDING|0:0|00:00:00\n9274882|PENDING|0:0|00:00:00\n9274883|PENDING|0:0|00:00:00\n9274884|PENDING|0:0|00:00:00\n9274885|PENDING|0:0|00:00:00\n9274886|PENDING|0:0|00:00:00\n9274887|PENDING|0:0|00:00:00\n9274888|PENDING|0:0|00:00:00\n9274889|PENDING|0:0|00:00:00\n9274890|PENDING|0:0|00:00:00\n9274891|PENDING|0:0|00:00:00\n9274892|PENDING|0:0|00:00:00\n9274893|PENDING|0:0|00:00:00\n9274894|PENDING|0:0|00:00:00\n9274895|PENDING|0:0|00:00:00\n9274896|PENDING|0:0|00:00:00\n9274897|PENDING|0:0|00:00:00\n9274898|PENDING|0:0|00:00:00\n9274899|PENDING|0:0|00:00:00\n9274900|PENDING|0:0|00:00:00\n",
+  "stages": {
+    "NCM-202": {
+      "runtime.json": {
+        "gpu": "Quadro RTX 8000",
+        "manifest_sha256": "b734ecbbd41448124471e67dfadbcc36cbf7ec00b3961904a1c1aa032c6c1195",
+        "slurm_job_id": "9269564",
+        "trainable_parameters": {
+          "bridge": 11813376,
+          "conformer": 6882362,
+          "ncm": 88015881
+        },
+        "wandb_url": "disabled: training-only gate"
+      },
+      "latest": {
+        "file": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-202/eval_002000.json",
+        "epoch": 2000,
+        "update": 2000,
+        "f1_content": {
+          "absent": 0.25,
+          "circular": 0.0,
+          "frequency_prior": 0.25,
+          "matched": 1.0,
+          "mean_prediction": 0.25,
+          "shuffled": 0.0
+        },
+        "margin": 0.75,
+        "f1_all_words": {
+          "absent": 0.2872194854953476,
+          "circular": 0.065,
+          "frequency_prior": 0.18181818181818182,
+          "matched": 1.0,
+          "mean_prediction": 0.275,
+          "shuffled": 0.0
+        }
+      }
+    },
+    "NCM-203": {},
+    "NCM-204": {}
+  },
+  "final_test_opened": false,
+  "new_generations": 0,
+  "optimizer_updates": 0,
+  "scheduler_mutations": 0
+}

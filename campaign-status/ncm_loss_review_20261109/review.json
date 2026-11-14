@@ -1,0 +1,105 @@
+{
+  "role": "READ_ONLY_REVIEW_OF_EXISTING_LOSS_LOGS_AND_SAVED_DEVELOPMENT_PANELS",
+  "new_generations": 0,
+  "optimizer_updates": 0,
+  "current_trainers_modified": false,
+  "sources": {
+    "training_history": "W&B read-only scan_history keys optimizer_update,train/epoch,train/code,train/total; page_size1000",
+    "project": "giladland-university-of-oxford/Principled_BrainNCM",
+    "validation": "Existing held_full_400_epoch_*.json files in remote artifacts/NCM-192,204,205,226,237,241",
+    "code_definition": "brainncm/joint_lexical_objective.py and brainncm/clean_direct_objective.py: mean cross entropy over all200 code positions",
+    "validation_definition": "scripts/train_validation_pilot.py teacher_forced_loss: matched MEG-derived prefix, target earlier-level teacher inputs, eval code CE; not total objective or free-generation text loss"
+  },
+  "training_loss_summaries": {
+    "meaning": "Unweighted arithmetic means of every50-update logged minibatch CE in each inclusive epoch window; not exact full-epoch training losses. Partial windows are explicitly identified.",
+    "ordered768": {
+      "run_id": "ncm237-ordered768-s82",
+      "windows": [
+        {"epochs": [1,5], "samples": 141, "code": 1.7429083365920588},
+        {"epochs": [11,16], "samples": 169, "code": 1.1164235902961188},
+        {"epochs": [27,32], "samples": 170, "code": 0.8528978684369255},
+        {"epochs": [33,38], "samples": 171, "code": 0.8108148975679051},
+        {"epochs": [39,44], "partial": true, "last_update": 57800, "samples": 81, "code": 0.7831455814985582}
+      ]
+    },
+    "ordered3072": {
+      "run_id": "ncm241-ordered3072-s82",
+      "windows": [
+        {"epochs": [1,5], "samples": 141, "code": 1.7670803349068824},
+        {"epochs": [11,16], "samples": 169, "code": 1.1332273261081538},
+        {"epochs": [27,32], "samples": 170, "code": 0.8706787502064425},
+        {"epochs": [33,38], "partial": true, "last_update": 52350, "samples": 143, "code": 0.8299133652573699}
+      ]
+    },
+    "clean_direct": {
+      "run_id": "ncm204-clean-direct-s82",
+      "windows": [
+        {"epochs": [11,16], "samples": 169, "code": 1.1381471597936732},
+        {"epochs": [27,32], "samples": 170, "code": 0.8743129758273854},
+        {"epochs": [33,38], "samples": 171, "code": 0.8363036621383756},
+        {"epochs": [55,60], "samples": 170, "code": 0.7789604187011718},
+        {"epochs": [75,80], "samples": 170, "code": 0.7242903509560753}
+      ]
+    },
+    "strict_reference": {
+      "run_id": "ncm192-clean-content-s82",
+      "windows": [
+        {"epochs": [11,16], "samples": 169, "code": 1.1401644021096313},
+        {"epochs": [27,32], "samples": 170, "code": 0.8763718584004571},
+        {"epochs": [33,38], "samples": 171, "code": 0.8383350849848742}
+      ]
+    }
+  },
+  "matched_validation_code_loss": {
+    "ordered768": [
+      {"epoch": 16, "update": 22640, "loss": 1.3565780115127564, "content_matched": 0.020695998445998443, "content_shuffled": 0.0028869047619047624, "content_uplift": 0.017809093684093683, "all_word_matched": 0.09026078371378139, "all_word_shuffled": 0.06810006135944645, "all_word_uplift": 0.022160722354334944},
+      {"epoch": 32, "update": 45280, "loss": 1.3360968589782716, "content_matched": 0.015993092283533454, "content_shuffled": 0.004680555555555556, "content_uplift": 0.011312536727977898, "all_word_matched": 0.08631298150875744, "all_word_shuffled": 0.06139861785001386, "all_word_uplift": 0.024914363658743575},
+      {"epoch": 37, "update": 52355, "loss": 1.3338329219818115},
+      {"epoch": 38, "update": 53770, "loss": 1.3335980463027954},
+      {"epoch": 40, "update": 56600, "loss": 1.3345267343521119}
+    ],
+    "ordered3072": [
+      {"epoch": 16, "loss": 1.3624418544769288},
+      {"epoch": 31, "loss": 1.3307808828353882},
+      {"epoch": 32, "loss": 1.3321922683715821},
+      {"epoch": 36, "loss": 1.3328943157196045}
+    ],
+    "clean_direct": [
+      {"epoch": 36, "loss": 1.3281092357635498},
+      {"epoch": 43, "loss": 1.3312307024002075},
+      {"epoch": 60, "loss": 1.3317803859710693},
+      {"epoch": 80, "loss": 1.3355573654174804}
+    ]
+  },
+  "findings": [
+    "Training code CE continues to fall while matched validation CE largely plateaus around25--40 epochs; this is consistent with increasing train/validation fit separation, not proof of a specific collapse mechanism.",
+    "Train-mode dropout and10percent null-condition dropout differ from eval-mode matched validation. The logged minibatch/full-validation gap is not an exact like-for-like generalization-gap estimate.",
+    "Lower matched teacher-forced CE does not guarantee greater generated content/all-word uplift or less whole-sentence collapse.",
+    "The original per-position loss gives coarse level0 only4/200=2percent weight. Later teacher-forced refinement can dominate the total and conceal weak coarse MEG dependence.",
+    "Existing coarse-loss study212/216/220 is already testing equal-level CE/coarse margins; its early incomplete full trajectories do not yet justify switching the main recipe."
+  ],
+  "existing_per_level_history_review": {
+    "method": "Read-only W&B scan_history for optimizer_update,train/epoch and all nine train/code_level_0..8 fields.",
+    "original_varsity_runs": {"NCM-192": 0, "NCM-204": 0, "NCM-237": 0, "NCM-241": 0},
+    "original_varsity_interpretation": "No per-level training records were returned; source inspection confirms those objectives log aggregate code CE only. Historical decomposition cannot be reconstructed from the saved scalar alone.",
+    "newer_coarse_loss_runs": [
+      {
+        "experiment": "NCM-212", "all_logged_batches": 200,
+        "early": {"epochs": [1,2], "updates": [50,2800], "sampled_batches": 56, "level_code_CE_means": [6.313169164316995,2.3863831843648637,2.159764419708933,1.9201050592320306,2.2899060185466493,2.8062135449477603,1.932519868016243,1.802954366164548,1.2895042864339692]},
+        "later": {"epochs": [7,8], "last_epoch_partial": true, "updates": [8500,10000], "sampled_batches": 31, "level_code_CE_means": [6.17198008875693,2.120055825479569,1.7778021520183933,1.4107415733798858,1.442323669310539,2.2362397447709115,1.2438919813402238,0.9736147695972074,0.8174088828025325]}
+      },
+      {
+        "experiment": "NCM-216", "all_logged_batches": 200,
+        "early": {"epochs": [1,2], "updates": [50,2800], "sampled_batches": 56, "level_code_CE_means": [6.441076057297843,2.463469379714557,2.2087563489164626,1.9698203631809779,2.3159835700477873,2.803435819489615,1.91435563990048,1.7112189467464174,1.2434465565851756]},
+        "later": {"epochs": [7,8], "last_epoch_partial": true, "updates": [8500,10000], "sampled_batches": 31, "level_code_CE_means": [6.221638602595175,2.1740222284870763,1.8418420630116616,1.4771512343037514,1.4773062198392806,2.2434252423624836,1.2109586442670515,0.8748943921058409,0.7599136310238992]}
+      },
+      {
+        "experiment": "NCM-220", "all_logged_batches": 140,
+        "early": {"epochs": [1,2], "updates": [50,2800], "sampled_batches": 56, "level_code_CE_means": [6.315740065915244,2.406187634382929,2.172831350139209,1.9427209390061242,2.3315236355577196,2.8342839692320143,1.959866321512631,1.852898148553712,1.3265882613403457]},
+        "later": {"epochs": [4,5], "updates": [4250,7000], "sampled_batches": 56, "level_code_CE_means": [6.16300003017698,2.1696042077881947,1.8401455070291246,1.5566775096314294,1.694796777197293,2.4120922769818987,1.4042777631964003,1.163995542696544,0.9584196209907532]}
+      }
+    ],
+    "conclusion": "Later-level sampled training losses do fall substantially in the newer runs, while level0 changes much less. This demonstrates level-specific learning, but these logs contain no matched/shuffled same-checkpoint per-level CE contrast, so they do not identify how much of the decrease comes from aligned MEG rather than decoder adaptation or teacher-provided earlier codes."
+  },
+  "recipe_consequence": "Keep60 as a comparison cap and preserve earlier checkpoints; add train/validation per-level code losses and matched-minus-control likelihood evidence to the new278-row validation diagnostics before launch. Select with actual generated lexical/collapse results, not minimum scalar CE or the latest epoch."
+}

@@ -1,0 +1,29 @@
+{
+  "registered_at_utc": "2026-11-07T11:52:45.031738+00:00",
+  "authorization": "Current user-authorized experiments; resource-only fallback while ARC login access is intermittent.",
+  "original_operator_sha256": "125a99695e484b3b2f6429671d860e407e176d701a92f30d76414fe162468f7d",
+  "new_operator_sha256": "428987cf02613fc8a4d36d7364fcfd62ce330357478e08f6766c577c8d077856",
+  "scientific_manifest_sha256": {
+    "NCM-209": "410fa3a6836f5c6ec334d5b5316aae3f07a497811a9b58c9d1b7587b40881edd",
+    "NCM-210": "34e52a35326eef70ab4c755a864df8f8f8195f01156ff58035c44b6d419e64bc",
+    "NCM-211": "ab07d26a07b246ab774505ba01b69e4c406c713c45365eb8eeba4798bfb6e0ac",
+    "NCM-212": "579a96e0069d197f1e08d9a09eb3bdb26c7d5d683e4fbe98833d09be97f732af",
+    "NCM-213": "9a457764803f409fb0e787c79c6a4f019bedfb823558f2527a0efa828cefea73",
+    "NCM-214": "b90253b4d3435262fb800a157c4aadf9a0ec0c202817187b2a0b56039af91153",
+    "NCM-215": "ff3112b14b2b6db290c1186ed629f8f3705704a3e5ef3926ee5f6a89d1189b31",
+    "NCM-216": "80a1749845d9a8de947fc81387e6b4e3188275f5098ef2dcc4d20f09f34d094d",
+    "NCM-217": "2df554e3d154eaa656c89f484219c4a4f82940fa8d4fb392d7b7513b145e6e87",
+    "NCM-218": "1059f82cdcd6422bb56fbfa740553d9b3266fdebb26b0f6473994cd07adc9d9b",
+    "NCM-219": "bfac33575c7d463350cd538f1ecfa1c67e56075b942e279df73aa0c93dfb451d",
+    "NCM-220": "25f8ba23fdad14a31a2a2b88779c92f993bedabdb7fb68595573d680f2d9ff01",
+    "NCM-221": "cffc3a75431d19fb7a7e19250912d48cd1e56088efb86449b42543bcbaf92f13",
+    "NCM-222": "17851ec3ed0f6a8186b5ccff9c665331e4e5d4b5818d28e1a6727d207b319c7c",
+    "NCM-223": "d54709bd15a2313d79edb89e4f92bc62e4c9041a3e248be817bb4cf0e8b5d5d8"
+  },
+  "change": "Append all new stages serially after205 tail9288737; if purged require accountingCOMPLETED0:0 and treat resource wait as fulfilled. No200 hold, rewire or release.",
+  "scientific_changes": 0,
+  "existing_model_job_mutations": 0,
+  "max_gpu_graph_width": 4,
+  "budgets_gates_and_independent_initialization_unchanged": true,
+  "final_test_opened": false
+}

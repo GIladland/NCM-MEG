@@ -1,0 +1,11 @@
+{
+  "experiment_id": "NCM-158",
+  "gpu_count": 0,
+  "initial_job_state": "JobId=9243280 JobName=NCM158_padding_probe_cpu UserId=glandau(7962) GroupId=internal(1001) MCS_label=N/A Priority=0 Nice=0 Account=engs-pnpl QOS=standard JobState=PENDING Reason=JobHeldUser Dependency=(null) Requeue=1 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=00:30:00 TimeMin=N/A SubmitTime=2026-11-03T06:34:24 EligibleTime=Unknown AccrueTime=Unknown StartTime=Unknown EndTime=Unknown Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-03T06:34:24 Partition=short AllocNode:Sid=arc-login02:1690708 ReqNodeList=(null) ExcNodeList=(null) NodeList=(null) NumNodes=1 NumCPUs=4 NumTasks=1 CPUs/Task=4 ReqB:S:C:T=0:0:*:* TRES=cpu=4,mem=24G,node=1,billing=4 Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=4 MinMemoryNode=24G MinTmpDiskNode=0 Features=cpu&os:redhat9&os_version:9.4&os_flavour:AlmaLinux DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) Network=(null) Command=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/training_padding_probe.sbatch WorkDir=/data/engs-pnpl/glandau/BrainNCM StdErr=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM158_padding_probe_cpu-9243280.err StdIn=/dev/null StdOut=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM158_padding_probe_cpu-9243280.out Power= NtasksPerTRES:0\n",
+  "job_id": 9243280,
+  "launcher_sha256": "8936b666b2214f2b0d9dba5b82d3599bd361b260367210a341dce43ae252b095",
+  "manifest_sha256": "d3f4add22056589c6457a2aec670f121bd9f8e7b22209cb690870b5e49191713",
+  "preflight_sha256": "78622bd39f4674e84e190b6b7d7a9756eb6f5abef5df615ee78a916c8a1a2842",
+  "registered_at_utc": "2026-11-03T06:34:24.829593+00:00",
+  "released": true
+}

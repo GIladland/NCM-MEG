@@ -1,0 +1,52 @@
+{
+  "schema": "brainncm_experiment_v1",
+  "experiment_id": "NCM-177",
+  "registration_date": "2026-11-03T23:52:30.473970+00:00",
+  "status": "REGISTERED",
+  "stage": "scorer-only-expanded-coarse-proposal-coverage",
+  "user_authorization": "User requests overnight work on71 failures, retaining outcomes even when selected strict content remains zero.",
+  "principal_change": "Scorer-only audit whether the prespecified12 generated proposals contain more correct content than their unchanged first4 anchors; selected outputs remain unchanged.",
+  "sources": {
+    "scripts/score_coarse_pool_coverage.py": "a6cb4066f6fa0acc3c49ecf173c8f0a8c8438b076b219d17098d0413e8e4d3cd",
+    "brainncm/strict_content_words.py": "576e7f52b475b7dbca1267616103ce8dbae5c74db35438628db291775ba3624c"
+  },
+  "inputs": {
+    "experiment-manifests/NCM-174.json": "c1578c80f6d51939d71b7541d3a2ac58a4257d53bf8d0bb31547f94bf7845ef2",
+    "experiment-manifests/NCM-175.json": "5dd9442ef85145979d3cb41248eeb6f50f4664b83a90840987e1f49f6fba88ca",
+    "artifacts/NCM-138/result.json": "fed62e6d2e13a75dfaf05e897c8e9fdc6840646f5f7c54bde5269bddc3d1634f"
+  },
+  "driver_sha256": "9b027a14147ea5cadd69ed73d426a8af61327d8347a220a04e621a6538f6bcc5",
+  "lexical_manifest_sha256": "5dd9442ef85145979d3cb41248eeb6f50f4664b83a90840987e1f49f6fba88ca",
+  "parent_checkpoint_sha256": "bfe91484ec135b783e2b9fa91a116f6cb101e225d78305174d5d219a29a61786",
+  "data_fingerprints": {
+    "targets": "0a6a45251fd8eee9218dbaed6082f49a91c27ca0004f0152da911cb060756009",
+    "groups": "6e6745315edd0c624c2d68582e3e386423c225e1b00e88adbf172c03a722af7f"
+  },
+  "population": "Same400 exposed-development rows, original71 versus329; empty strict references retained",
+  "controls": [
+    "matched",
+    "circular",
+    "shuffled",
+    "absent",
+    "mean_prediction",
+    "frequency_prior"
+  ],
+  "primary_metric": "Actual selected strict contentF1/control margins unchanged. Any-candidate coverage is availability only, never model performance.",
+  "completion_gate": "Frozen parent/pool/source/row/map lineage; all12 candidates and4 anchors; code/lexical actual selections; all slices and conditions; JSON/HTML.",
+  "trainable_parameters": [],
+  "optimizer": null,
+  "wandb": {
+    "entry_role": "disabled",
+    "reason": "Availability diagnostic, not a scorer/smoke experiment entry."
+  },
+  "artifact_root": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-177",
+  "no_exact_generation": true,
+  "test_lock_state": "LOCKED_UNAVAILABLE",
+  "final_test_opened": false,
+  "resources": {
+    "gpu_count": 0,
+    "cpus": 1,
+    "memory_gb": 2,
+    "wall_minutes": 20
+  }
+}

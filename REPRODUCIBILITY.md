@@ -53,7 +53,22 @@ Run the local tests with:
 python -m pytest -q
 ```
 
+The 14 November 2026 snapshot was checked in a temporary local environment:
+282 tests passed and one global manifest-contract test failed at archived
+scorer-only NCM-150 (`wandb.entry_role=no_new_run_scorer_only`). That global
+test stops at its first incompatible manifest; it is not an exhaustive pass
+over the remaining historical schemas. The historical manifest, validator and
+test are preserved. Python/JSON/Slurm syntax and credential-pattern checks
+passed. See the exact scope and limitations in
+[the snapshot receipt](campaign-status/git_publication_20261114.json).
+
 ## Scientific launch sequence
+
+Enforce [NO_MEG_LEAK_POLICY.md](NO_MEG_LEAK_POLICY.md): all fitted ancestors,
+canonical recording identities, raw-window overlap, cached derivatives and
+training-only normalization. Unknown local provenance blocks launch. Bind audit
+receipts to hashes and recheck on workers. Clean direct execution additionally
+calls `scripts/validate_no_meg_leak.py`. Capacity stages restart independently.
 
 1. Read `PROJECT_NCM_EXPERIMENT_HARNESS.md` in full.
 2. Register the scientific run before launch.

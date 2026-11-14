@@ -1,0 +1,29 @@
+{
+  "observed_at_utc": "2026-11-08T00:02:51.902984+00:00",
+  "jobs": {
+    "9296471": {
+      "state": "FAILED",
+      "exit_code": "1:0"
+    },
+    "9296472": {
+      "state": "COMPLETED",
+      "exit_code": "0:0"
+    }
+  },
+  "experiments": {
+    "NCM-227": {
+      "status": "NO_COMPLETE_RESULT_YET"
+    },
+    "NCM-228": {
+      "status": "NO_COMPLETE_RESULT_YET"
+    }
+  },
+  "final_test_opened": false,
+  "gates": {
+    "TRAIN_ONLY_REPLAY_PASSED.json": false,
+    "NATIVE_GREEDY_PASSED.json": false,
+    "ORIGINAL12_REPLAY_PASSED.json": false,
+    "COMPLETED.json": false
+  },
+  "comparison_exists": false
+}

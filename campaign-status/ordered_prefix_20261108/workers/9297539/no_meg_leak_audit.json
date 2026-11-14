@@ -1,0 +1,21 @@
+{
+  "status": "PASSED",
+  "experiment_id": "NCM-230",
+  "manifest_sha256": "5af6ed68eee0e6f615bd4cd0796c7453b6fcf34dfb85554e35d7aaeacee64223",
+  "train_rows": 11315,
+  "development_rows": 400,
+  "normalization_training_recordings": 105,
+  "row_group_and_canonical_recording_overlap": 0,
+  "foreign_fitted_initializers": [],
+  "public_pretraining_text_exposure": "UNKNOWN",
+  "final_test_opened": false,
+  "distinct_training_raw_paths": 105,
+  "distinct_development_raw_paths": 3,
+  "architecture": {
+    "mode": "pooled",
+    "side_width": 768
+  },
+  "cached_MEG_derivatives_loaded": [],
+  "fresh_semantic_branch": true,
+  "both_generation_branches_MEG_only": true
+}

@@ -1,0 +1,30 @@
+{
+  "family": "DIRECT",
+  "jobs": [
+    {
+      "job_id": 9329374,
+      "experiment_id": "NCM-278",
+      "end_update": 2,
+      "attempt": 1,
+      "command": [
+        "sbatch",
+        "--clusters=htc",
+        "--hold",
+        "--parsable",
+        "--job-name=PNT_DIRECT_s82_smoke_2_a1",
+        "--time=00:45:00",
+        "--export=ALL,PNT_MANIFEST=experiment-manifests/NCM-278.json,PNT_END=2",
+        "submit-jobs/principled_model.sbatch"
+      ],
+      "released": true,
+      "global_GPU_jobs_held": [
+        "9329370",
+        "9329368",
+        "9329374"
+      ],
+      "controller_job_id": 9329375
+    }
+  ],
+  "events": [],
+  "status": "SCHEDULED"
+}

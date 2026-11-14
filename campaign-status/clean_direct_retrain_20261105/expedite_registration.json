@@ -1,0 +1,33 @@
+{
+  "registered_at_utc": "2026-11-05T13:50:43Z",
+  "authorization": "User: ok, please expedite.",
+  "scope": "Scheduler-only acceleration of the already registered NCM-201--204 clean direct lineage.",
+  "change": {
+    "job_id": 9269562,
+    "job_name": "NCM201_clean_2_a1",
+    "old_dependency": "afterany:9265421",
+    "new_dependency": null,
+    "effect": "Start the clean-direct serial chain on the fourth available GPU lane instead of waiting for the NCM-192 full60k tail."
+  },
+  "pre_change_running_gpu_jobs": [
+    9265342,
+    9265343,
+    9224144
+  ],
+  "pre_change_running_gpu_count": 3,
+  "post_change_max_running_gpu_count": 4,
+  "campaign_gpu_cap": 4,
+  "preserved": [
+    "NCM-201 smoke2 prerequisite",
+    "NCM-202 fitted4/5000 gate and thresholds",
+    "NCM-203 independent fitted32/10000 gate and thresholds",
+    "NCM-204 independent fixed60000-update budget",
+    "fresh released-XSum initialization with no NCM-034 ancestor",
+    "all registered data, controls, seeds, objectives, retries and W&B identities",
+    "strict serial dependencies inside the NCM-201--204 chain",
+    "final-test lock"
+  ],
+  "scientific_change": false,
+  "new_scientific_job": false,
+  "final_test_opened": false
+}

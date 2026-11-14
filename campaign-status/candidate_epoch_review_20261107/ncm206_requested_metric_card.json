@@ -1,0 +1,170 @@
+{
+  "recorded_at_utc": "2026-11-07T20:13:37.069989+00:00",
+  "experiment": "NCM-206",
+  "parent": "NCM-204 at60000 updates;42 complete epochs,570 updates intoepoch43",
+  "rows": 400,
+  "source": "artifacts/NCM-206/validation400.json",
+  "conditions": {
+    "matched": {
+      "content_f1": 0.016032793595293596,
+      "all_word_f1": 0.0789689468945081,
+      "distinct_generated_words": 400,
+      "distinct_generated_content_words": 322,
+      "overlapping_content_tokens": 23,
+      "distinct_overlapping_content_words": 11,
+      "overlapping_content_words": {
+        "holmes": 10,
+        "said": 2,
+        "end": 2,
+        "see": 2,
+        "handed": 1,
+        "clear": 1,
+        "sherlock": 1,
+        "know": 1,
+        "thin": 1,
+        "way": 1,
+        "doubt": 1
+      },
+      "content_hit_rows": 23,
+      "overlapping_all_word_tokens": 305,
+      "distinct_overlapping_all_words": 36,
+      "collapse": {
+        "rows": 400,
+        "unique_outputs": 254,
+        "unique_output_fraction": 0.635,
+        "effective_modes": 137.39218481737603,
+        "top1_fraction": 0.1175,
+        "top5_fraction": 0.2775,
+        "top10_fraction": 0.32,
+        "top100_fraction": 0.615,
+        "adjacent_repeat_row_fraction": 0.0175,
+        "empty_fraction": 0.0,
+        "most_common": [
+          [
+            "It is very clear",
+            47
+          ],
+          [
+            "That is very clear",
+            27
+          ],
+          [
+            "It is very clear Holmes",
+            21
+          ],
+          [
+            "It is clear said Holmes",
+            10
+          ],
+          [
+            "It is a very strong and very can as you can see you",
+            6
+          ],
+          [
+            "There was no kind of doubt and it is to my mind",
+            4
+          ],
+          [
+            "There was no danger risk",
+            4
+          ],
+          [
+            "That is very said Holmes",
+            3
+          ],
+          [
+            "There was no danger risk.",
+            3
+          ],
+          [
+            "Holmes shrugged his eyes and deep arms upon to his knees",
+            3
+          ]
+        ]
+      }
+    },
+    "shuffled": {
+      "content_f1": 0.005989267676767677,
+      "all_word_f1": 0.06464395822438095,
+      "distinct_generated_words": 400,
+      "distinct_generated_content_words": 322,
+      "overlapping_content_tokens": 10,
+      "distinct_overlapping_content_words": 7,
+      "overlapping_content_words": {
+        "holmes": 3,
+        "see": 2,
+        "clear": 1,
+        "said": 1,
+        "opened": 1,
+        "way": 1,
+        "long": 1
+      },
+      "content_hit_rows": 9,
+      "overlapping_all_word_tokens": 260,
+      "distinct_overlapping_all_words": 35,
+      "collapse": {
+        "rows": 400,
+        "unique_outputs": 254,
+        "unique_output_fraction": 0.635,
+        "effective_modes": 137.39218481737603,
+        "top1_fraction": 0.1175,
+        "top5_fraction": 0.2775,
+        "top10_fraction": 0.32,
+        "top100_fraction": 0.615,
+        "adjacent_repeat_row_fraction": 0.0175,
+        "empty_fraction": 0.0,
+        "most_common": [
+          [
+            "It is very clear",
+            47
+          ],
+          [
+            "That is very clear",
+            27
+          ],
+          [
+            "It is very clear Holmes",
+            21
+          ],
+          [
+            "It is clear said Holmes",
+            10
+          ],
+          [
+            "It is a very strong and very can as you can see you",
+            6
+          ],
+          [
+            "There was no kind of doubt and it is to my mind",
+            4
+          ],
+          [
+            "There was no danger risk",
+            4
+          ],
+          [
+            "Holmes shrugged his eyes and deep arms upon to his knees",
+            3
+          ],
+          [
+            "There was no danger risk.",
+            3
+          ],
+          [
+            "That is very said Holmes",
+            3
+          ]
+        ]
+      }
+    }
+  },
+  "uplift_against_shuffled": {
+    "content_f1": 0.01004352591852592,
+    "all_word_f1": 0.014324988670127159,
+    "overlapping_content_tokens": 13,
+    "distinct_overlapping_content_words": 4,
+    "content_hit_rows": 14
+  },
+  "new_generations": 0,
+  "final_test_opened": false
+}

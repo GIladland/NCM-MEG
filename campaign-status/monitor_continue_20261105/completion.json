@@ -1,0 +1,18 @@
+{
+  "status": "BOUNDED_OBSERVATION_RENEWAL_RELEASED",
+  "recorded_at_utc": "2026-11-04T22:50:45.130011+00:00",
+  "jobs": [
+    9264731,
+    9264732,
+    9264733,
+    9264734,
+    9264735,
+    9264736,
+    9264737,
+    9264738
+  ],
+  "new_scientific_runs": 0,
+  "new_optimizer_updates": 0,
+  "new_gpu_jobs": 0,
+  "final_test_opened": false
+}

@@ -1,0 +1,17 @@
+{
+  "at_utc": "2026-11-13T19:05:48.018472+00:00",
+  "confirmation_opened": false,
+  "excluded_node": "htc-g010",
+  "final_test_opened": false,
+  "model_jobs_changed": [],
+  "new_GPU_jobs": 0,
+  "new_job_id": 9358788,
+  "new_scheduler_detail": "JobId=9358788 JobName=NAD_epoch30_CC10_monitor UserId=glandau(7962) GroupId=internal(1001) MCS_label=N/A Priority=0 Nice=0 Account=engs-pnpl QOS=standard JobState=PENDING Reason=JobHeldUser Dependency=(null) Requeue=1 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=01:10:00 TimeMin=N/A SubmitTime=2026-11-13T19:05:50 EligibleTime=Unknown AccrueTime=Unknown StartTime=Unknown EndTime=Unknown Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-13T19:05:50 Partition=short,interactive AllocNode:Sid=arc-login02:3637080 ReqNodeList=(null) ExcNodeList=htc-g010 NodeList=(null) NumNodes=1 NumCPUs=1 NumTasks=1 CPUs/Task=1 ReqB:S:C:T=0:0:*:* TRES=cpu=1,mem=4G,node=1,billing=1 Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=1 MinMemoryNode=4G MinTmpDiskNode=0 Features=cpu&os:redhat9&os_version:9.4&os_flavour:AlmaLinux&cpu DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) Network=(null) Command=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/epoch30_corruption_monitor.sbatch WorkDir=/data/engs-pnpl/glandau/BrainNCM StdErr=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NAD_epoch30_CC10_monitor-9358788.err StdIn=/dev/null StdOut=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NAD_epoch30_CC10_monitor-9358788.out Power= NtasksPerTRES:0",
+  "old_job_id": 9358738,
+  "old_scheduler_detail": "JobId=9358738 JobName=NAD_epoch30_CC10_monitor UserId=glandau(7962) GroupId=internal(1001) MCS_label=N/A Priority=1706 Nice=0 Account=engs-pnpl QOS=standard JobState=RUNNING Reason=None Dependency=(null) Requeue=1 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:03:32 TimeLimit=01:10:00 TimeMin=N/A SubmitTime=2026-11-13T19:01:37 EligibleTime=2026-11-13T19:01:38 AccrueTime=2026-11-13T19:01:38 StartTime=2026-11-13T19:02:15 EndTime=2026-11-13T20:12:20 Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-13T19:02:15 Partition=interactive AllocNode:Sid=arc-login02:3631495 ReqNodeList=(null) ExcNodeList=(null) NodeList=htc-g010 BatchHost=htc-g010 NumNodes=1 NumCPUs=1 NumTasks=1 CPUs/Task=1 ReqB:S:C:T=0:0:*:* TRES=cpu=1,mem=4G,node=1,billing=1 Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=1 MinMemoryNode=4G MinTmpDiskNode=0 Features=cpu&os:redhat9&os_version:9.4&os_flavour:AlmaLinux&cpu DelayBoot=00:00:00 OverSubscribe=YES Contiguous=0 Licenses=(null) Network=(null) Command=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/epoch30_corruption_monitor.sbatch WorkDir=/data/engs-pnpl/glandau/BrainNCM Comment=[ \"Department\": \"Department of Engineering Science (DF)\", \"Division\": \"MPLS\" ]  StdErr=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NAD_epoch30_CC10_monitor-9358738.err StdIn=/dev/null StdOut=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NAD_epoch30_CC10_monitor-9358738.out Power= NtasksPerTRES:0",
+  "operator_sha256": "2994f35a762ddffe5ec961bf351aeea3ee983f9585f9a8a815bdf3503200ba0c",
+  "reason": "Allocated test child on htc-g010 in uninterruptible I/O sleep; no preflight result or scientific model update.",
+  "scientific_sources_changed": false,
+  "status": "CPU_MONITOR_RELOCATED_WITH_PERSISTENT_NODE_EXCLUSION",
+  "successor_exclusion": "Export SBATCH_EXCLUDE=htc-g010 through every monitor window."
+}

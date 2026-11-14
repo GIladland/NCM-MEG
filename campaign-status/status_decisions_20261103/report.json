@@ -1,0 +1,147 @@
+{
+  "observed_at_utc": "2026-11-03T06:34:10.582390+00:00",
+  "display_timezone": "Asia/Jerusalem",
+  "population": "same400 development-exposed rows",
+  "metrics": {
+    "direct44": {
+      "f1_content": 0.015223861442396916,
+      "rows_hit": 24,
+      "rows_hit_fraction": 0.06,
+      "words_hit": 28,
+      "different_words_hit": 16,
+      "collapse_unique_outputs": 250,
+      "collapse_effective_modes": 168.187197432887,
+      "collapse_top_output_fraction": 0.0725,
+      "collapse_repetitive_rows_fraction": 0.4125,
+      "wer": 1.0893188444208852,
+      "f1_content_circular": 0.00201010101010101,
+      "f1_content_shuffled": 0.006540674603174605,
+      "margin_vs_strongest_control": -0.026125691782156304
+    },
+    "lexical30k": {
+      "f1_content": 0.015225455100455101,
+      "rows_hit": 19,
+      "rows_hit_fraction": 0.0475,
+      "words_hit": 25,
+      "different_words_hit": 14,
+      "collapse_unique_outputs": 199,
+      "collapse_effective_modes": 107.86435100254067,
+      "collapse_top_output_fraction": 0.12,
+      "collapse_repetitive_rows_fraction": 0.37,
+      "wer": 1.067585475748741,
+      "f1_content_circular": 0.009908605283605283,
+      "f1_content_shuffled": 0.003761904761904762,
+      "margin_vs_strongest_control": -0.02612409812409812
+    },
+    "ranking_control60k": {
+      "f1_content": 0.0155349580974581,
+      "rows_hit": 19,
+      "rows_hit_fraction": 0.0475,
+      "words_hit": 23,
+      "different_words_hit": 13,
+      "collapse_unique_outputs": 238,
+      "collapse_effective_modes": 148.3315087700762,
+      "collapse_top_output_fraction": 0.0725,
+      "collapse_repetitive_rows_fraction": 0.2325,
+      "wer": 1.0739464617015637,
+      "f1_content_circular": 0.005787698412698412,
+      "f1_content_shuffled": 0.006291361416361417,
+      "margin_vs_strongest_control": -0.025814595127095122
+    },
+    "lexical60k": {
+      "f1_content": 0.018283355533355538,
+      "rows_hit": 23,
+      "rows_hit_fraction": 0.0575,
+      "words_hit": 27,
+      "different_words_hit": 15,
+      "collapse_unique_outputs": 247,
+      "collapse_effective_modes": 165.77348929372815,
+      "collapse_top_output_fraction": 0.06,
+      "collapse_repetitive_rows_fraction": 0.3425,
+      "wer": 1.074476543864299,
+      "f1_content_circular": 0.006213980463980464,
+      "f1_content_shuffled": 0.005490079365079365,
+      "margin_vs_strongest_control": -0.023066197691197683
+    }
+  },
+  "sources": {
+    "direct44": {
+      "path": "/Users/gilad/Desktop/Projects/BrainNCM/artifacts/NCM-138/inputs/held_full_400_epoch_044.json",
+      "sha256": "1c002b55f8dcba9d2e759fcaaaf40c22d59b427a275c5db6c58f59fff70c68c2"
+    },
+    "lexical30k": {
+      "path": "/Users/gilad/Desktop/Projects/BrainNCM/artifacts/NCM-150/content_lexical_30k_input.json",
+      "sha256": "fec744167e53fa6c55517d67075f00b2ccb4cf242aab04f9e78fa5199b4293d6"
+    },
+    "ranking_control60k": {
+      "path": "/Users/gilad/Desktop/Projects/BrainNCM/artifacts/NCM-136/update_060000/validation400.json",
+      "sha256": "d2651184f32a4acff33af275a74d41e80d9da201d6ceb44aada91ca6ac10187d"
+    },
+    "lexical60k": {
+      "path": "/Users/gilad/Desktop/Projects/BrainNCM/artifacts/NCM-137/update_060000/validation400.json",
+      "sha256": "3ca781e26894955e0d14eb8556cdcfd92924923458e6543392fdf5b0c367fdcf"
+    }
+  },
+  "lexical60k_relative_f1_gain_vs_direct": 0.2009670215756325,
+  "lexical60k_joint_direct_challenge_passed": false,
+  "lexical60k_frozen71": {
+    "escaped_collision_without_hit": 31,
+    "hit_and_no_collision_or_repetition": 0,
+    "mean_strict_f1": 0.0,
+    "mode_collision_rows": 40,
+    "repetitive_rows": 16,
+    "rows": 71,
+    "rows_hit": 0,
+    "rows_hit_fraction": 0.0
+  },
+  "decision": [
+    "Retain both30k and60k lexical snapshots;60k is an improved shortlisted candidate, not a joint direct winner or scientific pass.",
+    "Complete the current margin, combined, decoder-connected and MOTH-content lineages under unchanged fixed budgets/gates.",
+    "The CPU padding probe completed on both models with exact state restoration. Next full scientific arm: masked temporal BatchNorm; implementation and independent gates still required before launch.",
+    "Judge interventions by actual content rescue on the frozen71 and regressions on other329; never train from their IDs."
+  ],
+  "final_test_opened": false,
+  "new_scientific_generation_for_this_report": false,
+  "examples_artifact": "artifacts/status_20261103/report.html",
+  "padding_probe": {
+    "experiment_id": "NCM-158",
+    "status": "COMPLETED_TRAINING_PADDING_DIAGNOSTIC",
+    "job_id": 9243280,
+    "manifest_sha256": "d3f4add22056589c6457a2aec670f121bd9f8e7b22209cb690870b5e49191713",
+    "result_sha256": "6d06ba6f8094fe26d404c2e44bfe12ffc25eb052354903ea940760d72cf0b4f0",
+    "summary": {
+      "content30k": {
+        "eval": {
+          "max_normalized_prediction_l2": 0.003207468194887042,
+          "min_cosine": 0.9999949336051941,
+          "max_bn_stat_difference": 0.0
+        },
+        "isolated_temporal_batchnorm_train": {
+          "max_normalized_prediction_l2": 0.6981413960456848,
+          "min_cosine": 0.7562993168830872,
+          "max_bn_stat_difference": 0.1161506175994873
+        }
+      },
+      "direct50": {
+        "eval": {
+          "max_normalized_prediction_l2": 0.0003497912548482418,
+          "min_cosine": 1.0,
+          "max_bn_stat_difference": 0.0
+        },
+        "isolated_temporal_batchnorm_train": {
+          "max_normalized_prediction_l2": 0.7301544547080994,
+          "min_cosine": 0.7334374189376831,
+          "max_bn_stat_difference": 0.11780285835266113
+        }
+      }
+    },
+    "all_state_restoration_and_replay_checks_passed": true,
+    "optimizer_updates": 0,
+    "new_text_generations": 0,
+    "new_wandb_entries": 0,
+    "final_test_opened": false,
+    "next_arm_plan": "experiment-plans/masked_temporal_normalization_v1.json",
+    "new_full_training_arm_launched": false
+  },
+  "next_full_arm_decision": "Masked temporal BatchNorm statistics in the existing Conformer frontend and convolution modules; preserve affine parameters, epsilon, momentum and valid-time attention/pooling masks. Leave pooled projection-head normalization and the decoder recipe unchanged."
+}

@@ -1,0 +1,39 @@
+{
+  "additional_complete_epochs": 18,
+  "additional_updates": 24900,
+  "authorization": "2026-11-09: user asks to keep the promising ordered768 and ordered3072 runs continuing, and says ordered768 should probably go to epoch60.",
+  "contract_sha256": "ee69eec3fadfae2f3ce58cff62c5ac53f259c60f9064217cb6b72b2a125665c2",
+  "experiment_id": "NCM-258",
+  "final_test_opened": false,
+  "manifest_sha256": "d9b6ad0e987b97472c03148bc3a4d3a8a79f63819ca3fd82ba0ce3b31e53e99e",
+  "parent_complete_epochs": 42,
+  "parent_endpoint": 60000,
+  "parent_manifest_sha256": "113916e537ecaaf1754dc0d5b53b5dc874196e0001d2705ad29d3b83216a82eb",
+  "registered_at_utc": "2026-11-09T18:03:14.495379+00:00",
+  "prelaunch_correction": {
+    "corrected_at_utc": "2026-11-09T18:07:28Z",
+    "reason": "Correct the ordered768 sbatch os_flavour feature delimiter from '=' to the accepted ':' before any job was created.",
+    "previous_manifest_sha256": "5608c0c2797960971731dd71aa6fc26aaf44ef7dbc2729ca2962460b0fdd1707",
+    "previous_registration_sha256": "927df1ab0ee9d0e088a85f3f478b466f7ac68dcfc467edea6b3df357f236a6ed",
+    "previous_sbatch_sha256": "a49c065475258150fc35c8904b0ba496a523ac5c61b9d2c4f7bad2a3b9c464c4",
+    "corrected_sbatch_sha256": "96f3a35918d12af0e2390f4bd4212093280ef9d28098b224421b3db01fe55761",
+    "failed_submission_created_jobs": 0,
+    "scientific_updates_before_correction": 0,
+    "final_test_opened": false
+  },
+  "scientific_updates_before_registration": 0,
+  "source_sha256": {
+    "scripts/ordered768_extension_support.py": "0e3b9bd882bab5abe88e5637191984c6545f22d8e214162c123b80cff0564b51",
+    "scripts/register_ordered768_extension.py": "55550a9b51827010a451fd8afaa0a4269923c164c116c879887a84c6e49d1520",
+    "scripts/run_ordered768_extension.py": "1790d350798e69f7337713fbe17bc181806b2616f26eb18eabf727d8f489aa28",
+    "scripts/run_ordered_prefix.py": "f8e9dd7c6c355c6d533bffd817bd3f815f49eb5171bacb38d6b0eddbfc7f80b7",
+    "scripts/submit_ordered768_extension.py": "0bcaa67b3a50cd59dfe46f4c0c21b8b8dce36ef36e7f3e7cc32a8691ebae9f31",
+    "scripts/submit_prefix2s_best.py": "0200d11ecb6a7eda0ff47128bc472b1d2fd97fffaa6a3dc165fac25be9972267",
+    "scripts/validate_ordered_prefix.py": "6bb7712e01989a84573049b6f257935caae142ba0132df79219feb8747abab6d",
+    "submit-jobs/ordered768_extension.sbatch": "96f3a35918d12af0e2390f4bd4212093280ef9d28098b224421b3db01fe55761",
+    "tests/test_ordered768_extension.py": "c9046a94a6849a3e41b1cd0c6199791a6802e83b7291afeeae3eb00981f4c9a6"
+  },
+  "status": "REGISTERED_BEFORE_CONTINUATION_SUBMISSION",
+  "target_complete_epochs": 60,
+  "target_update": 84900
+}

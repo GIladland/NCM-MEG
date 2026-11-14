@@ -1,0 +1,44 @@
+{
+  "experiment_id": "NCM-103",
+  "classification": "COMPLETION_ONLY_INFRASTRUCTURE_RECOVERY",
+  "authorization": "Standing user request to keep the overnight experiment chains running correctly",
+  "failed_job": 9209419,
+  "optimizer_budget_complete": true,
+  "target_update": 28300,
+  "target_epoch": 20,
+  "row_cursor": 11315,
+  "optimizer_updates_permitted": 0,
+  "checkpoint_writes_permitted": false,
+  "required_completion": "Original all-condition endpoint reload replay and original completion receipt",
+  "implementation_repair": "Restore last from the sealed held400 epoch20 artifact instead of the trainer's reset local variable; skip its redundant checkpoint rewrite; refuse optimization.",
+  "original_scientific_source_modified": false,
+  "original_manifest_modified": false,
+  "generation_implementation_modified": false,
+  "files": {
+    "manifest": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/experiment-manifests/NCM-103.json",
+      "sha256": "150cbb0059d7c794176fa11cffead59e5210c3cb09fb4f1136ce25438dc788b7"
+    },
+    "trainer": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/scripts/train_overnight_content20.py",
+      "sha256": "d7eab4565ab20a6f5cc8ced85a20a0566ef9294cf81a6318d5ff9aa750168696"
+    },
+    "completion_wrapper": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/scripts/complete_prefix20_endpoint.py",
+      "sha256": "74b260ce84156d71a127e6a7709d6cdf8d60977de5381e8eeeb4fd5a105ad7d6"
+    },
+    "checkpoint": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-103/resume.pt",
+      "sha256": "49ad839c988dc3df789365e36109749e3ff9c26eec86de72ce1d78328d536d2e"
+    },
+    "full400": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-103/held_full400_epoch_020.json",
+      "sha256": "dc1549b69790b6ccb701046de441ef04a110dfae8d986e363e8e95f8157e7c15"
+    },
+    "subset94": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-103/held_sessions11_12_94_epoch_020.json",
+      "sha256": "d97b3a30e495fcadea4302078b19e7c6dca5646989379254c7e7f9b936a9f7d1"
+    }
+  },
+  "final_test_opened": false
+}

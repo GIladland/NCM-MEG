@@ -1,0 +1,15 @@
+{
+  "classification": "SCHEDULER_ONLY_BOUNDARY_REFRESH",
+  "reason": "Fresh accounting shows content35k,40k,45k already completed. Insert at the still-pending50k boundary instead; no completed or running allocation is changed.",
+  "stale_ssh_client_terminated": 22325,
+  "training_audit_job": 9237676,
+  "protected_pending_jobs": {
+    "9226395": "afterany:9237676; held until two new smoke identities are registered",
+    "9216612": "afterok:9216611,afterany:9237676; completed45k prerequisite retained (Slurm removes satisfied edges)"
+  },
+  "future_content_pacing": "Gate4A before50k; gate4B before55k; gate32A before60k; gate32B after60k decoding, then new full segments share the released content lane.",
+  "scientific_budgets_or_recipes_modified": false,
+  "active_writers_interrupted": false,
+  "campaign_gpu_cap": 4,
+  "final_test_opened": false
+}

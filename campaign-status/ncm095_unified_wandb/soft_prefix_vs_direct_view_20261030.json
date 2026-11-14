@@ -1,0 +1,21 @@
+{
+  "experiment_id": "NCM-095",
+  "action": "Create and verify saved W&B comparison view from existing registered metric mirrors",
+  "view_name": "Content F1: temporal prefix vs direct",
+  "view_id": "ftsl0lzkr4p",
+  "panel_id": "vn676hyx8",
+  "workspace_url": "https://forge.coreweave.com/wandb/giladland-university-of-oxford/Principled_BrainNCM/workspace?nw=ftsl0lzkr4p",
+  "panel_url": "https://forge.coreweave.com/wandb/giladland-university-of-oxford/Principled_BrainNCM/workspace/panel/vn676hyx8?nw=ftsl0lzkr4p",
+  "metric": "validation400/content_match_f1",
+  "x_axis": "epoch",
+  "smoothing": "none",
+  "selected_runs": ["ncm095-temporal-soft-prefix", "ncm095-direct60k-corrected-eval"],
+  "soft_prefix_epochs_at_refresh": [1, 23],
+  "corrected_direct_epochs_at_refresh": [43, 50],
+  "archived_dropout_active_direct_selected": false,
+  "refresh_job": {"job_id": 9210787, "qos": "standard", "state": "COMPLETED", "exit_code": "0:0", "elapsed": "00:01:14"},
+  "verification": "Reloaded saved view; verified both run legends, canonical metric, epoch axis, and persisted Saved status; displayed the full-screen panel",
+  "screenshot": "/Users/gilad/Desktop/Projects/BrainNCM/artifacts/wandb_soft_prefix_vs_direct_20261030.png",
+  "scientific_training_or_generation": false,
+  "test_access": false
+}

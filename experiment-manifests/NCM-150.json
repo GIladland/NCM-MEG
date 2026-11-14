@@ -1,0 +1,81 @@
+{
+  "artifact_root": "/Users/gilad/Desktop/Projects/BrainNCM/artifacts/NCM-150",
+  "bootstrap": {
+    "draws": 20000,
+    "seed": 82,
+    "unit": "paired sentence row; descriptive historically exposed diagnostic only"
+  },
+  "completion_gate": {
+    "all_six_conditions_required": true,
+    "panels": 2,
+    "per_recording_operands": true,
+    "raw_and_rescaled_bertscore": true,
+    "rows_per_panel": 400
+  },
+  "controls": [
+    "matched",
+    "circular",
+    "shuffled",
+    "absent",
+    "mean_prediction",
+    "frequency_prior"
+  ],
+  "data_fingerprints": {
+    "groups": "6e6745315edd0c624c2d68582e3e386423c225e1b00e88adbf172c03a722af7f",
+    "targets": "0a6a45251fd8eee9218dbaed6082f49a91c27ca0004f0152da911cb060756009"
+  },
+  "experiment_id": "NCM-150",
+  "metric": {
+    "aggregation": "row-macro precision recall F1",
+    "also_report_raw": true,
+    "batch_size": 32,
+    "config_sha256": "82ba49810e6441735e696033ac2512ee09da555507b2917ac3865b202d592cc3",
+    "cpu_threads": 4,
+    "device": "cpu",
+    "idf": false,
+    "model_revision": "722cf37b1afa9454edce342e7895e588b6ff1d59",
+    "model_snapshot": "/Users/gilad/.cache/huggingface/hub/models--roberta-large/snapshots/722cf37b1afa9454edce342e7895e588b6ff1d59",
+    "model_type": "roberta-large",
+    "name": "BERTScore",
+    "num_layers": 17,
+    "rescale_with_baseline": true
+  },
+  "optimizer": null,
+  "parents": {
+    "content_lexical_30k": {
+      "epoch": null,
+      "generation_manifest_sha256": "1e2d0caf0fe29b961770f3ce73c43dbe2ad5b07832756487f7d46a9760f7048b",
+      "path": "/Users/gilad/Desktop/Projects/BrainNCM/artifacts/NCM-150/content_lexical_30k_input.json",
+      "sha256": "fec744167e53fa6c55517d67075f00b2ccb4cf242aab04f9e78fa5199b4293d6",
+      "source_path": "/private/tmp/ncm137_30k_validation400.json",
+      "update": 30000
+    },
+    "temporal_prefix_e50": {
+      "epoch": 50,
+      "generation_manifest_sha256": "12fd7b5d205098a29a4bab77ee4e7e837999443ab91579ef21de53f5bbe6e407",
+      "path": "/Users/gilad/Desktop/Projects/BrainNCM/artifacts/NCM-150/temporal_prefix_e50_input.json",
+      "sha256": "067b646c664a48e67bd02ee191ae0a46ae32158b905b266688b13352e2c62a9c",
+      "source_path": "/Users/gilad/Desktop/Projects/BrainNCM/artifacts/NCM-140/inputs/NCM-094/held_full400_epoch_050.json",
+      "update": 70750
+    }
+  },
+  "primary_metric": "Strict content F1 relative to strongest registered control remains primary; semantic/overlap diagnostics do not promote a pass.",
+  "principal_change": "Frozen scoring only; no generation, fitting, calibration or model selection.",
+  "question": "What are BERTScore, WER and literal overlap uplifts over circular/shuffle for the two highlighted candidates?",
+  "registration_date": "2026-11-02",
+  "source": {
+    "path": "/Users/gilad/Desktop/Projects/BrainNCM/scripts/score_candidate_pair_semantics.py",
+    "sha256": "238ba416b32e6648c60c03454bd30854c3853cc472685a160a0adb87992829e8"
+  },
+  "stage": "posthoc_frozen_metric_diagnostic",
+  "status": "REGISTERED",
+  "strict_definition_sha256": "576e7f52b475b7dbca1267616103ce8dbae5c74db35438628db291775ba3624c",
+  "test_lock_state": "CLOSED",
+  "text_exposure_policy": "All400 development-exposed; references are scorer-only; protected panels closed.",
+  "trainable_parameter_groups": [],
+  "user_authorization": "2026-11-02 user requests BERTScore uplift, WER and word overlap for both candidates.",
+  "wandb": {
+    "entry_role": "no_new_run_scorer_only",
+    "project": "Principled_BrainNCM"
+  }
+}

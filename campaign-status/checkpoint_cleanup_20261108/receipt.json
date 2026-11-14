@@ -1,0 +1,1216 @@
+{
+  "active_or_runnable_experiment_ids": [
+    "NCM-104",
+    "NCM-105",
+    "NCM-106",
+    "NCM-107",
+    "NCM-127",
+    "NCM-166",
+    "NCM-168",
+    "NCM-196",
+    "NCM-200",
+    "NCM-212",
+    "NCM-215",
+    "NCM-216",
+    "NCM-219",
+    "NCM-220",
+    "NCM-221",
+    "NCM-222",
+    "NCM-223",
+    "NCM-224",
+    "NCM-225",
+    "NCM-239",
+    "NCM-245"
+  ],
+  "applied": true,
+  "apply_started_at_utc": "2026-11-08T12:06:10.228632+00:00",
+  "authorization": "User2026-11-08: clean checkpoints other than useful and varsity ones.",
+  "completed_at_utc": "2026-11-08T12:11:11.318646+00:00",
+  "created_at_utc": "2026-11-08T12:00:09.022543+00:00",
+  "delete": [
+    {
+      "bytes": 701048285,
+      "device": 76,
+      "inode": 9229363975865897858,
+      "links": 1,
+      "mtime_ns": 1793556854446817143,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-024/best.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-024/best.pt"
+    },
+    {
+      "bytes": 701048285,
+      "device": 76,
+      "inode": 9229363975865937403,
+      "links": 1,
+      "mtime_ns": 1793593782684160564,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-024/last.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-024/last.pt"
+    },
+    {
+      "bytes": 797043566,
+      "device": 76,
+      "inode": 9229363975865922571,
+      "links": 1,
+      "mtime_ns": 1793593780873417279,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-024/resume.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-024/resume.pt"
+    },
+    {
+      "bytes": 701048285,
+      "device": 76,
+      "inode": 9229363980186267689,
+      "links": 1,
+      "mtime_ns": 1793595149036707295,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-028/best.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-028/best.pt"
+    },
+    {
+      "bytes": 701048285,
+      "device": 76,
+      "inode": 9229363980186272839,
+      "links": 1,
+      "mtime_ns": 1793602672424149361,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-028/last.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-028/last.pt"
+    },
+    {
+      "bytes": 1501460395,
+      "device": 76,
+      "inode": 9229363980186272832,
+      "links": 1,
+      "mtime_ns": 1793602669435073358,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-028/resume.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-028/resume.pt"
+    },
+    {
+      "bytes": 701048285,
+      "device": 76,
+      "inode": 9229363924352248012,
+      "links": 1,
+      "mtime_ns": 1793595154523085664,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-032/best.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-032/best.pt"
+    },
+    {
+      "bytes": 701048285,
+      "device": 76,
+      "inode": 9229363924308758281,
+      "links": 1,
+      "mtime_ns": 1793631637302209656,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-032/last.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-032/last.pt"
+    },
+    {
+      "bytes": 1873156344,
+      "device": 76,
+      "inode": 9229363924308758113,
+      "links": 1,
+      "mtime_ns": 1793631635814418997,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-032/resume.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-032/resume.pt"
+    },
+    {
+      "bytes": 1501446059,
+      "device": 76,
+      "inode": 9229363937232963000,
+      "links": 1,
+      "mtime_ns": 1793098715643574546,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-034/resume.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-034/resume.pt"
+    },
+    {
+      "bytes": 301942395,
+      "device": 76,
+      "inode": 9229363975865903376,
+      "links": 1,
+      "mtime_ns": 1793560899051293395,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-038/best.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-038/best.pt"
+    },
+    {
+      "bytes": 301942395,
+      "device": 76,
+      "inode": 9229363975865915783,
+      "links": 1,
+      "mtime_ns": 1793570640567773444,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-038/last.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-038/last.pt"
+    },
+    {
+      "bytes": 907655483,
+      "device": 76,
+      "inode": 9229363975865914326,
+      "links": 1,
+      "mtime_ns": 1793570639514922473,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-038/resume.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-038/resume.pt"
+    },
+    {
+      "bytes": 701048285,
+      "device": 76,
+      "inode": 9229363885698254525,
+      "links": 1,
+      "mtime_ns": 1793612386256024011,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-042/best.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-042/best.pt"
+    },
+    {
+      "bytes": 701048285,
+      "device": 76,
+      "inode": 9229363885647527214,
+      "links": 1,
+      "mtime_ns": 1793614319006910586,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-042/last.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-042/last.pt"
+    },
+    {
+      "bytes": 1501459243,
+      "device": 76,
+      "inode": 9229363885647527601,
+      "links": 1,
+      "mtime_ns": 1793614317604609878,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-042/resume.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-042/resume.pt"
+    },
+    {
+      "bytes": 701049710,
+      "device": 76,
+      "inode": 9229363894286290525,
+      "links": 1,
+      "mtime_ns": 1793190137733496194,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-050/epoch_040.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-050/epoch_040.pt"
+    },
+    {
+      "bytes": 701049710,
+      "device": 76,
+      "inode": 9229363894295466817,
+      "links": 1,
+      "mtime_ns": 1793221133495322404,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-050/epoch_050.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-050/epoch_050.pt"
+    },
+    {
+      "bytes": 1501801579,
+      "device": 76,
+      "inode": 9229363894294790458,
+      "links": 1,
+      "mtime_ns": 1793221142261083723,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-050/resume.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-050/resume.pt"
+    },
+    {
+      "bytes": 1283374916,
+      "device": 76,
+      "inode": 9229363911462536035,
+      "links": 1,
+      "mtime_ns": 1793282927332722048,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-055/resume.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-055/resume.pt"
+    },
+    {
+      "bytes": 1277192484,
+      "device": 76,
+      "inode": 9229363902848942466,
+      "links": 1,
+      "mtime_ns": 1793313459991636568,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-087/resume.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-087/resume.pt"
+    },
+    {
+      "bytes": 1277194276,
+      "device": 76,
+      "inode": 9229363911429304074,
+      "links": 1,
+      "mtime_ns": 1793386512063519366,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-088/resume.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-088/resume.pt"
+    },
+    {
+      "bytes": 1162287420,
+      "device": 76,
+      "inode": 9229363911429280636,
+      "links": 1,
+      "mtime_ns": 1793386416651425507,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-094/resume.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-094/resume.pt"
+    },
+    {
+      "bytes": 1277193572,
+      "device": 76,
+      "inode": 9229363911467968759,
+      "links": 1,
+      "mtime_ns": 1793453164864872457,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-099/resume.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-099/resume.pt"
+    },
+    {
+      "bytes": 1277193700,
+      "device": 76,
+      "inode": 9229363911472639271,
+      "links": 1,
+      "mtime_ns": 1793592585508912904,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-103/resume.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-103/resume.pt"
+    },
+    {
+      "bytes": 728662096,
+      "device": 76,
+      "inode": 9229363911467948427,
+      "links": 1,
+      "mtime_ns": 1793425834261420556,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-118/last.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-118/last.pt"
+    },
+    {
+      "bytes": 1283122572,
+      "device": 76,
+      "inode": 9229363911467947478,
+      "links": 1,
+      "mtime_ns": 1793425816722869901,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-118/resume.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-118/resume.pt"
+    },
+    {
+      "bytes": 735546571,
+      "device": 76,
+      "inode": 9229363937204252950,
+      "links": 1,
+      "mtime_ns": 1793680116014661194,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-124/last.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-124/last.pt"
+    },
+    {
+      "bytes": 1303956363,
+      "device": 76,
+      "inode": 9229363937225876366,
+      "links": 1,
+      "mtime_ns": 1793679374665654249,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-124/resume.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-124/resume.pt"
+    },
+    {
+      "bytes": 1277195428,
+      "device": 76,
+      "inode": 9229363911462433879,
+      "links": 1,
+      "mtime_ns": 1793563921111221802,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-126/resume.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-126/resume.pt"
+    },
+    {
+      "bytes": 735546571,
+      "device": 76,
+      "inode": 9229363894293326991,
+      "links": 1,
+      "mtime_ns": 1793783703717253365,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-131/last.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-131/last.pt"
+    },
+    {
+      "bytes": 1290232017,
+      "device": 76,
+      "inode": 9229363894264229794,
+      "links": 1,
+      "mtime_ns": 1793783076039172450,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-131/resume.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-131/resume.pt"
+    },
+    {
+      "bytes": 735546571,
+      "device": 76,
+      "inode": 9229363902870359000,
+      "links": 1,
+      "mtime_ns": 1793996358971923780,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-135/last.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-135/last.pt"
+    },
+    {
+      "bytes": 1303954571,
+      "device": 76,
+      "inode": 9229363902868000432,
+      "links": 1,
+      "mtime_ns": 1793995434809182562,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-135/resume.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-135/resume.pt"
+    },
+    {
+      "bytes": 735546571,
+      "device": 76,
+      "inode": 9229363911476134983,
+      "links": 1,
+      "mtime_ns": 1793745986354684973,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-160/last.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-160/last.pt"
+    },
+    {
+      "bytes": 1304050507,
+      "device": 76,
+      "inode": 9229363911477185868,
+      "links": 2,
+      "mtime_ns": 1793745307500470968,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-160/resume.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-160/resume.pt"
+    },
+    {
+      "bytes": 1303623371,
+      "device": 76,
+      "inode": 9229363911440491769,
+      "links": 1,
+      "mtime_ns": 1793838366902393029,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-189/resume.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-189/resume.pt"
+    },
+    {
+      "bytes": 1303623883,
+      "device": 76,
+      "inode": 9229363945816963641,
+      "links": 1,
+      "mtime_ns": 1793902313589729479,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-190/resume.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-190/resume.pt"
+    },
+    {
+      "bytes": 735546635,
+      "device": 76,
+      "inode": 9229363911430950844,
+      "links": 1,
+      "mtime_ns": 1794026234921499351,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-191/last.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-191/last.pt"
+    },
+    {
+      "bytes": 1303624331,
+      "device": 76,
+      "inode": 9229363911430950485,
+      "links": 1,
+      "mtime_ns": 1794026192853784087,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-191/resume.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-191/resume.pt"
+    },
+    {
+      "bytes": 735546635,
+      "device": 76,
+      "inode": 9229363911413046480,
+      "links": 1,
+      "mtime_ns": 1794092569628478131,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-192/last.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-192/last.pt"
+    },
+    {
+      "bytes": 1325686467,
+      "device": 76,
+      "inode": 9229363975894525528,
+      "links": 1,
+      "mtime_ns": 1793851624547411973,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-193/resume.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-193/resume.pt"
+    },
+    {
+      "bytes": 1325686979,
+      "device": 76,
+      "inode": 9229363911444394508,
+      "links": 1,
+      "mtime_ns": 1793910868004879277,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-194/resume.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-194/resume.pt"
+    },
+    {
+      "bytes": 742953409,
+      "device": 76,
+      "inode": 9229363911390573111,
+      "links": 1,
+      "mtime_ns": 1794032550325002772,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-195/last.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-195/last.pt"
+    },
+    {
+      "bytes": 1325687427,
+      "device": 76,
+      "inode": 9229363911390580931,
+      "links": 1,
+      "mtime_ns": 1794032510958039620,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-195/resume.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-195/resume.pt"
+    },
+    {
+      "bytes": 1325686467,
+      "device": 76,
+      "inode": 9229363911474961662,
+      "links": 1,
+      "mtime_ns": 1793856741574965923,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-197/resume.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-197/resume.pt"
+    },
+    {
+      "bytes": 1325686979,
+      "device": 76,
+      "inode": 9229363911475257799,
+      "links": 1,
+      "mtime_ns": 1793946197454694907,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-198/resume.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-198/resume.pt"
+    },
+    {
+      "bytes": 742953409,
+      "device": 76,
+      "inode": 9229363911413056041,
+      "links": 1,
+      "mtime_ns": 1794094742116407005,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-199/last.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-199/last.pt"
+    },
+    {
+      "bytes": 1325687363,
+      "device": 76,
+      "inode": 9229363911413056033,
+      "links": 1,
+      "mtime_ns": 1794094708103693021,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-199/resume.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-199/resume.pt"
+    },
+    {
+      "bytes": 1289903121,
+      "device": 76,
+      "inode": 9229363911472192568,
+      "links": 1,
+      "mtime_ns": 1793890200520727988,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-201/resume.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-201/resume.pt"
+    },
+    {
+      "bytes": 1289903633,
+      "device": 76,
+      "inode": 9229363885643425011,
+      "links": 1,
+      "mtime_ns": 1793923408168665028,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-202/resume.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-202/resume.pt"
+    },
+    {
+      "bytes": 1289903569,
+      "device": 76,
+      "inode": 9229363911444438811,
+      "links": 2,
+      "mtime_ns": 1793941606426320970,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-203/resume.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-203/resume.pt"
+    },
+    {
+      "bytes": 735546571,
+      "device": 76,
+      "inode": 9229363911429579793,
+      "links": 1,
+      "mtime_ns": 1794020942916739384,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-204/last.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-204/last.pt"
+    },
+    {
+      "bytes": 735546571,
+      "device": 76,
+      "inode": 9229363911432249273,
+      "links": 1,
+      "mtime_ns": 1794047769999615776,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-205/last.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-205/last.pt"
+    },
+    {
+      "bytes": 1325686467,
+      "device": 76,
+      "inode": 9229363911460281806,
+      "links": 1,
+      "mtime_ns": 1794052757735632132,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-209/resume.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-209/resume.pt"
+    },
+    {
+      "bytes": 1325686851,
+      "device": 76,
+      "inode": 9229363911429574275,
+      "links": 1,
+      "mtime_ns": 1794056764054170012,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-210/resume.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-210/resume.pt"
+    },
+    {
+      "bytes": 1325687299,
+      "device": 76,
+      "inode": 9229363911413056189,
+      "links": 1,
+      "mtime_ns": 1794094908889441997,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-211/resume.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-211/resume.pt"
+    },
+    {
+      "bytes": 1325686467,
+      "device": 76,
+      "inode": 9229363911460291257,
+      "links": 1,
+      "mtime_ns": 1794052929056843574,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-213/resume.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-213/resume.pt"
+    },
+    {
+      "bytes": 1325686851,
+      "device": 76,
+      "inode": 9229363911373051353,
+      "links": 1,
+      "mtime_ns": 1794062579688990450,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-214/resume.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-214/resume.pt"
+    },
+    {
+      "bytes": 1325686467,
+      "device": 76,
+      "inode": 9229363911460266961,
+      "links": 1,
+      "mtime_ns": 1794053055518769939,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-217/resume.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-217/resume.pt"
+    },
+    {
+      "bytes": 1325686851,
+      "device": 76,
+      "inode": 9229363911424808323,
+      "links": 1,
+      "mtime_ns": 1794068796125232416,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-218/resume.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-218/resume.pt"
+    },
+    {
+      "bytes": 735546571,
+      "device": 76,
+      "inode": 9229363971599324010,
+      "links": 1,
+      "mtime_ns": 1794094078844704599,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-226/last.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-226/last.pt"
+    },
+    {
+      "bytes": 1346220783,
+      "device": 76,
+      "inode": 9229363915741786311,
+      "links": 1,
+      "mtime_ns": 1794103056300358949,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-230/resume.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-230/resume.pt"
+    },
+    {
+      "bytes": 1346221231,
+      "device": 76,
+      "inode": 9229363881359886194,
+      "links": 1,
+      "mtime_ns": 1794135919483558677,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-231/resume.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-231/resume.pt"
+    },
+    {
+      "bytes": 1346220783,
+      "device": 76,
+      "inode": 9229363954379398939,
+      "links": 1,
+      "mtime_ns": 1794113580888213233,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-234/resume.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-234/resume.pt"
+    },
+    {
+      "bytes": 1346221231,
+      "device": 76,
+      "inode": 9229363975894735307,
+      "links": 1,
+      "mtime_ns": 1794135691513986422,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-235/resume.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-235/resume.pt"
+    },
+    {
+      "bytes": 1473650415,
+      "device": 76,
+      "inode": 9229363915714468699,
+      "links": 1,
+      "mtime_ns": 1794120644003322245,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-238/resume.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "NCM-238/resume.pt"
+    },
+    {
+      "bytes": 1180,
+      "device": 76,
+      "inode": 9229363911476619708,
+      "links": 1,
+      "mtime_ns": 1793689655990420404,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/capacity_checkpoint_cadence_setup/NCM-143_9241046/checkpoint_cadence_io_probe.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "capacity_checkpoint_cadence_setup/NCM-143_9241046/checkpoint_cadence_io_probe.pt"
+    },
+    {
+      "bytes": 1180,
+      "device": 76,
+      "inode": 9229363911476624966,
+      "links": 1,
+      "mtime_ns": 1793694091743281985,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/capacity_checkpoint_cadence_setup/NCM-144_9241048/checkpoint_cadence_io_probe.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "capacity_checkpoint_cadence_setup/NCM-144_9241048/checkpoint_cadence_io_probe.pt"
+    },
+    {
+      "bytes": 1180,
+      "device": 76,
+      "inode": 9229363911475230823,
+      "links": 1,
+      "mtime_ns": 1793682191951908028,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/capacity_checkpoint_cadence_setup/NCM-147_9241047/checkpoint_cadence_io_probe.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "capacity_checkpoint_cadence_setup/NCM-147_9241047/checkpoint_cadence_io_probe.pt"
+    },
+    {
+      "bytes": 1180,
+      "device": 76,
+      "inode": 9229363911468705235,
+      "links": 1,
+      "mtime_ns": 1793706182602487635,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/capacity_checkpoint_cadence_setup/NCM-148_9241049/checkpoint_cadence_io_probe.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "capacity_checkpoint_cadence_setup/NCM-148_9241049/checkpoint_cadence_io_probe.pt"
+    },
+    {
+      "bytes": 1180,
+      "device": 76,
+      "inode": 9229363911476625352,
+      "links": 1,
+      "mtime_ns": 1793691367633316719,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/capacity_checkpoint_cadence_setup/NCM-152_9241050/checkpoint_cadence_io_probe.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "capacity_checkpoint_cadence_setup/NCM-152_9241050/checkpoint_cadence_io_probe.pt"
+    },
+    {
+      "bytes": 1180,
+      "device": 76,
+      "inode": 9229363911468691427,
+      "links": 1,
+      "mtime_ns": 1793697516759838781,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/capacity_checkpoint_cadence_setup/NCM-153_9241051/checkpoint_cadence_io_probe.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "capacity_checkpoint_cadence_setup/NCM-153_9241051/checkpoint_cadence_io_probe.pt"
+    },
+    {
+      "bytes": 1180,
+      "device": 76,
+      "inode": 9229363911475230502,
+      "links": 1,
+      "mtime_ns": 1793698177744667731,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/day_lexical_bn_setup/NCM-164_9243376/io_probe.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "day_lexical_bn_setup/NCM-164_9243376/io_probe.pt"
+    },
+    {
+      "bytes": 1180,
+      "device": 76,
+      "inode": 9229363980149355749,
+      "links": 1,
+      "mtime_ns": 1793718231366124435,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/day_lexical_bn_setup/NCM-165_9243380/io_probe.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "day_lexical_bn_setup/NCM-165_9243380/io_probe.pt"
+    },
+    {
+      "bytes": 1304003339,
+      "device": 76,
+      "inode": 9229363911475232121,
+      "links": 1,
+      "mtime_ns": 1793716247766487075,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/lexical_bn_day_20261103_extension/update_070000/parent.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "lexical_bn_day_20261103_extension/update_070000/parent.pt"
+    },
+    {
+      "bytes": 1304050507,
+      "device": 76,
+      "inode": 9229363911477185868,
+      "links": 2,
+      "mtime_ns": 1793745307500470968,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/lexical_bn_day_20261103_extension/update_080000/parent.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "lexical_bn_day_20261103_extension/update_080000/parent.pt"
+    },
+    {
+      "bytes": 1303809227,
+      "device": 76,
+      "inode": 9229363911474090017,
+      "links": 1,
+      "mtime_ns": 1793828747190078135,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/lexical_bn_day_20261103_masked/update_030000/parent.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "lexical_bn_day_20261103_masked/update_030000/parent.pt"
+    },
+    {
+      "bytes": 1303811915,
+      "device": 76,
+      "inode": 9229363907128808772,
+      "links": 1,
+      "mtime_ns": 1793602385332971363,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/meg_lexical_rerank_v1/update_030000/parent.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "meg_lexical_rerank_v1/update_030000/parent.pt"
+    },
+    {
+      "bytes": 1303956363,
+      "device": 76,
+      "inode": 9229363963003896437,
+      "links": 1,
+      "mtime_ns": 1793680210627180748,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/meg_lexical_rerank_v1/update_060000/parent.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "meg_lexical_rerank_v1/update_060000/parent.pt"
+    },
+    {
+      "bytes": 1303793099,
+      "device": 76,
+      "inode": 9229363971550696405,
+      "links": 1,
+      "mtime_ns": 1793742304580103866,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/moth_content_v1/update_030000/parent.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "moth_content_v1/update_030000/parent.pt"
+    },
+    {
+      "bytes": 1303921803,
+      "device": 76,
+      "inode": 9229363911416047732,
+      "links": 1,
+      "mtime_ns": 1793775162201388495,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/moth_content_v1/update_060000/parent.pt",
+      "reason": "Not varsity/useful, not an active/runnable queued experiment, and not an active parent. Scientific manifests/results/generations remain; only model-weight bytes are removed.",
+      "relative": "moth_content_v1/update_060000/parent.pt"
+    }
+  ],
+  "delete_path_bytes": 82350230145,
+  "deleted": [
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-024/best.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-024/last.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-024/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-028/best.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-028/last.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-028/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-032/best.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-032/last.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-032/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-034/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-038/best.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-038/last.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-038/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-042/best.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-042/last.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-042/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-050/epoch_040.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-050/epoch_050.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-050/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-055/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-087/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-088/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-094/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-099/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-103/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-118/last.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-118/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-124/last.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-124/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-126/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-131/last.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-131/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-135/last.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-135/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-160/last.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-160/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-189/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-190/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-191/last.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-191/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-192/last.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-193/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-194/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-195/last.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-195/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-197/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-198/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-199/last.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-199/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-201/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-202/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-203/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-204/last.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-205/last.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-209/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-210/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-211/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-213/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-214/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-217/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-218/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-226/last.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-230/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-231/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-234/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-235/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-238/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/capacity_checkpoint_cadence_setup/NCM-143_9241046/checkpoint_cadence_io_probe.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/capacity_checkpoint_cadence_setup/NCM-144_9241048/checkpoint_cadence_io_probe.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/capacity_checkpoint_cadence_setup/NCM-147_9241047/checkpoint_cadence_io_probe.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/capacity_checkpoint_cadence_setup/NCM-148_9241049/checkpoint_cadence_io_probe.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/capacity_checkpoint_cadence_setup/NCM-152_9241050/checkpoint_cadence_io_probe.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/capacity_checkpoint_cadence_setup/NCM-153_9241051/checkpoint_cadence_io_probe.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/day_lexical_bn_setup/NCM-164_9243376/io_probe.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/day_lexical_bn_setup/NCM-165_9243380/io_probe.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/lexical_bn_day_20261103_extension/update_070000/parent.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/lexical_bn_day_20261103_extension/update_080000/parent.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/lexical_bn_day_20261103_masked/update_030000/parent.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/meg_lexical_rerank_v1/update_030000/parent.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/meg_lexical_rerank_v1/update_060000/parent.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/moth_content_v1/update_030000/parent.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/moth_content_v1/update_060000/parent.pt"
+  ],
+  "dependency_never_satisfied_jobs_not_treated_as_useful": [
+    {
+      "experiment_id": "NCM-011",
+      "job_id": "9185442",
+      "name": "ncm011_full_pipe",
+      "reason": "(DependencyNeverSatisfied)"
+    }
+  ],
+  "df_after": "Filesystem                    Size  Used Avail Use% Mounted on\n10.137.13.21:/Bulk/engs-pnpl   15T   15T   82G 100% /data/engs-pnpl\n",
+  "expected_reclaimed_bytes_accounting_for_hardlinks": 79756276069,
+  "explicit_keep_policy": {
+    "artifacts/NCM-192/resume.pt": "varsity NCM-192 retained available endpoint state",
+    "artifacts/NCM-204/resume.pt": "exact NCM-206 varsity parent at update 60000",
+    "artifacts/NCM-205/resume.pt": "varsity NCM-205 retained continuation endpoint",
+    "artifacts/NCM-226/resume.pt": "retained useful epoch-80 extension endpoint",
+    "artifacts/t5-small/model.safetensors": "retained external text-model asset, not a BrainNCM run checkpoint",
+    "artifacts/xsum/generator.pt": "released XSum generator initialization",
+    "artifacts/xsum/tokenizer.pt": "released matching XSum VQ/tokenizer initialization"
+  },
+  "free_bytes_after": 87629824000,
+  "free_bytes_before": 7563706368,
+  "immutable_preserve_paths": [
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-034/epoch_020.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-069/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-192/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-204/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-205/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-226/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/t5-small/model.safetensors",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/temporal_xattn_parent_v1/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/xsum/generator.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/xsum/tokenizer.pt"
+  ],
+  "immutable_preserve_sha256_after": {
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-034/epoch_020.pt": "909f2301b4b93c68fa0126fda3af6f1d3648a9a90ba71bed9e4ea58e26abd820",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-069/resume.pt": "c02fbd4ff23c7d27ef12a2dc8b1855f9606e0a665619dc347131b619b682f4b5",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-192/resume.pt": "34840c04bf752faaea77b00c561c61537980befdad1efcd7b302ef93eeb31cbd",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-204/resume.pt": "349276080be6640cb761746a41ee836b5c7bec46a2e820bd1fd23267477c5a72",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-205/resume.pt": "5c6196889d2bbbc54510ef8712f2bface0d46c749bb0ac09c0e63a58783af734",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-226/resume.pt": "96fc575fba1aaa9c95cbacaa81c47bb92eaad5b7ad84c440968f9fb4fea1bbd3",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/t5-small/model.safetensors": "bd944e5f1b3ad9b70dd9d00010a517059e19265671076b8b0a4a58d9491842bc",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/temporal_xattn_parent_v1/resume.pt": "7b778f6eca7e16c4cde7f19779238241538aa2c4370e1b9e634bf5e5359febac",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/xsum/generator.pt": "f152f390253de886e46303654f01b9e7a2586e609ba3d6b5e86d5969903b1fd4",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/xsum/tokenizer.pt": "1f806ddaf8e023d1933e95efeabcaaf99f795576c0a05045f1a0f9389ab34fa7"
+  },
+  "immutable_preserve_sha256_before": {
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-034/epoch_020.pt": "909f2301b4b93c68fa0126fda3af6f1d3648a9a90ba71bed9e4ea58e26abd820",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-069/resume.pt": "c02fbd4ff23c7d27ef12a2dc8b1855f9606e0a665619dc347131b619b682f4b5",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-192/resume.pt": "34840c04bf752faaea77b00c561c61537980befdad1efcd7b302ef93eeb31cbd",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-204/resume.pt": "349276080be6640cb761746a41ee836b5c7bec46a2e820bd1fd23267477c5a72",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-205/resume.pt": "5c6196889d2bbbc54510ef8712f2bface0d46c749bb0ac09c0e63a58783af734",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-226/resume.pt": "96fc575fba1aaa9c95cbacaa81c47bb92eaad5b7ad84c440968f9fb4fea1bbd3",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/t5-small/model.safetensors": "bd944e5f1b3ad9b70dd9d00010a517059e19265671076b8b0a4a58d9491842bc",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/temporal_xattn_parent_v1/resume.pt": "7b778f6eca7e16c4cde7f19779238241538aa2c4370e1b9e634bf5e5359febac",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/xsum/generator.pt": "f152f390253de886e46303654f01b9e7a2586e609ba3d6b5e86d5969903b1fd4",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/xsum/tokenizer.pt": "1f806ddaf8e023d1933e95efeabcaaf99f795576c0a05045f1a0f9389ab34fa7"
+  },
+  "policy": "Delete only exact inventoried checkpoint/model-weight files under BrainNCM/artifacts. Preserve selected reusable states, released model assets, every active/runnable job's own state and every checkpoint input named by its manifest. Preserve all nonweight artifacts, registrations, controls, failures, generations, metrics, data and adjacent projects.",
+  "preserve": [
+    {
+      "bytes": 701049710,
+      "device": 76,
+      "inode": 9229363937232962630,
+      "links": 1,
+      "mtime_ns": 1793098703620765360,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-034/epoch_020.pt",
+      "reasons": [
+        "parent/input of active or runnable queued NCM-104",
+        "parent/input of active or runnable queued NCM-105",
+        "parent/input of active or runnable queued NCM-106",
+        "parent/input of active or runnable queued NCM-107",
+        "parent/input of active or runnable queued NCM-127",
+        "parent/input of active or runnable queued NCM-166",
+        "parent/input of active or runnable queued NCM-168"
+      ],
+      "relative": "NCM-034/epoch_020.pt"
+    },
+    {
+      "bytes": 1283395332,
+      "device": 76,
+      "inode": 9229363932928023043,
+      "links": 1,
+      "mtime_ns": 1793299663782228272,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-069/resume.pt",
+      "reasons": [
+        "parent/input of active or runnable queued NCM-127"
+      ],
+      "relative": "NCM-069/resume.pt"
+    },
+    {
+      "bytes": 1303926667,
+      "device": 76,
+      "inode": 9229363911429564947,
+      "links": 1,
+      "mtime_ns": 1794014696042217311,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-166/resume.pt",
+      "reasons": [
+        "checkpoint belongs to active or runnable queued NCM-166"
+      ],
+      "relative": "NCM-166/resume.pt"
+    },
+    {
+      "bytes": 1303956747,
+      "device": 76,
+      "inode": 9229363911413054418,
+      "links": 1,
+      "mtime_ns": 1794091990568944263,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-192/resume.pt",
+      "reasons": [
+        "varsity NCM-192 retained available endpoint state"
+      ],
+      "relative": "NCM-192/resume.pt"
+    },
+    {
+      "bytes": 1325859971,
+      "device": 76,
+      "inode": 9229363894266683107,
+      "links": 1,
+      "mtime_ns": 1794139111441037536,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-196/resume.pt",
+      "reasons": [
+        "checkpoint belongs to active or runnable queued NCM-196",
+        "parent/input of active or runnable queued NCM-224"
+      ],
+      "relative": "NCM-196/resume.pt"
+    },
+    {
+      "bytes": 1325823811,
+      "device": 76,
+      "inode": 9229363967308601157,
+      "links": 1,
+      "mtime_ns": 1794131869148217223,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-200/resume.pt",
+      "reasons": [
+        "checkpoint belongs to active or runnable queued NCM-200",
+        "parent/input of active or runnable queued NCM-225"
+      ],
+      "relative": "NCM-200/resume.pt"
+    },
+    {
+      "bytes": 1290238929,
+      "device": 76,
+      "inode": 9229363911429574055,
+      "links": 1,
+      "mtime_ns": 1794020344912688847,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-204/resume.pt",
+      "reasons": [
+        "exact NCM-206 varsity parent at update 60000"
+      ],
+      "relative": "NCM-204/resume.pt"
+    },
+    {
+      "bytes": 1290330961,
+      "device": 76,
+      "inode": 9229363911438381588,
+      "links": 1,
+      "mtime_ns": 1794047179303671372,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-205/resume.pt",
+      "reasons": [
+        "varsity NCM-205 retained continuation endpoint"
+      ],
+      "relative": "NCM-205/resume.pt"
+    },
+    {
+      "bytes": 1325687043,
+      "device": 76,
+      "inode": 9229363941514390156,
+      "links": 1,
+      "mtime_ns": 1794137679715522950,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-215/resume.pt",
+      "reasons": [
+        "checkpoint belongs to active or runnable queued NCM-215"
+      ],
+      "relative": "NCM-215/resume.pt"
+    },
+    {
+      "bytes": 1290468945,
+      "device": 76,
+      "inode": 9229363971599318861,
+      "links": 1,
+      "mtime_ns": 1794093456836167529,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-226/resume.pt",
+      "reasons": [
+        "retained useful epoch-80 extension endpoint"
+      ],
+      "relative": "NCM-226/resume.pt"
+    },
+    {
+      "bytes": 1473650671,
+      "device": 76,
+      "inode": 9229363975894744008,
+      "links": 1,
+      "mtime_ns": 1794139155031871454,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-239/resume.pt",
+      "reasons": [
+        "checkpoint belongs to active or runnable queued NCM-239"
+      ],
+      "relative": "NCM-239/resume.pt"
+    },
+    {
+      "bytes": 242043056,
+      "device": 76,
+      "inode": 9229363911422560215,
+      "links": 1,
+      "mtime_ns": 1793076435229954025,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/t5-small/model.safetensors",
+      "reasons": [
+        "retained external text-model asset, not a BrainNCM run checkpoint"
+      ],
+      "relative": "t5-small/model.safetensors"
+    },
+    {
+      "bytes": 1283094916,
+      "device": 76,
+      "inode": 9229363902861629539,
+      "links": 1,
+      "mtime_ns": 1793210446802695037,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/temporal_xattn_parent_v1/resume.pt",
+      "reasons": [
+        "parent/input of active or runnable queued NCM-104",
+        "parent/input of active or runnable queued NCM-105",
+        "parent/input of active or runnable queued NCM-106",
+        "parent/input of active or runnable queued NCM-107"
+      ],
+      "relative": "temporal_xattn_parent_v1/resume.pt"
+    },
+    {
+      "bytes": 354355211,
+      "device": 76,
+      "inode": 9229363911429293807,
+      "links": 1,
+      "mtime_ns": 1792907837340250697,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/xsum/generator.pt",
+      "reasons": [
+        "parent/input of active or runnable queued NCM-196",
+        "parent/input of active or runnable queued NCM-200",
+        "parent/input of active or runnable queued NCM-212",
+        "parent/input of active or runnable queued NCM-215",
+        "parent/input of active or runnable queued NCM-216",
+        "parent/input of active or runnable queued NCM-219",
+        "parent/input of active or runnable queued NCM-220",
+        "parent/input of active or runnable queued NCM-221",
+        "parent/input of active or runnable queued NCM-222",
+        "parent/input of active or runnable queued NCM-223",
+        "parent/input of active or runnable queued NCM-224",
+        "parent/input of active or runnable queued NCM-225",
+        "parent/input of active or runnable queued NCM-239"
+      ],
+      "relative": "xsum/generator.pt"
+    },
+    {
+      "bytes": 299626079,
+      "device": 76,
+      "inode": 9229363911429283832,
+      "links": 1,
+      "mtime_ns": 1792907818703085022,
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/xsum/tokenizer.pt",
+      "reasons": [
+        "parent/input of active or runnable queued NCM-196",
+        "parent/input of active or runnable queued NCM-200",
+        "parent/input of active or runnable queued NCM-212",
+        "parent/input of active or runnable queued NCM-215",
+        "parent/input of active or runnable queued NCM-216",
+        "parent/input of active or runnable queued NCM-219",
+        "parent/input of active or runnable queued NCM-220",
+        "parent/input of active or runnable queued NCM-221",
+        "parent/input of active or runnable queued NCM-222",
+        "parent/input of active or runnable queued NCM-223",
+        "parent/input of active or runnable queued NCM-224",
+        "parent/input of active or runnable queued NCM-225",
+        "parent/input of active or runnable queued NCM-239"
+      ],
+      "relative": "xsum/tokenizer.pt"
+    }
+  ],
+  "queue": "9185442|PENDING|ncm011_full_pipe|(DependencyNeverSatisfied)\n9177673|PENDING|pbd056_textelf|(DependencyNeverSatisfied)\n9177581|PENDING|pbd055_report|(Dependency)\n9177580_[0-2]|PENDING|pbd055_eval|(DependencyNeverSatisfied)\n9297549|RUNNING|NCM239_ordered_5000_a1|htc-g011\n9291404|RUNNING|NCM196_clean_30000_primary|htc-g011\n9294302|RUNNING|NCM215_day_10000_retry|htc-g011\n9243401|PENDING|NCM168_rank60000|(Dependency)\n9243399|PENDING|NCM166_60000|(Dependency)\n9209426|PENDING|NCM107_suffix10_only_e20|(Dependency)\n9209425|PENDING|NCM107_suffix10_only_e15|(Dependency)\n9209424|PENDING|NCM107_suffix10_only_e10|(Dependency)\n9209423|PENDING|NCM107_suffix10_only_e5|(Dependency)\n9209422|PENDING|NCM106_suffix10_only_capacity32|(Dependency)\n9209421|PENDING|NCM105_suffix10_only_capacity4|(Dependency)\n9209420|PENDING|NCM104_suffix10_only_smoke|(Dependency)\n9291502|PENDING|NCMcont_track_47|(Dependency)\n9291501|PENDING|NCMcont_track_46|(Dependency)\n9291500|PENDING|NCMcont_track_45|(Dependency)\n9291499|PENDING|NCMcont_track_44|(Dependency)\n9291498|PENDING|NCMcont_track_43|(Dependency)\n9291497|PENDING|NCMcont_track_42|(Dependency)\n9291496|PENDING|NCMcont_track_41|(Dependency)\n9291495|PENDING|NCMcont_track_40|(Dependency)\n9291494|PENDING|NCMcont_track_39|(Dependency)\n9291493|PENDING|NCMcont_track_38|(Dependency)\n9291492|PENDING|NCMcont_track_37|(Dependency)\n9226395|PENDING|NCM127_H100_parent_replay|(Dependency)\n9291491|RUNNING|NCMcont_track_36|htc-c017\n9300655|PENDING|NCM245_duration_noise|(Resources)\n9297550|PENDING|NCM239_ordered_5000_a2|(Dependency)\n9294420|PENDING|NCM225_clean_coarse_a2|(Dependency)\n9294419|PENDING|NCM225_clean_coarse_a1|(Dependency)\n9294418|PENDING|NCM224_clean_coarse_a2|(Dependency)\n9294417|PENDING|NCM224_clean_coarse_a1|(Dependency)\n9294383|PENDING|NCM223_day_60000_retry|(Dependency)\n9294382|PENDING|NCM223_day_60000_primary|(Dependency)\n9294381|PENDING|NCM222_day_60000_retry|(Dependency)\n9294380|PENDING|NCM222_day_60000_primary|(Dependency)\n9294379|PENDING|NCM221_day_60000_retry|(Dependency)\n9294378|PENDING|NCM221_day_60000_primary|(Dependency)\n9294377|PENDING|NCM220_day_60000_retry|(Dependency)\n9294376|PENDING|NCM220_day_60000_primary|(Dependency)\n9294375|PENDING|NCM216_day_60000_retry|(Dependency)\n9294374|PENDING|NCM216_day_60000_primary|(Dependency)\n9294373|PENDING|NCM212_day_60000_retry|(Dependency)\n9294372|PENDING|NCM212_day_60000_primary|(Dependency)\n9294371|PENDING|NCM220_day_55000_retry|(Dependency)\n9294370|PENDING|NCM220_day_55000_primary|(Dependency)\n9294369|PENDING|NCM216_day_55000_retry|(Dependency)\n9294368|PENDING|NCM216_day_55000_primary|(Dependency)\n9294367|PENDING|NCM212_day_55000_retry|(Dependency)\n9294366|PENDING|NCM212_day_55000_primary|(Dependency)\n9294365|PENDING|NCM220_day_50000_retry|(Dependency)\n9294364|PENDING|NCM220_day_50000_primary|(Dependency)\n9294363|PENDING|NCM216_day_50000_retry|(Dependency)\n9294362|PENDING|NCM216_day_50000_primary|(Dependency)\n9294361|PENDING|NCM212_day_50000_retry|(Dependency)\n9294360|PENDING|NCM212_day_50000_primary|(Dependency)\n9294359|PENDING|NCM220_day_45000_retry|(Dependency)\n9294358|PENDING|NCM220_day_45000_primary|(Dependency)\n9294357|PENDING|NCM216_day_45000_retry|(Dependency)\n9294356|PENDING|NCM216_day_45000_primary|(Dependency)\n9294355|PENDING|NCM212_day_45000_retry|(Dependency)\n9294354|PENDING|NCM212_day_45000_primary|(Dependency)\n9294353|PENDING|NCM220_day_40000_retry|(Dependency)\n9294352|PENDING|NCM220_day_40000_primary|(Dependency)\n9294351|PENDING|NCM216_day_40000_retry|(Dependency)\n9294350|PENDING|NCM216_day_40000_primary|(Dependency)\n9294349|PENDING|NCM212_day_40000_retry|(Dependency)\n9294348|PENDING|NCM212_day_40000_primary|(Dependency)\n9294347|PENDING|NCM220_day_35000_retry|(Dependency)\n9294346|PENDING|NCM220_day_35000_primary|(Dependency)\n9294345|PENDING|NCM216_day_35000_retry|(Dependency)\n9294344|PENDING|NCM216_day_35000_primary|(Dependency)\n9294343|PENDING|NCM212_day_35000_retry|(Dependency)\n9294342|PENDING|NCM212_day_35000_primary|(Dependency)\n9294341|PENDING|NCM220_day_30000_retry|(Dependency)\n9294340|PENDING|NCM220_day_30000_primary|(Dependency)\n9294339|PENDING|NCM216_day_30000_retry|(Dependency)\n9294338|PENDING|NCM216_day_30000_primary|(Dependency)\n9294337|PENDING|NCM212_day_30000_retry|(Dependency)\n9294336|PENDING|NCM212_day_30000_primary|(Dependency)\n9294335|PENDING|NCM220_day_25000_retry|(Dependency)\n9294334|PENDING|NCM220_day_25000_primary|(Dependency)\n9294333|PENDING|NCM216_day_25000_retry|(Dependency)\n9294332|PENDING|NCM216_day_25000_primary|(Dependency)\n9294331|PENDING|NCM212_day_25000_retry|(Dependency)\n9294330|PENDING|NCM212_day_25000_primary|(Dependency)\n9294329|PENDING|NCM220_day_20000_retry|(Dependency)\n9294328|PENDING|NCM220_day_20000_primary|(Dependency)\n9294327|PENDING|NCM216_day_20000_retry|(Dependency)\n9294326|PENDING|NCM216_day_20000_primary|(Dependency)\n9294325|PENDING|NCM212_day_20000_retry|(Dependency)\n9294324|PENDING|NCM212_day_20000_primary|(Dependency)\n9294323|PENDING|NCM220_day_15000_retry|(Dependency)\n9294321|PENDING|NCM220_day_15000_primary|(Dependency)\n9294320|PENDING|NCM216_day_15000_retry|(Dependency)\n9294319|PENDING|NCM216_day_15000_primary|(Dependency)\n9294318|PENDING|NCM212_day_15000_retry|(Dependency)\n9294317|PENDING|NCM212_day_15000_primary|(Dependency)\n9294316|PENDING|NCM220_day_10000_retry|(Dependency)\n9294315|PENDING|NCM220_day_10000_primary|(Dependency)\n9294314|PENDING|NCM216_day_10000_retry|(Dependency)\n9294313|PENDING|NCM216_day_10000_primary|(Dependency)\n9294312|PENDING|NCM212_day_10000_retry|(Dependency)\n9294311|PENDING|NCM212_day_10000_primary|(Dependency)\n9294310|PENDING|NCM220_day_5000_retry|(Dependency)\n9294309|PENDING|NCM220_day_5000_primary|(Dependency)\n9294308|PENDING|NCM216_day_5000_retry|(Dependency)\n9294307|PENDING|NCM216_day_5000_primary|(Dependency)\n9294306|PENDING|NCM212_day_5000_retry|(Dependency)\n9294305|PENDING|NCM212_day_5000_primary|(Dependency)\n9294304|PENDING|NCM219_day_10000_retry|(Dependency)\n9294303|PENDING|NCM219_day_10000_primary|(Dependency)\n9291444|PENDING|NCM200_clean_60000_retry|(Dependency)\n9291443|PENDING|NCM200_clean_60000_primary|(Dependency)\n9291442|PENDING|NCM200_clean_55000_retry|(Dependency)\n9291441|PENDING|NCM200_clean_55000_primary|(Dependency)\n9291440|PENDING|NCM200_clean_50000_retry|(Dependency)\n9291439|PENDING|NCM200_clean_50000_primary|(Dependency)\n9291438|PENDING|NCM200_clean_45000_retry|(Dependency)\n9291437|PENDING|NCM200_clean_45000_primary|(Dependency)\n9291436|PENDING|NCM200_clean_40000_retry|(Dependency)\n9291435|PENDING|NCM200_clean_40000_primary|(Dependency)\n9291434|PENDING|NCM200_clean_35000_retry|(Dependency)\n9291433|PENDING|NCM200_clean_35000_primary|(Dependency)\n9291432|PENDING|NCM200_clean_30000_retry|(Dependency)\n9291431|PENDING|NCM200_clean_30000_primary|(Dependency)\n9291430|PENDING|NCM200_clean_25000_retry|(Dependency)\n9291429|PENDING|NCM200_clean_25000_primary|(Dependency)\n9291417|PENDING|NCM196_clean_60000_retry|(Dependency)\n9291416|PENDING|NCM196_clean_60000_primary|(Dependency)\n9291415|PENDING|NCM196_clean_55000_retry|(Dependency)\n9291414|PENDING|NCM196_clean_55000_primary|(Dependency)\n9291413|PENDING|NCM196_clean_50000_retry|(Dependency)\n9291412|PENDING|NCM196_clean_50000_primary|(Dependency)\n9291411|PENDING|NCM196_clean_45000_retry|(Dependency)\n9291410|PENDING|NCM196_clean_45000_primary|(Dependency)\n9291409|PENDING|NCM196_clean_40000_retry|(Dependency)\n9291408|PENDING|NCM196_clean_40000_primary|(Dependency)\n9291407|PENDING|NCM196_clean_35000_retry|(Dependency)\n9291406|PENDING|NCM196_clean_35000_primary|(Dependency)\n9291405|PENDING|NCM196_clean_30000_retry|(Dependency)\n9243400|PENDING|NCM166_seal60000|(Dependency)\n",
+  "schema": "brainncm_useful_varsity_checkpoint_cleanup_v1",
+  "scope": "/data/engs-pnpl/glandau/BrainNCM/artifacts",
+  "source_sha256": "aaa2307a55fc074bb11c6b931cca985aa91e830cd6ee4d85c0d9a653117c87b5"
+}

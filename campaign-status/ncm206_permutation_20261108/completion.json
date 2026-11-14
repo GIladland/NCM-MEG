@@ -1,0 +1,22 @@
+{
+  "experiment_id": "NCM-242",
+  "submitted_at_utc": "2026-11-08T10:11:21.975799+00:00",
+  "job_id": "9299538",
+  "cluster": "htc",
+  "manifest_sha256": "882d246025676fdf356090b53e563896e2cee8a8ec53c87c11f4548d05706c6a",
+  "resources": {
+    "cpus": 4,
+    "memory_GiB": 12,
+    "gpus": 0,
+    "wall_hours": 4
+  },
+  "new_generations": 0,
+  "final_test_opened": false,
+  "status": "COMPLETED_EXPLORATORY_PERMUTATION_DIAGNOSTIC",
+  "scheduler_state": "COMPLETED",
+  "exit_code": "0:0",
+  "elapsed": "00:04:13",
+  "completed_at_utc": "2026-11-08T10:15:48.822280+00:00",
+  "result_sha256": "40f13089351dff180d32c6668955fd069cb0631cd4afad4d206770ef6c9cc970",
+  "local_artifact_hashes_verified": true
+}

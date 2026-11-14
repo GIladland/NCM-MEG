@@ -1,0 +1,9 @@
+{
+  "job_id": 9265477,
+  "cluster": "htc",
+  "source_registration": "observer_registration.json",
+  "observations": 36,
+  "interval_seconds": 600,
+  "gpu_count": 0,
+  "scientific_writes": false
+}

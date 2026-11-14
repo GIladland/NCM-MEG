@@ -1,0 +1,24 @@
+{
+  "status": "AMENDED_BINDING_VALIDATED_AND_SAME_JOBS_RELEASED",
+  "released_at_utc": "2026-11-09T10:56:03Z",
+  "binding_amendment": "campaign-status/prefix2s_best_20261109/execution_binding_amendment.json",
+  "binding_amendment_sha256": "d10fa5cae369f589a1f3430d1f7661700b115362ff330fd35bde16c62b656849",
+  "jobs": 33,
+  "first_job": 9308168,
+  "first_gpu_job": 9308172,
+  "terminal_job": 9308227,
+  "scheduler_audit_after_release": {
+    "pending": 33,
+    "running": 0,
+    "user_held": 0,
+    "nonzero_runtime": 0,
+    "first_job_reason": "None",
+    "terminal_job_reason": "Dependency"
+  },
+  "original_graph_before_maximum_gpu_antichain": 4,
+  "original_graph_held_maximum_gpu_antichain": 4,
+  "jobs_canceled": 0,
+  "duplicate_jobs_submitted": 0,
+  "scientific_model_data_controls_budgets_unchanged": true,
+  "final_test_opened": false
+}

@@ -1,0 +1,13 @@
+{
+  "confirmation_opened": false,
+  "final_test_opened": false,
+  "monitor_job_id": 9358864,
+  "new_arm_full_experiment": "NCM-330",
+  "scientific_GPU_jobs_submitted": 0,
+  "status": "EXPLICIT_NODE_GUARD_ACTIVE",
+  "superseded_CPU_jobs": [
+    9358738,
+    9358788,
+    9358790
+  ]
+}

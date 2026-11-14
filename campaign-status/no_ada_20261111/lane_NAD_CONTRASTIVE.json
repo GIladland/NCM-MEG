@@ -1,0 +1,103 @@
+{
+  "family": "NAD_CONTRASTIVE",
+  "jobs": [
+    {
+      "experiment_id": "NCM-319",
+      "end_update": 2,
+      "attempt": 1,
+      "job_id": 9343198,
+      "command": [
+        "sbatch",
+        "--clusters=htc",
+        "--hold",
+        "--parsable",
+        "--job-name=NAD_NAD_CONTRASTIVE_s82_smoke_2_a1",
+        "--time=00:45:00",
+        "--export=ALL,PNT_MANIFEST=experiment-manifests/NCM-319.json,PNT_END=2",
+        "submit-jobs/contrastive_only_model.sbatch"
+      ],
+      "released": true,
+      "controller_job_id": 9343199,
+      "global_GPU_jobs_held": [
+        "9341940",
+        "9341594",
+        "9342401",
+        "9343198"
+      ]
+    },
+    {
+      "experiment_id": "NCM-320",
+      "end_update": 5000,
+      "attempt": 1,
+      "job_id": 9345188,
+      "command": [
+        "sbatch",
+        "--clusters=htc",
+        "--hold",
+        "--parsable",
+        "--job-name=NAD_NAD_CONTRASTIVE_s82_capacity4_5000_a1",
+        "--time=08:00:00",
+        "--export=ALL,PNT_MANIFEST=experiment-manifests/NCM-320.json,PNT_END=5000",
+        "submit-jobs/contrastive_only_model.sbatch"
+      ],
+      "released": true,
+      "controller_job_id": 9345189,
+      "global_GPU_jobs_held": [
+        "9344426",
+        "9344500",
+        "9345147",
+        "9345188"
+      ]
+    },
+    {
+      "experiment_id": "NCM-321",
+      "end_update": 10000,
+      "attempt": 1,
+      "job_id": 9354606,
+      "command": [
+        "sbatch",
+        "--clusters=htc",
+        "--hold",
+        "--parsable",
+        "--job-name=NAD_NAD_CONTRASTIVE_s82_capacity32_10000_a1",
+        "--time=12:00:00",
+        "--export=ALL,PNT_MANIFEST=experiment-manifests/NCM-321.json,PNT_END=10000",
+        "submit-jobs/contrastive_only_model.sbatch"
+      ],
+      "released": true,
+      "controller_job_id": 9354607,
+      "global_GPU_jobs_held": [
+        "9352744",
+        "9353700",
+        "9353728",
+        "9354606"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "job_id": 9343198,
+      "experiment_id": "NCM-319",
+      "state": "COMPLETED",
+      "exitcode": "0:0",
+      "record_status": "PASSED",
+      "at_utc": "2026-11-11T18:42:14.631540+00:00"
+    },
+    {
+      "job_id": 9345188,
+      "experiment_id": "NCM-320",
+      "state": "COMPLETED",
+      "exitcode": "0:0",
+      "record_status": "PASSED",
+      "at_utc": "2026-11-12T03:14:55.277592+00:00"
+    }
+  ],
+  "next_request": null,
+  "ready_at_utc": "2026-11-12T03:14:55.277621+00:00",
+  "status": "SCHEDULED",
+  "processed_job_id": 9345188,
+  "deferred_training_seeds": [
+    83
+  ],
+  "focus_policy": "/data/engs-pnpl/glandau/BrainNCM/experiment-manifests/seed82_focus_execution_v1.json"
+}

@@ -1,0 +1,12 @@
+{
+  "observed_at_utc": "2026-11-06T17:11:52.371855+00:00",
+  "epochs": [],
+  "comparison_caveats": [
+    "Original comparators retain inherited NCM034 contamination.",
+    "NCM069 corrected deterministic epochs43-50 are used only where the update and ordered400 rows match.",
+    "Archived NCM055 has active inference dropout; never splice into a corrected deterministic trajectory.",
+    "Bridge/NCM learning rates differ10x from original; continuation is not a leakage-only ablation."
+  ],
+  "new_generations": 0,
+  "final_test_opened": false
+}

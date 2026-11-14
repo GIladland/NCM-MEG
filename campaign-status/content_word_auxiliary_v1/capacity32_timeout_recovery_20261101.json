@@ -1,0 +1,20 @@
+{
+  "registered_at_utc": "2026-11-01T14:14:44Z",
+  "classification": "INCOMPLETE_OPTIMIZATION_TIMEOUT",
+  "timed_out_job": 9216601,
+  "experiment_id": "NCM-123",
+  "checkpoint_sha256": "e521e42b9f7c11e578cc6e0d9e1f4e4cb4de8c9d9479c915c72103d70c29fc73",
+  "manifest_sha256": "73478266a6969cf9b43cd7ef2b60969ff5ef8d43280b5e432c129c11e9fe6035",
+  "optimizer_update": 9648,
+  "registered_endpoint": 10000,
+  "updates_remaining": 352,
+  "epoch_cursor": 2412,
+  "row_cursor": 0,
+  "recovery_job": 9224116,
+  "wall_time": "02:00:00",
+  "successor_job": 9216602,
+  "successor_dependency": "afterok:9224116",
+  "same_scientific_lineage": true,
+  "scientific_configuration_changed": false,
+  "final_test_opened": false
+}

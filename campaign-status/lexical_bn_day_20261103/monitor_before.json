@@ -1,0 +1,208 @@
+{
+  "arms": {
+    "content_words": {
+      "run_id": "ncm124-content-word-auxiliary-s82",
+      "segments": [
+        [
+          "NCM-124",
+          "held_full_400_epoch_*.json"
+        ]
+      ]
+    },
+    "decoder_words": {
+      "run_id": "ncm145-decoder-word-supervision-s82",
+      "segments": [
+        [
+          "NCM-145",
+          "held_full_400_epoch_*.json"
+        ]
+      ]
+    },
+    "frozen_decoder_words": {
+      "run_id": "ncm149-frozen-decoder-word-supervision-s82",
+      "segments": [
+        [
+          "NCM-149",
+          "held_full_400_epoch_*.json"
+        ]
+      ]
+    },
+    "indicator_moth": {
+      "run_id": "ncm120-sherlock-moth-indicator-s82",
+      "segments": [
+        [
+          "NCM-120",
+          "held_full_400_epoch_*.json"
+        ]
+      ]
+    },
+    "margin": {
+      "legacy_keys": true,
+      "run_id": "ncm099-meg_margin-full20-s82",
+      "segments": [
+        [
+          "NCM-099",
+          "held_full400_epoch_*.json"
+        ],
+        [
+          "NCM-126",
+          "held_full400_epoch_*.json"
+        ]
+      ]
+    },
+    "moth_content_words": {
+      "run_id": "ncm154-moth-content-word-s82",
+      "segments": [
+        [
+          "NCM-154",
+          "held_full_400_epoch_*.json"
+        ]
+      ]
+    },
+    "plain_moth": {
+      "run_id": "ncm116-sherlock-moth-interleaved-s82",
+      "segments": [
+        [
+          "NCM-116",
+          "held_full_400_epoch_*.json"
+        ]
+      ]
+    },
+    "soft_prefix_margin": {
+      "run_id": "ncm131-soft-prefix-margin-s82",
+      "segments": [
+        [
+          "NCM-131",
+          "held_full_400_epoch_*.json"
+        ]
+      ]
+    },
+    "soft_prefix_margin_content": {
+      "run_id": "ncm135-soft-prefix-margin-content-s82",
+      "segments": [
+        [
+          "NCM-135",
+          "held_full_400_epoch_*.json"
+        ]
+      ]
+    }
+  },
+  "direct_reference": {
+    "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-069/held_full_400_epoch_044.json",
+    "sha256": "1c002b55f8dcba9d2e759fcaaaf40c22d59b427a275c5db6c58f59fff70c68c2"
+  },
+  "gpu_count": 0,
+  "interval_seconds": 600,
+  "job_ids": [
+    9209419,
+    9209420,
+    9209421,
+    9209422,
+    9209423,
+    9209424,
+    9209425,
+    9209426,
+    9216602,
+    9216603,
+    9216604,
+    9216605,
+    9216606,
+    9216607,
+    9216608,
+    9216610,
+    9216611,
+    9216612,
+    9216613,
+    9216614,
+    9224119,
+    9224120,
+    9224121,
+    9224122,
+    9224123,
+    9224124,
+    9224125,
+    9224126,
+    9224127,
+    9224128,
+    9224129,
+    9224130,
+    9224131,
+    9224132,
+    9224133,
+    9224134,
+    9224135,
+    9224136,
+    9224137,
+    9224138,
+    9224139,
+    9224140,
+    9224141,
+    9224142,
+    9224143,
+    9224144,
+    9224145,
+    9224146,
+    9226395,
+    9234501,
+    9234591,
+    9234592,
+    9234593,
+    9234594,
+    9237676,
+    9237787,
+    9237788,
+    9237789,
+    9237790,
+    9237791,
+    9237792,
+    9237793,
+    9237794,
+    9237795,
+    9237796,
+    9237797,
+    9237798,
+    9237799,
+    9237800,
+    9237801,
+    9237802,
+    9237803,
+    9237804,
+    9237805,
+    9237806,
+    9237807,
+    9237808,
+    9237809,
+    9237810,
+    9237811,
+    9237812,
+    9237813,
+    9237814,
+    9237815,
+    9237816,
+    9238276,
+    9238277,
+    9238278,
+    9238279,
+    9238280,
+    9238281,
+    9238282,
+    9238283,
+    9238284,
+    9238285,
+    9238286,
+    9238287,
+    9238288,
+    9238289,
+    9238290,
+    9238291,
+    9238292,
+    9238293,
+    9238294
+  ],
+  "mutations_allowed": false,
+  "observations": 60,
+  "registered_at_utc": "2026-11-01T14:16:34.556830+00:00",
+  "scope": "four independent registered overnight lanes; exact recoveries tracked dynamically",
+  "supervisor_active_config_path": "/data/engs-pnpl/glandau/BrainNCM/campaign-status/overnight_20261102/supervision/active_config.json",
+  "supervisor_initial_config_path": "/data/engs-pnpl/glandau/BrainNCM/campaign-status/overnight_20261102/supervisor_config.json"
+}

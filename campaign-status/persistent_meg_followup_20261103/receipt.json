@@ -1,0 +1,30 @@
+{
+  "experiment_id": "NCM-157",
+  "status": "COMPLETED_METADATA_DIAGNOSTIC",
+  "manifest_sha256": "55ec9d21f65d3921b52a581f78be23c18060fb76acc5fdfc3c8a5fd36566b55f",
+  "result_sha256": "ed26572c30eff4a87f433d0bd016f4818b3c341135617e3097229fc0714405d9",
+  "metadata_sha256": "497f0e3db7e840adf1dea5db5415fcc05e809419ac8414030ccf7120b4876715",
+  "encoder_padding_review_sha256": "7428b7c105f343a458fd1a07fdf5591d27a279d3f7a5bea82a2355a322d5dfe8",
+  "rows": 400,
+  "frozen_persistent_rows": 71,
+  "universal_across_seven_methods": 6,
+  "duration_medians_seconds": [
+    2.032,
+    3.312
+  ],
+  "fixed30k_rerank_hits_on71": 0,
+  "new_generations": 0,
+  "optimizer_updates": 0,
+  "raw_signal_values_read": false,
+  "new_wandb_entries": 0,
+  "final_test_opened": false,
+  "checks": [
+    "All400 metadata identities match frozen ordered recording/target audit",
+    "All source,manifest and metadata hashes match",
+    "Original71/6 membership and30k rescue counts reconcile",
+    "Padding/duration rank association is correctly redundant",
+    "One-entry W&B manifest validation passes",
+    "Python compilation and git diff --check pass"
+  ],
+  "future_experiments": "Proposed only; not launched or added to current scientific queue"
+}

@@ -1,0 +1,82 @@
+{
+  "registered_at_utc": "2026-11-04T23:24:07.392978+00:00",
+  "authorization": "User: create experiments to beat content words, all words, and collapse in the same run; go.",
+  "reserved_ids": {
+    "audit": 188,
+    "clean_content": [
+      189,
+      190,
+      191,
+      192
+    ],
+    "balanced_words": [
+      193,
+      194,
+      195,
+      196
+    ],
+    "balanced_margin": [
+      197,
+      198,
+      199,
+      200
+    ]
+  },
+  "audit_manifest_sha256": "46e28e3de68176a6e36d5b03e656c203286e4c0aff2611df6c825031c6352bd6",
+  "source_sha256": {
+    "scripts/prepare_joint_lexical.py": "a04b17b6c697bff41199471f29d52f8af25052ce6d5d55a7c9779f7cfdf106c8",
+    "brainncm/strict_content_words.py": "576e7f52b475b7dbca1267616103ce8dbae5c74db35438628db291775ba3624c",
+    "brainncm/frozen_text_metrics.py": "7b93dd75d0c29331b6e0a10d19abb9184475cc3dcaa75f79eb6210e211058622"
+  },
+  "status": "ALL_THREE_LINEAGES_RELEASED_GATED_GPU_CHAIN",
+  "new_final_test_access": false,
+  "audit_job": 9265165,
+  "audit_result": "artifacts/NCM-188/audit.json",
+  "software_checks": {
+    "new_objective_tests": {
+      "passed": 5,
+      "failed": 0
+    },
+    "source_compile": "PASS",
+    "trainer_kernel_build": "PASS",
+    "all12_manifest_schema_and_identity_checks": "PASS",
+    "shell_syntax": "PASS",
+    "git_diff_check": "PASS"
+  },
+  "scientific_source_sha256": {
+    "brainncm/joint_lexical_objective.py": "c7ae675d6c9782fd0153c9e42b1cbda92beae7896f68427e97b9b92fb881dd3a",
+    "scripts/register_joint_lexical.py": "dd29ec970aa4c106284922ec9df71e67628e9422a1f649a62f57722204148cbc",
+    "scripts/validate_joint_lexical.py": "713ab6a6e197b5c56c8d98282441f1eb4ca7c8192a3595a33f9b5a6080a81bbb",
+    "scripts/prepare_joint_lexical.py": "a04b17b6c697bff41199471f29d52f8af25052ce6d5d55a7c9779f7cfdf106c8",
+    "scripts/submit_joint_lexical.py": "4fe32de9b3827366a8e379edd445ae22278eb9bb141bd49c5d4ca06315e6ffba",
+    "scripts/dispatch_joint_lexical.py": "6a34d1d3f9d2946641da124ed25412af6aa1409d5ccb099d435e61a33d19076b",
+    "scripts/run_joint_lexical.py": "b6f9c892f64537f39420da90e54aa7c2123cfb7735b609492a0b15d22a88f7dc",
+    "submit-jobs/joint_lexical.sbatch": "c9bcc5a3ea3d81870c80a3d4797e407e6f48fae26083b8f003c88268984fde43"
+  },
+  "eligibility_audit_summary": {
+    "train_rows": 11315,
+    "development_rows": 400,
+    "removed_training_rows": 0,
+    "row_and_recording_overlap": 0,
+    "exact_or_jaccard_ge_0p8_near_duplicates": 0,
+    "short_shared_phrases_not_claimed_disjoint": true,
+    "public_pretraining_exposure": "unknown"
+  },
+  "jobs_receipt": "jobs.json",
+  "gpu_graph_width_before": 3,
+  "gpu_graph_width_after": 4,
+  "full_training_started": false,
+  "latest_first_gpu_status": "PENDING Priority; no optimizer updates yet",
+  "first_gpu_job": 9265335,
+  "last_gpu_job": 9265425,
+  "observer_job": 9265477,
+  "source_sha256_after_registration": {
+    "PROJECT_NCM_EXPERIMENT_HARNESS.md": "0d95880ea221851cf09b7a59a3b0e7b5a9cd7f242d11ed8bf57ef0e4c1184f29",
+    "EXPERIMENT_REGISTRY.md": "0b4d87e95f99b00d43b913aed1f5b686fea9959760ddcbc1dfa0217b6ab523af"
+  },
+  "observer_status": "RUNNING:9265477; first snapshot has90 job states and0 alerts",
+  "gpu_alternative_check": "devel RTX8000 node hasall4 GPUs allocated; no scheduling/scientific change made",
+  "latest_report": "campaign-status/report_20261105_morning/completion.json",
+  "resource_amendment": "campaign-status/joint_lexical_20261105/parallel_lanes/registration.json",
+  "latest_operational_status": "Two new serial lanes enabled, global GPUwidth4; reference4-row gate running, balanced waitingPriority, all3smokespassed"
+}

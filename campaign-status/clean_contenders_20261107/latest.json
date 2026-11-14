@@ -1,0 +1,1372 @@
+{
+  "observed_at_utc": "2026-11-07T00:17:37.581446+00:00",
+  "experiments": {
+    "NCM-191": {
+      "exists": true,
+      "checkpoint": {
+        "manifest_sha256": "2c495caad8d7835214d18f24eb5254753de2631b820cde8c209c6af22e14189e",
+        "update": 8247,
+        "epoch": 8247,
+        "cursor": 0
+      },
+      "latest_fitted": {
+        "update": 8000,
+        "strict_f1": {
+          "absent": 0.025607638888888888,
+          "circular": 0.0,
+          "frequency_prior": 0.06535218253968253,
+          "matched": 0.8980425824175825,
+          "mean_prediction": 0.026562500000000003,
+          "shuffled": 0.00892857142857143
+        },
+        "margin": 0.8326903998779,
+        "secondary_metrics": {
+          "absent": {
+            "all_word_macro_f1": 0.11266185921358335,
+            "deletions": 0,
+            "insertions": 288,
+            "reference_words": 288,
+            "substitutions": 250,
+            "wer": 1.8680555555555556
+          },
+          "circular": {
+            "all_word_macro_f1": 0.06829490646160435,
+            "deletions": 51,
+            "insertions": 54,
+            "reference_words": 288,
+            "substitutions": 229,
+            "wer": 1.1597222222222223
+          },
+          "frequency_prior": {
+            "all_word_macro_f1": 0.03996212121212121,
+            "deletions": 192,
+            "insertions": 0,
+            "reference_words": 288,
+            "substitutions": 91,
+            "wer": 0.9826388888888888
+          },
+          "matched": {
+            "all_word_macro_f1": 0.9528134549274255,
+            "deletions": 0,
+            "insertions": 3,
+            "reference_words": 288,
+            "substitutions": 10,
+            "wer": 0.04513888888888889
+          },
+          "mean_prediction": {
+            "all_word_macro_f1": 0.1116372431299575,
+            "deletions": 35,
+            "insertions": 35,
+            "reference_words": 288,
+            "substitutions": 230,
+            "wer": 1.0416666666666667
+          },
+          "shuffled": {
+            "all_word_macro_f1": 0.06584031580395072,
+            "deletions": 53,
+            "insertions": 56,
+            "reference_words": 288,
+            "substitutions": 221,
+            "wer": 1.1458333333333333
+          }
+        },
+        "collapse_diagnostics": {
+          "absent": {
+            "adjacent_repeat_row_fraction": 1.0,
+            "effective_modes": 1.0,
+            "empty_fraction": 0.0,
+            "most_common": [
+              [
+                "You are afraid of something I ever asked and and predicted a more sinister aspect as we proceed",
+                32
+              ]
+            ],
+            "rows": 32,
+            "top100_fraction": 1.0,
+            "top10_fraction": 1.0,
+            "top1_fraction": 1.0,
+            "top5_fraction": 1.0,
+            "unique_output_fraction": 0.03125,
+            "unique_outputs": 1
+          },
+          "circular": {
+            "adjacent_repeat_row_fraction": 0.09375,
+            "effective_modes": 31.999999999999943,
+            "empty_fraction": 0.0,
+            "most_common": [
+              [
+                "By the way I have had a letter from President Hold.",
+                1
+              ],
+              [
+                "Yes he came straight back to me",
+                1
+              ],
+              [
+                "I've found it he shouted to my companion running towards us with a test tube in his hand",
+                1
+              ],
+              [
+                "I could hear the wooden leg clackin on the stones",
+                1
+              ],
+              [
+                "That is shown by the increased length of his strides",
+                1
+              ],
+              [
+                "You are making fools of us Mr Holmes",
+                1
+              ],
+              [
+                "He struck a match on his boot and held it up against the wall",
+                1
+              ],
+              [
+                "That done we rose to our feet breathless and panting",
+                1
+              ],
+              [
+                "Ahhe is a little before his time time",
+                1
+              ],
+              [
+                "It was a very remarkable performance very remarkable remarkable",
+                1
+              ]
+            ],
+            "rows": 32,
+            "top100_fraction": 1.0,
+            "top10_fraction": 0.3125,
+            "top1_fraction": 0.03125,
+            "top5_fraction": 0.15625,
+            "unique_output_fraction": 1.0,
+            "unique_outputs": 32
+          },
+          "frequency_prior": {
+            "adjacent_repeat_row_fraction": 0.0,
+            "effective_modes": 1.0,
+            "empty_fraction": 0.0,
+            "most_common": [
+              [
+                "holmes back remarkable",
+                32
+              ]
+            ],
+            "rows": 32,
+            "top100_fraction": 1.0,
+            "top10_fraction": 1.0,
+            "top1_fraction": 1.0,
+            "top5_fraction": 1.0,
+            "unique_output_fraction": 0.03125,
+            "unique_outputs": 1
+          },
+          "matched": {
+            "adjacent_repeat_row_fraction": 0.09375,
+            "effective_modes": 31.999999999999943,
+            "empty_fraction": 0.0,
+            "most_common": [
+              [
+                "Yes he came straight back to me",
+                1
+              ],
+              [
+                "I've found it he shouted to my companion running towards us with a test tube in his hand",
+                1
+              ],
+              [
+                "I could hear the wooden leg clackin on the stones",
+                1
+              ],
+              [
+                "That is shown by the increased length of his strides",
+                1
+              ],
+              [
+                "You are making fools of us Mr Holmes",
+                1
+              ],
+              [
+                "He struck a match on his boot and held it up against the wall",
+                1
+              ],
+              [
+                "That done we rose to our feet breathless and panting",
+                1
+              ],
+              [
+                "Ahhe is a little before his time time",
+                1
+              ],
+              [
+                "It was a very remarkable performance very remarkable remarkable",
+                1
+              ],
+              [
+                "I shall be back in a moment",
+                1
+              ]
+            ],
+            "rows": 32,
+            "top100_fraction": 1.0,
+            "top10_fraction": 0.3125,
+            "top1_fraction": 0.03125,
+            "top5_fraction": 0.15625,
+            "unique_output_fraction": 1.0,
+            "unique_outputs": 32
+          },
+          "mean_prediction": {
+            "adjacent_repeat_row_fraction": 0.0,
+            "effective_modes": 1.0,
+            "empty_fraction": 0.0,
+            "most_common": [
+              [
+                "Well I thought he was credited with his wife",
+                32
+              ]
+            ],
+            "rows": 32,
+            "top100_fraction": 1.0,
+            "top10_fraction": 1.0,
+            "top1_fraction": 1.0,
+            "top5_fraction": 1.0,
+            "unique_output_fraction": 0.03125,
+            "unique_outputs": 1
+          },
+          "shuffled": {
+            "adjacent_repeat_row_fraction": 0.09375,
+            "effective_modes": 31.999999999999943,
+            "empty_fraction": 0.0,
+            "most_common": [
+              [
+                "On its chTR neck there was this small puckered mark",
+                1
+              ],
+              [
+                "A long black shadow was trailing down the corridor",
+                1
+              ],
+              [
+                "I shall be back in a moment",
+                1
+              ],
+              [
+                "Ahhe is a little before his time time",
+                1
+              ],
+              [
+                "I was mad insane",
+                1
+              ],
+              [
+                "It's quite exciting said Sherlock Holmes with a yawn",
+                1
+              ],
+              [
+                "You could not have had them more than a few weeks",
+                1
+              ],
+              [
+                "You are making fools of us Mr Holmes",
+                1
+              ],
+              [
+                "That done we rose to our feet breathless and panting",
+                1
+              ],
+              [
+                "The net is to close upon him",
+                1
+              ]
+            ],
+            "rows": 32,
+            "top100_fraction": 1.0,
+            "top10_fraction": 0.3125,
+            "top1_fraction": 0.03125,
+            "top5_fraction": 0.15625,
+            "unique_output_fraction": 1.0,
+            "unique_outputs": 32
+          }
+        }
+      }
+    },
+    "NCM-192": {
+      "exists": false
+    },
+    "NCM-195": {
+      "exists": true,
+      "checkpoint": {
+        "manifest_sha256": "e63c40ed75b323ae84245ea290656ede3d14a94e694cc946f94baa5057f260a6",
+        "update": 6425,
+        "epoch": 6425,
+        "cursor": 0
+      },
+      "latest_fitted": {
+        "update": 6000,
+        "strict_f1": {
+          "absent": 0.015625,
+          "circular": 0.0,
+          "frequency_prior": 0.06535218253968253,
+          "matched": 0.8980425824175825,
+          "mean_prediction": 0.03125,
+          "shuffled": 0.00892857142857143
+        },
+        "margin": 0.8326903998779,
+        "secondary_metrics": {
+          "absent": {
+            "all_word_macro_f1": 0.09812896978967026,
+            "deletions": 24,
+            "insertions": 56,
+            "reference_words": 288,
+            "substitutions": 244,
+            "wer": 1.125
+          },
+          "circular": {
+            "all_word_macro_f1": 0.06829490646160435,
+            "deletions": 51,
+            "insertions": 54,
+            "reference_words": 288,
+            "substitutions": 229,
+            "wer": 1.1597222222222223
+          },
+          "frequency_prior": {
+            "all_word_macro_f1": 0.03996212121212121,
+            "deletions": 192,
+            "insertions": 0,
+            "reference_words": 288,
+            "substitutions": 91,
+            "wer": 0.9826388888888888
+          },
+          "matched": {
+            "all_word_macro_f1": 0.9528134549274255,
+            "deletions": 0,
+            "insertions": 3,
+            "reference_words": 288,
+            "substitutions": 10,
+            "wer": 0.04513888888888889
+          },
+          "mean_prediction": {
+            "all_word_macro_f1": 0.10038386709372618,
+            "deletions": 18,
+            "insertions": 82,
+            "reference_words": 288,
+            "substitutions": 246,
+            "wer": 1.2013888888888888
+          },
+          "shuffled": {
+            "all_word_macro_f1": 0.06584031580395072,
+            "deletions": 53,
+            "insertions": 56,
+            "reference_words": 288,
+            "substitutions": 221,
+            "wer": 1.1458333333333333
+          }
+        },
+        "collapse_diagnostics": {
+          "absent": {
+            "adjacent_repeat_row_fraction": 1.0,
+            "effective_modes": 1.0,
+            "empty_fraction": 0.0,
+            "most_common": [
+              [
+                "It was a very remarkable performance a superb superb penguin.",
+                32
+              ]
+            ],
+            "rows": 32,
+            "top100_fraction": 1.0,
+            "top10_fraction": 1.0,
+            "top1_fraction": 1.0,
+            "top5_fraction": 1.0,
+            "unique_output_fraction": 0.03125,
+            "unique_outputs": 1
+          },
+          "circular": {
+            "adjacent_repeat_row_fraction": 0.09375,
+            "effective_modes": 31.999999999999943,
+            "empty_fraction": 0.0,
+            "most_common": [
+              [
+                "By the way I have had a letter from President Hold.",
+                1
+              ],
+              [
+                "Yes he came straight back to me",
+                1
+              ],
+              [
+                "I've found it he shouted to my companion running towards us with a test tube in his hand",
+                1
+              ],
+              [
+                "I could hear the wooden leg clackin on the stones",
+                1
+              ],
+              [
+                "That is shown by the increased length of his strides",
+                1
+              ],
+              [
+                "You are making fools of us Mr Holmes",
+                1
+              ],
+              [
+                "He struck a match on his boot and held it up against the wall",
+                1
+              ],
+              [
+                "That done we rose to our feet breathless and panting",
+                1
+              ],
+              [
+                "Ahhe is a little before his time time",
+                1
+              ],
+              [
+                "It was a very remarkable performance very remarkable remarkable",
+                1
+              ]
+            ],
+            "rows": 32,
+            "top100_fraction": 1.0,
+            "top10_fraction": 0.3125,
+            "top1_fraction": 0.03125,
+            "top5_fraction": 0.15625,
+            "unique_output_fraction": 1.0,
+            "unique_outputs": 32
+          },
+          "frequency_prior": {
+            "adjacent_repeat_row_fraction": 0.0,
+            "effective_modes": 1.0,
+            "empty_fraction": 0.0,
+            "most_common": [
+              [
+                "holmes back remarkable",
+                32
+              ]
+            ],
+            "rows": 32,
+            "top100_fraction": 1.0,
+            "top10_fraction": 1.0,
+            "top1_fraction": 1.0,
+            "top5_fraction": 1.0,
+            "unique_output_fraction": 0.03125,
+            "unique_outputs": 1
+          },
+          "matched": {
+            "adjacent_repeat_row_fraction": 0.09375,
+            "effective_modes": 31.999999999999943,
+            "empty_fraction": 0.0,
+            "most_common": [
+              [
+                "Yes he came straight back to me",
+                1
+              ],
+              [
+                "I've found it he shouted to my companion running towards us with a test tube in his hand",
+                1
+              ],
+              [
+                "I could hear the wooden leg clackin on the stones",
+                1
+              ],
+              [
+                "That is shown by the increased length of his strides",
+                1
+              ],
+              [
+                "You are making fools of us Mr Holmes",
+                1
+              ],
+              [
+                "He struck a match on his boot and held it up against the wall",
+                1
+              ],
+              [
+                "That done we rose to our feet breathless and panting",
+                1
+              ],
+              [
+                "Ahhe is a little before his time time",
+                1
+              ],
+              [
+                "It was a very remarkable performance very remarkable remarkable",
+                1
+              ],
+              [
+                "I shall be back in a moment",
+                1
+              ]
+            ],
+            "rows": 32,
+            "top100_fraction": 1.0,
+            "top10_fraction": 0.3125,
+            "top1_fraction": 0.03125,
+            "top5_fraction": 0.15625,
+            "unique_output_fraction": 1.0,
+            "unique_outputs": 32
+          },
+          "mean_prediction": {
+            "adjacent_repeat_row_fraction": 0.0,
+            "effective_modes": 1.0,
+            "empty_fraction": 0.0,
+            "most_common": [
+              [
+                "You could not have had them more than a few weeks",
+                32
+              ]
+            ],
+            "rows": 32,
+            "top100_fraction": 1.0,
+            "top10_fraction": 1.0,
+            "top1_fraction": 1.0,
+            "top5_fraction": 1.0,
+            "unique_output_fraction": 0.03125,
+            "unique_outputs": 1
+          },
+          "shuffled": {
+            "adjacent_repeat_row_fraction": 0.09375,
+            "effective_modes": 31.999999999999943,
+            "empty_fraction": 0.0,
+            "most_common": [
+              [
+                "On its chTR neck there was this small puckered mark",
+                1
+              ],
+              [
+                "A long black shadow was trailing down the corridor",
+                1
+              ],
+              [
+                "I shall be back in a moment",
+                1
+              ],
+              [
+                "Ahhe is a little before his time time",
+                1
+              ],
+              [
+                "I was mad insane",
+                1
+              ],
+              [
+                "It's quite exciting said Sherlock Holmes with a yawn",
+                1
+              ],
+              [
+                "You could not have had them more than a few weeks",
+                1
+              ],
+              [
+                "You are making fools of us Mr Holmes",
+                1
+              ],
+              [
+                "That done we rose to our feet breathless and panting",
+                1
+              ],
+              [
+                "The net is to close upon him",
+                1
+              ]
+            ],
+            "rows": 32,
+            "top100_fraction": 1.0,
+            "top10_fraction": 0.3125,
+            "top1_fraction": 0.03125,
+            "top5_fraction": 0.15625,
+            "unique_output_fraction": 1.0,
+            "unique_outputs": 32
+          }
+        }
+      }
+    },
+    "NCM-196": {
+      "exists": false
+    },
+    "NCM-199": {
+      "exists": false
+    },
+    "NCM-200": {
+      "exists": false
+    },
+    "NCM-204": {
+      "exists": true,
+      "checkpoint": {
+        "manifest_sha256": "31804f0b2c7f106d3d7dfd67aaf106e4751ddb751eba6822967e6fa3d5543752",
+        "update": 52000,
+        "epoch": 37,
+        "cursor": 8480
+      },
+      "latest_development": {
+        "experiment_id": "NCM-204",
+        "artifact": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-204/held_full_400_epoch_036.json",
+        "artifact_sha256": "ec736d36e497ad4b8f17884ffe6f8c162105edc52e161c448cbb653e0ac37a76",
+        "update": 50940,
+        "epoch": 36,
+        "validation400/f1_content": 0.005010442988384165,
+        "validation400/precision_content": 0.006208333333333333,
+        "validation400/recall_content": 0.005652777777777777,
+        "validation400/margin_vs_strongest_control": -0.03633911023616906,
+        "validation400/rows_hit": 8,
+        "validation400/rows_hit_fraction": 0.02,
+        "validation400/words_hit": 8,
+        "validation400/different_words_hit": 7,
+        "validation400/wer": 1.096209912536443,
+        "validation400/f1_all_words": 0.07418840685245884,
+        "validation400/collapse_unique_outputs": 211,
+        "validation400/collapse_unique_outputs_fraction": 0.5275,
+        "validation400/collapse_effective_modes": 117.53742270908421,
+        "validation400/collapse_top_output_fraction": 0.1225,
+        "validation400/collapse_top10_outputs_fraction": 0.3225,
+        "validation400/collapse_repetitive_rows_fraction": 0.31,
+        "validation400/collapse_empty_outputs_fraction": 0.0,
+        "validation400/f1_content_matched": 0.005010442988384165,
+        "validation400/rows_hit_matched": 8,
+        "validation400/words_hit_matched": 8,
+        "validation400/f1_content_circular": 0.003273809523809524,
+        "validation400/rows_hit_circular": 3,
+        "validation400/words_hit_circular": 3,
+        "validation400/f1_content_shuffled": 0.0011309523809523811,
+        "validation400/rows_hit_shuffled": 2,
+        "validation400/words_hit_shuffled": 2,
+        "validation400/f1_content_absent": 0.0033333333333333335,
+        "validation400/rows_hit_absent": 2,
+        "validation400/words_hit_absent": 2,
+        "validation400/f1_content_mean_prediction": 0.00817893217893218,
+        "validation400/rows_hit_mean_prediction": 11,
+        "validation400/words_hit_mean_prediction": 11,
+        "validation400/f1_content_frequency_prior": 0.04134955322455322,
+        "validation400/rows_hit_frequency_prior": 64,
+        "validation400/words_hit_frequency_prior": 71,
+        "strict_all_conditions": {
+          "absent": 0.0033333333333333335,
+          "circular": 0.003273809523809524,
+          "frequency_prior": 0.04134955322455322,
+          "matched": 0.005010442988384165,
+          "mean_prediction": 0.00817893217893218,
+          "shuffled": 0.0011309523809523811
+        },
+        "secondary_all_conditions": {
+          "absent": {
+            "all_word_macro_f1": 0.058487469610133645,
+            "deletions": 398,
+            "insertions": 1025,
+            "reference_words": 3773,
+            "substitutions": 3231,
+            "wer": 1.2335011926848662
+          },
+          "circular": {
+            "all_word_macro_f1": 0.06211527383686602,
+            "deletions": 793,
+            "insertions": 783,
+            "reference_words": 3773,
+            "substitutions": 2847,
+            "wer": 1.1722767028889478
+          },
+          "frequency_prior": {
+            "all_word_macro_f1": 0.028031966786223737,
+            "deletions": 2173,
+            "insertions": 0,
+            "reference_words": 3773,
+            "substitutions": 1560,
+            "wer": 0.9893983567452955
+          },
+          "matched": {
+            "all_word_macro_f1": 0.07418840685245884,
+            "deletions": 520,
+            "insertions": 510,
+            "reference_words": 3773,
+            "substitutions": 3106,
+            "wer": 1.096209912536443
+          },
+          "mean_prediction": {
+            "all_word_macro_f1": 0.08517934903725809,
+            "deletions": 399,
+            "insertions": 1026,
+            "reference_words": 3773,
+            "substitutions": 3217,
+            "wer": 1.2303206997084548
+          },
+          "shuffled": {
+            "all_word_macro_f1": 0.0588534673349006,
+            "deletions": 923,
+            "insertions": 913,
+            "reference_words": 3773,
+            "substitutions": 2736,
+            "wer": 1.2117678240127219
+          }
+        },
+        "collapse_all_conditions": {
+          "absent": {
+            "adjacent_repeat_row_fraction": 1.0,
+            "effective_modes": 1.0,
+            "empty_fraction": 0.0,
+            "most_common": [
+              [
+                "It is very very well and very clear it is my.",
+                400
+              ]
+            ],
+            "rows": 400,
+            "top100_fraction": 1.0,
+            "top10_fraction": 1.0,
+            "top1_fraction": 1.0,
+            "top5_fraction": 1.0,
+            "unique_output_fraction": 0.0025,
+            "unique_outputs": 1
+          },
+          "circular": {
+            "adjacent_repeat_row_fraction": 0.31,
+            "effective_modes": 117.53742270908411,
+            "empty_fraction": 0.0,
+            "most_common": [
+              [
+                "That is very clear",
+                49
+              ],
+              [
+                "It is very clear",
+                20
+              ],
+              [
+                "I will do nothing nothing",
+                13
+              ],
+              [
+                "There was no danger danger",
+                13
+              ],
+              [
+                "There was no word word",
+                10
+              ],
+              [
+                "It is very clear Holmes",
+                5
+              ],
+              [
+                "I will do nothing for you then",
+                5
+              ],
+              [
+                "That is a very strong and very have I have my.",
+                5
+              ],
+              [
+                "His eyes and modest thin bald over his mouth feet to his feet",
+                5
+              ],
+              [
+                "It was a strange coincidence coincidence maly malignant and upsetting feeling",
+                4
+              ]
+            ],
+            "rows": 400,
+            "top100_fraction": 0.7225,
+            "top10_fraction": 0.3225,
+            "top1_fraction": 0.1225,
+            "top5_fraction": 0.2625,
+            "unique_output_fraction": 0.5275,
+            "unique_outputs": 211
+          },
+          "frequency_prior": {
+            "adjacent_repeat_row_fraction": 0.0,
+            "effective_modes": 1.0,
+            "empty_fraction": 0.0,
+            "most_common": [
+              [
+                "holmes said one man",
+                400
+              ]
+            ],
+            "rows": 400,
+            "top100_fraction": 1.0,
+            "top10_fraction": 1.0,
+            "top1_fraction": 1.0,
+            "top5_fraction": 1.0,
+            "unique_output_fraction": 0.0025,
+            "unique_outputs": 1
+          },
+          "matched": {
+            "adjacent_repeat_row_fraction": 0.31,
+            "effective_modes": 117.53742270908421,
+            "empty_fraction": 0.0,
+            "most_common": [
+              [
+                "That is very clear",
+                49
+              ],
+              [
+                "It is very clear",
+                20
+              ],
+              [
+                "I will do nothing nothing",
+                13
+              ],
+              [
+                "There was no danger danger",
+                13
+              ],
+              [
+                "There was no word word",
+                10
+              ],
+              [
+                "It is very clear Holmes",
+                5
+              ],
+              [
+                "I will do nothing for you then",
+                5
+              ],
+              [
+                "That is a very strong and very have I have my.",
+                5
+              ],
+              [
+                "His eyes and modest thin bald over his mouth feet to his feet",
+                5
+              ],
+              [
+                "It was a strange coincidence coincidence maly malignant and upsetting feeling",
+                4
+              ]
+            ],
+            "rows": 400,
+            "top100_fraction": 0.7225,
+            "top10_fraction": 0.3225,
+            "top1_fraction": 0.1225,
+            "top5_fraction": 0.2625,
+            "unique_output_fraction": 0.5275,
+            "unique_outputs": 211
+          },
+          "mean_prediction": {
+            "adjacent_repeat_row_fraction": 1.0,
+            "effective_modes": 1.0,
+            "empty_fraction": 0.0,
+            "most_common": [
+              [
+                "It was a very very strong door and I was my.",
+                400
+              ]
+            ],
+            "rows": 400,
+            "top100_fraction": 1.0,
+            "top10_fraction": 1.0,
+            "top1_fraction": 1.0,
+            "top5_fraction": 1.0,
+            "unique_output_fraction": 0.0025,
+            "unique_outputs": 1
+          },
+          "shuffled": {
+            "adjacent_repeat_row_fraction": 0.31,
+            "effective_modes": 117.53742270908411,
+            "empty_fraction": 0.0,
+            "most_common": [
+              [
+                "That is very clear",
+                49
+              ],
+              [
+                "It is very clear",
+                20
+              ],
+              [
+                "There was no danger danger",
+                13
+              ],
+              [
+                "I will do nothing nothing",
+                13
+              ],
+              [
+                "There was no word word",
+                10
+              ],
+              [
+                "I will do nothing for you then",
+                5
+              ],
+              [
+                "That is a very strong and very have I have my.",
+                5
+              ],
+              [
+                "His eyes and modest thin bald over his mouth feet to his feet",
+                5
+              ],
+              [
+                "It is very clear Holmes",
+                5
+              ],
+              [
+                "It was a strange coincidence coincidence maly malignant and upsetting feeling",
+                4
+              ]
+            ],
+            "rows": 400,
+            "top100_fraction": 0.7225,
+            "top10_fraction": 0.3225,
+            "top1_fraction": 0.1225,
+            "top5_fraction": 0.2625,
+            "unique_output_fraction": 0.5275,
+            "unique_outputs": 211
+          }
+        },
+        "paired_all_word_content_scores": {
+          "absent": {
+            "bleu1_sentence": 0.04969153391654424,
+            "rouge1_precision": 0.05500000000000006,
+            "rouge1_recall": 0.0680598995517726,
+            "rouge1_f1": 0.058649466522845396,
+            "f1_words": 0.058487469610133645,
+            "f1_content": 0.0033333333333333335,
+            "rows": 400,
+            "bleu1_corpus": 0.05477272727272727,
+            "rows_hit": 2,
+            "words_hit": 2,
+            "different_words_hit": 1,
+            "wer": 1.2335011926848662,
+            "generated_words": 4400,
+            "reference_words": 3773
+          },
+          "circular": {
+            "bleu1_sentence": 0.050885336169878045,
+            "rouge1_precision": 0.0663655680512298,
+            "rouge1_recall": 0.06764040277962488,
+            "rouge1_f1": 0.06289033867747133,
+            "f1_words": 0.06211527383686602,
+            "f1_content": 0.003273809523809524,
+            "rows": 400,
+            "bleu1_corpus": 0.06864539811330664,
+            "rows_hit": 3,
+            "words_hit": 3,
+            "different_words_hit": 3,
+            "wer": 1.1722767028889478,
+            "generated_words": 3763,
+            "reference_words": 3773
+          },
+          "frequency_prior": {
+            "bleu1_sentence": 0.015272332277490065,
+            "rouge1_precision": 0.0475,
+            "rouge1_recall": 0.022114995706907482,
+            "rouge1_f1": 0.0293356711958492,
+            "f1_words": 0.028031966786223737,
+            "f1_content": 0.04134955322455322,
+            "rows": 400,
+            "bleu1_corpus": 0.011410696988832595,
+            "rows_hit": 64,
+            "words_hit": 71,
+            "different_words_hit": 4,
+            "wer": 0.9893983567452955,
+            "generated_words": 1600,
+            "reference_words": 3773
+          },
+          "matched": {
+            "bleu1_sentence": 0.06415744584737271,
+            "rouge1_precision": 0.07869185389773618,
+            "rouge1_recall": 0.07587938499838658,
+            "rouge1_f1": 0.07523417063320646,
+            "f1_words": 0.07418840685245884,
+            "f1_content": 0.005010442988384165,
+            "rows": 400,
+            "bleu1_corpus": 0.08295756605971033,
+            "rows_hit": 8,
+            "words_hit": 8,
+            "different_words_hit": 7,
+            "wer": 1.096209912536443,
+            "generated_words": 3763,
+            "reference_words": 3773
+          },
+          "mean_prediction": {
+            "bleu1_sentence": 0.07272460946278277,
+            "rouge1_precision": 0.08340909090909103,
+            "rouge1_recall": 0.09512526478509459,
+            "rouge1_f1": 0.08580091762003615,
+            "f1_words": 0.08517934903725809,
+            "f1_content": 0.00817893217893218,
+            "rows": 400,
+            "bleu1_corpus": 0.08272727272727273,
+            "rows_hit": 11,
+            "words_hit": 11,
+            "different_words_hit": 1,
+            "wer": 1.2303206997084548,
+            "generated_words": 4400,
+            "reference_words": 3773
+          },
+          "shuffled": {
+            "bleu1_sentence": 0.04747261449989159,
+            "rouge1_precision": 0.06111110172507229,
+            "rouge1_recall": 0.06449830258750536,
+            "rouge1_f1": 0.05871030288450393,
+            "f1_words": 0.0588534673349006,
+            "f1_content": 0.0011309523809523811,
+            "rows": 400,
+            "bleu1_corpus": 0.06440475575881664,
+            "rows_hit": 2,
+            "words_hit": 2,
+            "different_words_hit": 2,
+            "wer": 1.2117678240127219,
+            "generated_words": 3763,
+            "reference_words": 3773
+          },
+          "duration_matched": {
+            "bleu1_sentence": 0.06343743162300063,
+            "rouge1_precision": 0.07527659064791416,
+            "rouge1_recall": 0.07344853902332614,
+            "rouge1_f1": 0.07251459198532025,
+            "f1_words": 0.07273036702004812,
+            "f1_content": 0.007293706293706293,
+            "rows": 400,
+            "bleu1_corpus": 0.08242748576539907,
+            "rows_hit": 11,
+            "words_hit": 11,
+            "different_words_hit": 11,
+            "wer": 1.094884707129605,
+            "generated_words": 3763,
+            "reference_words": 3773
+          }
+        },
+        "strict_margin_all_registered_controls": -0.03633911023616906
+      }
+    },
+    "NCM-205": {
+      "exists": false
+    },
+    "NCM-206": {
+      "exists": false
+    },
+    "NCM-207": {
+      "exists": false
+    },
+    "NCM-208": {
+      "exists": false
+    }
+  },
+  "jobs": {
+    "9291364": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291365": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291366": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291367": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291368": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291369": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291370": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291371": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291372": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291373": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291374": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291375": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291376": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291377": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291378": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291379": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291380": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291381": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291382": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291383": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291384": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291385": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291386": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291387": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291388": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291389": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291390": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291391": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291392": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291393": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291394": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291395": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291396": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291397": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291398": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291399": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291400": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291401": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291402": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291403": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291404": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291405": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291406": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291407": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291408": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291409": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291410": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291411": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291412": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291413": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291414": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291415": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291416": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291417": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291418": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291419": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291420": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291421": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291422": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291423": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291427": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291428": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291429": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291430": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291431": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291432": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291433": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291434": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291435": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291436": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291437": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291438": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291439": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291440": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291441": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291442": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291443": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291444": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291445": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    },
+    "9291446": {
+      "state": "PENDING",
+      "exit_code": "0:0"
+    }
+  },
+  "final_test_opened": false
+}

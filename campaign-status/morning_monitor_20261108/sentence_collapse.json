@@ -1,0 +1,532 @@
+{
+  "reporting_priority": "Repeated whole-sentence concentration first; adjacent-word repetition secondary.",
+  "normalization": "Whitespace collapsed and casefolded only; punctuation and words preserved.",
+  "registered_raw_string_metrics_unchanged": true,
+  "points": {
+    "206 \u00b7 60k": {
+      "source": "artifacts/NCM-206/validation400.json",
+      "epoch": null,
+      "update": 60000,
+      "raw": {
+        "unique_sentences": 254,
+        "duplicate_outputs_beyond_first": 146,
+        "rows_in_repeated_sentence_groups": 184,
+        "top1_count": 47,
+        "top5_count": 111,
+        "top10_count": 128,
+        "most_common": [
+          [
+            "It is very clear",
+            47
+          ],
+          [
+            "That is very clear",
+            27
+          ],
+          [
+            "It is very clear Holmes",
+            21
+          ],
+          [
+            "It is clear said Holmes",
+            10
+          ],
+          [
+            "It is a very strong and very can as you can see you",
+            6
+          ],
+          [
+            "There was no kind of doubt and it is to my mind",
+            4
+          ],
+          [
+            "There was no danger risk",
+            4
+          ],
+          [
+            "That is very said Holmes",
+            3
+          ],
+          [
+            "There was no danger risk.",
+            3
+          ],
+          [
+            "Holmes shrugged his eyes and deep arms upon to his knees",
+            3
+          ]
+        ]
+      },
+      "case_whitespace_normalized": {
+        "unique_sentences": 254,
+        "duplicate_outputs_beyond_first": 146,
+        "rows_in_repeated_sentence_groups": 184,
+        "top1_count": 47,
+        "top5_count": 111,
+        "top10_count": 128,
+        "most_common": [
+          [
+            "it is very clear",
+            47
+          ],
+          [
+            "that is very clear",
+            27
+          ],
+          [
+            "it is very clear holmes",
+            21
+          ],
+          [
+            "it is clear said holmes",
+            10
+          ],
+          [
+            "it is a very strong and very can as you can see you",
+            6
+          ],
+          [
+            "there was no kind of doubt and it is to my mind",
+            4
+          ],
+          [
+            "there was no danger risk",
+            4
+          ],
+          [
+            "that is very said holmes",
+            3
+          ],
+          [
+            "there was no danger risk.",
+            3
+          ],
+          [
+            "holmes shrugged his eyes and deep arms upon to his knees",
+            3
+          ]
+        ]
+      }
+    },
+    "205 \u00b7 epoch43": {
+      "source": "artifacts/NCM-205/held_full_400_epoch_043.json",
+      "epoch": 43,
+      "update": 60845,
+      "raw": {
+        "unique_sentences": 204,
+        "duplicate_outputs_beyond_first": 196,
+        "rows_in_repeated_sentence_groups": 239,
+        "top1_count": 74,
+        "top5_count": 132,
+        "top10_count": 162,
+        "most_common": [
+          [
+            "That is very clear",
+            74
+          ],
+          [
+            "It is very clear",
+            29
+          ],
+          [
+            "It is very clear Holmes",
+            12
+          ],
+          [
+            "There was one word word",
+            9
+          ],
+          [
+            "That is a very strong and difficult case to my common lawyer",
+            8
+          ],
+          [
+            "There was a narrow narrow stockinlaw thin upon his his feet",
+            7
+          ],
+          [
+            "That is very said Holmes",
+            7
+          ],
+          [
+            "I will do nothing nothing",
+            6
+          ],
+          [
+            "It is very simple and very well very much as you know",
+            5
+          ],
+          [
+            "That is a very strong and very case to my common lawyer",
+            5
+          ]
+        ]
+      },
+      "case_whitespace_normalized": {
+        "unique_sentences": 204,
+        "duplicate_outputs_beyond_first": 196,
+        "rows_in_repeated_sentence_groups": 239,
+        "top1_count": 74,
+        "top5_count": 132,
+        "top10_count": 162,
+        "most_common": [
+          [
+            "that is very clear",
+            74
+          ],
+          [
+            "it is very clear",
+            29
+          ],
+          [
+            "it is very clear holmes",
+            12
+          ],
+          [
+            "there was one word word",
+            9
+          ],
+          [
+            "that is a very strong and difficult case to my common lawyer",
+            8
+          ],
+          [
+            "there was a narrow narrow stockinlaw thin upon his his feet",
+            7
+          ],
+          [
+            "that is very said holmes",
+            7
+          ],
+          [
+            "i will do nothing nothing",
+            6
+          ],
+          [
+            "it is very simple and very well very much as you know",
+            5
+          ],
+          [
+            "that is a very strong and very case to my common lawyer",
+            5
+          ]
+        ]
+      }
+    },
+    "192 \u00b7 epoch23": {
+      "source": "artifacts/NCM-192/held_full_400_epoch_023.json",
+      "epoch": 23,
+      "update": 32545,
+      "raw": {
+        "unique_sentences": 152,
+        "duplicate_outputs_beyond_first": 248,
+        "rows_in_repeated_sentence_groups": 300,
+        "top1_count": 127,
+        "top5_count": 176,
+        "top10_count": 200,
+        "most_common": [
+          [
+            "It is very clear",
+            127
+          ],
+          [
+            "It is clear said Holmes",
+            20
+          ],
+          [
+            "It is a very dangerous weapon but very much powerful you'll you",
+            14
+          ],
+          [
+            "It is very clear Holmes",
+            9
+          ],
+          [
+            "That is a very very strong message and it is my mind",
+            6
+          ],
+          [
+            "That is a very strong strong and very common to my.",
+            5
+          ],
+          [
+            "It was a very dangerous weapon and deep deep open the.",
+            5
+          ],
+          [
+            "That is a a very strong and very common to my mind",
+            5
+          ],
+          [
+            "He was a gentleman gentleman bright bright keeping and tired but tired laugh",
+            5
+          ],
+          [
+            "That is very very clear clear",
+            4
+          ]
+        ]
+      },
+      "case_whitespace_normalized": {
+        "unique_sentences": 152,
+        "duplicate_outputs_beyond_first": 248,
+        "rows_in_repeated_sentence_groups": 300,
+        "top1_count": 127,
+        "top5_count": 176,
+        "top10_count": 200,
+        "most_common": [
+          [
+            "it is very clear",
+            127
+          ],
+          [
+            "it is clear said holmes",
+            20
+          ],
+          [
+            "it is a very dangerous weapon but very much powerful you'll you",
+            14
+          ],
+          [
+            "it is very clear holmes",
+            9
+          ],
+          [
+            "that is a very very strong message and it is my mind",
+            6
+          ],
+          [
+            "that is a very strong strong and very common to my.",
+            5
+          ],
+          [
+            "it was a very dangerous weapon and deep deep open the.",
+            5
+          ],
+          [
+            "that is a a very strong and very common to my mind",
+            5
+          ],
+          [
+            "he was a gentleman gentleman bright bright keeping and tired but tired laugh",
+            5
+          ],
+          [
+            "that is very very clear clear",
+            4
+          ]
+        ]
+      }
+    },
+    "196 \u00b7 epoch17": {
+      "source": "artifacts/NCM-196/held_full_400_epoch_017.json",
+      "epoch": 17,
+      "update": 24055,
+      "raw": {
+        "unique_sentences": 141,
+        "duplicate_outputs_beyond_first": 259,
+        "rows_in_repeated_sentence_groups": 308,
+        "top1_count": 101,
+        "top5_count": 193,
+        "top10_count": 216,
+        "most_common": [
+          [
+            "It is very clear",
+            101
+          ],
+          [
+            "That is very possible",
+            40
+          ],
+          [
+            "I'll see tomorrow",
+            30
+          ],
+          [
+            "It was a very deep weapon to open it to the.",
+            14
+          ],
+          [
+            "It is clear said Holmes",
+            8
+          ],
+          [
+            "That is a very very simple message and I is my mind",
+            7
+          ],
+          [
+            "It was a remarkable and a sensational superb superb cried and visibly answered",
+            4
+          ],
+          [
+            "That is a very strong and simple message to my lawyer.",
+            4
+          ],
+          [
+            "I can only tell you as you to I enjoy my uncle",
+            4
+          ],
+          [
+            "It is a very very simple message very well as you tell you",
+            4
+          ]
+        ]
+      },
+      "case_whitespace_normalized": {
+        "unique_sentences": 141,
+        "duplicate_outputs_beyond_first": 259,
+        "rows_in_repeated_sentence_groups": 308,
+        "top1_count": 101,
+        "top5_count": 193,
+        "top10_count": 216,
+        "most_common": [
+          [
+            "it is very clear",
+            101
+          ],
+          [
+            "that is very possible",
+            40
+          ],
+          [
+            "i'll see tomorrow",
+            30
+          ],
+          [
+            "it was a very deep weapon to open it to the.",
+            14
+          ],
+          [
+            "it is clear said holmes",
+            8
+          ],
+          [
+            "that is a very very simple message and i is my mind",
+            7
+          ],
+          [
+            "it was a remarkable and a sensational superb superb cried and visibly answered",
+            4
+          ],
+          [
+            "that is a very strong and simple message to my lawyer.",
+            4
+          ],
+          [
+            "i can only tell you as you to i enjoy my uncle",
+            4
+          ],
+          [
+            "it is a very very simple message very well as you tell you",
+            4
+          ]
+        ]
+      }
+    },
+    "200 \u00b7 epoch11": {
+      "source": "artifacts/NCM-200/held_full_400_epoch_011.json",
+      "epoch": 11,
+      "update": 15565,
+      "raw": {
+        "unique_sentences": 71,
+        "duplicate_outputs_beyond_first": 329,
+        "rows_in_repeated_sentence_groups": 365,
+        "top1_count": 133,
+        "top5_count": 251,
+        "top10_count": 286,
+        "most_common": [
+          [
+            " it is very clear clear",
+            133
+          ],
+          [
+            "It is very clear clear",
+            81
+          ],
+          [
+            "It is clear said Holmes",
+            17
+          ],
+          [
+            "It was a remarkable remarkable with his remarkable wooden his knees and lips",
+            11
+          ],
+          [
+            "It was a remarkable remarkable with dazzling ultraviolet his eyes and his feet",
+            9
+          ],
+          [
+            "It is very strong and long and I will be my mind",
+            9
+          ],
+          [
+            "It is very clear",
+            8
+          ],
+          [
+            "It was a brightness ofimentsmil with the Bert hangs feet of his eyes",
+            7
+          ],
+          [
+            "It was a dark malfold malaphaph yours concluded with a signal",
+            6
+          ],
+          [
+            "It was a pod of peacaph with the Symphonyomed feet of his feet",
+            5
+          ]
+        ]
+      },
+      "case_whitespace_normalized": {
+        "unique_sentences": 70,
+        "duplicate_outputs_beyond_first": 330,
+        "rows_in_repeated_sentence_groups": 365,
+        "top1_count": 214,
+        "top5_count": 260,
+        "top10_count": 291,
+        "most_common": [
+          [
+            "it is very clear clear",
+            214
+          ],
+          [
+            "it is clear said holmes",
+            17
+          ],
+          [
+            "it was a remarkable remarkable with his remarkable wooden his knees and lips",
+            11
+          ],
+          [
+            "it was a remarkable remarkable with dazzling ultraviolet his eyes and his feet",
+            9
+          ],
+          [
+            "it is very strong and long and i will be my mind",
+            9
+          ],
+          [
+            "it is very clear",
+            8
+          ],
+          [
+            "it was a brightness ofimentsmil with the bert hangs feet of his eyes",
+            7
+          ],
+          [
+            "it was a dark malfold malaphaph yours concluded with a signal",
+            6
+          ],
+          [
+            "it was a pod of peacaph with the symphonyomed feet of his feet",
+            5
+          ],
+          [
+            "it was a remarkable and superb his superb shaved and his shaved feet",
+            5
+          ]
+        ]
+      }
+    }
+  }
+}

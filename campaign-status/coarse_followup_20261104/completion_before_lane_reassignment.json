@@ -1,0 +1,38 @@
+{
+  "recorded_at_utc": "2026-11-04T07:39:21.657773+00:00",
+  "status": "REGISTERED_RELEASED_QUEUED_BEHIND_TERMINAL_MARGIN",
+  "science_arms": [
+    "NCM-178",
+    "NCM-179"
+  ],
+  "analyses": [
+    "NCM-180",
+    "NCM-181"
+  ],
+  "gpu_attempt_job": 9256217,
+  "infra_only_retry_or_skip_job": 9256218,
+  "guarded_analysis_job": 9256219,
+  "terminal_lane_predecessor": 9224145,
+  "gpu_cap": 4,
+  "active_writers_interrupted": 0,
+  "new_optimizer_updates": 0,
+  "new32_training_replay": "REQUIRED_PENDING_ALLOCATION",
+  "all400_all_controls_retained": true,
+  "word_types_and_sentence_mode_collapse_retained": true,
+  "duration_matched_control_visible": true,
+  "scientific_results": "NONE_YET",
+  "software_tests_passed": 4,
+  "source_parent_preflights": "PASS",
+  "renewed_bounded_observer_windows": 8,
+  "native_wandb_entries": "One actual400 entry per arm after replay/full evaluation; none for smoke/scorers.",
+  "report_mirror": "report_sync_registration.json",
+  "final_test_opened": false,
+  "source_sha256": {
+    "PROJECT_NCM_EXPERIMENT_HARNESS.md": "8644519af8a5a2c0b10b99a20ecaf51b049501286b59170555c07c21f9d336f2",
+    "EXPERIMENT_REGISTRY.md": "fbe62600dfffe114d379ee18b3665522cc44c9b70f80a05211b2c9952f556842",
+    "scripts/run_coarse_followups.py": "a76674f57cccff52e17b4fa9564d11e53c69811d67a567069e7f0edc577daddc",
+    "brainncm/coarse_followup.py": "e7d5b07f9b3b29f159889301274a0bccecad800038a734d37edf6d684a08fc7f",
+    "scripts/submit_coarse_followup_campaign.py": "d7ce08fe784c3a69bbe02af2105ea5e63b39a9c4c3ecfbcc046335a003cc9768",
+    "scripts/watch_coarse_followup_reports.py": "211d216e250033a51ee4399c3b2199b777abd17278d65fdce2c2b5560579514e"
+  }
+}

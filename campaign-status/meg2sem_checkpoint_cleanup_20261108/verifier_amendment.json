@@ -1,0 +1,11 @@
+{
+  "timestamp_utc": "2026-11-08T20:02:00Z",
+  "status": "PRE_DELETE_VERIFIER_REPAIR",
+  "first_attempt_deleted_files": 0,
+  "failure": "All 8,271 files reported drift because ARC returned st_dev=81 while the frozen inventory recorded st_dev=76.",
+  "evidence": "Sampled and aggregate checks showed exact path, regular-file type, inode, byte size, and nanosecond mtime remained identical; only the filesystem mount device identifier changed.",
+  "repair": "Exclude st_dev from the live identity comparison. Continue to require exact path, non-symlink regular file, inode, byte size, and nanosecond mtime for every protected and deletion-candidate file.",
+  "deletion_ledger_changed": false,
+  "candidate_count_changed": false,
+  "protected_count_changed": false
+}

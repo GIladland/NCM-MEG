@@ -1,0 +1,30 @@
+{
+  "registered_at_utc": "2026-11-12T12:05:22.314684+00:00",
+  "user_authorization": "2026-11-12: stop T5 training and give reduced-ADA runs a head start",
+  "allowed_training_seeds": [
+    82
+  ],
+  "deferred_training_seeds": [
+    83
+  ],
+  "paused_families": [
+    "T5O768"
+  ],
+  "paused_request_is_resumable": true,
+  "maximum_GPU_jobs": 4,
+  "maximum_reduced_ADA_GPU_jobs": 2,
+  "first_freed_slot": "NAD_COMBINED seed82 full60 from fresh initialization after passed capacity32",
+  "scientific_manifests_sources_budgets_gates_controls_changed": false,
+  "confirmation_automation": false,
+  "confirmation_opened": false,
+  "final_test_access": false,
+  "sources": {
+    "scripts/dispatch_ada_priority.py": "bfc04b36c9f1965a6be25708f59cb66f3c6a8dcc5b2060dd91362aa26e7b09c1",
+    "scripts/activate_ada_priority.py": "7accba6ec984b8c4a3abbd4ab6b2c604eff21f904c85bc42dd21ac7f27656317",
+    "submit-jobs/ada_priority_route.sbatch": "23b2e863e444a23845048623720dbd14eabf8de0a42944829aa85a0d0a3923d1",
+    "tests/test_ada_priority.py": "8144f696991286ed1c0916add308715e5ce28b84dc10708b7655fee361623346",
+    "scripts/dispatch_seed82_focus.py": "1262bff6de0e48fea732ee6134eefa5cbab1acc76d2b6359f07edca526e905ba",
+    "scripts/dispatch_ada_ablation_v2.py": "7fb751573682d1f010cc7b8107129fd142769b78ad75d2685b405ec2625e2beb",
+    "scripts/dispatch_no_ada.py": "a306301a00feb6b811fbefa5f37cfc036c2f9e190ef2113b53aae26553463d0f"
+  }
+}

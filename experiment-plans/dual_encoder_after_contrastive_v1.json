@@ -1,0 +1,96 @@
+{
+  "schema": "brainncm_dual_encoder_followup_plan_v1",
+  "status": "PLANNED_NOT_REGISTERED_NOT_LAUNCHED",
+  "decision_date": "2026-11-13",
+  "user_direction": "Write the separate semantic and temporal encoder experiment into the plan, after the current ADA contrastive-only arm.",
+  "sequence": {
+    "after_campaign": "principled_contrastive_only_v1",
+    "after_plan": "experiment-plans/contrastive_only_v1.json",
+    "current_seed82_full_experiment": "NCM-322",
+    "priority": "Next architecture follow-up after the current shared-encoder ADA contrastive-only development comparison and review.",
+    "automatic_launch": false,
+    "current_registered_budgets_and_scheduling_changed": false,
+    "existing_conditioning_code_corruption_authorization_preserved": true,
+    "seed82_first_seed83_deferred": true
+  },
+  "question": "Does separating semantic and temporal MEG encoders preserve useful ADA semantic supervision while improving native generated content, all-word F1 and whole-sentence collapse?",
+  "hypothesis": "A semantic encoder can specialize for sentence-level ADA alignment while a separate temporal encoder retains generation-relevant detail without receiving ADA auxiliary gradients. Harmful shared-encoder interference remains unproven.",
+  "baseline": {
+    "campaign": "principled_contrastive_only_v1",
+    "experiment_seed82": "NCM-322",
+    "architecture": "Current O768 COMBINED: one Conformer supplies both the pooled semantic output and eight ordered temporal bins.",
+    "comparison": "Use identical validation278 rows, optimizer updates, metric definitions and native decoding. Preserve the existing selection window and report actual checkpoints; any provisional single-seed selection remains development-only."
+  },
+  "principal_change": "Replace the shared Conformer with two independently parameterized fresh encoders: semantic and temporal. Keep the 16 semantic plus8 temporal prefix tokens, bridge widths, decoder, supervision weights and preprocessing fixed relative to ADA contrastive-only O768.",
+  "architecture": {
+    "semantic_encoder": "Fresh current Conformer architecture with attention pooling and1536-D semantic projection; produces16 semantic prefix tokens through the existing bridge.",
+    "temporal_encoder": "Separate fresh current Conformer sequence architecture; eight true-length ordered192-D bins through the existing768-hidden temporal bridge produce8 temporal prefix tokens. Unused semantic pooling/projection modules are omitted or frozen and reported.",
+    "independence": "No shared trainable frontend, Conformer, subject-layer, pooling or projection parameters, optimizer state, or normalization buffers between encoders. They may read the same audited raw MEG and fixed training-derived input normalization.",
+    "initialization": "Use the seed-matched reference fresh initialization for corresponding modules, copied into independent storage where applicable. Never initialize either encoder from a fitted ADA, no-ADA, varsity or capacity checkpoint.",
+    "NCM": "Same released XSum initialization, trainable next-concept transformer, frozen VQ/codebooks, nine levels [4,6,10,14,20,26,32,40,48] and all200 code labels."
+  },
+  "objective": {
+    "NCM_code_CE_weight": 1,
+    "ADA_contrastive_weight": 2,
+    "ADA_cosine_weight": 0,
+    "strict_content_presence_weight": 0.2,
+    "condition_dropout": 0.1,
+    "contrastive_temperature": 0.07,
+    "semantic_encoder_gradients": "ADA contrastive plus NCM generation and existing strict-word auxiliary gradients.",
+    "temporal_encoder_gradients": "NCM generation and existing strict-word auxiliary gradients only; ADA contrastive and cosine gradients must be absent.",
+    "interpretation": "The temporal encoder receives no ADA-loss gradient. Shared decoder training and joint conditioning still permit indirect interaction between streams; this is not statistical independence from ADA training.",
+    "no_simultaneous_intervention": "Do not add conditioning-code corruption, new normalization, prefix-duration changes, CFG schedules or new loss terms to this first comparison."
+  },
+  "decoding": {
+    "primary": "Native eval-mode greedy with CFG0, one output per MEG row; improvement must be assessed before any CFG gain.",
+    "secondary": "Retain existing coarse12 only as a separately labelled additional-inference-compute profile, with independent interface/replay verification."
+  },
+  "evaluation": {
+    "data": "Same NCM261 audited11092 training rows/104 recordings and278 development rows; revalidate actual fingerprints before registration.",
+    "controls": ["matched", "shuffled", "circular", "duration_matched", "absent", "mean_prediction", "frequency_prior"],
+    "assignment": "Reassign both encoder streams together using the same frozen input-control maps; form training means separately for each stream. Apply the same whole-condition dropout mask to both branches.",
+    "primary": "Generated strict-content F1 relative to the strongest capability-matched assignment/null control under the v2 epoch-selection policy.",
+    "joint_reporting": "Lead with matched/shuffled content and all-word F1 and both uplifts on the same epoch/update; report both recordings separately. Lead collapse with repeated sentences/counts out of278, raw and case/whitespace-normalized top1/top5/top10 and shared-output rows, followed by unique/effective modes, adjacent repeats and empties. Report generated word/content types separately from correct content tokens/types/hit rows.",
+    "selection_policy": "experiment-plans/capability_matched_epoch_selection_v2.json",
+    "base_window_policy": "experiment-plans/epoch_selection_validation278_v1.json",
+    "T5_comparator_policy": "experiment-plans/ncm_vs_t5_capability_matched_v1.json",
+    "frequency_prior": "Preserve as a privileged training-corpus-statistics reference; exclude from primary selection and decoder-success criteria.",
+    "historical_varsity": "Keep historical400 benchmarks separately labelled as a different development population; never pool their scores with validation278."
+  },
+  "telemetry": {
+    "contract": "experiment-plans/loss_dynamics_v2.json",
+    "required": "Bind complete-epoch raw/weighted total, codeCE, contrastive, explicit zero cosine and strict auxiliary; separate sampled minibatches. Include training32 and development eval CE, all nine absolute matched/control level losses and gaps, epoch/update/checkpoint, masks and reduction.",
+    "gradient_audit": "On training-only inputs verify ADA-only backward has finite nonzero gradients in the semantic encoder and exactly no temporal encoder gradients. Verify generation-loss backward reaches both encoders and bridges, and verify no parameter/buffer storage aliases between encoders.",
+    "capacity_and_cost": "Report trainable parameters per encoder/bridge/decoder/head, optimizer memory, peak GPU memory and measured updates/second. Preserve exact two-encoder save/reload state and generation replay."
+  },
+  "capacity_confound": "Two encoders add trainable capacity and compute. A gain over the shared baseline does not alone prove harmful ADA gradient interference. Specify a parameter/compute-matched shared-encoder control before making that causal claim; any such control requires its own registration.",
+  "proposed_stage_sequence": {
+    "status": "Proposed inherited budgets; bind in new scientific stage manifests before fitting.",
+    "smoke_updates": 2,
+    "capacity4_updates": 5000,
+    "capacity32_updates": 10000,
+    "full_epochs": 60,
+    "full_updates": 83220,
+    "fresh_initialization_at_each_stage": true,
+    "gates": "Retain the current fitted capacity thresholds and applicable native/coarse12 gates. A failed gate blocks downstream progression. No automatic extension, capacity warm start or change to an existing arm."
+  },
+  "prelaunch_requirements": [
+    "Register new IDs, one principal change, exact sources/data/model fingerprints, both encoder trainable groups, stage prerequisites, budgets, W&B identity and artifact root.",
+    "Audit every fitted ancestor, canonical raw recording/window, cached or pooled MEG derivative and normalization source under NO_MEG_LEAK_POLICY.md; unknown provenance blocks launch and the audit repeats on workers.",
+    "Validate independent encoders and normalization state, per-loss gradient routing, true-length masks, all nine levels, target-free generation and exact checkpoint replay before fitted gates.",
+    "Bind loss_dynamics_v2 before new training and freeze any additional branch-use diagnostic controls before evaluating them.",
+    "Retain the four-GPU global cap and current seed83 deferral; separately register resource placement without displacing current authorized work."
+  ],
+  "scope": {
+    "planning_authorized": true,
+    "training_implementation_or_launch_authorized_by_this_entry": false,
+    "new_experiment_IDs_allocated": false,
+    "remote_transfers": 0,
+    "new_jobs": 0,
+    "new_generations": 0,
+    "confirmation_opened": false,
+    "final_test_opened": false,
+    "public_pretraining_text_exposure": "UNKNOWN",
+    "generation_inputs": "MEG-predicted semantic/temporal features or registered negative controls only; exact ADA and target text/codes remain training labels only."
+  }
+}

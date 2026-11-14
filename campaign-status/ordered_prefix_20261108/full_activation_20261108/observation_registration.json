@@ -1,0 +1,21 @@
+{
+  "registered_at_utc": "2026-11-08T20:21:32.527140+00:00",
+  "authorization": "User requests overnight progress and results tomorrow for hybrid semantic/temporal arms.",
+  "expires_at_utc": "2026-11-09T20:21:32.527140+00:00",
+  "source_sha256": "8e20b41c494d24f6e03a22be51b0e266e438a349bdac9ef7c3f3b4f3c895c834",
+  "windows": 24,
+  "observations_per_window": 6,
+  "interval_seconds": 600,
+  "simultaneous_windows": 1,
+  "resources": {
+    "cpus": 1,
+    "memory_GiB": 2,
+    "gpus": 0
+  },
+  "model_generation": false,
+  "scheduler_mutation": false,
+  "final_test_opened": false,
+  "job_id": 9303930,
+  "held_state": "JobId=9303930 ArrayJobId=9303930 ArrayTaskId=0-23%1 ArrayTaskThrottle=1 JobName=ordered_observe UserId=glandau(7962) GroupId=internal(1001) MCS_label=N/A Priority=0 Nice=0 Account=engs-pnpl QOS=standard JobState=PENDING Reason=JobHeldUser Dependency=(null) Requeue=1 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=01:10:00 TimeMin=N/A SubmitTime=2026-11-08T20:21:34 EligibleTime=Unknown AccrueTime=Unknown StartTime=Unknown EndTime=Unknown Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-08T20:21:34 Partition=short,interactive AllocNode:Sid=arc-login02:2855460 ReqNodeList=(null) ExcNodeList=(null) NodeList=(null) NumNodes=1 NumCPUs=1 NumTasks=1 CPUs/Task=1 ReqB:S:C:T=0:0:*:* TRES=cpu=1,mem=2G,node=1,billing=1 Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=1 MinMemoryNode=2G MinTmpDiskNode=0 Features=cpu&os:redhat9&os_version:9.4&os_flavour:AlmaLinux DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) Network=(null) Command=(null) WorkDir=/data/engs-pnpl/glandau/BrainNCM StdErr=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/ordered_observe-9303930_4294967294.err StdIn=/dev/null StdOut=/data/engs-pnpl/glandau/BrainNCM/submit-jobs/ordered_observe-9303930_4294967294.out Power= NtasksPerTRES:0",
+  "released": true
+}

@@ -1,0 +1,508 @@
+{
+  "observed_at_utc": "2026-11-04T06:54:04.159794+00:00",
+  "classification": "Read-only evidence summary; no new scientific launch, selection rule or budget change",
+  "comparison": {
+    "176": {
+      "path": "artifacts/NCM-176/result.json",
+      "sha256": "d3d180199ca0db26a37c6d9d47d0c5524a2d55e2574a68f27b6677153560fd20",
+      "status": "COMPLETED_FROZEN_COMPARISON"
+    },
+    "177": {
+      "path": "artifacts/NCM-177/result.json",
+      "sha256": "edd0819030b4a370c49afbda2049f6651a75d19bb60c1a06c24d40268139c4f4",
+      "status": "COMPLETED_SCORER_ONLY_COVERAGE"
+    }
+  },
+  "latest_training_endpoints": {
+    "131": {
+      "path": "artifacts/NCM-131/held_full_400_epoch_039.json",
+      "sha256": "47936aa745c7f89bd4ac356a2a90eb6ae0250b01c674b1a4ab821f64b7c9c69c",
+      "epoch": 39,
+      "update": 55185,
+      "strict_f1": {
+        "absent": 0.003371212121212121,
+        "circular": 0.009688852813852815,
+        "frequency_prior": 0.04134955322455322,
+        "matched": 0.009984890109890107,
+        "mean_prediction": 0.003371212121212121,
+        "shuffled": 0.0033211233211233203
+      },
+      "margin": -0.03136466311466311,
+      "matched_secondary": {
+        "all_word_macro_f1": 0.07579192591216971,
+        "deletions": 550,
+        "insertions": 393,
+        "reference_words": 3773,
+        "substitutions": 3061,
+        "wer": 1.0612244897959184
+      },
+      "matched_collapse": {
+        "adjacent_repeat_row_fraction": 0.4325,
+        "effective_modes": 190.1175225899874,
+        "empty_fraction": 0.0,
+        "most_common": [
+          [
+            "It is very clear",
+            20
+          ],
+          [
+            "That is very clear",
+            19
+          ],
+          [
+            "I'll tell you then then you",
+            16
+          ],
+          [
+            "What do you do then then",
+            9
+          ],
+          [
+            "It is a very common and very important as you will tell you",
+            8
+          ],
+          [
+            "There was no danger danger",
+            7
+          ],
+          [
+            "It is a very common and very as as you will tell you",
+            6
+          ],
+          [
+            "It is very very Watson Watson.",
+            5
+          ],
+          [
+            "I'll tell me me Watson",
+            4
+          ],
+          [
+            "It is it now now.",
+            4
+          ]
+        ],
+        "rows": 400,
+        "top100_fraction": 0.565,
+        "top10_fraction": 0.245,
+        "top1_fraction": 0.05,
+        "top5_fraction": 0.18,
+        "unique_output_fraction": 0.685,
+        "unique_outputs": 274
+      }
+    },
+    "135": {
+      "path": "artifacts/NCM-135/held_full_400_epoch_020.json",
+      "sha256": "2c608b5be4f74a82572cbda0064b0d2a0722898fa285652951037ca9f334ee2f",
+      "epoch": 20,
+      "update": 28300,
+      "strict_f1": {
+        "absent": 0.003371212121212121,
+        "circular": 0.004526785714285714,
+        "frequency_prior": 0.04134955322455322,
+        "matched": 0.010057720057720057,
+        "mean_prediction": 0.0,
+        "shuffled": 0.0025833333333333337
+      },
+      "margin": -0.03129183316683316,
+      "matched_secondary": {
+        "all_word_macro_f1": 0.0772266402423703,
+        "deletions": 494,
+        "insertions": 385,
+        "reference_words": 3773,
+        "substitutions": 3119,
+        "wer": 1.0596342433077126
+      },
+      "matched_collapse": {
+        "adjacent_repeat_row_fraction": 0.4975,
+        "effective_modes": 123.05154570152307,
+        "empty_fraction": 0.0,
+        "most_common": [
+          [
+            "That is very clear",
+            23
+          ],
+          [
+            "It is not very common is Watson",
+            19
+          ],
+          [
+            "It is a very common common common as you will will tell you",
+            14
+          ],
+          [
+            "It is very possible",
+            10
+          ],
+          [
+            "It is very clear",
+            10
+          ],
+          [
+            "It is very very Watson Watson.",
+            10
+          ],
+          [
+            "He was a gentleman with a suit smiled hands and rubbed his feet",
+            9
+          ],
+          [
+            "He was a slight malement malusions and twisted the waist of his fingers fingers",
+            9
+          ],
+          [
+            "I'll tell you then then you",
+            8
+          ],
+          [
+            "What do you do then then",
+            8
+          ]
+        ],
+        "rows": 400,
+        "top100_fraction": 0.7525,
+        "top10_fraction": 0.3,
+        "top1_fraction": 0.0575,
+        "top5_fraction": 0.19,
+        "unique_output_fraction": 0.4975,
+        "unique_outputs": 199
+      }
+    },
+    "145": {
+      "path": "artifacts/NCM-145/held_full_400_epoch_020.json",
+      "sha256": "0cc5a86e57231a0cb1782d0e0a26b2747b29c135c390cf27b7e3525025feacb0",
+      "epoch": 20,
+      "update": 28300,
+      "strict_f1": {
+        "absent": 0.004982323232323233,
+        "circular": 0.007576344707923654,
+        "frequency_prior": 0.04134955322455322,
+        "matched": 0.010170815295815294,
+        "mean_prediction": 0.003371212121212121,
+        "shuffled": 0.0037941176470588246
+      },
+      "margin": -0.031178737928737925,
+      "matched_secondary": {
+        "all_word_macro_f1": 0.08263237607516329,
+        "deletions": 605,
+        "insertions": 350,
+        "reference_words": 3773,
+        "substitutions": 3007,
+        "wer": 1.0500927643784788
+      },
+      "matched_collapse": {
+        "adjacent_repeat_row_fraction": 0.39,
+        "effective_modes": 95.64603464082666,
+        "empty_fraction": 0.0,
+        "most_common": [
+          [
+            "There was no no of.",
+            23
+          ],
+          [
+            "That is very clear",
+            22
+          ],
+          [
+            "There was no question",
+            21
+          ],
+          [
+            "It was a very sharp and fierce threw open the door open",
+            19
+          ],
+          [
+            "He was a slight malement malusions and twisted the waist of his fingers",
+            14
+          ],
+          [
+            "It is very clear",
+            14
+          ],
+          [
+            "What do you mean",
+            12
+          ],
+          [
+            "What do you do then then",
+            12
+          ],
+          [
+            "It is not very very very simple as I is my mind",
+            7
+          ],
+          [
+            "He was a dim malpractice malrend and begged the waist of his fingers",
+            7
+          ]
+        ],
+        "rows": 400,
+        "top100_fraction": 0.8275,
+        "top10_fraction": 0.3775,
+        "top1_fraction": 0.0575,
+        "top5_fraction": 0.2475,
+        "unique_output_fraction": 0.4225,
+        "unique_outputs": 169
+      }
+    },
+    "149": {
+      "path": "artifacts/NCM-149/held_full_400_epoch_017.json",
+      "sha256": "c10c9441ed4fa6a6e32fd3b174d084057ac68f3331140281acafbd93fbd20242",
+      "epoch": 17,
+      "update": 24055,
+      "strict_f1": {
+        "absent": 0.009083333333333334,
+        "circular": 0.004852869352869354,
+        "frequency_prior": 0.04134955322455322,
+        "matched": 0.008039808867864462,
+        "mean_prediction": 0.00946596459096459,
+        "shuffled": 0.003400488400488401
+      },
+      "margin": -0.03330974435668876,
+      "matched_secondary": {
+        "all_word_macro_f1": 0.06008484416528688,
+        "deletions": 475,
+        "insertions": 412,
+        "reference_words": 3773,
+        "substitutions": 3185,
+        "wer": 1.079247283328916
+      },
+      "matched_collapse": {
+        "adjacent_repeat_row_fraction": 0.565,
+        "effective_modes": 71.33486425683807,
+        "empty_fraction": 0.0,
+        "most_common": [
+          [
+            "What did you do then then",
+            38
+          ],
+          [
+            "That is very busy",
+            34
+          ],
+          [
+            "It is very very Watson Watson.",
+            16
+          ],
+          [
+            "I will not you then then",
+            16
+          ],
+          [
+            "What did I do do",
+            15
+          ],
+          [
+            "Did did I tell you",
+            14
+          ],
+          [
+            "What's Lord I I asked",
+            9
+          ],
+          [
+            "Here is he said he he",
+            9
+          ],
+          [
+            "It is a very strong and very common is is my mind",
+            9
+          ],
+          [
+            "It is a very common difference which I is in my.",
+            9
+          ]
+        ],
+        "rows": 400,
+        "top100_fraction": 0.9,
+        "top10_fraction": 0.4225,
+        "top1_fraction": 0.095,
+        "top5_fraction": 0.2975,
+        "unique_output_fraction": 0.35,
+        "unique_outputs": 140
+      }
+    },
+    "154": {
+      "path": "artifacts/NCM-154/held_full_400.json",
+      "sha256": "592d159ffe30ffbd0bef84e7a68902ecf957051e6e4e03dee4ed9751828d3c0d",
+      "epoch": 35,
+      "update": 60000,
+      "strict_f1": {
+        "absent": 0.008398809523809524,
+        "circular": 0.007617063492063492,
+        "frequency_prior": 0.04134955322455322,
+        "matched": 0.006878357753357754,
+        "mean_prediction": 0.0025378787878787877,
+        "shuffled": 0.004095238095238095
+      },
+      "margin": -0.03447119547119547,
+      "matched_secondary": {
+        "all_word_macro_f1": 0.07163245729722832,
+        "deletions": 549,
+        "insertions": 337,
+        "reference_words": 3773,
+        "substitutions": 3088,
+        "wer": 1.05327325735489
+      },
+      "matched_collapse": {
+        "adjacent_repeat_row_fraction": 0.505,
+        "effective_modes": 21.260526448130484,
+        "empty_fraction": 0.0,
+        "most_common": [
+          [
+            "That is very clear",
+            101
+          ],
+          [
+            "It is not not a very and very kind in my mind",
+            52
+          ],
+          [
+            "That is very very clear clear Watson",
+            25
+          ],
+          [
+            "He was a gentleman with a pale wears lips and his feet feet",
+            22
+          ],
+          [
+            "It was a very very sharp fall in my mind to my mind",
+            21
+          ],
+          [
+            "It is very very clear clear Watson",
+            14
+          ],
+          [
+            "It was a very sharp and sharp open across to the.",
+            12
+          ],
+          [
+            "It is not a very kind of my kind in my mind",
+            10
+          ],
+          [
+            "That is very clear clear Watson",
+            10
+          ],
+          [
+            "He was a very sharp and his face lay rested upon his hands",
+            9
+          ]
+        ],
+        "rows": 400,
+        "top100_fraction": 1.0,
+        "top10_fraction": 0.69,
+        "top1_fraction": 0.2525,
+        "top5_fraction": 0.5525,
+        "unique_output_fraction": 0.1375,
+        "unique_outputs": 55
+      }
+    },
+    "166": {
+      "path": "artifacts/NCM-166/held_full_400_epoch_007.json",
+      "sha256": "968fa29dd9e328d7175cade31944fe4f674390f7038d642020a8c87471ec9562",
+      "epoch": 7,
+      "update": 9905,
+      "strict_f1": {
+        "absent": 0.00843836718836719,
+        "circular": 0.003285714285714286,
+        "frequency_prior": 0.04134955322455322,
+        "matched": 0.01009126984126984,
+        "mean_prediction": 0.0028452380952380956,
+        "shuffled": 0.006608516483516483
+      },
+      "margin": -0.03125828338328338,
+      "matched_secondary": {
+        "all_word_macro_f1": 0.0780765163954179,
+        "deletions": 506,
+        "insertions": 374,
+        "reference_words": 3773,
+        "substitutions": 3106,
+        "wer": 1.0564537503313014
+      },
+      "matched_collapse": {
+        "adjacent_repeat_row_fraction": 0.38,
+        "effective_modes": 36.37705407549706,
+        "empty_fraction": 0.0,
+        "most_common": [
+          [
+            "That is very clear",
+            50
+          ],
+          [
+            "It was a very sharp and fierce threw open the door open",
+            26
+          ],
+          [
+            "It is not very common said Watson",
+            26
+          ],
+          [
+            "There was a mixture of fear and his eyes upon his lips properly",
+            21
+          ],
+          [
+            "That is very busy",
+            21
+          ],
+          [
+            "There was a broad malpracticeachedician upon the waist waist of his fingers fingers",
+            18
+          ],
+          [
+            "It is not very common Watson Watson",
+            18
+          ],
+          [
+            "It is very clear",
+            16
+          ],
+          [
+            "It is very busy",
+            14
+          ],
+          [
+            "It is not very very simple and I I said my mind",
+            14
+          ]
+        ],
+        "rows": 400,
+        "top100_fraction": 1.0,
+        "top10_fraction": 0.56,
+        "top1_fraction": 0.125,
+        "top5_fraction": 0.36,
+        "unique_output_fraction": 0.185,
+        "unique_outputs": 74
+      }
+    }
+  },
+  "final_test_opened": false,
+  "active_jobs": [
+    "9238294|NCM156_moth_content_60000|RUNNING|0:57",
+    "9237803|NCM145_30000|RUNNING|1:15:25",
+    "9224145|NCM131u060000|RUNNING|29:11",
+    "9224134|NCM135u030000|RUNNING|2:14:52"
+  ],
+  "monitoring": {
+    "campaign-status/overnight_20261102/supervision/latest.json": {
+      "sha256": "36ca6f442f4065c9d6a402ae7fd9ecee4d9d938d1b52fdc7eb6d28c6cf42cf33",
+      "observed_at_utc": "2026-11-04T05:36:20.889912+00:00",
+      "alerts": [],
+      "error": null
+    },
+    "campaign-status/overnight_20261102/observations/latest.json": {
+      "sha256": "a11e3f430397e18565b39295b590f35a0b0e2d8dbd239a534ab817ea5f901f00",
+      "observed_at_utc": "2026-11-04T05:36:47.653111+00:00",
+      "alerts": [],
+      "error": null
+    },
+    "artifacts/NCM-170/state.json": {
+      "sha256": "2e9f6dd431980569698672ad475032758a726a6c4fd677464e8e8c96eaa72cd3",
+      "observed_at_utc": "2026-11-04T05:36:34.280860+00:00",
+      "alerts": [],
+      "error": null
+    }
+  },
+  "monitoring_note": "All eight bounded observer windows have ended. One historical alert is the deliberately retired unstarted scorer9250232; its replacement9250428 completed. No model failure is implied. Remaining registered jobs retain scheduler dependencies; observers are not currently running."
+}

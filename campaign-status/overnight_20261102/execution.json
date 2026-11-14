@@ -1,0 +1,85 @@
+{
+  "authorization": "2026-11-02 user requests reliable overnight runs and useful margin/content combination",
+  "campaign_gpu_cap": 4,
+  "direct_challenge": {
+    "collapse": "All monitored operands non-worsening; at least one strictly better",
+    "distinct_matched_words_minimum": 17,
+    "formal_scientific_pass_replaced": false,
+    "matched_tokens_minimum": 29,
+    "no_wer_only_or_f1_only_win": true,
+    "rows_hit_minimum": 25,
+    "strict_f1_exceeds": 0.015223861442396916
+  },
+  "final_test_opened": false,
+  "first_supervisor_verified_running": {
+    "events": [],
+    "first_observation_utc": "2026-11-01T22:35:25.771047+00:00",
+    "job_id": 9226419,
+    "node": "htc-c058",
+    "supervisor_error": null
+  },
+  "h100_cfg_job": {
+    "dependency": "afterok:9209419",
+    "exact_replay_gate_retained": true,
+    "hardware": "H100 / 94GB; matches parent H100 NVL class",
+    "job_id": 9226395,
+    "manifest_sha256": "e82207845a1c3195be670f8522516f53be0567eea635546dae969c67fc12ff73",
+    "suffix_smoke_dependency": "afterok:9209419,afterany:9226395"
+  },
+  "implementation_sha256": {
+    "scripts/monitor_registered_campaign.py": "5bf67a7eb8c3e72f5f29a018c9ae6225ab1e54efceaeebc1f1db7937a2ece780",
+    "scripts/parallelize_loss_pair_overnight.py": "7c12cd478923bd16852aa32e68a8bf52b6e6fd9047252091a17d75c3eb064dae",
+    "scripts/submit_overnight_cpu_chunks.py": "d5b57c1b128d9896457de816e48568871c3bcabd866e3eb078c7d8787953364c",
+    "scripts/supervise_registered_overnight.py": "5531596e38c1c72be2b9e3f4498a67095ac565262ae3a509cb6b6904fd8aad03"
+  },
+  "metric_jobs": [
+    9226431,
+    9226432,
+    9226433,
+    9226434,
+    9226435,
+    9226436,
+    9226437,
+    9226438,
+    9226439,
+    9226440,
+    9226441,
+    9226442
+  ],
+  "new_scientific_hypotheses_added": false,
+  "paired_arm_scheduler_amendment": "campaign-status/soft_prefix_loss_pair_v1/two_lane_overnight_20261102.json",
+  "registered_at_utc": "2026-11-01T22:37:38.924819+00:00",
+  "scientific_arms": {
+    "content_only": "NCM-124",
+    "context": "existing NCM-103 through NCM-107",
+    "soft_prefix_margin": "NCM-128 through NCM-131",
+    "soft_prefix_margin_plus_content": "NCM-132 through NCM-135"
+  },
+  "supervisor_jobs": [
+    9226419,
+    9226420,
+    9226421,
+    9226422,
+    9226423,
+    9226424,
+    9226425,
+    9226426,
+    9226427,
+    9226428,
+    9226429,
+    9226430
+  ],
+  "verification": {
+    "real_active_checkpoint_cursor_checks": {
+      "NCM-103": {"update": 21500, "epoch": 16, "row_cursor": 2200},
+      "NCM-124": {"update": 14000, "epoch": 10, "row_cursor": 10120},
+      "NCM-129": {"update": 2558, "epoch": 2558, "row_cursor": 0}
+    },
+    "diff_check": "PASSED",
+    "focused_tests_passed": 19,
+    "metric_preflight": "PASSED; no joint winner yet",
+    "python_compile": "PASSED",
+    "supervisor_nonmutating_preflight": "PASSED"
+  },
+  "why_combination_is_tested": "The older margin trajectory increased diversity while losing literal content; strict-word supervision could complement it. The paired new runs control architecture and initialization."
+}

@@ -1,0 +1,3642 @@
+{
+  "active_gpu_writers_interrupted": false,
+  "boundary": {
+    "attempts": [],
+    "completion_updates": 20000,
+    "environment": {
+      "NCM_LOSS_END_UPDATE": "20000",
+      "NCM_LOSS_ID": "NCM-135"
+    },
+    "experiment_id": "NCM-135",
+    "job_id": 9224130,
+    "launcher": "submit-jobs/soft_prefix_loss_pair.sbatch",
+    "manifest_sha256": "3396e25899c0378fe31ddeed8c251c4db84fe5940ad753df4c6930695c226556",
+    "phase": "full",
+    "preflight": [
+      "scripts/validate_soft_prefix_loss_pair.py",
+      "--manifest",
+      "experiment-manifests/NCM-135.json"
+    ],
+    "target": 20000,
+    "target_kind": "updates"
+  },
+  "campaign_gpu_cap": 4,
+  "cpu_jobs": [
+    {
+      "dependency": "afterany:9238307",
+      "job_id": 9243410,
+      "name": "NCM_lexical_bn_supervisor_00"
+    },
+    {
+      "dependency": "afterany:9243410",
+      "job_id": 9243411,
+      "name": "NCM_lexical_bn_supervisor_01"
+    },
+    {
+      "dependency": "afterany:9243411",
+      "job_id": 9243413,
+      "name": "NCM_lexical_bn_supervisor_02"
+    },
+    {
+      "dependency": "afterany:9243413",
+      "job_id": 9243414,
+      "name": "NCM_lexical_bn_supervisor_03"
+    },
+    {
+      "dependency": "afterany:9243414",
+      "job_id": 9243415,
+      "name": "NCM_lexical_bn_supervisor_04"
+    },
+    {
+      "dependency": "afterany:9243415",
+      "job_id": 9243416,
+      "name": "NCM_lexical_bn_supervisor_05"
+    },
+    {
+      "dependency": "afterany:9243416",
+      "job_id": 9243417,
+      "name": "NCM_lexical_bn_supervisor_06"
+    },
+    {
+      "dependency": "afterany:9243417",
+      "job_id": 9243418,
+      "name": "NCM_lexical_bn_supervisor_07"
+    },
+    {
+      "dependency": "afterany:9238319",
+      "job_id": 9243419,
+      "name": "NCM_lexical_bn_metrics_00"
+    },
+    {
+      "dependency": "afterany:9243419",
+      "job_id": 9243420,
+      "name": "NCM_lexical_bn_metrics_01"
+    },
+    {
+      "dependency": "afterany:9243420",
+      "job_id": 9243421,
+      "name": "NCM_lexical_bn_metrics_02"
+    },
+    {
+      "dependency": "afterany:9243421",
+      "job_id": 9243422,
+      "name": "NCM_lexical_bn_metrics_03"
+    },
+    {
+      "dependency": "afterany:9243422",
+      "job_id": 9243423,
+      "name": "NCM_lexical_bn_metrics_04"
+    },
+    {
+      "dependency": "afterany:9243423",
+      "job_id": 9243424,
+      "name": "NCM_lexical_bn_metrics_05"
+    },
+    {
+      "dependency": "afterany:9243424",
+      "job_id": 9243425,
+      "name": "NCM_lexical_bn_metrics_06"
+    },
+    {
+      "dependency": "afterany:9243425",
+      "job_id": 9243426,
+      "name": "NCM_lexical_bn_metrics_07"
+    }
+  ],
+  "existing_combined_after": {
+    "9224132": {
+      "Account": "engs-pnpl",
+      "AccrueTime": "Unknown",
+      "AllocNode:Sid": "arc-login01:69122",
+      "BatchFlag": "1",
+      "CPUs/Task": "4",
+      "Command": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/soft_prefix_loss_pair.sbatch",
+      "Contiguous": "0",
+      "CoreSpec": "*",
+      "Deadline": "N/A",
+      "DelayBoot": "00:00:00",
+      "Dependency": "afterok:9224130(unfulfilled),afterok:9243374(unfulfilled),afterok:9243375(unfulfilled),afterok:9243376(unfulfilled),afterok:9243377(unfulfilled),afterok:9243379(unfulfilled),afterok:9243380(unfulfilled),afterok:9243381(unfulfilled),afterok:9243382(unfulfilled),afterok:9243383(unfulfilled),afterok:9243385(unfulfilled)",
+      "EligibleTime": "2026-11-03T07:05:44",
+      "EndTime": "Unknown",
+      "ExcNodeList": "htc-g010",
+      "ExitCode": "0:0",
+      "Features": "gpu_mem:40GB|gpu_mem:48GB|gpu_mem:80GB|gpu_mem:94GB&os:redhat9&os_version:9.4&os_flavour:AlmaLinux",
+      "GroupId": "internal(1001)",
+      "JobId": "9224132",
+      "JobName": "NCM135u025000",
+      "JobState": "PENDING",
+      "LastSchedEval": "2026-11-03T07:09:24",
+      "Licenses": "(null)",
+      "MCS_label": "N/A",
+      "MinCPUsNode": "4",
+      "MinMemoryNode": "24G",
+      "MinTmpDiskNode": "0",
+      "Network": "(null)",
+      "Nice": "100",
+      "NodeList": "(null)",
+      "NtasksPerN:B:S:C": "0:0:*:*",
+      "NumCPUs": "4",
+      "NumNodes": "1",
+      "NumTasks": "1",
+      "OverSubscribe": "OK",
+      "Partition": "interactive,short",
+      "Priority": "0",
+      "QOS": "standard",
+      "Reason": "JobHeldUser",
+      "Reboot": "0",
+      "ReqB:S:C:T": "0:0:*:*",
+      "ReqNodeList": "(null)",
+      "Requeue": "1",
+      "Restarts": "0",
+      "RunTime": "00:00:00",
+      "SecsPreSuspend": "0",
+      "Socks/Node": "*",
+      "StartTime": "Unknown",
+      "StdErr": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM135u025000-9224132.err",
+      "StdIn": "/dev/null",
+      "StdOut": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM135u025000-9224132.out",
+      "SubmitTime": "2026-11-01T14:13:52",
+      "SuspendTime": "None",
+      "TRES": "cpu=4,mem=24G,node=1,billing=4,gres/gpu=1",
+      "TimeLimit": "06:00:00",
+      "TimeMin": "N/A",
+      "TresPerNode": "gpu:1",
+      "UserId": "glandau(7962)",
+      "WorkDir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    "9224134": {
+      "Account": "engs-pnpl",
+      "AccrueTime": "Unknown",
+      "AllocNode:Sid": "arc-login01:69122",
+      "BatchFlag": "1",
+      "CPUs/Task": "4",
+      "Command": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/soft_prefix_loss_pair.sbatch",
+      "Contiguous": "0",
+      "CoreSpec": "*",
+      "Deadline": "N/A",
+      "DelayBoot": "00:00:00",
+      "Dependency": "afterok:9224132(unfulfilled),afterok:9224130(unfulfilled),afterok:9243374(unfulfilled),afterok:9243375(unfulfilled),afterok:9243376(unfulfilled),afterok:9243377(unfulfilled),afterok:9243379(unfulfilled),afterok:9243380(unfulfilled),afterok:9243381(unfulfilled),afterok:9243382(unfulfilled),afterok:9243383(unfulfilled),afterok:9243385(unfulfilled),afterok:9243386(unfulfilled)",
+      "EligibleTime": "Unknown",
+      "EndTime": "Unknown",
+      "ExcNodeList": "htc-g010",
+      "ExitCode": "0:0",
+      "Features": "gpu_mem:40GB|gpu_mem:48GB|gpu_mem:80GB|gpu_mem:94GB&os:redhat9&os_version:9.4&os_flavour:AlmaLinux",
+      "GroupId": "internal(1001)",
+      "JobId": "9224134",
+      "JobName": "NCM135u030000",
+      "JobState": "PENDING",
+      "LastSchedEval": "2026-11-01T14:13:52",
+      "Licenses": "(null)",
+      "MCS_label": "N/A",
+      "MinCPUsNode": "4",
+      "MinMemoryNode": "24G",
+      "MinTmpDiskNode": "0",
+      "Network": "(null)",
+      "Nice": "100",
+      "NodeList": "(null)",
+      "NtasksPerN:B:S:C": "0:0:*:*",
+      "NumCPUs": "4",
+      "NumNodes": "1",
+      "NumTasks": "1",
+      "OverSubscribe": "YES",
+      "Partition": "interactive,short",
+      "Priority": "0",
+      "QOS": "standard",
+      "Reason": "JobHeldUser",
+      "Reboot": "0",
+      "ReqB:S:C:T": "0:0:*:*",
+      "ReqNodeList": "(null)",
+      "Requeue": "1",
+      "Restarts": "0",
+      "RunTime": "00:00:00",
+      "SecsPreSuspend": "0",
+      "Socks/Node": "*",
+      "StartTime": "Unknown",
+      "StdErr": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM135u030000-9224134.err",
+      "StdIn": "/dev/null",
+      "StdOut": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM135u030000-9224134.out",
+      "SubmitTime": "2026-11-01T14:13:52",
+      "SuspendTime": "None",
+      "TRES": "cpu=4,mem=24G,node=1,billing=4,gres/gpu=1",
+      "TimeLimit": "06:00:00",
+      "TimeMin": "N/A",
+      "TresPerNode": "gpu:1",
+      "UserId": "glandau(7962)",
+      "WorkDir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    "9224136": {
+      "Account": "engs-pnpl",
+      "AccrueTime": "Unknown",
+      "AllocNode:Sid": "arc-login01:69122",
+      "BatchFlag": "1",
+      "CPUs/Task": "4",
+      "Command": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/soft_prefix_loss_pair.sbatch",
+      "Contiguous": "0",
+      "CoreSpec": "*",
+      "Deadline": "N/A",
+      "DelayBoot": "00:00:00",
+      "Dependency": "afterok:9224134(unfulfilled),afterok:9224130(unfulfilled),afterok:9243374(unfulfilled),afterok:9243375(unfulfilled),afterok:9243376(unfulfilled),afterok:9243377(unfulfilled),afterok:9243379(unfulfilled),afterok:9243380(unfulfilled),afterok:9243381(unfulfilled),afterok:9243382(unfulfilled),afterok:9243383(unfulfilled),afterok:9243385(unfulfilled),afterok:9224132(unfulfilled),afterok:9243386(unfulfilled),afterok:9243387(unfulfilled)",
+      "EligibleTime": "Unknown",
+      "EndTime": "Unknown",
+      "ExcNodeList": "htc-g010",
+      "ExitCode": "0:0",
+      "Features": "gpu_mem:40GB|gpu_mem:48GB|gpu_mem:80GB|gpu_mem:94GB&os:redhat9&os_version:9.4&os_flavour:AlmaLinux",
+      "GroupId": "internal(1001)",
+      "JobId": "9224136",
+      "JobName": "NCM135u035000",
+      "JobState": "PENDING",
+      "LastSchedEval": "2026-11-01T14:13:53",
+      "Licenses": "(null)",
+      "MCS_label": "N/A",
+      "MinCPUsNode": "4",
+      "MinMemoryNode": "24G",
+      "MinTmpDiskNode": "0",
+      "Network": "(null)",
+      "Nice": "100",
+      "NodeList": "(null)",
+      "NtasksPerN:B:S:C": "0:0:*:*",
+      "NumCPUs": "4",
+      "NumNodes": "1",
+      "NumTasks": "1",
+      "OverSubscribe": "YES",
+      "Partition": "interactive,short",
+      "Priority": "0",
+      "QOS": "standard",
+      "Reason": "JobHeldUser",
+      "Reboot": "0",
+      "ReqB:S:C:T": "0:0:*:*",
+      "ReqNodeList": "(null)",
+      "Requeue": "1",
+      "Restarts": "0",
+      "RunTime": "00:00:00",
+      "SecsPreSuspend": "0",
+      "Socks/Node": "*",
+      "StartTime": "Unknown",
+      "StdErr": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM135u035000-9224136.err",
+      "StdIn": "/dev/null",
+      "StdOut": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM135u035000-9224136.out",
+      "SubmitTime": "2026-11-01T14:13:53",
+      "SuspendTime": "None",
+      "TRES": "cpu=4,mem=24G,node=1,billing=4,gres/gpu=1",
+      "TimeLimit": "06:00:00",
+      "TimeMin": "N/A",
+      "TresPerNode": "gpu:1",
+      "UserId": "glandau(7962)",
+      "WorkDir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    "9224138": {
+      "Account": "engs-pnpl",
+      "AccrueTime": "Unknown",
+      "AllocNode:Sid": "arc-login01:69122",
+      "BatchFlag": "1",
+      "CPUs/Task": "4",
+      "Command": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/soft_prefix_loss_pair.sbatch",
+      "Contiguous": "0",
+      "CoreSpec": "*",
+      "Deadline": "N/A",
+      "DelayBoot": "00:00:00",
+      "Dependency": "afterok:9224136(unfulfilled),afterok:9224130(unfulfilled),afterok:9243374(unfulfilled),afterok:9243375(unfulfilled),afterok:9243376(unfulfilled),afterok:9243377(unfulfilled),afterok:9243379(unfulfilled),afterok:9243380(unfulfilled),afterok:9243381(unfulfilled),afterok:9243382(unfulfilled),afterok:9243383(unfulfilled),afterok:9243385(unfulfilled),afterok:9224132(unfulfilled),afterok:9243386(unfulfilled),afterok:9224134(unfulfilled),afterok:9243387(unfulfilled),afterok:9243389(unfulfilled)",
+      "EligibleTime": "Unknown",
+      "EndTime": "Unknown",
+      "ExcNodeList": "htc-g010",
+      "ExitCode": "0:0",
+      "Features": "gpu_mem:40GB|gpu_mem:48GB|gpu_mem:80GB|gpu_mem:94GB&os:redhat9&os_version:9.4&os_flavour:AlmaLinux",
+      "GroupId": "internal(1001)",
+      "JobId": "9224138",
+      "JobName": "NCM135u040000",
+      "JobState": "PENDING",
+      "LastSchedEval": "2026-11-01T14:13:53",
+      "Licenses": "(null)",
+      "MCS_label": "N/A",
+      "MinCPUsNode": "4",
+      "MinMemoryNode": "24G",
+      "MinTmpDiskNode": "0",
+      "Network": "(null)",
+      "Nice": "100",
+      "NodeList": "(null)",
+      "NtasksPerN:B:S:C": "0:0:*:*",
+      "NumCPUs": "4",
+      "NumNodes": "1",
+      "NumTasks": "1",
+      "OverSubscribe": "YES",
+      "Partition": "interactive,short",
+      "Priority": "0",
+      "QOS": "standard",
+      "Reason": "JobHeldUser",
+      "Reboot": "0",
+      "ReqB:S:C:T": "0:0:*:*",
+      "ReqNodeList": "(null)",
+      "Requeue": "1",
+      "Restarts": "0",
+      "RunTime": "00:00:00",
+      "SecsPreSuspend": "0",
+      "Socks/Node": "*",
+      "StartTime": "Unknown",
+      "StdErr": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM135u040000-9224138.err",
+      "StdIn": "/dev/null",
+      "StdOut": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM135u040000-9224138.out",
+      "SubmitTime": "2026-11-01T14:13:53",
+      "SuspendTime": "None",
+      "TRES": "cpu=4,mem=24G,node=1,billing=4,gres/gpu=1",
+      "TimeLimit": "06:00:00",
+      "TimeMin": "N/A",
+      "TresPerNode": "gpu:1",
+      "UserId": "glandau(7962)",
+      "WorkDir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    "9224140": {
+      "Account": "engs-pnpl",
+      "AccrueTime": "Unknown",
+      "AllocNode:Sid": "arc-login01:69122",
+      "BatchFlag": "1",
+      "CPUs/Task": "4",
+      "Command": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/soft_prefix_loss_pair.sbatch",
+      "Contiguous": "0",
+      "CoreSpec": "*",
+      "Deadline": "N/A",
+      "DelayBoot": "00:00:00",
+      "Dependency": "afterok:9224138(unfulfilled),afterok:9224130(unfulfilled),afterok:9243374(unfulfilled),afterok:9243375(unfulfilled),afterok:9243376(unfulfilled),afterok:9243377(unfulfilled),afterok:9243379(unfulfilled),afterok:9243380(unfulfilled),afterok:9243381(unfulfilled),afterok:9243382(unfulfilled),afterok:9243383(unfulfilled),afterok:9243385(unfulfilled),afterok:9224132(unfulfilled),afterok:9243386(unfulfilled),afterok:9224134(unfulfilled),afterok:9243387(unfulfilled),afterok:9224136(unfulfilled),afterok:9243389(unfulfilled),afterok:9243390(unfulfilled)",
+      "EligibleTime": "Unknown",
+      "EndTime": "Unknown",
+      "ExcNodeList": "htc-g010",
+      "ExitCode": "0:0",
+      "Features": "gpu_mem:40GB|gpu_mem:48GB|gpu_mem:80GB|gpu_mem:94GB&os:redhat9&os_version:9.4&os_flavour:AlmaLinux",
+      "GroupId": "internal(1001)",
+      "JobId": "9224140",
+      "JobName": "NCM135u045000",
+      "JobState": "PENDING",
+      "LastSchedEval": "2026-11-01T14:13:53",
+      "Licenses": "(null)",
+      "MCS_label": "N/A",
+      "MinCPUsNode": "4",
+      "MinMemoryNode": "24G",
+      "MinTmpDiskNode": "0",
+      "Network": "(null)",
+      "Nice": "100",
+      "NodeList": "(null)",
+      "NtasksPerN:B:S:C": "0:0:*:*",
+      "NumCPUs": "4",
+      "NumNodes": "1",
+      "NumTasks": "1",
+      "OverSubscribe": "YES",
+      "Partition": "interactive,short",
+      "Priority": "0",
+      "QOS": "standard",
+      "Reason": "JobHeldUser",
+      "Reboot": "0",
+      "ReqB:S:C:T": "0:0:*:*",
+      "ReqNodeList": "(null)",
+      "Requeue": "1",
+      "Restarts": "0",
+      "RunTime": "00:00:00",
+      "SecsPreSuspend": "0",
+      "Socks/Node": "*",
+      "StartTime": "Unknown",
+      "StdErr": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM135u045000-9224140.err",
+      "StdIn": "/dev/null",
+      "StdOut": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM135u045000-9224140.out",
+      "SubmitTime": "2026-11-01T14:13:53",
+      "SuspendTime": "None",
+      "TRES": "cpu=4,mem=24G,node=1,billing=4,gres/gpu=1",
+      "TimeLimit": "06:00:00",
+      "TimeMin": "N/A",
+      "TresPerNode": "gpu:1",
+      "UserId": "glandau(7962)",
+      "WorkDir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    "9224142": {
+      "Account": "engs-pnpl",
+      "AccrueTime": "Unknown",
+      "AllocNode:Sid": "arc-login01:69122",
+      "BatchFlag": "1",
+      "CPUs/Task": "4",
+      "Command": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/soft_prefix_loss_pair.sbatch",
+      "Contiguous": "0",
+      "CoreSpec": "*",
+      "Deadline": "N/A",
+      "DelayBoot": "00:00:00",
+      "Dependency": "afterok:9224140(unfulfilled),afterok:9243374(unfulfilled),afterok:9243375(unfulfilled),afterok:9243376(unfulfilled),afterok:9243377(unfulfilled),afterok:9243379(unfulfilled),afterok:9243380(unfulfilled),afterok:9243381(unfulfilled),afterok:9243382(unfulfilled),afterok:9243383(unfulfilled),afterok:9243385(unfulfilled),afterok:9224132(unfulfilled),afterok:9243386(unfulfilled),afterok:9224134(unfulfilled),afterok:9243387(unfulfilled),afterok:9224136(unfulfilled),afterok:9243389(unfulfilled),afterok:9224138(unfulfilled),afterok:9243390(unfulfilled),afterok:9243391(unfulfilled),afterok:9243393(unfulfilled)",
+      "EligibleTime": "Unknown",
+      "EndTime": "Unknown",
+      "ExcNodeList": "htc-g010",
+      "ExitCode": "0:0",
+      "Features": "gpu_mem:40GB|gpu_mem:48GB|gpu_mem:80GB|gpu_mem:94GB&os:redhat9&os_version:9.4&os_flavour:AlmaLinux",
+      "GroupId": "internal(1001)",
+      "JobId": "9224142",
+      "JobName": "NCM135u050000",
+      "JobState": "PENDING",
+      "LastSchedEval": "2026-11-01T14:13:53",
+      "Licenses": "(null)",
+      "MCS_label": "N/A",
+      "MinCPUsNode": "4",
+      "MinMemoryNode": "24G",
+      "MinTmpDiskNode": "0",
+      "Network": "(null)",
+      "Nice": "100",
+      "NodeList": "(null)",
+      "NtasksPerN:B:S:C": "0:0:*:*",
+      "NumCPUs": "4",
+      "NumNodes": "1",
+      "NumTasks": "1",
+      "OverSubscribe": "YES",
+      "Partition": "interactive,short",
+      "Priority": "0",
+      "QOS": "standard",
+      "Reason": "JobHeldUser",
+      "Reboot": "0",
+      "ReqB:S:C:T": "0:0:*:*",
+      "ReqNodeList": "(null)",
+      "Requeue": "1",
+      "Restarts": "0",
+      "RunTime": "00:00:00",
+      "SecsPreSuspend": "0",
+      "Socks/Node": "*",
+      "StartTime": "Unknown",
+      "StdErr": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM135u050000-9224142.err",
+      "StdIn": "/dev/null",
+      "StdOut": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM135u050000-9224142.out",
+      "SubmitTime": "2026-11-01T14:13:53",
+      "SuspendTime": "None",
+      "TRES": "cpu=4,mem=24G,node=1,billing=4,gres/gpu=1",
+      "TimeLimit": "06:00:00",
+      "TimeMin": "N/A",
+      "TresPerNode": "gpu:1",
+      "UserId": "glandau(7962)",
+      "WorkDir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    "9224144": {
+      "Account": "engs-pnpl",
+      "AccrueTime": "Unknown",
+      "AllocNode:Sid": "arc-login01:69122",
+      "BatchFlag": "1",
+      "CPUs/Task": "4",
+      "Command": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/soft_prefix_loss_pair.sbatch",
+      "Contiguous": "0",
+      "CoreSpec": "*",
+      "Deadline": "N/A",
+      "DelayBoot": "00:00:00",
+      "Dependency": "afterok:9224142(unfulfilled),afterok:9224130(unfulfilled),afterok:9243374(unfulfilled),afterok:9243375(unfulfilled),afterok:9243376(unfulfilled),afterok:9243377(unfulfilled),afterok:9243379(unfulfilled),afterok:9243380(unfulfilled),afterok:9243381(unfulfilled),afterok:9243382(unfulfilled),afterok:9243383(unfulfilled),afterok:9243385(unfulfilled),afterok:9224132(unfulfilled),afterok:9243386(unfulfilled),afterok:9224134(unfulfilled),afterok:9243387(unfulfilled),afterok:9224136(unfulfilled),afterok:9243389(unfulfilled),afterok:9224138(unfulfilled),afterok:9243390(unfulfilled),afterok:9224140(unfulfilled),afterok:9243391(unfulfilled),afterok:9243393(unfulfilled),afterok:9243394(unfulfilled)",
+      "EligibleTime": "Unknown",
+      "EndTime": "Unknown",
+      "ExcNodeList": "htc-g010",
+      "ExitCode": "0:0",
+      "Features": "gpu_mem:40GB|gpu_mem:48GB|gpu_mem:80GB|gpu_mem:94GB&os:redhat9&os_version:9.4&os_flavour:AlmaLinux",
+      "GroupId": "internal(1001)",
+      "JobId": "9224144",
+      "JobName": "NCM135u055000",
+      "JobState": "PENDING",
+      "LastSchedEval": "2026-11-01T14:13:54",
+      "Licenses": "(null)",
+      "MCS_label": "N/A",
+      "MinCPUsNode": "4",
+      "MinMemoryNode": "24G",
+      "MinTmpDiskNode": "0",
+      "Network": "(null)",
+      "Nice": "100",
+      "NodeList": "(null)",
+      "NtasksPerN:B:S:C": "0:0:*:*",
+      "NumCPUs": "4",
+      "NumNodes": "1",
+      "NumTasks": "1",
+      "OverSubscribe": "YES",
+      "Partition": "interactive,short",
+      "Priority": "0",
+      "QOS": "standard",
+      "Reason": "JobHeldUser",
+      "Reboot": "0",
+      "ReqB:S:C:T": "0:0:*:*",
+      "ReqNodeList": "(null)",
+      "Requeue": "1",
+      "Restarts": "0",
+      "RunTime": "00:00:00",
+      "SecsPreSuspend": "0",
+      "Socks/Node": "*",
+      "StartTime": "Unknown",
+      "StdErr": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM135u055000-9224144.err",
+      "StdIn": "/dev/null",
+      "StdOut": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM135u055000-9224144.out",
+      "SubmitTime": "2026-11-01T14:13:54",
+      "SuspendTime": "None",
+      "TRES": "cpu=4,mem=24G,node=1,billing=4,gres/gpu=1",
+      "TimeLimit": "06:00:00",
+      "TimeMin": "N/A",
+      "TresPerNode": "gpu:1",
+      "UserId": "glandau(7962)",
+      "WorkDir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    "9224146": {
+      "Account": "engs-pnpl",
+      "AccrueTime": "Unknown",
+      "AllocNode:Sid": "arc-login01:69122",
+      "BatchFlag": "1",
+      "CPUs/Task": "4",
+      "Command": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/soft_prefix_loss_pair.sbatch",
+      "Contiguous": "0",
+      "CoreSpec": "*",
+      "Deadline": "N/A",
+      "DelayBoot": "00:00:00",
+      "Dependency": "afterok:9224144(unfulfilled),afterok:9224130(unfulfilled),afterok:9243374(unfulfilled),afterok:9243375(unfulfilled),afterok:9243376(unfulfilled),afterok:9243377(unfulfilled),afterok:9243379(unfulfilled),afterok:9243380(unfulfilled),afterok:9243381(unfulfilled),afterok:9243382(unfulfilled),afterok:9243383(unfulfilled),afterok:9243385(unfulfilled),afterok:9224132(unfulfilled),afterok:9243386(unfulfilled),afterok:9224134(unfulfilled),afterok:9243387(unfulfilled),afterok:9224136(unfulfilled),afterok:9243389(unfulfilled),afterok:9224138(unfulfilled),afterok:9243390(unfulfilled),afterok:9224140(unfulfilled),afterok:9243391(unfulfilled),afterok:9243393(unfulfilled),afterok:9224142(unfulfilled),afterok:9243394(unfulfilled),afterok:9243395(unfulfilled)",
+      "EligibleTime": "Unknown",
+      "EndTime": "Unknown",
+      "ExcNodeList": "htc-g010",
+      "ExitCode": "0:0",
+      "Features": "gpu_mem:40GB|gpu_mem:48GB|gpu_mem:80GB|gpu_mem:94GB&os:redhat9&os_version:9.4&os_flavour:AlmaLinux",
+      "GroupId": "internal(1001)",
+      "JobId": "9224146",
+      "JobName": "NCM135u060000",
+      "JobState": "PENDING",
+      "LastSchedEval": "2026-11-01T14:13:54",
+      "Licenses": "(null)",
+      "MCS_label": "N/A",
+      "MinCPUsNode": "4",
+      "MinMemoryNode": "24G",
+      "MinTmpDiskNode": "0",
+      "Network": "(null)",
+      "Nice": "100",
+      "NodeList": "(null)",
+      "NtasksPerN:B:S:C": "0:0:*:*",
+      "NumCPUs": "4",
+      "NumNodes": "1",
+      "NumTasks": "1",
+      "OverSubscribe": "YES",
+      "Partition": "interactive,short",
+      "Priority": "0",
+      "QOS": "standard",
+      "Reason": "JobHeldUser",
+      "Reboot": "0",
+      "ReqB:S:C:T": "0:0:*:*",
+      "ReqNodeList": "(null)",
+      "Requeue": "1",
+      "Restarts": "0",
+      "RunTime": "00:00:00",
+      "SecsPreSuspend": "0",
+      "Socks/Node": "*",
+      "StartTime": "Unknown",
+      "StdErr": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM135u060000-9224146.err",
+      "StdIn": "/dev/null",
+      "StdOut": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM135u060000-9224146.out",
+      "SubmitTime": "2026-11-01T14:13:54",
+      "SuspendTime": "None",
+      "TRES": "cpu=4,mem=24G,node=1,billing=4,gres/gpu=1",
+      "TimeLimit": "06:00:00",
+      "TimeMin": "N/A",
+      "TresPerNode": "gpu:1",
+      "UserId": "glandau(7962)",
+      "WorkDir": "/data/engs-pnpl/glandau/BrainNCM"
+    }
+  },
+  "final_test_opened": false,
+  "four_lane_prefix_barriers_verified": true,
+  "held_pending_supervisors": [
+    9238302,
+    9238303,
+    9238304,
+    9238305,
+    9238306,
+    9238307
+  ],
+  "initial_full_state_cursor": {
+    "cursor": 4560,
+    "epoch": 43,
+    "manifest_sha256": "7851c6689a1d0e3c67a1089a57245b401c556231f544f8f8cb8c3af43b9624de",
+    "update": 60000
+  },
+  "jobs": [
+    {
+      "dependency_sources": [
+        9224130,
+        9243375,
+        9243376
+      ],
+      "environment": {
+        "NCM_DAY_END_UPDATE": "65000",
+        "NCM_DAY_ID": "NCM-160",
+        "NCM_DAY_MODE": "train"
+      },
+      "experiment_id": "NCM-160",
+      "job_id": 9243374,
+      "kind": "training",
+      "manifest_sha256": "de6abdc93deda65e3e51bb673f4536502942b8281b1cf0f518f3ce4093138332",
+      "phase": "full",
+      "scientific_arm": "extension",
+      "target": 65000
+    },
+    {
+      "dependency_sources": [
+        9224130
+      ],
+      "environment": {
+        "NCM_DAY_END_UPDATE": "2",
+        "NCM_DAY_ID": "NCM-163",
+        "NCM_DAY_MODE": "train"
+      },
+      "experiment_id": "NCM-163",
+      "job_id": 9243375,
+      "kind": "training",
+      "manifest_sha256": "60aa2e3cfbef13230c18e91fa8535a09199b08851ef72a9f902f07733527bedd",
+      "phase": "smoke",
+      "scientific_arm": "masked",
+      "target": 2
+    },
+    {
+      "dependency_sources": [
+        9224130,
+        9243375
+      ],
+      "environment": {
+        "NCM_DAY_END_UPDATE": "5000",
+        "NCM_DAY_ID": "NCM-164",
+        "NCM_DAY_MODE": "train"
+      },
+      "experiment_id": "NCM-164",
+      "job_id": 9243376,
+      "kind": "training",
+      "manifest_sha256": "4a5c3a0d0ddfa28ed4f71f92eada31485384faf0c3ba2be67e7f4d2c069d3cf2",
+      "phase": "capacity4",
+      "scientific_arm": "masked",
+      "target": 5000
+    },
+    {
+      "dependency_sources": [
+        9224130,
+        9243374,
+        9243375,
+        9243376
+      ],
+      "environment": {
+        "NCM_DAY_END_UPDATE": "70000",
+        "NCM_DAY_ID": "NCM-160",
+        "NCM_DAY_MODE": "train"
+      },
+      "experiment_id": "NCM-160",
+      "job_id": 9243377,
+      "kind": "training",
+      "manifest_sha256": "de6abdc93deda65e3e51bb673f4536502942b8281b1cf0f518f3ce4093138332",
+      "phase": "full",
+      "scientific_arm": "extension",
+      "target": 70000
+    },
+    {
+      "dependency": "afterok:9243377",
+      "experiment_id": "NCM-160",
+      "job_id": 9243378,
+      "kind": "snapshot",
+      "name": "NCM160_seal70000",
+      "scientific_arm": "extension",
+      "target": 70000
+    },
+    {
+      "dependency_sources": [
+        9224130,
+        9243374,
+        9243375,
+        9243376,
+        9243377,
+        9243378
+      ],
+      "environment": {
+        "NCM_DAY_END_UPDATE": "70000",
+        "NCM_DAY_FAMILY": "extension",
+        "NCM_DAY_MODE": "rank"
+      },
+      "experiment_id": "NCM-162",
+      "job_id": 9243379,
+      "kind": "ranking",
+      "manifest_sha256": "af7745cd01bfef0b3c697290ecc050b1310a3f5474e95c18c2875e4c0415944e",
+      "phase": "frozen_decoding_snapshots",
+      "scientific_arm": "extension",
+      "target": 70000
+    },
+    {
+      "dependency_sources": [
+        9224130,
+        9243374,
+        9243375,
+        9243376,
+        9243377,
+        9243379
+      ],
+      "environment": {
+        "NCM_DAY_END_UPDATE": "10000",
+        "NCM_DAY_ID": "NCM-165",
+        "NCM_DAY_MODE": "train"
+      },
+      "experiment_id": "NCM-165",
+      "job_id": 9243380,
+      "kind": "training",
+      "manifest_sha256": "4d3d5e1d309b01e324dd898d81d2f731255c891cd8c21213dce543bcc969872d",
+      "phase": "capacity32",
+      "scientific_arm": "masked",
+      "target": 10000
+    },
+    {
+      "dependency_sources": [
+        9224130,
+        9243374,
+        9243375,
+        9243376,
+        9243377,
+        9243379,
+        9243380
+      ],
+      "environment": {
+        "NCM_DAY_END_UPDATE": "5000",
+        "NCM_DAY_ID": "NCM-166",
+        "NCM_DAY_MODE": "train"
+      },
+      "experiment_id": "NCM-166",
+      "job_id": 9243381,
+      "kind": "training",
+      "manifest_sha256": "46d1ef2b742b75c2b750b48070ae46b8b3ae7c0a66419fcfff50fd3ee7989936",
+      "phase": "full",
+      "scientific_arm": "masked",
+      "target": 5000
+    },
+    {
+      "dependency_sources": [
+        9224130,
+        9243374,
+        9243375,
+        9243376,
+        9243377,
+        9243379,
+        9243380,
+        9243381
+      ],
+      "environment": {
+        "NCM_DAY_END_UPDATE": "75000",
+        "NCM_DAY_ID": "NCM-160",
+        "NCM_DAY_MODE": "train"
+      },
+      "experiment_id": "NCM-160",
+      "job_id": 9243382,
+      "kind": "training",
+      "manifest_sha256": "de6abdc93deda65e3e51bb673f4536502942b8281b1cf0f518f3ce4093138332",
+      "phase": "full",
+      "scientific_arm": "extension",
+      "target": 75000
+    },
+    {
+      "dependency_sources": [
+        9224130,
+        9243374,
+        9243375,
+        9243376,
+        9243377,
+        9243379,
+        9243380,
+        9243381,
+        9243382
+      ],
+      "environment": {
+        "NCM_DAY_END_UPDATE": "80000",
+        "NCM_DAY_ID": "NCM-160",
+        "NCM_DAY_MODE": "train"
+      },
+      "experiment_id": "NCM-160",
+      "job_id": 9243383,
+      "kind": "training",
+      "manifest_sha256": "de6abdc93deda65e3e51bb673f4536502942b8281b1cf0f518f3ce4093138332",
+      "phase": "full",
+      "scientific_arm": "extension",
+      "target": 80000
+    },
+    {
+      "dependency": "afterok:9243383",
+      "experiment_id": "NCM-160",
+      "job_id": 9243384,
+      "kind": "snapshot",
+      "name": "NCM160_seal80000",
+      "scientific_arm": "extension",
+      "target": 80000
+    },
+    {
+      "dependency_sources": [
+        9224130,
+        9243374,
+        9243375,
+        9243376,
+        9243377,
+        9243379,
+        9243380,
+        9243381,
+        9243382,
+        9243383,
+        9243384
+      ],
+      "environment": {
+        "NCM_DAY_END_UPDATE": "80000",
+        "NCM_DAY_FAMILY": "extension",
+        "NCM_DAY_MODE": "rank"
+      },
+      "experiment_id": "NCM-162",
+      "job_id": 9243385,
+      "kind": "ranking",
+      "manifest_sha256": "af7745cd01bfef0b3c697290ecc050b1310a3f5474e95c18c2875e4c0415944e",
+      "phase": "frozen_decoding_snapshots",
+      "scientific_arm": "extension",
+      "target": 80000
+    },
+    {
+      "dependency_sources": [
+        9224130,
+        9224132,
+        9243374,
+        9243375,
+        9243376,
+        9243377,
+        9243379,
+        9243380,
+        9243381,
+        9243382,
+        9243383,
+        9243385
+      ],
+      "environment": {
+        "NCM_DAY_END_UPDATE": "10000",
+        "NCM_DAY_ID": "NCM-166",
+        "NCM_DAY_MODE": "train"
+      },
+      "experiment_id": "NCM-166",
+      "job_id": 9243386,
+      "kind": "training",
+      "manifest_sha256": "46d1ef2b742b75c2b750b48070ae46b8b3ae7c0a66419fcfff50fd3ee7989936",
+      "phase": "full",
+      "scientific_arm": "masked",
+      "target": 10000
+    },
+    {
+      "dependency_sources": [
+        9224130,
+        9224132,
+        9224134,
+        9243374,
+        9243375,
+        9243376,
+        9243377,
+        9243379,
+        9243380,
+        9243381,
+        9243382,
+        9243383,
+        9243385,
+        9243386
+      ],
+      "environment": {
+        "NCM_DAY_END_UPDATE": "15000",
+        "NCM_DAY_ID": "NCM-166",
+        "NCM_DAY_MODE": "train"
+      },
+      "experiment_id": "NCM-166",
+      "job_id": 9243387,
+      "kind": "training",
+      "manifest_sha256": "46d1ef2b742b75c2b750b48070ae46b8b3ae7c0a66419fcfff50fd3ee7989936",
+      "phase": "full",
+      "scientific_arm": "masked",
+      "target": 15000
+    },
+    {
+      "dependency_sources": [
+        9224130,
+        9224132,
+        9224134,
+        9224136,
+        9243374,
+        9243375,
+        9243376,
+        9243377,
+        9243379,
+        9243380,
+        9243381,
+        9243382,
+        9243383,
+        9243385,
+        9243386,
+        9243387
+      ],
+      "environment": {
+        "NCM_DAY_END_UPDATE": "20000",
+        "NCM_DAY_ID": "NCM-166",
+        "NCM_DAY_MODE": "train"
+      },
+      "experiment_id": "NCM-166",
+      "job_id": 9243389,
+      "kind": "training",
+      "manifest_sha256": "46d1ef2b742b75c2b750b48070ae46b8b3ae7c0a66419fcfff50fd3ee7989936",
+      "phase": "full",
+      "scientific_arm": "masked",
+      "target": 20000
+    },
+    {
+      "dependency_sources": [
+        9224130,
+        9224132,
+        9224134,
+        9224136,
+        9224138,
+        9243374,
+        9243375,
+        9243376,
+        9243377,
+        9243379,
+        9243380,
+        9243381,
+        9243382,
+        9243383,
+        9243385,
+        9243386,
+        9243387,
+        9243389
+      ],
+      "environment": {
+        "NCM_DAY_END_UPDATE": "25000",
+        "NCM_DAY_ID": "NCM-166",
+        "NCM_DAY_MODE": "train"
+      },
+      "experiment_id": "NCM-166",
+      "job_id": 9243390,
+      "kind": "training",
+      "manifest_sha256": "46d1ef2b742b75c2b750b48070ae46b8b3ae7c0a66419fcfff50fd3ee7989936",
+      "phase": "full",
+      "scientific_arm": "masked",
+      "target": 25000
+    },
+    {
+      "dependency_sources": [
+        9224130,
+        9224132,
+        9224134,
+        9224136,
+        9224138,
+        9224140,
+        9243374,
+        9243375,
+        9243376,
+        9243377,
+        9243379,
+        9243380,
+        9243381,
+        9243382,
+        9243383,
+        9243385,
+        9243386,
+        9243387,
+        9243389,
+        9243390
+      ],
+      "environment": {
+        "NCM_DAY_END_UPDATE": "30000",
+        "NCM_DAY_ID": "NCM-166",
+        "NCM_DAY_MODE": "train"
+      },
+      "experiment_id": "NCM-166",
+      "job_id": 9243391,
+      "kind": "training",
+      "manifest_sha256": "46d1ef2b742b75c2b750b48070ae46b8b3ae7c0a66419fcfff50fd3ee7989936",
+      "phase": "full",
+      "scientific_arm": "masked",
+      "target": 30000
+    },
+    {
+      "dependency": "afterok:9243391",
+      "experiment_id": "NCM-166",
+      "job_id": 9243392,
+      "kind": "snapshot",
+      "name": "NCM166_seal30000",
+      "scientific_arm": "masked",
+      "target": 30000
+    },
+    {
+      "dependency_sources": [
+        9224130,
+        9224132,
+        9224134,
+        9224136,
+        9224138,
+        9224140,
+        9243374,
+        9243375,
+        9243376,
+        9243377,
+        9243379,
+        9243380,
+        9243381,
+        9243382,
+        9243383,
+        9243385,
+        9243386,
+        9243387,
+        9243389,
+        9243390,
+        9243391,
+        9243392
+      ],
+      "environment": {
+        "NCM_DAY_END_UPDATE": "30000",
+        "NCM_DAY_FAMILY": "masked",
+        "NCM_DAY_MODE": "rank"
+      },
+      "experiment_id": "NCM-168",
+      "job_id": 9243393,
+      "kind": "ranking",
+      "manifest_sha256": "635a0b5e48029b0ad390c32dbf5230229c9b4c2b23e6884c46608e94acbf62ae",
+      "phase": "frozen_decoding_snapshots",
+      "scientific_arm": "masked",
+      "target": 30000
+    },
+    {
+      "dependency_sources": [
+        9224130,
+        9224132,
+        9224134,
+        9224136,
+        9224138,
+        9224140,
+        9224142,
+        9243374,
+        9243375,
+        9243376,
+        9243377,
+        9243379,
+        9243380,
+        9243381,
+        9243382,
+        9243383,
+        9243385,
+        9243386,
+        9243387,
+        9243389,
+        9243390,
+        9243391,
+        9243393
+      ],
+      "environment": {
+        "NCM_DAY_END_UPDATE": "35000",
+        "NCM_DAY_ID": "NCM-166",
+        "NCM_DAY_MODE": "train"
+      },
+      "experiment_id": "NCM-166",
+      "job_id": 9243394,
+      "kind": "training",
+      "manifest_sha256": "46d1ef2b742b75c2b750b48070ae46b8b3ae7c0a66419fcfff50fd3ee7989936",
+      "phase": "full",
+      "scientific_arm": "masked",
+      "target": 35000
+    },
+    {
+      "dependency_sources": [
+        9224130,
+        9224132,
+        9224134,
+        9224136,
+        9224138,
+        9224140,
+        9224142,
+        9224144,
+        9243374,
+        9243375,
+        9243376,
+        9243377,
+        9243379,
+        9243380,
+        9243381,
+        9243382,
+        9243383,
+        9243385,
+        9243386,
+        9243387,
+        9243389,
+        9243390,
+        9243391,
+        9243393,
+        9243394
+      ],
+      "environment": {
+        "NCM_DAY_END_UPDATE": "40000",
+        "NCM_DAY_ID": "NCM-166",
+        "NCM_DAY_MODE": "train"
+      },
+      "experiment_id": "NCM-166",
+      "job_id": 9243395,
+      "kind": "training",
+      "manifest_sha256": "46d1ef2b742b75c2b750b48070ae46b8b3ae7c0a66419fcfff50fd3ee7989936",
+      "phase": "full",
+      "scientific_arm": "masked",
+      "target": 40000
+    },
+    {
+      "dependency_sources": [
+        9224130,
+        9224132,
+        9224134,
+        9224136,
+        9224138,
+        9224140,
+        9224142,
+        9224144,
+        9224146,
+        9243374,
+        9243375,
+        9243376,
+        9243377,
+        9243379,
+        9243380,
+        9243381,
+        9243382,
+        9243383,
+        9243385,
+        9243386,
+        9243387,
+        9243389,
+        9243390,
+        9243391,
+        9243393,
+        9243394,
+        9243395
+      ],
+      "environment": {
+        "NCM_DAY_END_UPDATE": "45000",
+        "NCM_DAY_ID": "NCM-166",
+        "NCM_DAY_MODE": "train"
+      },
+      "experiment_id": "NCM-166",
+      "job_id": 9243396,
+      "kind": "training",
+      "manifest_sha256": "46d1ef2b742b75c2b750b48070ae46b8b3ae7c0a66419fcfff50fd3ee7989936",
+      "phase": "full",
+      "scientific_arm": "masked",
+      "target": 45000
+    },
+    {
+      "dependency_sources": [
+        9224130,
+        9224132,
+        9224134,
+        9224136,
+        9224138,
+        9224140,
+        9224142,
+        9224144,
+        9224146,
+        9243374,
+        9243375,
+        9243376,
+        9243377,
+        9243379,
+        9243380,
+        9243381,
+        9243382,
+        9243383,
+        9243385,
+        9243386,
+        9243387,
+        9243389,
+        9243390,
+        9243391,
+        9243393,
+        9243394,
+        9243395,
+        9243396
+      ],
+      "environment": {
+        "NCM_DAY_END_UPDATE": "50000",
+        "NCM_DAY_ID": "NCM-166",
+        "NCM_DAY_MODE": "train"
+      },
+      "experiment_id": "NCM-166",
+      "job_id": 9243397,
+      "kind": "training",
+      "manifest_sha256": "46d1ef2b742b75c2b750b48070ae46b8b3ae7c0a66419fcfff50fd3ee7989936",
+      "phase": "full",
+      "scientific_arm": "masked",
+      "target": 50000
+    },
+    {
+      "dependency_sources": [
+        9224130,
+        9224132,
+        9224134,
+        9224136,
+        9224138,
+        9224140,
+        9224142,
+        9224144,
+        9224146,
+        9243374,
+        9243375,
+        9243376,
+        9243377,
+        9243379,
+        9243380,
+        9243381,
+        9243382,
+        9243383,
+        9243385,
+        9243386,
+        9243387,
+        9243389,
+        9243390,
+        9243391,
+        9243393,
+        9243394,
+        9243395,
+        9243396,
+        9243397
+      ],
+      "environment": {
+        "NCM_DAY_END_UPDATE": "55000",
+        "NCM_DAY_ID": "NCM-166",
+        "NCM_DAY_MODE": "train"
+      },
+      "experiment_id": "NCM-166",
+      "job_id": 9243398,
+      "kind": "training",
+      "manifest_sha256": "46d1ef2b742b75c2b750b48070ae46b8b3ae7c0a66419fcfff50fd3ee7989936",
+      "phase": "full",
+      "scientific_arm": "masked",
+      "target": 55000
+    },
+    {
+      "dependency_sources": [
+        9224130,
+        9224132,
+        9224134,
+        9224136,
+        9224138,
+        9224140,
+        9224142,
+        9224144,
+        9224146,
+        9243374,
+        9243375,
+        9243376,
+        9243377,
+        9243379,
+        9243380,
+        9243381,
+        9243382,
+        9243383,
+        9243385,
+        9243386,
+        9243387,
+        9243389,
+        9243390,
+        9243391,
+        9243393,
+        9243394,
+        9243395,
+        9243396,
+        9243397,
+        9243398
+      ],
+      "environment": {
+        "NCM_DAY_END_UPDATE": "60000",
+        "NCM_DAY_ID": "NCM-166",
+        "NCM_DAY_MODE": "train"
+      },
+      "experiment_id": "NCM-166",
+      "job_id": 9243399,
+      "kind": "training",
+      "manifest_sha256": "46d1ef2b742b75c2b750b48070ae46b8b3ae7c0a66419fcfff50fd3ee7989936",
+      "phase": "full",
+      "scientific_arm": "masked",
+      "target": 60000
+    },
+    {
+      "dependency": "afterok:9243399",
+      "experiment_id": "NCM-166",
+      "job_id": 9243400,
+      "kind": "snapshot",
+      "name": "NCM166_seal60000",
+      "scientific_arm": "masked",
+      "target": 60000
+    },
+    {
+      "dependency_sources": [
+        9224130,
+        9224132,
+        9224134,
+        9224136,
+        9224138,
+        9224140,
+        9224142,
+        9224144,
+        9224146,
+        9243374,
+        9243375,
+        9243376,
+        9243377,
+        9243379,
+        9243380,
+        9243381,
+        9243382,
+        9243383,
+        9243385,
+        9243386,
+        9243387,
+        9243389,
+        9243390,
+        9243391,
+        9243393,
+        9243394,
+        9243395,
+        9243396,
+        9243397,
+        9243398,
+        9243399,
+        9243400
+      ],
+      "environment": {
+        "NCM_DAY_END_UPDATE": "60000",
+        "NCM_DAY_FAMILY": "masked",
+        "NCM_DAY_MODE": "rank"
+      },
+      "experiment_id": "NCM-168",
+      "job_id": 9243401,
+      "kind": "ranking",
+      "manifest_sha256": "635a0b5e48029b0ad390c32dbf5230229c9b4c2b23e6884c46608e94acbf62ae",
+      "phase": "frozen_decoding_snapshots",
+      "scientific_arm": "masked",
+      "target": 60000
+    }
+  ],
+  "lane_gpu_order": [
+    9224130,
+    9243375,
+    9243376,
+    9243374,
+    9243377,
+    9243379,
+    9243380,
+    9243381,
+    9243382,
+    9243383,
+    9243385,
+    9224132,
+    9243386,
+    9224134,
+    9243387,
+    9224136,
+    9243389,
+    9224138,
+    9243390,
+    9224140,
+    9243391,
+    9243393,
+    9224142,
+    9243394,
+    9224144,
+    9243395,
+    9224146,
+    9243396,
+    9243397,
+    9243398,
+    9243399,
+    9243401
+  ],
+  "masked_gate_priority_receipt": "/data/engs-pnpl/glandau/BrainNCM/campaign-status/persistent_failure_followup_v2/masked_gate_priority.json",
+  "optional_pacing": [
+    {
+      "from": 9224130,
+      "to": 9243374
+    },
+    {
+      "from": 9224130,
+      "to": 9243375
+    },
+    {
+      "from": 9224130,
+      "to": 9243376
+    },
+    {
+      "from": 9224130,
+      "to": 9243377
+    },
+    {
+      "from": 9243375,
+      "to": 9243377
+    },
+    {
+      "from": 9243376,
+      "to": 9243377
+    },
+    {
+      "from": 9224130,
+      "to": 9243379
+    },
+    {
+      "from": 9243375,
+      "to": 9243379
+    },
+    {
+      "from": 9243376,
+      "to": 9243379
+    },
+    {
+      "from": 9224130,
+      "to": 9243380
+    },
+    {
+      "from": 9243374,
+      "to": 9243380
+    },
+    {
+      "from": 9243377,
+      "to": 9243380
+    },
+    {
+      "from": 9243379,
+      "to": 9243380
+    },
+    {
+      "from": 9224130,
+      "to": 9243381
+    },
+    {
+      "from": 9243374,
+      "to": 9243381
+    },
+    {
+      "from": 9243377,
+      "to": 9243381
+    },
+    {
+      "from": 9243379,
+      "to": 9243381
+    },
+    {
+      "from": 9224130,
+      "to": 9243382
+    },
+    {
+      "from": 9243375,
+      "to": 9243382
+    },
+    {
+      "from": 9243376,
+      "to": 9243382
+    },
+    {
+      "from": 9243380,
+      "to": 9243382
+    },
+    {
+      "from": 9243381,
+      "to": 9243382
+    },
+    {
+      "from": 9224130,
+      "to": 9243383
+    },
+    {
+      "from": 9243375,
+      "to": 9243383
+    },
+    {
+      "from": 9243376,
+      "to": 9243383
+    },
+    {
+      "from": 9243380,
+      "to": 9243383
+    },
+    {
+      "from": 9243381,
+      "to": 9243383
+    },
+    {
+      "from": 9224130,
+      "to": 9243385
+    },
+    {
+      "from": 9243375,
+      "to": 9243385
+    },
+    {
+      "from": 9243376,
+      "to": 9243385
+    },
+    {
+      "from": 9243380,
+      "to": 9243385
+    },
+    {
+      "from": 9243381,
+      "to": 9243385
+    },
+    {
+      "from": 9243374,
+      "to": 9224132
+    },
+    {
+      "from": 9243375,
+      "to": 9224132
+    },
+    {
+      "from": 9243376,
+      "to": 9224132
+    },
+    {
+      "from": 9243377,
+      "to": 9224132
+    },
+    {
+      "from": 9243379,
+      "to": 9224132
+    },
+    {
+      "from": 9243380,
+      "to": 9224132
+    },
+    {
+      "from": 9243381,
+      "to": 9224132
+    },
+    {
+      "from": 9243382,
+      "to": 9224132
+    },
+    {
+      "from": 9243383,
+      "to": 9224132
+    },
+    {
+      "from": 9243385,
+      "to": 9224132
+    },
+    {
+      "from": 9224130,
+      "to": 9243386
+    },
+    {
+      "from": 9243374,
+      "to": 9243386
+    },
+    {
+      "from": 9243377,
+      "to": 9243386
+    },
+    {
+      "from": 9243379,
+      "to": 9243386
+    },
+    {
+      "from": 9243382,
+      "to": 9243386
+    },
+    {
+      "from": 9243383,
+      "to": 9243386
+    },
+    {
+      "from": 9243385,
+      "to": 9243386
+    },
+    {
+      "from": 9224132,
+      "to": 9243386
+    },
+    {
+      "from": 9243374,
+      "to": 9224134
+    },
+    {
+      "from": 9243375,
+      "to": 9224134
+    },
+    {
+      "from": 9243376,
+      "to": 9224134
+    },
+    {
+      "from": 9243377,
+      "to": 9224134
+    },
+    {
+      "from": 9243379,
+      "to": 9224134
+    },
+    {
+      "from": 9243380,
+      "to": 9224134
+    },
+    {
+      "from": 9243381,
+      "to": 9224134
+    },
+    {
+      "from": 9243382,
+      "to": 9224134
+    },
+    {
+      "from": 9243383,
+      "to": 9224134
+    },
+    {
+      "from": 9243385,
+      "to": 9224134
+    },
+    {
+      "from": 9243386,
+      "to": 9224134
+    },
+    {
+      "from": 9224130,
+      "to": 9243387
+    },
+    {
+      "from": 9243374,
+      "to": 9243387
+    },
+    {
+      "from": 9243377,
+      "to": 9243387
+    },
+    {
+      "from": 9243379,
+      "to": 9243387
+    },
+    {
+      "from": 9243382,
+      "to": 9243387
+    },
+    {
+      "from": 9243383,
+      "to": 9243387
+    },
+    {
+      "from": 9243385,
+      "to": 9243387
+    },
+    {
+      "from": 9224132,
+      "to": 9243387
+    },
+    {
+      "from": 9224134,
+      "to": 9243387
+    },
+    {
+      "from": 9243374,
+      "to": 9224136
+    },
+    {
+      "from": 9243375,
+      "to": 9224136
+    },
+    {
+      "from": 9243376,
+      "to": 9224136
+    },
+    {
+      "from": 9243377,
+      "to": 9224136
+    },
+    {
+      "from": 9243379,
+      "to": 9224136
+    },
+    {
+      "from": 9243380,
+      "to": 9224136
+    },
+    {
+      "from": 9243381,
+      "to": 9224136
+    },
+    {
+      "from": 9243382,
+      "to": 9224136
+    },
+    {
+      "from": 9243383,
+      "to": 9224136
+    },
+    {
+      "from": 9243385,
+      "to": 9224136
+    },
+    {
+      "from": 9243386,
+      "to": 9224136
+    },
+    {
+      "from": 9243387,
+      "to": 9224136
+    },
+    {
+      "from": 9224130,
+      "to": 9243389
+    },
+    {
+      "from": 9243374,
+      "to": 9243389
+    },
+    {
+      "from": 9243377,
+      "to": 9243389
+    },
+    {
+      "from": 9243379,
+      "to": 9243389
+    },
+    {
+      "from": 9243382,
+      "to": 9243389
+    },
+    {
+      "from": 9243383,
+      "to": 9243389
+    },
+    {
+      "from": 9243385,
+      "to": 9243389
+    },
+    {
+      "from": 9224132,
+      "to": 9243389
+    },
+    {
+      "from": 9224134,
+      "to": 9243389
+    },
+    {
+      "from": 9224136,
+      "to": 9243389
+    },
+    {
+      "from": 9243374,
+      "to": 9224138
+    },
+    {
+      "from": 9243375,
+      "to": 9224138
+    },
+    {
+      "from": 9243376,
+      "to": 9224138
+    },
+    {
+      "from": 9243377,
+      "to": 9224138
+    },
+    {
+      "from": 9243379,
+      "to": 9224138
+    },
+    {
+      "from": 9243380,
+      "to": 9224138
+    },
+    {
+      "from": 9243381,
+      "to": 9224138
+    },
+    {
+      "from": 9243382,
+      "to": 9224138
+    },
+    {
+      "from": 9243383,
+      "to": 9224138
+    },
+    {
+      "from": 9243385,
+      "to": 9224138
+    },
+    {
+      "from": 9243386,
+      "to": 9224138
+    },
+    {
+      "from": 9243387,
+      "to": 9224138
+    },
+    {
+      "from": 9243389,
+      "to": 9224138
+    },
+    {
+      "from": 9224130,
+      "to": 9243390
+    },
+    {
+      "from": 9243374,
+      "to": 9243390
+    },
+    {
+      "from": 9243377,
+      "to": 9243390
+    },
+    {
+      "from": 9243379,
+      "to": 9243390
+    },
+    {
+      "from": 9243382,
+      "to": 9243390
+    },
+    {
+      "from": 9243383,
+      "to": 9243390
+    },
+    {
+      "from": 9243385,
+      "to": 9243390
+    },
+    {
+      "from": 9224132,
+      "to": 9243390
+    },
+    {
+      "from": 9224134,
+      "to": 9243390
+    },
+    {
+      "from": 9224136,
+      "to": 9243390
+    },
+    {
+      "from": 9224138,
+      "to": 9243390
+    },
+    {
+      "from": 9243374,
+      "to": 9224140
+    },
+    {
+      "from": 9243375,
+      "to": 9224140
+    },
+    {
+      "from": 9243376,
+      "to": 9224140
+    },
+    {
+      "from": 9243377,
+      "to": 9224140
+    },
+    {
+      "from": 9243379,
+      "to": 9224140
+    },
+    {
+      "from": 9243380,
+      "to": 9224140
+    },
+    {
+      "from": 9243381,
+      "to": 9224140
+    },
+    {
+      "from": 9243382,
+      "to": 9224140
+    },
+    {
+      "from": 9243383,
+      "to": 9224140
+    },
+    {
+      "from": 9243385,
+      "to": 9224140
+    },
+    {
+      "from": 9243386,
+      "to": 9224140
+    },
+    {
+      "from": 9243387,
+      "to": 9224140
+    },
+    {
+      "from": 9243389,
+      "to": 9224140
+    },
+    {
+      "from": 9243390,
+      "to": 9224140
+    },
+    {
+      "from": 9224130,
+      "to": 9243391
+    },
+    {
+      "from": 9243374,
+      "to": 9243391
+    },
+    {
+      "from": 9243377,
+      "to": 9243391
+    },
+    {
+      "from": 9243379,
+      "to": 9243391
+    },
+    {
+      "from": 9243382,
+      "to": 9243391
+    },
+    {
+      "from": 9243383,
+      "to": 9243391
+    },
+    {
+      "from": 9243385,
+      "to": 9243391
+    },
+    {
+      "from": 9224132,
+      "to": 9243391
+    },
+    {
+      "from": 9224134,
+      "to": 9243391
+    },
+    {
+      "from": 9224136,
+      "to": 9243391
+    },
+    {
+      "from": 9224138,
+      "to": 9243391
+    },
+    {
+      "from": 9224140,
+      "to": 9243391
+    },
+    {
+      "from": 9224130,
+      "to": 9243393
+    },
+    {
+      "from": 9243374,
+      "to": 9243393
+    },
+    {
+      "from": 9243377,
+      "to": 9243393
+    },
+    {
+      "from": 9243379,
+      "to": 9243393
+    },
+    {
+      "from": 9243382,
+      "to": 9243393
+    },
+    {
+      "from": 9243383,
+      "to": 9243393
+    },
+    {
+      "from": 9243385,
+      "to": 9243393
+    },
+    {
+      "from": 9224132,
+      "to": 9243393
+    },
+    {
+      "from": 9224134,
+      "to": 9243393
+    },
+    {
+      "from": 9224136,
+      "to": 9243393
+    },
+    {
+      "from": 9224138,
+      "to": 9243393
+    },
+    {
+      "from": 9224140,
+      "to": 9243393
+    },
+    {
+      "from": 9243374,
+      "to": 9224142
+    },
+    {
+      "from": 9243375,
+      "to": 9224142
+    },
+    {
+      "from": 9243376,
+      "to": 9224142
+    },
+    {
+      "from": 9243377,
+      "to": 9224142
+    },
+    {
+      "from": 9243379,
+      "to": 9224142
+    },
+    {
+      "from": 9243380,
+      "to": 9224142
+    },
+    {
+      "from": 9243381,
+      "to": 9224142
+    },
+    {
+      "from": 9243382,
+      "to": 9224142
+    },
+    {
+      "from": 9243383,
+      "to": 9224142
+    },
+    {
+      "from": 9243385,
+      "to": 9224142
+    },
+    {
+      "from": 9243386,
+      "to": 9224142
+    },
+    {
+      "from": 9243387,
+      "to": 9224142
+    },
+    {
+      "from": 9243389,
+      "to": 9224142
+    },
+    {
+      "from": 9243390,
+      "to": 9224142
+    },
+    {
+      "from": 9243391,
+      "to": 9224142
+    },
+    {
+      "from": 9243393,
+      "to": 9224142
+    },
+    {
+      "from": 9224130,
+      "to": 9243394
+    },
+    {
+      "from": 9243374,
+      "to": 9243394
+    },
+    {
+      "from": 9243377,
+      "to": 9243394
+    },
+    {
+      "from": 9243379,
+      "to": 9243394
+    },
+    {
+      "from": 9243382,
+      "to": 9243394
+    },
+    {
+      "from": 9243383,
+      "to": 9243394
+    },
+    {
+      "from": 9243385,
+      "to": 9243394
+    },
+    {
+      "from": 9224132,
+      "to": 9243394
+    },
+    {
+      "from": 9224134,
+      "to": 9243394
+    },
+    {
+      "from": 9224136,
+      "to": 9243394
+    },
+    {
+      "from": 9224138,
+      "to": 9243394
+    },
+    {
+      "from": 9224140,
+      "to": 9243394
+    },
+    {
+      "from": 9224142,
+      "to": 9243394
+    },
+    {
+      "from": 9243374,
+      "to": 9224144
+    },
+    {
+      "from": 9243375,
+      "to": 9224144
+    },
+    {
+      "from": 9243376,
+      "to": 9224144
+    },
+    {
+      "from": 9243377,
+      "to": 9224144
+    },
+    {
+      "from": 9243379,
+      "to": 9224144
+    },
+    {
+      "from": 9243380,
+      "to": 9224144
+    },
+    {
+      "from": 9243381,
+      "to": 9224144
+    },
+    {
+      "from": 9243382,
+      "to": 9224144
+    },
+    {
+      "from": 9243383,
+      "to": 9224144
+    },
+    {
+      "from": 9243385,
+      "to": 9224144
+    },
+    {
+      "from": 9243386,
+      "to": 9224144
+    },
+    {
+      "from": 9243387,
+      "to": 9224144
+    },
+    {
+      "from": 9243389,
+      "to": 9224144
+    },
+    {
+      "from": 9243390,
+      "to": 9224144
+    },
+    {
+      "from": 9243391,
+      "to": 9224144
+    },
+    {
+      "from": 9243393,
+      "to": 9224144
+    },
+    {
+      "from": 9243394,
+      "to": 9224144
+    },
+    {
+      "from": 9224130,
+      "to": 9243395
+    },
+    {
+      "from": 9243374,
+      "to": 9243395
+    },
+    {
+      "from": 9243377,
+      "to": 9243395
+    },
+    {
+      "from": 9243379,
+      "to": 9243395
+    },
+    {
+      "from": 9243382,
+      "to": 9243395
+    },
+    {
+      "from": 9243383,
+      "to": 9243395
+    },
+    {
+      "from": 9243385,
+      "to": 9243395
+    },
+    {
+      "from": 9224132,
+      "to": 9243395
+    },
+    {
+      "from": 9224134,
+      "to": 9243395
+    },
+    {
+      "from": 9224136,
+      "to": 9243395
+    },
+    {
+      "from": 9224138,
+      "to": 9243395
+    },
+    {
+      "from": 9224140,
+      "to": 9243395
+    },
+    {
+      "from": 9224142,
+      "to": 9243395
+    },
+    {
+      "from": 9224144,
+      "to": 9243395
+    },
+    {
+      "from": 9243374,
+      "to": 9224146
+    },
+    {
+      "from": 9243375,
+      "to": 9224146
+    },
+    {
+      "from": 9243376,
+      "to": 9224146
+    },
+    {
+      "from": 9243377,
+      "to": 9224146
+    },
+    {
+      "from": 9243379,
+      "to": 9224146
+    },
+    {
+      "from": 9243380,
+      "to": 9224146
+    },
+    {
+      "from": 9243381,
+      "to": 9224146
+    },
+    {
+      "from": 9243382,
+      "to": 9224146
+    },
+    {
+      "from": 9243383,
+      "to": 9224146
+    },
+    {
+      "from": 9243385,
+      "to": 9224146
+    },
+    {
+      "from": 9243386,
+      "to": 9224146
+    },
+    {
+      "from": 9243387,
+      "to": 9224146
+    },
+    {
+      "from": 9243389,
+      "to": 9224146
+    },
+    {
+      "from": 9243390,
+      "to": 9224146
+    },
+    {
+      "from": 9243391,
+      "to": 9224146
+    },
+    {
+      "from": 9243393,
+      "to": 9224146
+    },
+    {
+      "from": 9243394,
+      "to": 9224146
+    },
+    {
+      "from": 9243395,
+      "to": 9224146
+    },
+    {
+      "from": 9224130,
+      "to": 9243396
+    },
+    {
+      "from": 9243374,
+      "to": 9243396
+    },
+    {
+      "from": 9243377,
+      "to": 9243396
+    },
+    {
+      "from": 9243379,
+      "to": 9243396
+    },
+    {
+      "from": 9243382,
+      "to": 9243396
+    },
+    {
+      "from": 9243383,
+      "to": 9243396
+    },
+    {
+      "from": 9243385,
+      "to": 9243396
+    },
+    {
+      "from": 9224132,
+      "to": 9243396
+    },
+    {
+      "from": 9224134,
+      "to": 9243396
+    },
+    {
+      "from": 9224136,
+      "to": 9243396
+    },
+    {
+      "from": 9224138,
+      "to": 9243396
+    },
+    {
+      "from": 9224140,
+      "to": 9243396
+    },
+    {
+      "from": 9224142,
+      "to": 9243396
+    },
+    {
+      "from": 9224144,
+      "to": 9243396
+    },
+    {
+      "from": 9224146,
+      "to": 9243396
+    },
+    {
+      "from": 9224130,
+      "to": 9243397
+    },
+    {
+      "from": 9243374,
+      "to": 9243397
+    },
+    {
+      "from": 9243377,
+      "to": 9243397
+    },
+    {
+      "from": 9243379,
+      "to": 9243397
+    },
+    {
+      "from": 9243382,
+      "to": 9243397
+    },
+    {
+      "from": 9243383,
+      "to": 9243397
+    },
+    {
+      "from": 9243385,
+      "to": 9243397
+    },
+    {
+      "from": 9224132,
+      "to": 9243397
+    },
+    {
+      "from": 9224134,
+      "to": 9243397
+    },
+    {
+      "from": 9224136,
+      "to": 9243397
+    },
+    {
+      "from": 9224138,
+      "to": 9243397
+    },
+    {
+      "from": 9224140,
+      "to": 9243397
+    },
+    {
+      "from": 9224142,
+      "to": 9243397
+    },
+    {
+      "from": 9224144,
+      "to": 9243397
+    },
+    {
+      "from": 9224146,
+      "to": 9243397
+    },
+    {
+      "from": 9224130,
+      "to": 9243398
+    },
+    {
+      "from": 9243374,
+      "to": 9243398
+    },
+    {
+      "from": 9243377,
+      "to": 9243398
+    },
+    {
+      "from": 9243379,
+      "to": 9243398
+    },
+    {
+      "from": 9243382,
+      "to": 9243398
+    },
+    {
+      "from": 9243383,
+      "to": 9243398
+    },
+    {
+      "from": 9243385,
+      "to": 9243398
+    },
+    {
+      "from": 9224132,
+      "to": 9243398
+    },
+    {
+      "from": 9224134,
+      "to": 9243398
+    },
+    {
+      "from": 9224136,
+      "to": 9243398
+    },
+    {
+      "from": 9224138,
+      "to": 9243398
+    },
+    {
+      "from": 9224140,
+      "to": 9243398
+    },
+    {
+      "from": 9224142,
+      "to": 9243398
+    },
+    {
+      "from": 9224144,
+      "to": 9243398
+    },
+    {
+      "from": 9224146,
+      "to": 9243398
+    },
+    {
+      "from": 9224130,
+      "to": 9243399
+    },
+    {
+      "from": 9243374,
+      "to": 9243399
+    },
+    {
+      "from": 9243377,
+      "to": 9243399
+    },
+    {
+      "from": 9243379,
+      "to": 9243399
+    },
+    {
+      "from": 9243382,
+      "to": 9243399
+    },
+    {
+      "from": 9243383,
+      "to": 9243399
+    },
+    {
+      "from": 9243385,
+      "to": 9243399
+    },
+    {
+      "from": 9224132,
+      "to": 9243399
+    },
+    {
+      "from": 9224134,
+      "to": 9243399
+    },
+    {
+      "from": 9224136,
+      "to": 9243399
+    },
+    {
+      "from": 9224138,
+      "to": 9243399
+    },
+    {
+      "from": 9224140,
+      "to": 9243399
+    },
+    {
+      "from": 9224142,
+      "to": 9243399
+    },
+    {
+      "from": 9224144,
+      "to": 9243399
+    },
+    {
+      "from": 9224146,
+      "to": 9243399
+    },
+    {
+      "from": 9224130,
+      "to": 9243401
+    },
+    {
+      "from": 9243374,
+      "to": 9243401
+    },
+    {
+      "from": 9243377,
+      "to": 9243401
+    },
+    {
+      "from": 9243379,
+      "to": 9243401
+    },
+    {
+      "from": 9243382,
+      "to": 9243401
+    },
+    {
+      "from": 9243383,
+      "to": 9243401
+    },
+    {
+      "from": 9243385,
+      "to": 9243401
+    },
+    {
+      "from": 9224132,
+      "to": 9243401
+    },
+    {
+      "from": 9224134,
+      "to": 9243401
+    },
+    {
+      "from": 9224136,
+      "to": 9243401
+    },
+    {
+      "from": 9224138,
+      "to": 9243401
+    },
+    {
+      "from": 9224140,
+      "to": 9243401
+    },
+    {
+      "from": 9224142,
+      "to": 9243401
+    },
+    {
+      "from": 9224144,
+      "to": 9243401
+    },
+    {
+      "from": 9224146,
+      "to": 9243401
+    },
+    {
+      "from": 9243375,
+      "to": 9243374
+    },
+    {
+      "from": 9243376,
+      "to": 9243374
+    }
+  ],
+  "original_pending_combined": {
+    "9224132": {
+      "Account": "engs-pnpl",
+      "AccrueTime": "2026-11-03T07:05:44",
+      "AllocNode:Sid": "arc-login01:69122",
+      "BatchFlag": "1",
+      "CPUs/Task": "4",
+      "Command": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/soft_prefix_loss_pair.sbatch",
+      "Contiguous": "0",
+      "CoreSpec": "*",
+      "Deadline": "N/A",
+      "DelayBoot": "00:00:00",
+      "Dependency": "(null)",
+      "EligibleTime": "2026-11-03T07:05:44",
+      "EndTime": "Unknown",
+      "ExcNodeList": "htc-g010",
+      "ExitCode": "0:0",
+      "Features": "gpu_mem:40GB|gpu_mem:48GB|gpu_mem:80GB|gpu_mem:94GB&os:redhat9&os_version:9.4&os_flavour:AlmaLinux",
+      "GroupId": "internal(1001)",
+      "JobId": "9224132",
+      "JobName": "NCM135u025000",
+      "JobState": "PENDING",
+      "LastSchedEval": "2026-11-03T07:08:24",
+      "Licenses": "(null)",
+      "MCS_label": "N/A",
+      "MinCPUsNode": "4",
+      "MinMemoryNode": "24G",
+      "MinTmpDiskNode": "0",
+      "Network": "(null)",
+      "Nice": "100",
+      "NodeList": "(null)",
+      "NtasksPerN:B:S:C": "0:0:*:*",
+      "NumCPUs": "4",
+      "NumNodes": "1",
+      "NumTasks": "1",
+      "OverSubscribe": "OK",
+      "Partition": "interactive,short",
+      "Priority": "1648",
+      "QOS": "standard",
+      "Reason": "Priority",
+      "Reboot": "0",
+      "ReqB:S:C:T": "0:0:*:*",
+      "ReqNodeList": "(null)",
+      "Requeue": "1",
+      "Restarts": "0",
+      "RunTime": "00:00:00",
+      "SecsPreSuspend": "0",
+      "Socks/Node": "*",
+      "StartTime": "Unknown",
+      "StdErr": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM135u025000-9224132.err",
+      "StdIn": "/dev/null",
+      "StdOut": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM135u025000-9224132.out",
+      "SubmitTime": "2026-11-01T14:13:52",
+      "SuspendTime": "None",
+      "TRES": "cpu=4,mem=24G,node=1,billing=4,gres/gpu=1",
+      "TimeLimit": "06:00:00",
+      "TimeMin": "N/A",
+      "TresPerNode": "gpu:1",
+      "UserId": "glandau(7962)",
+      "WorkDir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    "9224134": {
+      "Account": "engs-pnpl",
+      "AccrueTime": "Unknown",
+      "AllocNode:Sid": "arc-login01:69122",
+      "BatchFlag": "1",
+      "CPUs/Task": "4",
+      "Command": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/soft_prefix_loss_pair.sbatch",
+      "Contiguous": "0",
+      "CoreSpec": "*",
+      "Deadline": "N/A",
+      "DelayBoot": "00:00:00",
+      "Dependency": "afterok:9224132(unfulfilled)",
+      "EligibleTime": "Unknown",
+      "EndTime": "Unknown",
+      "ExcNodeList": "htc-g010",
+      "ExitCode": "0:0",
+      "Features": "gpu_mem:40GB|gpu_mem:48GB|gpu_mem:80GB|gpu_mem:94GB&os:redhat9&os_version:9.4&os_flavour:AlmaLinux",
+      "GroupId": "internal(1001)",
+      "JobId": "9224134",
+      "JobName": "NCM135u030000",
+      "JobState": "PENDING",
+      "LastSchedEval": "2026-11-01T14:13:52",
+      "Licenses": "(null)",
+      "MCS_label": "N/A",
+      "MinCPUsNode": "4",
+      "MinMemoryNode": "24G",
+      "MinTmpDiskNode": "0",
+      "Network": "(null)",
+      "Nice": "100",
+      "NodeList": "(null)",
+      "NtasksPerN:B:S:C": "0:0:*:*",
+      "NumCPUs": "4",
+      "NumNodes": "1",
+      "NumTasks": "1",
+      "OverSubscribe": "YES",
+      "Partition": "interactive,short",
+      "Priority": "1648",
+      "QOS": "standard",
+      "Reason": "Dependency",
+      "Reboot": "0",
+      "ReqB:S:C:T": "0:0:*:*",
+      "ReqNodeList": "(null)",
+      "Requeue": "1",
+      "Restarts": "0",
+      "RunTime": "00:00:00",
+      "SecsPreSuspend": "0",
+      "Socks/Node": "*",
+      "StartTime": "Unknown",
+      "StdErr": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM135u030000-9224134.err",
+      "StdIn": "/dev/null",
+      "StdOut": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM135u030000-9224134.out",
+      "SubmitTime": "2026-11-01T14:13:52",
+      "SuspendTime": "None",
+      "TRES": "cpu=4,mem=24G,node=1,billing=4,gres/gpu=1",
+      "TimeLimit": "06:00:00",
+      "TimeMin": "N/A",
+      "TresPerNode": "gpu:1",
+      "UserId": "glandau(7962)",
+      "WorkDir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    "9224136": {
+      "Account": "engs-pnpl",
+      "AccrueTime": "Unknown",
+      "AllocNode:Sid": "arc-login01:69122",
+      "BatchFlag": "1",
+      "CPUs/Task": "4",
+      "Command": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/soft_prefix_loss_pair.sbatch",
+      "Contiguous": "0",
+      "CoreSpec": "*",
+      "Deadline": "N/A",
+      "DelayBoot": "00:00:00",
+      "Dependency": "afterok:9224134(unfulfilled)",
+      "EligibleTime": "Unknown",
+      "EndTime": "Unknown",
+      "ExcNodeList": "htc-g010",
+      "ExitCode": "0:0",
+      "Features": "gpu_mem:40GB|gpu_mem:48GB|gpu_mem:80GB|gpu_mem:94GB&os:redhat9&os_version:9.4&os_flavour:AlmaLinux",
+      "GroupId": "internal(1001)",
+      "JobId": "9224136",
+      "JobName": "NCM135u035000",
+      "JobState": "PENDING",
+      "LastSchedEval": "2026-11-01T14:13:53",
+      "Licenses": "(null)",
+      "MCS_label": "N/A",
+      "MinCPUsNode": "4",
+      "MinMemoryNode": "24G",
+      "MinTmpDiskNode": "0",
+      "Network": "(null)",
+      "Nice": "100",
+      "NodeList": "(null)",
+      "NtasksPerN:B:S:C": "0:0:*:*",
+      "NumCPUs": "4",
+      "NumNodes": "1",
+      "NumTasks": "1",
+      "OverSubscribe": "YES",
+      "Partition": "interactive,short",
+      "Priority": "1648",
+      "QOS": "standard",
+      "Reason": "Dependency",
+      "Reboot": "0",
+      "ReqB:S:C:T": "0:0:*:*",
+      "ReqNodeList": "(null)",
+      "Requeue": "1",
+      "Restarts": "0",
+      "RunTime": "00:00:00",
+      "SecsPreSuspend": "0",
+      "Socks/Node": "*",
+      "StartTime": "Unknown",
+      "StdErr": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM135u035000-9224136.err",
+      "StdIn": "/dev/null",
+      "StdOut": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM135u035000-9224136.out",
+      "SubmitTime": "2026-11-01T14:13:53",
+      "SuspendTime": "None",
+      "TRES": "cpu=4,mem=24G,node=1,billing=4,gres/gpu=1",
+      "TimeLimit": "06:00:00",
+      "TimeMin": "N/A",
+      "TresPerNode": "gpu:1",
+      "UserId": "glandau(7962)",
+      "WorkDir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    "9224138": {
+      "Account": "engs-pnpl",
+      "AccrueTime": "Unknown",
+      "AllocNode:Sid": "arc-login01:69122",
+      "BatchFlag": "1",
+      "CPUs/Task": "4",
+      "Command": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/soft_prefix_loss_pair.sbatch",
+      "Contiguous": "0",
+      "CoreSpec": "*",
+      "Deadline": "N/A",
+      "DelayBoot": "00:00:00",
+      "Dependency": "afterok:9224136(unfulfilled)",
+      "EligibleTime": "Unknown",
+      "EndTime": "Unknown",
+      "ExcNodeList": "htc-g010",
+      "ExitCode": "0:0",
+      "Features": "gpu_mem:40GB|gpu_mem:48GB|gpu_mem:80GB|gpu_mem:94GB&os:redhat9&os_version:9.4&os_flavour:AlmaLinux",
+      "GroupId": "internal(1001)",
+      "JobId": "9224138",
+      "JobName": "NCM135u040000",
+      "JobState": "PENDING",
+      "LastSchedEval": "2026-11-01T14:13:53",
+      "Licenses": "(null)",
+      "MCS_label": "N/A",
+      "MinCPUsNode": "4",
+      "MinMemoryNode": "24G",
+      "MinTmpDiskNode": "0",
+      "Network": "(null)",
+      "Nice": "100",
+      "NodeList": "(null)",
+      "NtasksPerN:B:S:C": "0:0:*:*",
+      "NumCPUs": "4",
+      "NumNodes": "1",
+      "NumTasks": "1",
+      "OverSubscribe": "YES",
+      "Partition": "interactive,short",
+      "Priority": "1648",
+      "QOS": "standard",
+      "Reason": "Dependency",
+      "Reboot": "0",
+      "ReqB:S:C:T": "0:0:*:*",
+      "ReqNodeList": "(null)",
+      "Requeue": "1",
+      "Restarts": "0",
+      "RunTime": "00:00:00",
+      "SecsPreSuspend": "0",
+      "Socks/Node": "*",
+      "StartTime": "Unknown",
+      "StdErr": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM135u040000-9224138.err",
+      "StdIn": "/dev/null",
+      "StdOut": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM135u040000-9224138.out",
+      "SubmitTime": "2026-11-01T14:13:53",
+      "SuspendTime": "None",
+      "TRES": "cpu=4,mem=24G,node=1,billing=4,gres/gpu=1",
+      "TimeLimit": "06:00:00",
+      "TimeMin": "N/A",
+      "TresPerNode": "gpu:1",
+      "UserId": "glandau(7962)",
+      "WorkDir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    "9224140": {
+      "Account": "engs-pnpl",
+      "AccrueTime": "Unknown",
+      "AllocNode:Sid": "arc-login01:69122",
+      "BatchFlag": "1",
+      "CPUs/Task": "4",
+      "Command": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/soft_prefix_loss_pair.sbatch",
+      "Contiguous": "0",
+      "CoreSpec": "*",
+      "Deadline": "N/A",
+      "DelayBoot": "00:00:00",
+      "Dependency": "afterok:9224138(unfulfilled)",
+      "EligibleTime": "Unknown",
+      "EndTime": "Unknown",
+      "ExcNodeList": "htc-g010",
+      "ExitCode": "0:0",
+      "Features": "gpu_mem:40GB|gpu_mem:48GB|gpu_mem:80GB|gpu_mem:94GB&os:redhat9&os_version:9.4&os_flavour:AlmaLinux",
+      "GroupId": "internal(1001)",
+      "JobId": "9224140",
+      "JobName": "NCM135u045000",
+      "JobState": "PENDING",
+      "LastSchedEval": "2026-11-01T14:13:53",
+      "Licenses": "(null)",
+      "MCS_label": "N/A",
+      "MinCPUsNode": "4",
+      "MinMemoryNode": "24G",
+      "MinTmpDiskNode": "0",
+      "Network": "(null)",
+      "Nice": "100",
+      "NodeList": "(null)",
+      "NtasksPerN:B:S:C": "0:0:*:*",
+      "NumCPUs": "4",
+      "NumNodes": "1",
+      "NumTasks": "1",
+      "OverSubscribe": "YES",
+      "Partition": "interactive,short",
+      "Priority": "1648",
+      "QOS": "standard",
+      "Reason": "Dependency",
+      "Reboot": "0",
+      "ReqB:S:C:T": "0:0:*:*",
+      "ReqNodeList": "(null)",
+      "Requeue": "1",
+      "Restarts": "0",
+      "RunTime": "00:00:00",
+      "SecsPreSuspend": "0",
+      "Socks/Node": "*",
+      "StartTime": "Unknown",
+      "StdErr": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM135u045000-9224140.err",
+      "StdIn": "/dev/null",
+      "StdOut": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM135u045000-9224140.out",
+      "SubmitTime": "2026-11-01T14:13:53",
+      "SuspendTime": "None",
+      "TRES": "cpu=4,mem=24G,node=1,billing=4,gres/gpu=1",
+      "TimeLimit": "06:00:00",
+      "TimeMin": "N/A",
+      "TresPerNode": "gpu:1",
+      "UserId": "glandau(7962)",
+      "WorkDir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    "9224142": {
+      "Account": "engs-pnpl",
+      "AccrueTime": "Unknown",
+      "AllocNode:Sid": "arc-login01:69122",
+      "BatchFlag": "1",
+      "CPUs/Task": "4",
+      "Command": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/soft_prefix_loss_pair.sbatch",
+      "Contiguous": "0",
+      "CoreSpec": "*",
+      "Deadline": "N/A",
+      "DelayBoot": "00:00:00",
+      "Dependency": "afterok:9224140(unfulfilled)",
+      "EligibleTime": "Unknown",
+      "EndTime": "Unknown",
+      "ExcNodeList": "htc-g010",
+      "ExitCode": "0:0",
+      "Features": "gpu_mem:40GB|gpu_mem:48GB|gpu_mem:80GB|gpu_mem:94GB&os:redhat9&os_version:9.4&os_flavour:AlmaLinux",
+      "GroupId": "internal(1001)",
+      "JobId": "9224142",
+      "JobName": "NCM135u050000",
+      "JobState": "PENDING",
+      "LastSchedEval": "2026-11-01T14:13:53",
+      "Licenses": "(null)",
+      "MCS_label": "N/A",
+      "MinCPUsNode": "4",
+      "MinMemoryNode": "24G",
+      "MinTmpDiskNode": "0",
+      "Network": "(null)",
+      "Nice": "100",
+      "NodeList": "(null)",
+      "NtasksPerN:B:S:C": "0:0:*:*",
+      "NumCPUs": "4",
+      "NumNodes": "1",
+      "NumTasks": "1",
+      "OverSubscribe": "YES",
+      "Partition": "interactive,short",
+      "Priority": "1648",
+      "QOS": "standard",
+      "Reason": "Dependency",
+      "Reboot": "0",
+      "ReqB:S:C:T": "0:0:*:*",
+      "ReqNodeList": "(null)",
+      "Requeue": "1",
+      "Restarts": "0",
+      "RunTime": "00:00:00",
+      "SecsPreSuspend": "0",
+      "Socks/Node": "*",
+      "StartTime": "Unknown",
+      "StdErr": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM135u050000-9224142.err",
+      "StdIn": "/dev/null",
+      "StdOut": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM135u050000-9224142.out",
+      "SubmitTime": "2026-11-01T14:13:53",
+      "SuspendTime": "None",
+      "TRES": "cpu=4,mem=24G,node=1,billing=4,gres/gpu=1",
+      "TimeLimit": "06:00:00",
+      "TimeMin": "N/A",
+      "TresPerNode": "gpu:1",
+      "UserId": "glandau(7962)",
+      "WorkDir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    "9224144": {
+      "Account": "engs-pnpl",
+      "AccrueTime": "Unknown",
+      "AllocNode:Sid": "arc-login01:69122",
+      "BatchFlag": "1",
+      "CPUs/Task": "4",
+      "Command": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/soft_prefix_loss_pair.sbatch",
+      "Contiguous": "0",
+      "CoreSpec": "*",
+      "Deadline": "N/A",
+      "DelayBoot": "00:00:00",
+      "Dependency": "afterok:9224142(unfulfilled)",
+      "EligibleTime": "Unknown",
+      "EndTime": "Unknown",
+      "ExcNodeList": "htc-g010",
+      "ExitCode": "0:0",
+      "Features": "gpu_mem:40GB|gpu_mem:48GB|gpu_mem:80GB|gpu_mem:94GB&os:redhat9&os_version:9.4&os_flavour:AlmaLinux",
+      "GroupId": "internal(1001)",
+      "JobId": "9224144",
+      "JobName": "NCM135u055000",
+      "JobState": "PENDING",
+      "LastSchedEval": "2026-11-01T14:13:54",
+      "Licenses": "(null)",
+      "MCS_label": "N/A",
+      "MinCPUsNode": "4",
+      "MinMemoryNode": "24G",
+      "MinTmpDiskNode": "0",
+      "Network": "(null)",
+      "Nice": "100",
+      "NodeList": "(null)",
+      "NtasksPerN:B:S:C": "0:0:*:*",
+      "NumCPUs": "4",
+      "NumNodes": "1",
+      "NumTasks": "1",
+      "OverSubscribe": "YES",
+      "Partition": "interactive,short",
+      "Priority": "1648",
+      "QOS": "standard",
+      "Reason": "Dependency",
+      "Reboot": "0",
+      "ReqB:S:C:T": "0:0:*:*",
+      "ReqNodeList": "(null)",
+      "Requeue": "1",
+      "Restarts": "0",
+      "RunTime": "00:00:00",
+      "SecsPreSuspend": "0",
+      "Socks/Node": "*",
+      "StartTime": "Unknown",
+      "StdErr": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM135u055000-9224144.err",
+      "StdIn": "/dev/null",
+      "StdOut": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM135u055000-9224144.out",
+      "SubmitTime": "2026-11-01T14:13:54",
+      "SuspendTime": "None",
+      "TRES": "cpu=4,mem=24G,node=1,billing=4,gres/gpu=1",
+      "TimeLimit": "06:00:00",
+      "TimeMin": "N/A",
+      "TresPerNode": "gpu:1",
+      "UserId": "glandau(7962)",
+      "WorkDir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    "9224146": {
+      "Account": "engs-pnpl",
+      "AccrueTime": "Unknown",
+      "AllocNode:Sid": "arc-login01:69122",
+      "BatchFlag": "1",
+      "CPUs/Task": "4",
+      "Command": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/soft_prefix_loss_pair.sbatch",
+      "Contiguous": "0",
+      "CoreSpec": "*",
+      "Deadline": "N/A",
+      "DelayBoot": "00:00:00",
+      "Dependency": "afterok:9224144(unfulfilled)",
+      "EligibleTime": "Unknown",
+      "EndTime": "Unknown",
+      "ExcNodeList": "htc-g010",
+      "ExitCode": "0:0",
+      "Features": "gpu_mem:40GB|gpu_mem:48GB|gpu_mem:80GB|gpu_mem:94GB&os:redhat9&os_version:9.4&os_flavour:AlmaLinux",
+      "GroupId": "internal(1001)",
+      "JobId": "9224146",
+      "JobName": "NCM135u060000",
+      "JobState": "PENDING",
+      "LastSchedEval": "2026-11-01T14:13:54",
+      "Licenses": "(null)",
+      "MCS_label": "N/A",
+      "MinCPUsNode": "4",
+      "MinMemoryNode": "24G",
+      "MinTmpDiskNode": "0",
+      "Network": "(null)",
+      "Nice": "100",
+      "NodeList": "(null)",
+      "NtasksPerN:B:S:C": "0:0:*:*",
+      "NumCPUs": "4",
+      "NumNodes": "1",
+      "NumTasks": "1",
+      "OverSubscribe": "YES",
+      "Partition": "interactive,short",
+      "Priority": "1648",
+      "QOS": "standard",
+      "Reason": "Dependency",
+      "Reboot": "0",
+      "ReqB:S:C:T": "0:0:*:*",
+      "ReqNodeList": "(null)",
+      "Requeue": "1",
+      "Restarts": "0",
+      "RunTime": "00:00:00",
+      "SecsPreSuspend": "0",
+      "Socks/Node": "*",
+      "StartTime": "Unknown",
+      "StdErr": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM135u060000-9224146.err",
+      "StdIn": "/dev/null",
+      "StdOut": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM135u060000-9224146.out",
+      "SubmitTime": "2026-11-01T14:13:54",
+      "SuspendTime": "None",
+      "TRES": "cpu=4,mem=24G,node=1,billing=4,gres/gpu=1",
+      "TimeLimit": "06:00:00",
+      "TimeMin": "N/A",
+      "TresPerNode": "gpu:1",
+      "UserId": "glandau(7962)",
+      "WorkDir": "/data/engs-pnpl/glandau/BrainNCM"
+    }
+  },
+  "pending_original_full_segments_preserved": {
+    "9224132": {
+      "Account": "engs-pnpl",
+      "AccrueTime": "2026-11-03T07:05:44",
+      "AllocNode:Sid": "arc-login01:69122",
+      "BatchFlag": "1",
+      "CPUs/Task": "4",
+      "Command": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/soft_prefix_loss_pair.sbatch",
+      "Contiguous": "0",
+      "CoreSpec": "*",
+      "Deadline": "N/A",
+      "DelayBoot": "00:00:00",
+      "Dependency": "(null)",
+      "EligibleTime": "2026-11-03T07:05:44",
+      "EndTime": "Unknown",
+      "ExcNodeList": "htc-g010",
+      "ExitCode": "0:0",
+      "Features": "gpu_mem:40GB|gpu_mem:48GB|gpu_mem:80GB|gpu_mem:94GB&os:redhat9&os_version:9.4&os_flavour:AlmaLinux",
+      "GroupId": "internal(1001)",
+      "JobId": "9224132",
+      "JobName": "NCM135u025000",
+      "JobState": "PENDING",
+      "LastSchedEval": "2026-11-03T07:08:24",
+      "Licenses": "(null)",
+      "MCS_label": "N/A",
+      "MinCPUsNode": "4",
+      "MinMemoryNode": "24G",
+      "MinTmpDiskNode": "0",
+      "Network": "(null)",
+      "Nice": "100",
+      "NodeList": "(null)",
+      "NtasksPerN:B:S:C": "0:0:*:*",
+      "NumCPUs": "4",
+      "NumNodes": "1",
+      "NumTasks": "1",
+      "OverSubscribe": "OK",
+      "Partition": "interactive,short",
+      "Priority": "1648",
+      "QOS": "standard",
+      "Reason": "Priority",
+      "Reboot": "0",
+      "ReqB:S:C:T": "0:0:*:*",
+      "ReqNodeList": "(null)",
+      "Requeue": "1",
+      "Restarts": "0",
+      "RunTime": "00:00:00",
+      "SecsPreSuspend": "0",
+      "Socks/Node": "*",
+      "StartTime": "Unknown",
+      "StdErr": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM135u025000-9224132.err",
+      "StdIn": "/dev/null",
+      "StdOut": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM135u025000-9224132.out",
+      "SubmitTime": "2026-11-01T14:13:52",
+      "SuspendTime": "None",
+      "TRES": "cpu=4,mem=24G,node=1,billing=4,gres/gpu=1",
+      "TimeLimit": "06:00:00",
+      "TimeMin": "N/A",
+      "TresPerNode": "gpu:1",
+      "UserId": "glandau(7962)",
+      "WorkDir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    "9224134": {
+      "Account": "engs-pnpl",
+      "AccrueTime": "Unknown",
+      "AllocNode:Sid": "arc-login01:69122",
+      "BatchFlag": "1",
+      "CPUs/Task": "4",
+      "Command": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/soft_prefix_loss_pair.sbatch",
+      "Contiguous": "0",
+      "CoreSpec": "*",
+      "Deadline": "N/A",
+      "DelayBoot": "00:00:00",
+      "Dependency": "afterok:9224132(unfulfilled)",
+      "EligibleTime": "Unknown",
+      "EndTime": "Unknown",
+      "ExcNodeList": "htc-g010",
+      "ExitCode": "0:0",
+      "Features": "gpu_mem:40GB|gpu_mem:48GB|gpu_mem:80GB|gpu_mem:94GB&os:redhat9&os_version:9.4&os_flavour:AlmaLinux",
+      "GroupId": "internal(1001)",
+      "JobId": "9224134",
+      "JobName": "NCM135u030000",
+      "JobState": "PENDING",
+      "LastSchedEval": "2026-11-01T14:13:52",
+      "Licenses": "(null)",
+      "MCS_label": "N/A",
+      "MinCPUsNode": "4",
+      "MinMemoryNode": "24G",
+      "MinTmpDiskNode": "0",
+      "Network": "(null)",
+      "Nice": "100",
+      "NodeList": "(null)",
+      "NtasksPerN:B:S:C": "0:0:*:*",
+      "NumCPUs": "4",
+      "NumNodes": "1",
+      "NumTasks": "1",
+      "OverSubscribe": "YES",
+      "Partition": "interactive,short",
+      "Priority": "1648",
+      "QOS": "standard",
+      "Reason": "Dependency",
+      "Reboot": "0",
+      "ReqB:S:C:T": "0:0:*:*",
+      "ReqNodeList": "(null)",
+      "Requeue": "1",
+      "Restarts": "0",
+      "RunTime": "00:00:00",
+      "SecsPreSuspend": "0",
+      "Socks/Node": "*",
+      "StartTime": "Unknown",
+      "StdErr": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM135u030000-9224134.err",
+      "StdIn": "/dev/null",
+      "StdOut": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM135u030000-9224134.out",
+      "SubmitTime": "2026-11-01T14:13:52",
+      "SuspendTime": "None",
+      "TRES": "cpu=4,mem=24G,node=1,billing=4,gres/gpu=1",
+      "TimeLimit": "06:00:00",
+      "TimeMin": "N/A",
+      "TresPerNode": "gpu:1",
+      "UserId": "glandau(7962)",
+      "WorkDir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    "9224136": {
+      "Account": "engs-pnpl",
+      "AccrueTime": "Unknown",
+      "AllocNode:Sid": "arc-login01:69122",
+      "BatchFlag": "1",
+      "CPUs/Task": "4",
+      "Command": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/soft_prefix_loss_pair.sbatch",
+      "Contiguous": "0",
+      "CoreSpec": "*",
+      "Deadline": "N/A",
+      "DelayBoot": "00:00:00",
+      "Dependency": "afterok:9224134(unfulfilled)",
+      "EligibleTime": "Unknown",
+      "EndTime": "Unknown",
+      "ExcNodeList": "htc-g010",
+      "ExitCode": "0:0",
+      "Features": "gpu_mem:40GB|gpu_mem:48GB|gpu_mem:80GB|gpu_mem:94GB&os:redhat9&os_version:9.4&os_flavour:AlmaLinux",
+      "GroupId": "internal(1001)",
+      "JobId": "9224136",
+      "JobName": "NCM135u035000",
+      "JobState": "PENDING",
+      "LastSchedEval": "2026-11-01T14:13:53",
+      "Licenses": "(null)",
+      "MCS_label": "N/A",
+      "MinCPUsNode": "4",
+      "MinMemoryNode": "24G",
+      "MinTmpDiskNode": "0",
+      "Network": "(null)",
+      "Nice": "100",
+      "NodeList": "(null)",
+      "NtasksPerN:B:S:C": "0:0:*:*",
+      "NumCPUs": "4",
+      "NumNodes": "1",
+      "NumTasks": "1",
+      "OverSubscribe": "YES",
+      "Partition": "interactive,short",
+      "Priority": "1648",
+      "QOS": "standard",
+      "Reason": "Dependency",
+      "Reboot": "0",
+      "ReqB:S:C:T": "0:0:*:*",
+      "ReqNodeList": "(null)",
+      "Requeue": "1",
+      "Restarts": "0",
+      "RunTime": "00:00:00",
+      "SecsPreSuspend": "0",
+      "Socks/Node": "*",
+      "StartTime": "Unknown",
+      "StdErr": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM135u035000-9224136.err",
+      "StdIn": "/dev/null",
+      "StdOut": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM135u035000-9224136.out",
+      "SubmitTime": "2026-11-01T14:13:53",
+      "SuspendTime": "None",
+      "TRES": "cpu=4,mem=24G,node=1,billing=4,gres/gpu=1",
+      "TimeLimit": "06:00:00",
+      "TimeMin": "N/A",
+      "TresPerNode": "gpu:1",
+      "UserId": "glandau(7962)",
+      "WorkDir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    "9224138": {
+      "Account": "engs-pnpl",
+      "AccrueTime": "Unknown",
+      "AllocNode:Sid": "arc-login01:69122",
+      "BatchFlag": "1",
+      "CPUs/Task": "4",
+      "Command": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/soft_prefix_loss_pair.sbatch",
+      "Contiguous": "0",
+      "CoreSpec": "*",
+      "Deadline": "N/A",
+      "DelayBoot": "00:00:00",
+      "Dependency": "afterok:9224136(unfulfilled)",
+      "EligibleTime": "Unknown",
+      "EndTime": "Unknown",
+      "ExcNodeList": "htc-g010",
+      "ExitCode": "0:0",
+      "Features": "gpu_mem:40GB|gpu_mem:48GB|gpu_mem:80GB|gpu_mem:94GB&os:redhat9&os_version:9.4&os_flavour:AlmaLinux",
+      "GroupId": "internal(1001)",
+      "JobId": "9224138",
+      "JobName": "NCM135u040000",
+      "JobState": "PENDING",
+      "LastSchedEval": "2026-11-01T14:13:53",
+      "Licenses": "(null)",
+      "MCS_label": "N/A",
+      "MinCPUsNode": "4",
+      "MinMemoryNode": "24G",
+      "MinTmpDiskNode": "0",
+      "Network": "(null)",
+      "Nice": "100",
+      "NodeList": "(null)",
+      "NtasksPerN:B:S:C": "0:0:*:*",
+      "NumCPUs": "4",
+      "NumNodes": "1",
+      "NumTasks": "1",
+      "OverSubscribe": "YES",
+      "Partition": "interactive,short",
+      "Priority": "1648",
+      "QOS": "standard",
+      "Reason": "Dependency",
+      "Reboot": "0",
+      "ReqB:S:C:T": "0:0:*:*",
+      "ReqNodeList": "(null)",
+      "Requeue": "1",
+      "Restarts": "0",
+      "RunTime": "00:00:00",
+      "SecsPreSuspend": "0",
+      "Socks/Node": "*",
+      "StartTime": "Unknown",
+      "StdErr": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM135u040000-9224138.err",
+      "StdIn": "/dev/null",
+      "StdOut": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM135u040000-9224138.out",
+      "SubmitTime": "2026-11-01T14:13:53",
+      "SuspendTime": "None",
+      "TRES": "cpu=4,mem=24G,node=1,billing=4,gres/gpu=1",
+      "TimeLimit": "06:00:00",
+      "TimeMin": "N/A",
+      "TresPerNode": "gpu:1",
+      "UserId": "glandau(7962)",
+      "WorkDir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    "9224140": {
+      "Account": "engs-pnpl",
+      "AccrueTime": "Unknown",
+      "AllocNode:Sid": "arc-login01:69122",
+      "BatchFlag": "1",
+      "CPUs/Task": "4",
+      "Command": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/soft_prefix_loss_pair.sbatch",
+      "Contiguous": "0",
+      "CoreSpec": "*",
+      "Deadline": "N/A",
+      "DelayBoot": "00:00:00",
+      "Dependency": "afterok:9224138(unfulfilled)",
+      "EligibleTime": "Unknown",
+      "EndTime": "Unknown",
+      "ExcNodeList": "htc-g010",
+      "ExitCode": "0:0",
+      "Features": "gpu_mem:40GB|gpu_mem:48GB|gpu_mem:80GB|gpu_mem:94GB&os:redhat9&os_version:9.4&os_flavour:AlmaLinux",
+      "GroupId": "internal(1001)",
+      "JobId": "9224140",
+      "JobName": "NCM135u045000",
+      "JobState": "PENDING",
+      "LastSchedEval": "2026-11-01T14:13:53",
+      "Licenses": "(null)",
+      "MCS_label": "N/A",
+      "MinCPUsNode": "4",
+      "MinMemoryNode": "24G",
+      "MinTmpDiskNode": "0",
+      "Network": "(null)",
+      "Nice": "100",
+      "NodeList": "(null)",
+      "NtasksPerN:B:S:C": "0:0:*:*",
+      "NumCPUs": "4",
+      "NumNodes": "1",
+      "NumTasks": "1",
+      "OverSubscribe": "YES",
+      "Partition": "interactive,short",
+      "Priority": "1648",
+      "QOS": "standard",
+      "Reason": "Dependency",
+      "Reboot": "0",
+      "ReqB:S:C:T": "0:0:*:*",
+      "ReqNodeList": "(null)",
+      "Requeue": "1",
+      "Restarts": "0",
+      "RunTime": "00:00:00",
+      "SecsPreSuspend": "0",
+      "Socks/Node": "*",
+      "StartTime": "Unknown",
+      "StdErr": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM135u045000-9224140.err",
+      "StdIn": "/dev/null",
+      "StdOut": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM135u045000-9224140.out",
+      "SubmitTime": "2026-11-01T14:13:53",
+      "SuspendTime": "None",
+      "TRES": "cpu=4,mem=24G,node=1,billing=4,gres/gpu=1",
+      "TimeLimit": "06:00:00",
+      "TimeMin": "N/A",
+      "TresPerNode": "gpu:1",
+      "UserId": "glandau(7962)",
+      "WorkDir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    "9224142": {
+      "Account": "engs-pnpl",
+      "AccrueTime": "Unknown",
+      "AllocNode:Sid": "arc-login01:69122",
+      "BatchFlag": "1",
+      "CPUs/Task": "4",
+      "Command": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/soft_prefix_loss_pair.sbatch",
+      "Contiguous": "0",
+      "CoreSpec": "*",
+      "Deadline": "N/A",
+      "DelayBoot": "00:00:00",
+      "Dependency": "afterok:9224140(unfulfilled)",
+      "EligibleTime": "Unknown",
+      "EndTime": "Unknown",
+      "ExcNodeList": "htc-g010",
+      "ExitCode": "0:0",
+      "Features": "gpu_mem:40GB|gpu_mem:48GB|gpu_mem:80GB|gpu_mem:94GB&os:redhat9&os_version:9.4&os_flavour:AlmaLinux",
+      "GroupId": "internal(1001)",
+      "JobId": "9224142",
+      "JobName": "NCM135u050000",
+      "JobState": "PENDING",
+      "LastSchedEval": "2026-11-01T14:13:53",
+      "Licenses": "(null)",
+      "MCS_label": "N/A",
+      "MinCPUsNode": "4",
+      "MinMemoryNode": "24G",
+      "MinTmpDiskNode": "0",
+      "Network": "(null)",
+      "Nice": "100",
+      "NodeList": "(null)",
+      "NtasksPerN:B:S:C": "0:0:*:*",
+      "NumCPUs": "4",
+      "NumNodes": "1",
+      "NumTasks": "1",
+      "OverSubscribe": "YES",
+      "Partition": "interactive,short",
+      "Priority": "1648",
+      "QOS": "standard",
+      "Reason": "Dependency",
+      "Reboot": "0",
+      "ReqB:S:C:T": "0:0:*:*",
+      "ReqNodeList": "(null)",
+      "Requeue": "1",
+      "Restarts": "0",
+      "RunTime": "00:00:00",
+      "SecsPreSuspend": "0",
+      "Socks/Node": "*",
+      "StartTime": "Unknown",
+      "StdErr": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM135u050000-9224142.err",
+      "StdIn": "/dev/null",
+      "StdOut": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM135u050000-9224142.out",
+      "SubmitTime": "2026-11-01T14:13:53",
+      "SuspendTime": "None",
+      "TRES": "cpu=4,mem=24G,node=1,billing=4,gres/gpu=1",
+      "TimeLimit": "06:00:00",
+      "TimeMin": "N/A",
+      "TresPerNode": "gpu:1",
+      "UserId": "glandau(7962)",
+      "WorkDir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    "9224144": {
+      "Account": "engs-pnpl",
+      "AccrueTime": "Unknown",
+      "AllocNode:Sid": "arc-login01:69122",
+      "BatchFlag": "1",
+      "CPUs/Task": "4",
+      "Command": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/soft_prefix_loss_pair.sbatch",
+      "Contiguous": "0",
+      "CoreSpec": "*",
+      "Deadline": "N/A",
+      "DelayBoot": "00:00:00",
+      "Dependency": "afterok:9224142(unfulfilled)",
+      "EligibleTime": "Unknown",
+      "EndTime": "Unknown",
+      "ExcNodeList": "htc-g010",
+      "ExitCode": "0:0",
+      "Features": "gpu_mem:40GB|gpu_mem:48GB|gpu_mem:80GB|gpu_mem:94GB&os:redhat9&os_version:9.4&os_flavour:AlmaLinux",
+      "GroupId": "internal(1001)",
+      "JobId": "9224144",
+      "JobName": "NCM135u055000",
+      "JobState": "PENDING",
+      "LastSchedEval": "2026-11-01T14:13:54",
+      "Licenses": "(null)",
+      "MCS_label": "N/A",
+      "MinCPUsNode": "4",
+      "MinMemoryNode": "24G",
+      "MinTmpDiskNode": "0",
+      "Network": "(null)",
+      "Nice": "100",
+      "NodeList": "(null)",
+      "NtasksPerN:B:S:C": "0:0:*:*",
+      "NumCPUs": "4",
+      "NumNodes": "1",
+      "NumTasks": "1",
+      "OverSubscribe": "YES",
+      "Partition": "interactive,short",
+      "Priority": "1648",
+      "QOS": "standard",
+      "Reason": "Dependency",
+      "Reboot": "0",
+      "ReqB:S:C:T": "0:0:*:*",
+      "ReqNodeList": "(null)",
+      "Requeue": "1",
+      "Restarts": "0",
+      "RunTime": "00:00:00",
+      "SecsPreSuspend": "0",
+      "Socks/Node": "*",
+      "StartTime": "Unknown",
+      "StdErr": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM135u055000-9224144.err",
+      "StdIn": "/dev/null",
+      "StdOut": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM135u055000-9224144.out",
+      "SubmitTime": "2026-11-01T14:13:54",
+      "SuspendTime": "None",
+      "TRES": "cpu=4,mem=24G,node=1,billing=4,gres/gpu=1",
+      "TimeLimit": "06:00:00",
+      "TimeMin": "N/A",
+      "TresPerNode": "gpu:1",
+      "UserId": "glandau(7962)",
+      "WorkDir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    "9224146": {
+      "Account": "engs-pnpl",
+      "AccrueTime": "Unknown",
+      "AllocNode:Sid": "arc-login01:69122",
+      "BatchFlag": "1",
+      "CPUs/Task": "4",
+      "Command": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/soft_prefix_loss_pair.sbatch",
+      "Contiguous": "0",
+      "CoreSpec": "*",
+      "Deadline": "N/A",
+      "DelayBoot": "00:00:00",
+      "Dependency": "afterok:9224144(unfulfilled)",
+      "EligibleTime": "Unknown",
+      "EndTime": "Unknown",
+      "ExcNodeList": "htc-g010",
+      "ExitCode": "0:0",
+      "Features": "gpu_mem:40GB|gpu_mem:48GB|gpu_mem:80GB|gpu_mem:94GB&os:redhat9&os_version:9.4&os_flavour:AlmaLinux",
+      "GroupId": "internal(1001)",
+      "JobId": "9224146",
+      "JobName": "NCM135u060000",
+      "JobState": "PENDING",
+      "LastSchedEval": "2026-11-01T14:13:54",
+      "Licenses": "(null)",
+      "MCS_label": "N/A",
+      "MinCPUsNode": "4",
+      "MinMemoryNode": "24G",
+      "MinTmpDiskNode": "0",
+      "Network": "(null)",
+      "Nice": "100",
+      "NodeList": "(null)",
+      "NtasksPerN:B:S:C": "0:0:*:*",
+      "NumCPUs": "4",
+      "NumNodes": "1",
+      "NumTasks": "1",
+      "OverSubscribe": "YES",
+      "Partition": "interactive,short",
+      "Priority": "1648",
+      "QOS": "standard",
+      "Reason": "Dependency",
+      "Reboot": "0",
+      "ReqB:S:C:T": "0:0:*:*",
+      "ReqNodeList": "(null)",
+      "Requeue": "1",
+      "Restarts": "0",
+      "RunTime": "00:00:00",
+      "SecsPreSuspend": "0",
+      "Socks/Node": "*",
+      "StartTime": "Unknown",
+      "StdErr": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM135u060000-9224146.err",
+      "StdIn": "/dev/null",
+      "StdOut": "/data/engs-pnpl/glandau/BrainNCM/submit-jobs/NCM135u060000-9224146.out",
+      "SubmitTime": "2026-11-01T14:13:54",
+      "SuspendTime": "None",
+      "TRES": "cpu=4,mem=24G,node=1,billing=4,gres/gpu=1",
+      "TimeLimit": "06:00:00",
+      "TimeMin": "N/A",
+      "TresPerNode": "gpu:1",
+      "UserId": "glandau(7962)",
+      "WorkDir": "/data/engs-pnpl/glandau/BrainNCM"
+    }
+  },
+  "preflight_sha256": "9b7b46f8b05edd7519d2714d2e6c2ac082b5aa497f7d6e2ed882125784665897",
+  "registered_at_utc": "2026-11-03T07:09:23.438640+00:00",
+  "released": true,
+  "released_at_utc": "2026-11-03T07:12:42.301917+00:00",
+  "single_lane_gpu_order": [
+    9224130,
+    9243375,
+    9243376,
+    9243374,
+    9243377,
+    9243379,
+    9243380,
+    9243381,
+    9243382,
+    9243383,
+    9243385,
+    9224132,
+    9243386,
+    9224134,
+    9243387,
+    9224136,
+    9243389,
+    9224138,
+    9243390,
+    9224140,
+    9243391,
+    9243393,
+    9224142,
+    9243394,
+    9224144,
+    9243395,
+    9224146,
+    9243396,
+    9243397,
+    9243398,
+    9243399,
+    9243401
+  ],
+  "stopped_cpu_controller_only": [
+    9238301
+  ],
+  "submission_source_sha256": "f265b1c836f058c5422c1260ed2acf2d6caf3ba0710786c3ef5550d9b7b9f6df"
+}

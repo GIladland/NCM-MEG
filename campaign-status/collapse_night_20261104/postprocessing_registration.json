@@ -1,0 +1,24 @@
+{
+  "registered_at_utc": "2026-11-03T23:45:57.753135+00:00",
+  "source_sha256": {
+    "scripts/finalize_contender_comparison.py": "5d32ad5e3a855b37beead1a8ac13775a882d87a65a994c1b0e5785d2b5cc45c6",
+    "submit-jobs/finalize_contender_comparison.sbatch": "cd07903ecdb55bd0afd4391551491bd825f14e29d870b37f20c5a565ea1f84e1"
+  },
+  "input173_result_sha256": "2fcfd9706cce582e8b77d1cd9d1b9f7a36c8b6240a7757e0a35ac75b804b6c64",
+  "input176_manifest_sha256": "9cc53150b99558cbb5787aeaf093cfb0611a0f9fa65d4de142416163aea84c00",
+  "decision_rule": "Preserve user-shortlisted lexical60k unless a new method Pareto-dominates its content/count/collapse operands and has positive strict uplift over circular/shuffled/duration; no formal gate changes. Separate all400/71 metric leaders and clean-hit counts.",
+  "publication": "Existing model W&B entries only; compact comparison_20261104 summary fields with source snapshot coordinates; best semantic snapshot labelled separately; readback every value. No new entries, training history or metric aliases.",
+  "new_generations": 0,
+  "optimizer_updates": 0,
+  "gpu_count": 0,
+  "resources": {
+    "cpus": 1,
+    "memory_gb": 4,
+    "wall_minutes_each": 30,
+    "jobs": 2
+  },
+  "final_test_opened": false,
+  "previous_publisher_sha256": "7f22bfca218db51344476c69bb59607a30f27d22454638825ff8a309ee5028d1",
+  "active_writer_policy": "Defer API summary writes while the native W&B run or its Slurm experiment is active; publish and verify only finished-writer summaries. Every contender stays in the complete artifact report. No history points or run-state changes.",
+  "correction_recorded_at_utc": "2026-11-04T00:01:40.899820+00:00"
+}

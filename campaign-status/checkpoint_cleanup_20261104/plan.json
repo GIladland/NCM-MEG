@@ -1,0 +1,468 @@
+{
+  "registered_at_utc": "2026-11-03T22:54:04.435239+00:00",
+  "authorization": "Existing user instruction: clean all checkpoints other than our baselines; binding harness2026-10-30 cleanup policy",
+  "scope": "/data/engs-pnpl/glandau/BrainNCM/artifacts",
+  "queue": "9185442|ncm011_full_pipe|PENDING\n9177673|pbd056_textelf|PENDING\n9177581|pbd055_report|PENDING\n9177580_[0-2]|pbd055_eval|PENDING\n9249613|NCM_observe_bundle_00|RUNNING\n9243385|NCM162_rank80000|RUNNING\n9237798|NCM149_15000|RUNNING\n9238287|NCM154_moth_content_35000|RUNNING\n9224139|NCM131u045000|RUNNING\n9243401|NCM168_rank60000|PENDING\n9243399|NCM166_60000|PENDING\n9243398|NCM166_55000|PENDING\n9243397|NCM166_50000|PENDING\n9243396|NCM166_45000|PENDING\n9243395|NCM166_40000|PENDING\n9243394|NCM166_35000|PENDING\n9243393|NCM168_rank30000|PENDING\n9243391|NCM166_30000|PENDING\n9243390|NCM166_25000|PENDING\n9243389|NCM166_20000|PENDING\n9243387|NCM166_15000|PENDING\n9243386|NCM166_10000|PENDING\n9238294|NCM156_moth_content_60000|PENDING\n9238292|NCM154_moth_content_60000|PENDING\n9238291|NCM154_moth_content_55000|PENDING\n9238290|NCM154_moth_content_50000|PENDING\n9238289|NCM154_moth_content_45000|PENDING\n9238288|NCM154_moth_content_40000|PENDING\n9237816|NCM149_60000|PENDING\n9237815|NCM145_60000|PENDING\n9237814|NCM149_55000|PENDING\n9237813|NCM145_55000|PENDING\n9237812|NCM149_50000|PENDING\n9237811|NCM145_50000|PENDING\n9237810|NCM149_45000|PENDING\n9237809|NCM145_45000|PENDING\n9237808|NCM149_40000|PENDING\n9237807|NCM145_40000|PENDING\n9237806|NCM149_35000|PENDING\n9237805|NCM145_35000|PENDING\n9237804|NCM149_30000|PENDING\n9237803|NCM145_30000|PENDING\n9237802|NCM149_25000|PENDING\n9237801|NCM145_25000|PENDING\n9237800|NCM149_20000|PENDING\n9237799|NCM145_20000|PENDING\n9209426|NCM107_suffix10_only_e20|PENDING\n9209425|NCM107_suffix10_only_e15|PENDING\n9209424|NCM107_suffix10_only_e10|PENDING\n9209423|NCM107_suffix10_only_e5|PENDING\n9209422|NCM106_suffix10_only_capacity32|PENDING\n9209421|NCM105_suffix10_only_capacity4|PENDING\n9209420|NCM104_suffix10_only_smoke|PENDING\n9224146|NCM135u060000|PENDING\n9224145|NCM131u060000|PENDING\n9224144|NCM135u055000|PENDING\n9224143|NCM131u055000|PENDING\n9224142|NCM135u050000|PENDING\n9224141|NCM131u050000|PENDING\n9224140|NCM135u045000|PENDING\n9224138|NCM135u040000|PENDING\n9224136|NCM135u035000|PENDING\n9224134|NCM135u030000|PENDING\n9224132|NCM135u025000|PENDING\n9226395|NCM127_H100_parent_replay|PENDING\n9249620|NCM_observe_bundle_07|PENDING\n9249619|NCM_observe_bundle_06|PENDING\n9249618|NCM_observe_bundle_05|PENDING\n9249617|NCM_observe_bundle_04|PENDING\n9249616|NCM_observe_bundle_03|PENDING\n9249615|NCM_observe_bundle_02|PENDING\n9249614|NCM_observe_bundle_01|PENDING\n9243400|NCM166_seal60000|PENDING\n9243392|NCM166_seal30000|PENDING\n9238293|NCM154_seal60000|PENDING\n",
+  "eligible_completed_stages": [
+    "NCM-121",
+    "NCM-122",
+    "NCM-123",
+    "NCM-129",
+    "NCM-130",
+    "NCM-132",
+    "NCM-133",
+    "NCM-134",
+    "NCM-142",
+    "NCM-143",
+    "NCM-144",
+    "NCM-146",
+    "NCM-147",
+    "NCM-148",
+    "NCM-151",
+    "NCM-152",
+    "NCM-153",
+    "NCM-163",
+    "NCM-164",
+    "NCM-165"
+  ],
+  "preserve_baselines": [
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-069/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-050/epoch_040.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-050/epoch_050.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-050/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-034/epoch_020.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-124/resume.pt"
+  ],
+  "preserve_manifest_weight_paths": [
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-005/best.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-005/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-033/best.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-033/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-034/epoch_005.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-034/epoch_010.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-034/epoch_015.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-034/epoch_020.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-034/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-050/epoch_040.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-050/epoch_050.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-050/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-055/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-064/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-069/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-087/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-099/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-124/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/meg_lexical_rerank_v1/update_030000/parent.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/meg_lexical_rerank_v1/update_060000/parent.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/t5-small/model.safetensors",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/temporal_xattn_parent_v1/resume.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/xsum/generator.pt",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/xsum/tokenizer.pt"
+  ],
+  "delete": [
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-121/last.pt",
+      "bytes": 735546571,
+      "mtime_ns": 1793381701797072551,
+      "inode": 9229363907151626646,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-121/resume.pt",
+      "bytes": 1303623307,
+      "mtime_ns": 1793381676558169101,
+      "inode": 9229363907151626565,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-122/last.pt",
+      "bytes": 735546571,
+      "mtime_ns": 1793509101237090291,
+      "inode": 9229363889980669527,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-122/resume.pt",
+      "bytes": 1303623755,
+      "mtime_ns": 1793509066761930799,
+      "inode": 9229363889980668769,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-123/last.pt",
+      "bytes": 735546571,
+      "mtime_ns": 1793547676719902190,
+      "inode": 9229363941535584778,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-123/resume.pt",
+      "bytes": 1303624203,
+      "mtime_ns": 1793547617245939103,
+      "inode": 9229363941535574207,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-129/last.pt",
+      "bytes": 735546571,
+      "mtime_ns": 1793592770325370373,
+      "inode": 9229363945793471949,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-129/resume.pt",
+      "bytes": 1289903569,
+      "mtime_ns": 1793592743149922542,
+      "inode": 9229363945793471836,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-130/last.pt",
+      "bytes": 735546571,
+      "mtime_ns": 1793625942144848379,
+      "inode": 9229363954409440201,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-130/resume.pt",
+      "bytes": 1289904017,
+      "mtime_ns": 1793625899547437730,
+      "inode": 9229363954409440076,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-132/last.pt",
+      "bytes": 735546571,
+      "mtime_ns": 1793554656004619190,
+      "inode": 9229363941507171481,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-132/resume.pt",
+      "bytes": 1303623307,
+      "mtime_ns": 1793554635041623352,
+      "inode": 9229363941535576020,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-133/last.pt",
+      "bytes": 735546571,
+      "mtime_ns": 1793612349231680107,
+      "inode": 9229363954425259791,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-133/resume.pt",
+      "bytes": 1303623691,
+      "mtime_ns": 1793612318153199938,
+      "inode": 9229363954425248915,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-134/last.pt",
+      "bytes": 735546571,
+      "mtime_ns": 1793650235093488221,
+      "inode": 9229363975869110246,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-134/resume.pt",
+      "bytes": 1303624139,
+      "mtime_ns": 1793650192403814275,
+      "inode": 9229363975869110020,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-142/last.pt",
+      "bytes": 742387915,
+      "mtime_ns": 1793638632266453806,
+      "inode": 9229363889936276385,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-142/resume.pt",
+      "bytes": 1324147339,
+      "mtime_ns": 1793638605439728429,
+      "inode": 9229363889936322598,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-143/checkpoint_cadence_io_probe.pt",
+      "bytes": 1180,
+      "mtime_ns": 1793691241756511430,
+      "inode": 9229363911476625506,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-143/last.pt",
+      "bytes": 742387915,
+      "mtime_ns": 1793691240314214246,
+      "inode": 9229363911476625504,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-143/partial_before_cadence_9237789.pt",
+      "bytes": 1324147531,
+      "mtime_ns": 1793657821764891180,
+      "inode": 9229363911411668274,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-143/resume.pt",
+      "bytes": 1324147787,
+      "mtime_ns": 1793691218286310847,
+      "inode": 9229363911476625327,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-143/resume_before_cadence_9237789.pt",
+      "bytes": 1324147531,
+      "mtime_ns": 1793657817045707519,
+      "inode": 9229363911411643056,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-144/checkpoint_cadence_io_probe.pt",
+      "bytes": 1180,
+      "mtime_ns": 1793706045632465974,
+      "inode": 9229363898577011998,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-144/last.pt",
+      "bytes": 742387915,
+      "mtime_ns": 1793706044011695549,
+      "inode": 9229363898577009884,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-144/resume.pt",
+      "bytes": 1324148171,
+      "mtime_ns": 1793705998805104400,
+      "inode": 9229363898544237694,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-146/last.pt",
+      "bytes": 742387915,
+      "mtime_ns": 1793638734191523177,
+      "inode": 9229363894224126913,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-146/resume.pt",
+      "bytes": 619871854,
+      "mtime_ns": 1793638707468304597,
+      "inode": 9229363894224126828,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-147/checkpoint_cadence_io_probe.pt",
+      "bytes": 1180,
+      "mtime_ns": 1793685588215757584,
+      "inode": 9229363911476606689,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-147/last.pt",
+      "bytes": 742387915,
+      "mtime_ns": 1793685586603484228,
+      "inode": 9229363911476606691,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-147/resume.pt",
+      "bytes": 619872302,
+      "mtime_ns": 1793685576185948711,
+      "inode": 9229363911476606686,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-148/checkpoint_cadence_io_probe.pt",
+      "bytes": 1180,
+      "mtime_ns": 1793718354722449355,
+      "inode": 9229363911428311508,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-148/last.pt",
+      "bytes": 742387915,
+      "mtime_ns": 1793718353329645642,
+      "inode": 9229363911428311469,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-148/resume.pt",
+      "bytes": 619872750,
+      "mtime_ns": 1793718308865394116,
+      "inode": 9229363911428310136,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-151/last.pt",
+      "bytes": 735546571,
+      "mtime_ns": 1793642461319230896,
+      "inode": 9229363911409682266,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-151/resume.pt",
+      "bytes": 1303623307,
+      "mtime_ns": 1793642430022545516,
+      "inode": 9229363911409681620,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-152/checkpoint_cadence_io_probe.pt",
+      "bytes": 1180,
+      "mtime_ns": 1793693955406575929,
+      "inode": 9229363971599722651,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-152/last.pt",
+      "bytes": 735546571,
+      "mtime_ns": 1793693953700319401,
+      "inode": 9229363971599722648,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-152/partial_before_cadence_9238277.pt",
+      "bytes": 1303623307,
+      "mtime_ns": 1793657820534712195,
+      "inode": 9229363971554454076,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-152/resume.pt",
+      "bytes": 1303623755,
+      "mtime_ns": 1793693923384645619,
+      "inode": 9229363971599722647,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-152/resume_before_cadence_9238277.pt",
+      "bytes": 1303623307,
+      "mtime_ns": 1793657815812727329,
+      "inode": 9229363971554447377,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-153/checkpoint_cadence_io_probe.pt",
+      "bytes": 1180,
+      "mtime_ns": 1793711611199048302,
+      "inode": 9229363911468719544,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-153/last.pt",
+      "bytes": 735546571,
+      "mtime_ns": 1793711609765748615,
+      "inode": 9229363911468719538,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-153/resume.pt",
+      "bytes": 1303624139,
+      "mtime_ns": 1793711573725793144,
+      "inode": 9229363911468719507,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-163/last.pt",
+      "bytes": 735546571,
+      "mtime_ns": 1793697474170838117,
+      "inode": 9229363911468691358,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-163/resume.pt",
+      "bytes": 1303623307,
+      "mtime_ns": 1793697455952904599,
+      "inode": 9229363911476613227,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-164/last.pt",
+      "bytes": 735546571,
+      "mtime_ns": 1793705324987195091,
+      "inode": 9229363911468712649,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-164/resume.pt",
+      "bytes": 1303623691,
+      "mtime_ns": 1793705298474427143,
+      "inode": 9229363911468712013,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-165/last.pt",
+      "bytes": 735546571,
+      "mtime_ns": 1793729303998288039,
+      "inode": 9229363915773514575,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-165/resume.pt",
+      "bytes": 1303624139,
+      "mtime_ns": 1793729262984126871,
+      "inode": 9229363915773514297,
+      "links": 1,
+      "reason": "Completed smoke/capacity stage; fresh full training does not promote fitted weights"
+    }
+  ],
+  "delete_path_bytes": 44062880769,
+  "free_bytes_before": 18879217664,
+  "policy": "Only explicitly inventoried completed fitted-stage model files. Preserve every manifest weight path/inode, all active/queued stages, baselines and every nonweight artifact.",
+  "source_sha256": "ceaea7094dbec5e6fdd607f200b9c4ffdff6c4beb8a762924320c7d378f689cc"
+}

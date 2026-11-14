@@ -1,0 +1,102 @@
+{
+  "status": "REGISTERED_BEFORE_MODEL_FITTING",
+  "arms": {
+    "O768": {
+      "82": [
+        "NCM-262",
+        "NCM-263",
+        "NCM-264",
+        "NCM-265"
+      ],
+      "83": [
+        "NCM-266",
+        "NCM-267",
+        "NCM-268",
+        "NCM-269"
+      ]
+    },
+    "O3072": {
+      "82": [
+        "NCM-270",
+        "NCM-271",
+        "NCM-272",
+        "NCM-273"
+      ],
+      "83": [
+        "NCM-274",
+        "NCM-275",
+        "NCM-276",
+        "NCM-277"
+      ]
+    },
+    "DIRECT": {
+      "82": [
+        "NCM-278",
+        "NCM-279",
+        "NCM-280",
+        "NCM-281"
+      ],
+      "83": [
+        "NCM-282",
+        "NCM-283",
+        "NCM-284",
+        "NCM-285"
+      ]
+    },
+    "T5O768": {
+      "82": [
+        "NCM-286",
+        "NCM-287",
+        "NCM-288",
+        "NCM-289"
+      ],
+      "83": [
+        "NCM-290",
+        "NCM-291",
+        "NCM-292",
+        "NCM-293"
+      ]
+    }
+  },
+  "manifest_sha256": {
+    "NCM-262": "a454d8935a101027fab920ea7c53e9ca95d413894e913b6f24a744d422cd0374",
+    "NCM-263": "7249cd47f74224ce574a0705221e356884f94c29a6f776d070cc2166dc09b4bc",
+    "NCM-264": "35e3888159fe27b22ddb7af15fb0121b2023aabc5be16702643e24309baabb97",
+    "NCM-265": "bf7967e169b8d9a448623da754a6693cf5e0891d1256e2878c7bd13717afdbe3",
+    "NCM-266": "efdbc9b9cdd3a391b228659b98cd196a2b9b9f389554c98243863d6c17948011",
+    "NCM-267": "53ef5c4e8d4c8f6b626696cbe29a5d3e69d817bfa7c70cfe4261fb29377797fd",
+    "NCM-268": "40cb2a954269b156da6a1ef58ab04569cacc25a7e2e715594a96d2452c6a024f",
+    "NCM-269": "d0e8eb3fc61bac1bb1bda3def7878085c6aedc675d063927ca2904a488eebc59",
+    "NCM-270": "481c51d1f4e74a1aa5c511de20f03a9ce51e97d7825694adb4fea3e734c991fc",
+    "NCM-271": "d0fbbe0bf144f7674be21272503ff3b7de5ba7305f6c111d31749667d139b6fa",
+    "NCM-272": "540e86400b3f6a058588037b2263270bb9ab7bd2be80cfcacab76df127b25397",
+    "NCM-273": "18cf2e4be94db1592348b80286c9a7df3485d9cb602def1c0d87e652f106c27b",
+    "NCM-274": "2c670aa2421b3238baa566610dbdd85a7f0821551649bcabd8f005fd82ad81a1",
+    "NCM-275": "a293fee84613046fb9d33ff59d62cb97734809e1045e126ea982e9e0fe1afb0a",
+    "NCM-276": "f62b7d30581f250a28ed4039b8e03fd29ab8fc9e200bf1bcd741a21b58543f16",
+    "NCM-277": "eeb2f8ca6b3567ab5bee7abda4e061755a21d51f25e55548b508f3018309e19d",
+    "NCM-278": "a1a47e045827863ad1ccf99a3a1a7090606e18ccd9aa955fd14140b8755ce950",
+    "NCM-279": "6f90d1a25a96b3617ee53e94c1611ac7b3242f4a1c24846bee5c4bd7b0fd8b2c",
+    "NCM-280": "4ebc9df4aa35a43c091c68fdf5e5c8ab0ab70257961a1a7b21f186cdcb60a695",
+    "NCM-281": "7459c9b052120dc702895a718e49933d4c73e8d2a63f88abea6b1a53ab1855b6",
+    "NCM-282": "fad6d0b6542a08d03b5d939bd6f84172082336b90dda39e980feb4f0af5a9a24",
+    "NCM-283": "e7f8a3e96701c0e4ca7be77cb6ab4223bf28b998d8cc8a236ee7f9dfd8771a19",
+    "NCM-284": "f7c2d34176741097f2fa234b1d855a25c2666fa49c6983b847b16ad15f29c033",
+    "NCM-285": "8e8ecf44ee1a43382438c24e24b61b11c64e79700678a60ff13eff8f61a8fbf0",
+    "NCM-286": "15b29d0eb4f185fb1ea20722c06038c7385d871919b9a3e4e3a7e171a2d24f26",
+    "NCM-287": "7d3e4de9a5bf3c50380acf79874ceb9c3220e73868df2ee5847ee0dec05b24b2",
+    "NCM-288": "a7e58bec016f750b6ee55b0a51216a5fc00123bfd7b6fc5044fa2cf66dc8d9b9",
+    "NCM-289": "98e45275d27af68f8ffc3ebbfcd93f0a1464e3d347caa997e4babe1ed3a20eb8",
+    "NCM-290": "e1c411c59f67148fb1b59e49e80d08391e9021a72acc2fad6163de320c6a8233",
+    "NCM-291": "44105e5b9902fe3ea92d0de57e214a2ad16c3b5d72ae1b20468142192c662c57",
+    "NCM-292": "5b6d6092c60a54a37a7e084cd58d8b01b9654791fc600399946906326695984b",
+    "NCM-293": "a58d1dd89c837a2256ca6457cdc1e1703cce6e9a3ca3a689a18d42c47766b251"
+  },
+  "asset_ready_sha256": "128222859e1f42d0282b8327db75b2569c66b405c6caeb0f36ea467bfe5326ee",
+  "actual_training_rows": 11092,
+  "updates_per_epoch": 1387,
+  "full60_updates": 83220,
+  "reserved_storage_GiB": 256,
+  "confirmation_opened": false,
+  "execution_protocol_sha256": "2b15f7476895827194f7e845c1e02c9c63ce2fdfca5190528eb3172d256bba49"
+}

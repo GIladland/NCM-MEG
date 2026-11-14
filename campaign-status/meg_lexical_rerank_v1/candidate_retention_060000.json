@@ -1,0 +1,14 @@
+{
+  "candidate": "NCM-137 lexical reranking at NCM124 update60000",
+  "status": "SHORTLISTED_DEVELOPMENT_CANDIDATE",
+  "recorded_at_utc": "2026-11-03T06:35:09.469474+00:00",
+  "retain_checkpoint_path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/meg_lexical_rerank_v1/update_060000/parent.pt",
+  "retain_checkpoint_sha256": "bfe91484ec135b783e2b9fa91a116f6cb101e225d78305174d5d219a29a61786",
+  "retain_generations": "artifacts/NCM-137/update_060000/",
+  "retain_all_candidate_pools": "artifacts/meg_lexical_rerank_v1/update_060000/paired_decoding/",
+  "retain_earlier30000_candidate": true,
+  "direct44_remains_working_joint_baseline": true,
+  "joint_direct_win_claimed": false,
+  "formal_scientific_pass": false,
+  "reason": "StrictF1 .0182834 and improved repetition; coverage23/27/15 and unique247 still trail direct24/28/16 and250."
+}

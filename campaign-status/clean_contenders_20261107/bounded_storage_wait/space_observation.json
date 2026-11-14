@@ -1,0 +1,7 @@
+{
+  "observed_at_utc": "2026-11-06T23:56:06.168353+00:00",
+  "actual_free_bytes": 22341877760,
+  "required_bytes": 21474836480,
+  "waited_seconds": 0.0004202390555292368,
+  "threshold_lowered": false
+}

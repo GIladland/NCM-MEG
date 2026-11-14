@@ -1,0 +1,12 @@
+{
+  "manifest_sha256": "b734ecbbd41448124471e67dfadbcc36cbf7ec00b3961904a1c1aa032c6c1195",
+  "initial_update": 2311,
+  "latest_update": 2425,
+  "target": 5000,
+  "mandatory_interval": 250,
+  "writes": 0,
+  "redundant_writes_suppressed": 114,
+  "write_seconds": 0.0,
+  "elapsed_seconds": 466.44046186003834,
+  "scientific_recipe_changed": false
+}

@@ -1,0 +1,38 @@
+{
+  "registered_at_utc": "2026-11-04T07:27:59.510720+00:00",
+  "user_date": "2026-11-04 Asia/Jerusalem",
+  "authorization": "Continue coarse-code experiments and prevent collapse; manage existing registered runs to completion.",
+  "classification": "Additional eight serial bounded windows after original windows ended; identical observer source/arguments/budgets per window.",
+  "windows": 8,
+  "observations_per_family_per_window": 6,
+  "interval_seconds": 600,
+  "wall_per_window": "01:10:00",
+  "cpu_per_window": 1,
+  "memory_gb": 8,
+  "gpu_count": 0,
+  "families": [
+    "unchanged exact-recovery supervisor",
+    "unchanged whole400 metric observer",
+    "unchanged NCM170 frozen71/329 collapse observer"
+  ],
+  "sources": {
+    "scripts/run_registered_observation_bundle.py": "8ad1ba45b8519c907671149930ee87cc429597c6a13391fff4f999157692f690",
+    "scripts/submit_registered_observation_bundle.py": "46fb928aaa83278040c57f0514c021f128f40c36da94964903871469e98f643f",
+    "scripts/supervise_registered_overnight.py": "5531596e38c1c72be2b9e3f4498a67095ac565262ae3a509cb6b6904fd8aad03",
+    "scripts/monitor_registered_campaign.py": "5bf67a7eb8c3e72f5f29a018c9ae6225ab1e54efceaeebc1f1db7937a2ece780",
+    "scripts/monitor_persistent_content_rescue.py": "7af9283c2f9b89df083da59863351e7eba6d4d73ae30a880b85262eae2e6382b",
+    "brainncm/strict_content_words.py": "576e7f52b475b7dbca1267616103ce8dbae5c74db35438628db291775ba3624c",
+    "brainncm/wandb_validation_contract.py": "32338e7b6b7305a45c101abac580d78dabf66fabb6e624ee66ee4a6c15a4f352"
+  },
+  "max_campaign_gpus": 4,
+  "max_exact_retries": 2,
+  "new_scientific_runs": 0,
+  "scientific_budget_changes": false,
+  "scientific_sources_changed": false,
+  "new_wandb_entries": 0,
+  "final_test_opened": false,
+  "completion_gate": "Release held serial CPU jobs only after source/resource/no-duplicate checks; retain all alerts, saved panels, controls, original selection endpoints and scientific gates.",
+  "receipt_directory": "/Users/gilad/Desktop/Projects/BrainNCM/campaign-status/coarse_followup_20261104/observations",
+  "operator_source_sha256": "d7ce08fe784c3a69bbe02af2105ea5e63b39a9c4c3ecfbcc046335a003cc9768",
+  "adapter": "Unchanged submitter module with STATUS assigned to this receipt directory; unchanged runtime worker uses its original pinned contract."
+}

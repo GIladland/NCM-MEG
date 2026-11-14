@@ -1,0 +1,1840 @@
+{
+  "observed_at_utc": "2026-11-10T13:32:11.775924+00:00",
+  "read_only_observation": true,
+  "new_inference": false,
+  "confirmation_opened_by_observer": false,
+  "families": {
+    "O768": {
+      "lane": {
+        "family": "O768",
+        "jobs": [
+          {
+            "job_id": 9329368,
+            "experiment_id": "NCM-262",
+            "end_update": 2,
+            "attempt": 1,
+            "command": [
+              "sbatch",
+              "--clusters=htc",
+              "--hold",
+              "--parsable",
+              "--job-name=PNT_O768_s82_smoke_2_a1",
+              "--time=00:45:00",
+              "--export=ALL,PNT_MANIFEST=experiment-manifests/NCM-262.json,PNT_END=2",
+              "submit-jobs/principled_model.sbatch"
+            ],
+            "released": true,
+            "global_GPU_jobs_held": [
+              "9329368"
+            ],
+            "controller_job_id": 9329369
+          },
+          {
+            "job_id": 9329491,
+            "experiment_id": "NCM-263",
+            "end_update": 5000,
+            "attempt": 1,
+            "command": [
+              "sbatch",
+              "--clusters=htc",
+              "--hold",
+              "--parsable",
+              "--job-name=PNT_O768_s82_capacity4_5000_a1",
+              "--time=08:00:00",
+              "--export=ALL,PNT_MANIFEST=experiment-manifests/NCM-263.json,PNT_END=5000",
+              "submit-jobs/principled_model.sbatch"
+            ],
+            "released": true,
+            "global_GPU_jobs_held": [
+              "9329491",
+              "9329490"
+            ],
+            "controller_job_id": 9329493
+          },
+          {
+            "job_id": 9330190,
+            "experiment_id": "NCM-264",
+            "end_update": 10000,
+            "attempt": 1,
+            "command": [
+              "sbatch",
+              "--clusters=htc",
+              "--hold",
+              "--parsable",
+              "--job-name=PNT_O768_s82_capacity32_10000_a1",
+              "--time=12:00:00",
+              "--export=ALL,PNT_MANIFEST=experiment-manifests/NCM-264.json,PNT_END=10000",
+              "submit-jobs/principled_model.sbatch"
+            ],
+            "released": true,
+            "global_GPU_jobs_held": [
+              "9329768",
+              "9330192",
+              "9330191",
+              "9330190"
+            ],
+            "controller_job_id": 9330193
+          }
+        ],
+        "events": [
+          {
+            "job_id": 9329368,
+            "experiment_id": "NCM-262",
+            "state": "COMPLETED",
+            "exitcode": "0:0",
+            "record_status": "PASSED",
+            "at_utc": "2026-11-10T09:30:35.224533+00:00"
+          },
+          {
+            "job_id": 9329491,
+            "experiment_id": "NCM-263",
+            "state": "COMPLETED",
+            "exitcode": "0:0",
+            "record_status": "PASSED",
+            "at_utc": "2026-11-10T10:08:37.832397+00:00"
+          }
+        ],
+        "status": "SCHEDULED"
+      },
+      "seeds": {
+        "82": [
+          {
+            "experiment": "NCM-262",
+            "phase": "smoke",
+            "updates_budget": 2,
+            "result": {
+              "confirmation_opened": false,
+              "epoch": 2,
+              "experiment_id": "NCM-262",
+              "final_test_opened": false,
+              "gradient_seen": {
+                "bridge": true,
+                "conformer": true,
+                "decoder": true,
+                "head": true
+              },
+              "manifest_sha256": "a454d8935a101027fab920ea7c53e9ca95d413894e913b6f24a744d422cd0374",
+              "phase": "smoke",
+              "profile_metrics": {
+                "coarse12": {
+                  "margin": -0.25,
+                  "matched": 0.0
+                },
+                "native": {
+                  "margin": -0.25,
+                  "matched": 0.0
+                }
+              },
+              "reload_identical": true,
+              "runtime_seconds": 19.97814856097102,
+              "status": "PASSED",
+              "update": 2,
+              "updates_this_allocation": 2
+            },
+            "runtime": {
+              "GPU": "Quadro RTX 8000",
+              "confirmation_opened": false,
+              "fresh_encoder_sha256": "181b8e3aa04573db6facdab229f02b5fd4c834aaf501a6cdcc9acefe345ea05d",
+              "job_id": "9329368",
+              "manifest_sha256": "a454d8935a101027fab920ea7c53e9ca95d413894e913b6f24a744d422cd0374",
+              "start_update": 0,
+              "trainable_parameters": {
+                "bridge": 15362304,
+                "conformer": 6882362,
+                "decoder": 88015881,
+                "head": 1699005
+              },
+              "validation_rows": 0
+            },
+            "training_sample": {
+              "epoch": 2,
+              "optimizer_update": 2,
+              "mode": "train",
+              "sample_rows": 4,
+              "sample_tokens_or_positions": 800,
+              "components": {
+                "code_CE": 2.877577304840088,
+                "cosine": 0.95455002784729,
+                "contrastive": 0.9487624168395996,
+                "strict_presence": 0.6922492980957031,
+                "level0_CE": 7.244032382965088,
+                "level1_CE": 3.7801384925842285,
+                "level2_CE": 3.353078842163086,
+                "level3_CE": 2.993258237838745,
+                "level4_CE": 3.0217299461364746,
+                "level5_CE": 3.164661407470703,
+                "level6_CE": 2.5134425163269043,
+                "level7_CE": 3.623375654220581,
+                "level8_CE": 1.673773169517517,
+                "weighted_code_CE": 2.877577304840088,
+                "weighted_cosine": 2.86365008354187,
+                "weighted_contrastive": 1.8975248336791992,
+                "weighted_strict_presence": 0.13844985961914064,
+                "total": 7.777202081680298
+              },
+              "gradient_norms": {
+                "conformer": 29.895166177534822,
+                "bridge": 2.528605138403348,
+                "decoder": 4.6029384181768584,
+                "head": 0.01990566932710492
+              }
+            },
+            "training_epoch": {
+              "epoch": 2,
+              "update": 2,
+              "rows": 4,
+              "tokens_or_positions": 800,
+              "mode": "train",
+              "complete_epoch_means": {
+                "code_CE": 2.877577304840088,
+                "cosine": 0.95455002784729,
+                "contrastive": 0.9487624168395996,
+                "strict_presence": 0.6922492980957031,
+                "level0_CE": 7.244032382965088,
+                "level1_CE": 3.7801384925842285,
+                "level2_CE": 3.353078842163086,
+                "level3_CE": 2.993258237838745,
+                "level4_CE": 3.0217299461364746,
+                "level5_CE": 3.164661407470703,
+                "level6_CE": 2.5134425163269043,
+                "level7_CE": 3.623375654220581,
+                "level8_CE": 1.673773169517517,
+                "weighted_code_CE": 2.877577304840088,
+                "weighted_cosine": 2.86365008354187,
+                "weighted_contrastive": 1.8975248336791992,
+                "weighted_strict_presence": 0.13844985961914064,
+                "total": 7.777202081680298
+              }
+            },
+            "manifest_hash_matches_registration": true
+          },
+          {
+            "experiment": "NCM-263",
+            "phase": "capacity4",
+            "updates_budget": 5000,
+            "result": {
+              "confirmation_opened": false,
+              "epoch": 5000,
+              "experiment_id": "NCM-263",
+              "final_test_opened": false,
+              "gradient_seen": {
+                "bridge": true,
+                "conformer": true,
+                "decoder": true,
+                "head": true
+              },
+              "manifest_sha256": "7249cd47f74224ce574a0705221e356884f94c29a6f776d070cc2166dc09b4bc",
+              "phase": "capacity4",
+              "profile_metrics": {
+                "coarse12": {
+                  "margin": 0.7207792207792207,
+                  "matched": 1.0
+                },
+                "native": {
+                  "margin": 0.7,
+                  "matched": 1.0
+                }
+              },
+              "reload_identical": true,
+              "runtime_seconds": 1572.0286939800717,
+              "status": "PASSED",
+              "update": 5000,
+              "updates_this_allocation": 5000
+            },
+            "runtime": {
+              "GPU": "Quadro RTX 8000",
+              "confirmation_opened": false,
+              "fresh_encoder_sha256": "181b8e3aa04573db6facdab229f02b5fd4c834aaf501a6cdcc9acefe345ea05d",
+              "job_id": "9329491",
+              "manifest_sha256": "7249cd47f74224ce574a0705221e356884f94c29a6f776d070cc2166dc09b4bc",
+              "start_update": 0,
+              "trainable_parameters": {
+                "bridge": 15362304,
+                "conformer": 6882362,
+                "decoder": 88015881,
+                "head": 1699005
+              },
+              "validation_rows": 0
+            },
+            "training_sample": {
+              "epoch": 5000,
+              "optimizer_update": 5000,
+              "mode": "train",
+              "sample_rows": 4,
+              "sample_tokens_or_positions": 800,
+              "components": {
+                "code_CE": 0.4978939890861511,
+                "cosine": 0.017220258712768555,
+                "contrastive": 0.045839760452508926,
+                "strict_presence": 3.248491111662588e-06,
+                "level0_CE": 0.9613431692123413,
+                "level1_CE": 0.010225273668766022,
+                "level2_CE": 0.057467225939035416,
+                "level3_CE": 0.14168334007263184,
+                "level4_CE": 0.484210729598999,
+                "level5_CE": 1.4708679914474487,
+                "level6_CE": 0.6046028137207031,
+                "level7_CE": 0.008531318046152592,
+                "level8_CE": 0.5312188267707825,
+                "weighted_code_CE": 0.4978939890861511,
+                "weighted_cosine": 0.051660776138305664,
+                "weighted_contrastive": 0.09167952090501785,
+                "weighted_strict_presence": 6.496982223325176e-07,
+                "total": 0.641234935827697
+              },
+              "gradient_norms": {
+                "conformer": 0.018144667387086644,
+                "bridge": 0.0013521274615673794,
+                "decoder": 0.6289025441055128,
+                "head": 2.3539514753387646e-06
+              }
+            },
+            "training_epoch": {
+              "epoch": 5000,
+              "update": 5000,
+              "rows": 4,
+              "tokens_or_positions": 800,
+              "mode": "train",
+              "complete_epoch_means": {
+                "code_CE": 0.4978939890861511,
+                "cosine": 0.017220258712768555,
+                "contrastive": 0.045839760452508926,
+                "strict_presence": 3.248491111662588e-06,
+                "level0_CE": 0.9613431692123413,
+                "level1_CE": 0.010225273668766022,
+                "level2_CE": 0.057467225939035416,
+                "level3_CE": 0.14168334007263184,
+                "level4_CE": 0.484210729598999,
+                "level5_CE": 1.4708679914474487,
+                "level6_CE": 0.6046028137207031,
+                "level7_CE": 0.008531318046152592,
+                "level8_CE": 0.5312188267707825,
+                "weighted_code_CE": 0.4978939890861511,
+                "weighted_cosine": 0.051660776138305664,
+                "weighted_contrastive": 0.09167952090501785,
+                "weighted_strict_presence": 6.496982223325176e-07,
+                "total": 0.641234935827697
+              }
+            },
+            "manifest_hash_matches_registration": true
+          },
+          {
+            "experiment": "NCM-264",
+            "phase": "capacity32",
+            "updates_budget": 10000,
+            "result": null,
+            "runtime": {
+              "GPU": "Quadro RTX 8000",
+              "confirmation_opened": false,
+              "fresh_encoder_sha256": "181b8e3aa04573db6facdab229f02b5fd4c834aaf501a6cdcc9acefe345ea05d",
+              "job_id": "9330190",
+              "manifest_sha256": "35e3888159fe27b22ddb7af15fb0121b2023aabc5be16702643e24309baabb97",
+              "start_update": 0,
+              "trainable_parameters": {
+                "bridge": 15362304,
+                "conformer": 6882362,
+                "decoder": 88015881,
+                "head": 1699005
+              },
+              "validation_rows": 0
+            },
+            "training_sample": {
+              "epoch": 5800,
+              "optimizer_update": 5800,
+              "mode": "train",
+              "sample_rows": 32,
+              "sample_tokens_or_positions": 6400,
+              "components": {
+                "code_CE": 0.4547519236803055,
+                "cosine": 0.03202323988080025,
+                "contrastive": 0.06701389327645302,
+                "strict_presence": 7.417211122628942e-06,
+                "level0_CE": 1.163439802825451,
+                "level1_CE": 0.005415708175860345,
+                "level2_CE": 0.033955772407352924,
+                "level3_CE": 0.10973840579390526,
+                "level4_CE": 0.36435578018426895,
+                "level5_CE": 1.3892101645469666,
+                "level6_CE": 0.5807300359010696,
+                "level7_CE": 0.002822311536874622,
+                "level8_CE": 0.46427927166223526,
+                "weighted_code_CE": 0.4547519236803055,
+                "weighted_cosine": 0.09606971964240074,
+                "weighted_contrastive": 0.13402778655290604,
+                "weighted_strict_presence": 1.4834422245257884e-06,
+                "total": 0.6848509133178368
+              },
+              "gradient_norms": {
+                "conformer": 0.07154671884991651,
+                "bridge": 0.002888996952049656,
+                "decoder": 0.608576779484994,
+                "head": 1.9404062014110173e-06
+              }
+            },
+            "training_epoch": {
+              "epoch": 5836,
+              "update": 5836,
+              "rows": 32,
+              "tokens_or_positions": 6400,
+              "mode": "train",
+              "complete_epoch_means": {
+                "code_CE": 0.4529954716563225,
+                "cosine": 0.02940072864294052,
+                "contrastive": 0.059631818905472755,
+                "strict_presence": 6.5727335822884925e-06,
+                "level0_CE": 1.097252607345581,
+                "level1_CE": 0.005108119221404195,
+                "level2_CE": 0.03392551280558109,
+                "level3_CE": 0.10941707901656628,
+                "level4_CE": 0.3629946932196617,
+                "level5_CE": 1.3886601328849792,
+                "level6_CE": 0.5805042237043381,
+                "level7_CE": 0.0028416497516445816,
+                "level8_CE": 0.46361421048641205,
+                "weighted_code_CE": 0.4529954716563225,
+                "weighted_cosine": 0.08820218592882156,
+                "weighted_contrastive": 0.11926363781094551,
+                "weighted_strict_presence": 1.3145467164576986e-06,
+                "total": 0.660462609942806
+              }
+            },
+            "manifest_hash_matches_registration": true
+          },
+          {
+            "experiment": "NCM-265",
+            "phase": "full",
+            "updates_budget": 83220,
+            "result": null,
+            "runtime": null,
+            "training_sample": null,
+            "training_epoch": null,
+            "manifest_hash_matches_registration": true,
+            "validation": {},
+            "latest_loss": null,
+            "latest_committed_segment": null
+          }
+        ],
+        "83": [
+          {
+            "experiment": "NCM-266",
+            "phase": "smoke",
+            "updates_budget": 2,
+            "result": null,
+            "runtime": null,
+            "training_sample": null,
+            "training_epoch": null,
+            "manifest_hash_matches_registration": true
+          },
+          {
+            "experiment": "NCM-267",
+            "phase": "capacity4",
+            "updates_budget": 5000,
+            "result": null,
+            "runtime": null,
+            "training_sample": null,
+            "training_epoch": null,
+            "manifest_hash_matches_registration": true
+          },
+          {
+            "experiment": "NCM-268",
+            "phase": "capacity32",
+            "updates_budget": 10000,
+            "result": null,
+            "runtime": null,
+            "training_sample": null,
+            "training_epoch": null,
+            "manifest_hash_matches_registration": true
+          },
+          {
+            "experiment": "NCM-269",
+            "phase": "full",
+            "updates_budget": 83220,
+            "result": null,
+            "runtime": null,
+            "training_sample": null,
+            "training_epoch": null,
+            "manifest_hash_matches_registration": true,
+            "validation": {},
+            "latest_loss": null,
+            "latest_committed_segment": null
+          }
+        ]
+      }
+    },
+    "O3072": {
+      "lane": {
+        "family": "O3072",
+        "jobs": [
+          {
+            "job_id": 9329370,
+            "experiment_id": "NCM-270",
+            "end_update": 2,
+            "attempt": 1,
+            "command": [
+              "sbatch",
+              "--clusters=htc",
+              "--hold",
+              "--parsable",
+              "--job-name=PNT_O3072_s82_smoke_2_a1",
+              "--time=00:45:00",
+              "--export=ALL,PNT_MANIFEST=experiment-manifests/NCM-270.json,PNT_END=2",
+              "submit-jobs/principled_model.sbatch"
+            ],
+            "released": true,
+            "global_GPU_jobs_held": [
+              "9329368",
+              "9329370"
+            ],
+            "controller_job_id": 9329373
+          },
+          {
+            "job_id": 9329768,
+            "experiment_id": "NCM-271",
+            "end_update": 5000,
+            "attempt": 1,
+            "command": [
+              "sbatch",
+              "--clusters=htc",
+              "--hold",
+              "--parsable",
+              "--job-name=PNT_O3072_s82_capacity4_5000_a1",
+              "--time=08:00:00",
+              "--export=ALL,PNT_MANIFEST=experiment-manifests/NCM-271.json,PNT_END=5000",
+              "submit-jobs/principled_model.sbatch"
+            ],
+            "released": true,
+            "global_GPU_jobs_held": [
+              "9329490",
+              "9329491",
+              "9329768",
+              "9329765"
+            ],
+            "controller_job_id": 9329771
+          },
+          {
+            "job_id": 9330437,
+            "experiment_id": "NCM-272",
+            "end_update": 10000,
+            "attempt": 1,
+            "command": [
+              "sbatch",
+              "--clusters=htc",
+              "--hold",
+              "--parsable",
+              "--job-name=PNT_O3072_s82_capacity32_10000_a1",
+              "--time=12:00:00",
+              "--export=ALL,PNT_MANIFEST=experiment-manifests/NCM-272.json,PNT_END=10000",
+              "submit-jobs/principled_model.sbatch"
+            ],
+            "released": true,
+            "global_GPU_jobs_held": [
+              "9330190",
+              "9330191",
+              "9330192",
+              "9330437"
+            ],
+            "controller_job_id": 9330438
+          }
+        ],
+        "events": [
+          {
+            "job_id": 9329370,
+            "experiment_id": "NCM-270",
+            "state": "COMPLETED",
+            "exitcode": "0:0",
+            "record_status": "PASSED",
+            "at_utc": "2026-11-10T09:45:21.710429+00:00"
+          },
+          {
+            "job_id": 9329768,
+            "experiment_id": "NCM-271",
+            "state": "COMPLETED",
+            "exitcode": "0:0",
+            "record_status": "PASSED",
+            "at_utc": "2026-11-10T10:23:13.861375+00:00"
+          }
+        ],
+        "status": "SCHEDULED"
+      },
+      "seeds": {
+        "82": [
+          {
+            "experiment": "NCM-270",
+            "phase": "smoke",
+            "updates_budget": 2,
+            "result": {
+              "confirmation_opened": false,
+              "epoch": 2,
+              "experiment_id": "NCM-270",
+              "final_test_opened": false,
+              "gradient_seen": {
+                "bridge": true,
+                "conformer": true,
+                "decoder": true,
+                "head": true
+              },
+              "manifest_sha256": "481c51d1f4e74a1aa5c511de20f03a9ce51e97d7825694adb4fea3e734c991fc",
+              "phase": "smoke",
+              "profile_metrics": {
+                "coarse12": {
+                  "margin": -0.25,
+                  "matched": 0.0
+                },
+                "native": {
+                  "margin": -0.25,
+                  "matched": 0.0
+                }
+              },
+              "reload_identical": true,
+              "runtime_seconds": 20.4804174490273,
+              "status": "PASSED",
+              "update": 2,
+              "updates_this_allocation": 2
+            },
+            "runtime": {
+              "GPU": "Quadro RTX 8000",
+              "confirmation_opened": false,
+              "fresh_encoder_sha256": "181b8e3aa04573db6facdab229f02b5fd4c834aaf501a6cdcc9acefe345ea05d",
+              "job_id": "9329370",
+              "manifest_sha256": "481c51d1f4e74a1aa5c511de20f03a9ce51e97d7825694adb4fea3e734c991fc",
+              "start_update": 0,
+              "trainable_parameters": {
+                "bridge": 25981440,
+                "conformer": 6882362,
+                "decoder": 88015881,
+                "head": 1699005
+              },
+              "validation_rows": 0
+            },
+            "training_sample": {
+              "epoch": 2,
+              "optimizer_update": 2,
+              "mode": "train",
+              "sample_rows": 4,
+              "sample_tokens_or_positions": 800,
+              "components": {
+                "code_CE": 2.7866733074188232,
+                "cosine": 0.9541961550712585,
+                "contrastive": 0.9429856538772583,
+                "strict_presence": 0.6912265419960022,
+                "level0_CE": 6.907751083374023,
+                "level1_CE": 3.775648832321167,
+                "level2_CE": 3.3993911743164062,
+                "level3_CE": 3.063842296600342,
+                "level4_CE": 2.9686522483825684,
+                "level5_CE": 3.147249698638916,
+                "level6_CE": 2.3973493576049805,
+                "level7_CE": 3.375473976135254,
+                "level8_CE": 1.6088836193084717,
+                "weighted_code_CE": 2.7866733074188232,
+                "weighted_cosine": 2.8625884652137756,
+                "weighted_contrastive": 1.8859713077545166,
+                "weighted_strict_presence": 0.13824530839920043,
+                "total": 7.673478388786316
+              },
+              "gradient_norms": {
+                "conformer": 33.66935813923198,
+                "bridge": 3.4727784284343057,
+                "decoder": 4.808298836884629,
+                "head": 0.01925408087016311
+              }
+            },
+            "training_epoch": {
+              "epoch": 2,
+              "update": 2,
+              "rows": 4,
+              "tokens_or_positions": 800,
+              "mode": "train",
+              "complete_epoch_means": {
+                "code_CE": 2.7866733074188232,
+                "cosine": 0.9541961550712585,
+                "contrastive": 0.9429856538772583,
+                "strict_presence": 0.6912265419960022,
+                "level0_CE": 6.907751083374023,
+                "level1_CE": 3.775648832321167,
+                "level2_CE": 3.3993911743164062,
+                "level3_CE": 3.063842296600342,
+                "level4_CE": 2.9686522483825684,
+                "level5_CE": 3.147249698638916,
+                "level6_CE": 2.3973493576049805,
+                "level7_CE": 3.375473976135254,
+                "level8_CE": 1.6088836193084717,
+                "weighted_code_CE": 2.7866733074188232,
+                "weighted_cosine": 2.8625884652137756,
+                "weighted_contrastive": 1.8859713077545166,
+                "weighted_strict_presence": 0.13824530839920043,
+                "total": 7.673478388786316
+              }
+            },
+            "manifest_hash_matches_registration": true
+          },
+          {
+            "experiment": "NCM-271",
+            "phase": "capacity4",
+            "updates_budget": 5000,
+            "result": {
+              "confirmation_opened": false,
+              "epoch": 5000,
+              "experiment_id": "NCM-271",
+              "final_test_opened": false,
+              "gradient_seen": {
+                "bridge": true,
+                "conformer": true,
+                "decoder": true,
+                "head": true
+              },
+              "manifest_sha256": "d0fbbe0bf144f7674be21272503ff3b7de5ba7305f6c111d31749667d139b6fa",
+              "phase": "capacity4",
+              "profile_metrics": {
+                "coarse12": {
+                  "margin": 0.7207792207792207,
+                  "matched": 1.0
+                },
+                "native": {
+                  "margin": 0.6899038461538461,
+                  "matched": 1.0
+                }
+              },
+              "reload_identical": true,
+              "runtime_seconds": 1629.1475520008244,
+              "status": "PASSED",
+              "update": 5000,
+              "updates_this_allocation": 5000
+            },
+            "runtime": {
+              "GPU": "Quadro RTX 8000",
+              "confirmation_opened": false,
+              "fresh_encoder_sha256": "181b8e3aa04573db6facdab229f02b5fd4c834aaf501a6cdcc9acefe345ea05d",
+              "job_id": "9329768",
+              "manifest_sha256": "d0fbbe0bf144f7674be21272503ff3b7de5ba7305f6c111d31749667d139b6fa",
+              "start_update": 0,
+              "trainable_parameters": {
+                "bridge": 25981440,
+                "conformer": 6882362,
+                "decoder": 88015881,
+                "head": 1699005
+              },
+              "validation_rows": 0
+            },
+            "training_sample": {
+              "epoch": 5000,
+              "optimizer_update": 5000,
+              "mode": "train",
+              "sample_rows": 4,
+              "sample_tokens_or_positions": 800,
+              "components": {
+                "code_CE": 0.4980389475822449,
+                "cosine": 0.017179682850837708,
+                "contrastive": 0.045903127640485764,
+                "strict_presence": 3.900611773133278e-06,
+                "level0_CE": 0.9570209980010986,
+                "level1_CE": 0.009680057875812054,
+                "level2_CE": 0.0572529137134552,
+                "level3_CE": 0.1419149488210678,
+                "level4_CE": 0.48434269428253174,
+                "level5_CE": 1.470757246017456,
+                "level6_CE": 0.6048792600631714,
+                "level7_CE": 0.008546760305762291,
+                "level8_CE": 0.5320361256599426,
+                "weighted_code_CE": 0.4980389475822449,
+                "weighted_cosine": 0.05153904855251312,
+                "weighted_contrastive": 0.09180625528097153,
+                "weighted_strict_presence": 7.801223546266557e-07,
+                "total": 0.6413850315380841
+              },
+              "gradient_norms": {
+                "conformer": 0.01895796459635415,
+                "bridge": 0.0013763005970499481,
+                "decoder": 0.6291515650605557,
+                "head": 2.635384690063724e-06
+              }
+            },
+            "training_epoch": {
+              "epoch": 5000,
+              "update": 5000,
+              "rows": 4,
+              "tokens_or_positions": 800,
+              "mode": "train",
+              "complete_epoch_means": {
+                "code_CE": 0.4980389475822449,
+                "cosine": 0.017179682850837708,
+                "contrastive": 0.045903127640485764,
+                "strict_presence": 3.900611773133278e-06,
+                "level0_CE": 0.9570209980010986,
+                "level1_CE": 0.009680057875812054,
+                "level2_CE": 0.0572529137134552,
+                "level3_CE": 0.1419149488210678,
+                "level4_CE": 0.48434269428253174,
+                "level5_CE": 1.470757246017456,
+                "level6_CE": 0.6048792600631714,
+                "level7_CE": 0.008546760305762291,
+                "level8_CE": 0.5320361256599426,
+                "weighted_code_CE": 0.4980389475822449,
+                "weighted_cosine": 0.05153904855251312,
+                "weighted_contrastive": 0.09180625528097153,
+                "weighted_strict_presence": 7.801223546266557e-07,
+                "total": 0.6413850315380841
+              }
+            },
+            "manifest_hash_matches_registration": true
+          },
+          {
+            "experiment": "NCM-272",
+            "phase": "capacity32",
+            "updates_budget": 10000,
+            "result": null,
+            "runtime": {
+              "GPU": "Quadro RTX 8000",
+              "confirmation_opened": false,
+              "fresh_encoder_sha256": "181b8e3aa04573db6facdab229f02b5fd4c834aaf501a6cdcc9acefe345ea05d",
+              "job_id": "9330437",
+              "manifest_sha256": "540e86400b3f6a058588037b2263270bb9ab7bd2be80cfcacab76df127b25397",
+              "start_update": 0,
+              "trainable_parameters": {
+                "bridge": 25981440,
+                "conformer": 6882362,
+                "decoder": 88015881,
+                "head": 1699005
+              },
+              "validation_rows": 0
+            },
+            "training_sample": {
+              "epoch": 5500,
+              "optimizer_update": 5500,
+              "mode": "train",
+              "sample_rows": 32,
+              "sample_tokens_or_positions": 6400,
+              "components": {
+                "code_CE": 0.45718152076005936,
+                "cosine": 0.031102348119020462,
+                "contrastive": 0.06244235299527645,
+                "strict_presence": 8.215719390136655e-06,
+                "level0_CE": 1.1404925882816315,
+                "level1_CE": 0.005225665634498,
+                "level2_CE": 0.044346739538013935,
+                "level3_CE": 0.11183651350438595,
+                "level4_CE": 0.37168846279382706,
+                "level5_CE": 1.3914952874183655,
+                "level6_CE": 0.5840503573417664,
+                "level7_CE": 0.0030408792081288993,
+                "level8_CE": 0.46687307208776474,
+                "weighted_code_CE": 0.45718152076005936,
+                "weighted_cosine": 0.09330704435706139,
+                "weighted_contrastive": 0.1248847059905529,
+                "weighted_strict_presence": 1.6431438780273311e-06,
+                "total": 0.6753749142515517
+              },
+              "gradient_norms": {
+                "conformer": 0.05843550790920722,
+                "bridge": 0.0024501594757329512,
+                "decoder": 0.6095638358484493,
+                "head": 2.106412590768653e-06
+              }
+            },
+            "training_epoch": {
+              "epoch": 5508,
+              "update": 5508,
+              "rows": 32,
+              "tokens_or_positions": 6400,
+              "mode": "train",
+              "complete_epoch_means": {
+                "code_CE": 0.45063167065382004,
+                "cosine": 0.031091518700122833,
+                "contrastive": 0.06183896865695715,
+                "strict_presence": 7.247924486364354e-06,
+                "level0_CE": 0.8207936510443687,
+                "level1_CE": 0.0058836667449213564,
+                "level2_CE": 0.034315246157348156,
+                "level3_CE": 0.11157068237662315,
+                "level4_CE": 0.3712869957089424,
+                "level5_CE": 1.3911147117614746,
+                "level6_CE": 0.5840963572263718,
+                "level7_CE": 0.004030699958093464,
+                "level8_CE": 0.46782681345939636,
+                "weighted_code_CE": 0.45063167065382004,
+                "weighted_cosine": 0.0932745561003685,
+                "weighted_contrastive": 0.1236779373139143,
+                "weighted_strict_presence": 1.449584897272871e-06,
+                "total": 0.6675856136530001
+              }
+            },
+            "manifest_hash_matches_registration": true
+          },
+          {
+            "experiment": "NCM-273",
+            "phase": "full",
+            "updates_budget": 83220,
+            "result": null,
+            "runtime": null,
+            "training_sample": null,
+            "training_epoch": null,
+            "manifest_hash_matches_registration": true,
+            "validation": {},
+            "latest_loss": null,
+            "latest_committed_segment": null
+          }
+        ],
+        "83": [
+          {
+            "experiment": "NCM-274",
+            "phase": "smoke",
+            "updates_budget": 2,
+            "result": null,
+            "runtime": null,
+            "training_sample": null,
+            "training_epoch": null,
+            "manifest_hash_matches_registration": true
+          },
+          {
+            "experiment": "NCM-275",
+            "phase": "capacity4",
+            "updates_budget": 5000,
+            "result": null,
+            "runtime": null,
+            "training_sample": null,
+            "training_epoch": null,
+            "manifest_hash_matches_registration": true
+          },
+          {
+            "experiment": "NCM-276",
+            "phase": "capacity32",
+            "updates_budget": 10000,
+            "result": null,
+            "runtime": null,
+            "training_sample": null,
+            "training_epoch": null,
+            "manifest_hash_matches_registration": true
+          },
+          {
+            "experiment": "NCM-277",
+            "phase": "full",
+            "updates_budget": 83220,
+            "result": null,
+            "runtime": null,
+            "training_sample": null,
+            "training_epoch": null,
+            "manifest_hash_matches_registration": true,
+            "validation": {},
+            "latest_loss": null,
+            "latest_committed_segment": null
+          }
+        ]
+      }
+    },
+    "DIRECT": {
+      "lane": {
+        "family": "DIRECT",
+        "jobs": [
+          {
+            "job_id": 9329374,
+            "experiment_id": "NCM-278",
+            "end_update": 2,
+            "attempt": 1,
+            "command": [
+              "sbatch",
+              "--clusters=htc",
+              "--hold",
+              "--parsable",
+              "--job-name=PNT_DIRECT_s82_smoke_2_a1",
+              "--time=00:45:00",
+              "--export=ALL,PNT_MANIFEST=experiment-manifests/NCM-278.json,PNT_END=2",
+              "submit-jobs/principled_model.sbatch"
+            ],
+            "released": true,
+            "global_GPU_jobs_held": [
+              "9329370",
+              "9329368",
+              "9329374"
+            ],
+            "controller_job_id": 9329375
+          },
+          {
+            "job_id": 9329490,
+            "experiment_id": "NCM-279",
+            "end_update": 5000,
+            "attempt": 1,
+            "command": [
+              "sbatch",
+              "--clusters=htc",
+              "--hold",
+              "--parsable",
+              "--job-name=PNT_DIRECT_s82_capacity4_5000_a1",
+              "--time=08:00:00",
+              "--export=ALL,PNT_MANIFEST=experiment-manifests/NCM-279.json,PNT_END=5000",
+              "submit-jobs/principled_model.sbatch"
+            ],
+            "released": true,
+            "global_GPU_jobs_held": [
+              "9329491",
+              "9329490"
+            ],
+            "controller_job_id": 9329492
+          },
+          {
+            "job_id": 9330192,
+            "experiment_id": "NCM-280",
+            "end_update": 10000,
+            "attempt": 1,
+            "command": [
+              "sbatch",
+              "--clusters=htc",
+              "--hold",
+              "--parsable",
+              "--job-name=PNT_DIRECT_s82_capacity32_10000_a1",
+              "--time=12:00:00",
+              "--export=ALL,PNT_MANIFEST=experiment-manifests/NCM-280.json,PNT_END=10000",
+              "submit-jobs/principled_model.sbatch"
+            ],
+            "released": true,
+            "global_GPU_jobs_held": [
+              "9329768",
+              "9330192",
+              "9330191",
+              "9330190"
+            ],
+            "controller_job_id": 9330195
+          }
+        ],
+        "events": [
+          {
+            "job_id": 9329374,
+            "experiment_id": "NCM-278",
+            "state": "COMPLETED",
+            "exitcode": "0:0",
+            "record_status": "PASSED",
+            "at_utc": "2026-11-10T09:30:35.249795+00:00"
+          },
+          {
+            "job_id": 9329490,
+            "experiment_id": "NCM-279",
+            "state": "COMPLETED",
+            "exitcode": "0:0",
+            "record_status": "PASSED",
+            "at_utc": "2026-11-10T10:08:37.848190+00:00"
+          }
+        ],
+        "status": "SCHEDULED"
+      },
+      "seeds": {
+        "82": [
+          {
+            "experiment": "NCM-278",
+            "phase": "smoke",
+            "updates_budget": 2,
+            "result": {
+              "confirmation_opened": false,
+              "epoch": 2,
+              "experiment_id": "NCM-278",
+              "final_test_opened": false,
+              "gradient_seen": {
+                "bridge": true,
+                "conformer": true,
+                "decoder": true
+              },
+              "manifest_sha256": "a1a47e045827863ad1ccf99a3a1a7090606e18ccd9aa955fd14140b8755ce950",
+              "phase": "smoke",
+              "profile_metrics": {
+                "coarse12": {
+                  "margin": -0.25,
+                  "matched": 0.0
+                },
+                "native": {
+                  "margin": -0.25,
+                  "matched": 0.0
+                }
+              },
+              "reload_identical": true,
+              "runtime_seconds": 19.198045169003308,
+              "status": "PASSED",
+              "update": 2,
+              "updates_this_allocation": 2
+            },
+            "runtime": {
+              "GPU": "Quadro RTX 8000",
+              "confirmation_opened": false,
+              "fresh_encoder_sha256": "181b8e3aa04573db6facdab229f02b5fd4c834aaf501a6cdcc9acefe345ea05d",
+              "job_id": "9329374",
+              "manifest_sha256": "a1a47e045827863ad1ccf99a3a1a7090606e18ccd9aa955fd14140b8755ce950",
+              "start_update": 0,
+              "trainable_parameters": {
+                "bridge": 11813376,
+                "conformer": 6882362,
+                "decoder": 88015881
+              },
+              "validation_rows": 0
+            },
+            "training_sample": {
+              "epoch": 2,
+              "optimizer_update": 2,
+              "mode": "train",
+              "sample_rows": 4,
+              "sample_tokens_or_positions": 800,
+              "components": {
+                "code_CE": 2.8465960025787354,
+                "cosine": 0.9548609256744385,
+                "contrastive": 0.9519202709197998,
+                "strict_presence": 0.0,
+                "level0_CE": 7.115884780883789,
+                "level1_CE": 3.800015687942505,
+                "level2_CE": 3.395583152770996,
+                "level3_CE": 3.2485060691833496,
+                "level4_CE": 3.0024187564849854,
+                "level5_CE": 3.0720486640930176,
+                "level6_CE": 2.4519615173339844,
+                "level7_CE": 3.513463020324707,
+                "level8_CE": 1.6603693962097168,
+                "weighted_code_CE": 2.8465960025787354,
+                "weighted_cosine": 2.8645827770233154,
+                "weighted_contrastive": 1.9038405418395996,
+                "weighted_strict_presence": 0.0,
+                "total": 7.61501932144165
+              },
+              "gradient_norms": {
+                "conformer": 28.367281997390503,
+                "bridge": 4.23774599969998,
+                "decoder": 5.059445982210511
+              }
+            },
+            "training_epoch": {
+              "epoch": 2,
+              "update": 2,
+              "rows": 4,
+              "tokens_or_positions": 800,
+              "mode": "train",
+              "complete_epoch_means": {
+                "code_CE": 2.8465960025787354,
+                "cosine": 0.9548609256744385,
+                "contrastive": 0.9519202709197998,
+                "strict_presence": 0.0,
+                "level0_CE": 7.115884780883789,
+                "level1_CE": 3.800015687942505,
+                "level2_CE": 3.395583152770996,
+                "level3_CE": 3.2485060691833496,
+                "level4_CE": 3.0024187564849854,
+                "level5_CE": 3.0720486640930176,
+                "level6_CE": 2.4519615173339844,
+                "level7_CE": 3.513463020324707,
+                "level8_CE": 1.6603693962097168,
+                "weighted_code_CE": 2.8465960025787354,
+                "weighted_cosine": 2.8645827770233154,
+                "weighted_contrastive": 1.9038405418395996,
+                "weighted_strict_presence": 0.0,
+                "total": 7.61501932144165
+              }
+            },
+            "manifest_hash_matches_registration": true
+          },
+          {
+            "experiment": "NCM-279",
+            "phase": "capacity4",
+            "updates_budget": 5000,
+            "result": {
+              "confirmation_opened": false,
+              "epoch": 5000,
+              "experiment_id": "NCM-279",
+              "final_test_opened": false,
+              "gradient_seen": {
+                "bridge": true,
+                "conformer": true,
+                "decoder": true
+              },
+              "manifest_sha256": "6f90d1a25a96b3617ee53e94c1611ac7b3242f4a1c24846bee5c4bd7b0fd8b2c",
+              "phase": "capacity4",
+              "profile_metrics": {
+                "coarse12": {
+                  "margin": 0.7207792207792207,
+                  "matched": 1.0
+                },
+                "native": {
+                  "margin": 0.7,
+                  "matched": 1.0
+                }
+              },
+              "reload_identical": true,
+              "runtime_seconds": 1549.1191650419496,
+              "status": "PASSED",
+              "update": 5000,
+              "updates_this_allocation": 5000
+            },
+            "runtime": {
+              "GPU": "Quadro RTX 8000",
+              "confirmation_opened": false,
+              "fresh_encoder_sha256": "181b8e3aa04573db6facdab229f02b5fd4c834aaf501a6cdcc9acefe345ea05d",
+              "job_id": "9329490",
+              "manifest_sha256": "6f90d1a25a96b3617ee53e94c1611ac7b3242f4a1c24846bee5c4bd7b0fd8b2c",
+              "start_update": 0,
+              "trainable_parameters": {
+                "bridge": 11813376,
+                "conformer": 6882362,
+                "decoder": 88015881
+              },
+              "validation_rows": 0
+            },
+            "training_sample": {
+              "epoch": 5000,
+              "optimizer_update": 5000,
+              "mode": "train",
+              "sample_rows": 4,
+              "sample_tokens_or_positions": 800,
+              "components": {
+                "code_CE": 0.49877506494522095,
+                "cosine": 0.017181560397148132,
+                "contrastive": 0.045906394720077515,
+                "strict_presence": 0.0,
+                "level0_CE": 0.9698533415794373,
+                "level1_CE": 0.010095315985381603,
+                "level2_CE": 0.05800498276948929,
+                "level3_CE": 0.14248126745224,
+                "level4_CE": 0.4861057996749878,
+                "level5_CE": 1.4713066816329956,
+                "level6_CE": 0.605952262878418,
+                "level7_CE": 0.00865879375487566,
+                "level8_CE": 0.5318194031715393,
+                "weighted_code_CE": 0.49877506494522095,
+                "weighted_cosine": 0.0515446811914444,
+                "weighted_contrastive": 0.09181278944015503,
+                "weighted_strict_presence": 0.0,
+                "total": 0.6421325355768204
+              },
+              "gradient_norms": {
+                "conformer": 0.022199759365100557,
+                "bridge": 0.001441344785216309,
+                "decoder": 0.6294764452860717
+              }
+            },
+            "training_epoch": {
+              "epoch": 5000,
+              "update": 5000,
+              "rows": 4,
+              "tokens_or_positions": 800,
+              "mode": "train",
+              "complete_epoch_means": {
+                "code_CE": 0.49877506494522095,
+                "cosine": 0.017181560397148132,
+                "contrastive": 0.045906394720077515,
+                "strict_presence": 0.0,
+                "level0_CE": 0.9698533415794373,
+                "level1_CE": 0.010095315985381603,
+                "level2_CE": 0.05800498276948929,
+                "level3_CE": 0.14248126745224,
+                "level4_CE": 0.4861057996749878,
+                "level5_CE": 1.4713066816329956,
+                "level6_CE": 0.605952262878418,
+                "level7_CE": 0.00865879375487566,
+                "level8_CE": 0.5318194031715393,
+                "weighted_code_CE": 0.49877506494522095,
+                "weighted_cosine": 0.0515446811914444,
+                "weighted_contrastive": 0.09181278944015503,
+                "weighted_strict_presence": 0.0,
+                "total": 0.6421325355768204
+              }
+            },
+            "manifest_hash_matches_registration": true
+          },
+          {
+            "experiment": "NCM-280",
+            "phase": "capacity32",
+            "updates_budget": 10000,
+            "result": null,
+            "runtime": {
+              "GPU": "Quadro RTX 8000",
+              "confirmation_opened": false,
+              "fresh_encoder_sha256": "181b8e3aa04573db6facdab229f02b5fd4c834aaf501a6cdcc9acefe345ea05d",
+              "job_id": "9330192",
+              "manifest_sha256": "4ebc9df4aa35a43c091c68fdf5e5c8ab0ab70257961a1a7b21f186cdcb60a695",
+              "start_update": 0,
+              "trainable_parameters": {
+                "bridge": 11813376,
+                "conformer": 6882362,
+                "decoder": 88015881
+              },
+              "validation_rows": 0
+            },
+            "training_sample": {
+              "epoch": 5850,
+              "optimizer_update": 5850,
+              "mode": "train",
+              "sample_rows": 32,
+              "sample_tokens_or_positions": 6400,
+              "components": {
+                "code_CE": 0.4439636841416359,
+                "cosine": 0.03129925765097141,
+                "contrastive": 0.061581481248140335,
+                "strict_presence": 0.0,
+                "level0_CE": 0.6405941620469093,
+                "level1_CE": 0.0049948466476053,
+                "level2_CE": 0.03309188690036535,
+                "level3_CE": 0.10868111252784729,
+                "level4_CE": 0.3616067245602608,
+                "level5_CE": 1.3878284990787506,
+                "level6_CE": 0.5795082598924637,
+                "level7_CE": 0.006631540367379785,
+                "level8_CE": 0.4629737362265587,
+                "weighted_code_CE": 0.4439636841416359,
+                "weighted_cosine": 0.09389777295291424,
+                "weighted_contrastive": 0.12316296249628067,
+                "weighted_strict_presence": 0.0,
+                "total": 0.6610244195908308
+              },
+              "gradient_norms": {
+                "conformer": 0.06638912297937816,
+                "bridge": 0.10277184384661078,
+                "decoder": 0.7786638043529938
+              }
+            },
+            "training_epoch": {
+              "epoch": 5862,
+              "update": 5862,
+              "rows": 32,
+              "tokens_or_positions": 6400,
+              "mode": "train",
+              "complete_epoch_means": {
+                "code_CE": 0.4490204229950905,
+                "cosine": 0.03065808117389679,
+                "contrastive": 0.06322794035077095,
+                "strict_presence": 0.0,
+                "level0_CE": 0.8040414303541183,
+                "level1_CE": 0.005173839919734746,
+                "level2_CE": 0.033293189480900764,
+                "level3_CE": 0.10872547142207623,
+                "level4_CE": 0.3690968230366707,
+                "level5_CE": 1.3879632353782654,
+                "level6_CE": 0.5798995196819305,
+                "level7_CE": 0.01124732883181423,
+                "level8_CE": 0.4630444496870041,
+                "weighted_code_CE": 0.4490204229950905,
+                "weighted_cosine": 0.09197424352169037,
+                "weighted_contrastive": 0.1264558807015419,
+                "weighted_strict_presence": 0.0,
+                "total": 0.6674505472183228
+              }
+            },
+            "manifest_hash_matches_registration": true
+          },
+          {
+            "experiment": "NCM-281",
+            "phase": "full",
+            "updates_budget": 83220,
+            "result": null,
+            "runtime": null,
+            "training_sample": null,
+            "training_epoch": null,
+            "manifest_hash_matches_registration": true,
+            "validation": {},
+            "latest_loss": null,
+            "latest_committed_segment": null
+          }
+        ],
+        "83": [
+          {
+            "experiment": "NCM-282",
+            "phase": "smoke",
+            "updates_budget": 2,
+            "result": null,
+            "runtime": null,
+            "training_sample": null,
+            "training_epoch": null,
+            "manifest_hash_matches_registration": true
+          },
+          {
+            "experiment": "NCM-283",
+            "phase": "capacity4",
+            "updates_budget": 5000,
+            "result": null,
+            "runtime": null,
+            "training_sample": null,
+            "training_epoch": null,
+            "manifest_hash_matches_registration": true
+          },
+          {
+            "experiment": "NCM-284",
+            "phase": "capacity32",
+            "updates_budget": 10000,
+            "result": null,
+            "runtime": null,
+            "training_sample": null,
+            "training_epoch": null,
+            "manifest_hash_matches_registration": true
+          },
+          {
+            "experiment": "NCM-285",
+            "phase": "full",
+            "updates_budget": 83220,
+            "result": null,
+            "runtime": null,
+            "training_sample": null,
+            "training_epoch": null,
+            "manifest_hash_matches_registration": true,
+            "validation": {},
+            "latest_loss": null,
+            "latest_committed_segment": null
+          }
+        ]
+      }
+    },
+    "T5O768": {
+      "lane": {
+        "family": "T5O768",
+        "jobs": [
+          {
+            "job_id": 9329376,
+            "experiment_id": "NCM-286",
+            "end_update": 2,
+            "attempt": 1,
+            "command": [
+              "sbatch",
+              "--clusters=htc",
+              "--hold",
+              "--parsable",
+              "--job-name=PNT_T5O768_s82_smoke_2_a1",
+              "--time=00:45:00",
+              "--export=ALL,PNT_MANIFEST=experiment-manifests/NCM-286.json,PNT_END=2",
+              "submit-jobs/principled_model.sbatch"
+            ],
+            "released": true,
+            "global_GPU_jobs_held": [
+              "9329374",
+              "9329370",
+              "9329368",
+              "9329376"
+            ],
+            "controller_job_id": 9329377
+          },
+          {
+            "job_id": 9329765,
+            "experiment_id": "NCM-287",
+            "end_update": 5000,
+            "attempt": 1,
+            "command": [
+              "sbatch",
+              "--clusters=htc",
+              "--hold",
+              "--parsable",
+              "--job-name=PNT_T5O768_s82_capacity4_5000_a1",
+              "--time=08:00:00",
+              "--export=ALL,PNT_MANIFEST=experiment-manifests/NCM-287.json,PNT_END=5000",
+              "submit-jobs/principled_model.sbatch"
+            ],
+            "released": true,
+            "global_GPU_jobs_held": [
+              "9329490",
+              "9329491",
+              "9329768",
+              "9329765"
+            ],
+            "controller_job_id": 9329772
+          },
+          {
+            "job_id": 9330191,
+            "experiment_id": "NCM-288",
+            "end_update": 10000,
+            "attempt": 1,
+            "command": [
+              "sbatch",
+              "--clusters=htc",
+              "--hold",
+              "--parsable",
+              "--job-name=PNT_T5O768_s82_capacity32_10000_a1",
+              "--time=12:00:00",
+              "--export=ALL,PNT_MANIFEST=experiment-manifests/NCM-288.json,PNT_END=10000",
+              "submit-jobs/principled_model.sbatch"
+            ],
+            "released": true,
+            "global_GPU_jobs_held": [
+              "9329768",
+              "9330192",
+              "9330191",
+              "9330190"
+            ],
+            "controller_job_id": 9330194
+          },
+          {
+            "job_id": 9331547,
+            "experiment_id": "NCM-289",
+            "end_update": 5000,
+            "attempt": 1,
+            "command": [
+              "sbatch",
+              "--clusters=htc",
+              "--hold",
+              "--parsable",
+              "--job-name=PNT_T5O768_s82_full_5000_a1",
+              "--time=08:00:00",
+              "--export=ALL,PNT_MANIFEST=experiment-manifests/NCM-289.json,PNT_END=5000",
+              "submit-jobs/principled_model.sbatch"
+            ],
+            "released": true,
+            "global_GPU_jobs_held": [
+              "9330437",
+              "9330190",
+              "9330192",
+              "9331547"
+            ],
+            "controller_job_id": 9331548
+          }
+        ],
+        "events": [
+          {
+            "job_id": 9329376,
+            "experiment_id": "NCM-286",
+            "state": "COMPLETED",
+            "exitcode": "0:0",
+            "record_status": "PASSED",
+            "at_utc": "2026-11-10T09:45:21.691210+00:00"
+          },
+          {
+            "job_id": 9329765,
+            "experiment_id": "NCM-287",
+            "state": "COMPLETED",
+            "exitcode": "0:0",
+            "record_status": "PASSED",
+            "at_utc": "2026-11-10T10:08:37.842329+00:00"
+          },
+          {
+            "job_id": 9330191,
+            "experiment_id": "NCM-288",
+            "state": "COMPLETED",
+            "exitcode": "0:0",
+            "record_status": "PASSED",
+            "at_utc": "2026-11-10T11:18:13.919445+00:00"
+          }
+        ],
+        "status": "SCHEDULED"
+      },
+      "seeds": {
+        "82": [
+          {
+            "experiment": "NCM-286",
+            "phase": "smoke",
+            "updates_budget": 2,
+            "result": {
+              "confirmation_opened": false,
+              "epoch": 2,
+              "experiment_id": "NCM-286",
+              "final_test_opened": false,
+              "gradient_seen": {
+                "bridge": true,
+                "conformer": true,
+                "decoder": true,
+                "head": true
+              },
+              "manifest_sha256": "15b29d0eb4f185fb1ea20722c06038c7385d871919b9a3e4e3a7e171a2d24f26",
+              "phase": "smoke",
+              "profile_metrics": {
+                "native": {
+                  "margin": -0.25,
+                  "matched": 0.0
+                }
+              },
+              "reload_identical": true,
+              "runtime_seconds": 16.730660315137357,
+              "status": "PASSED",
+              "update": 2,
+              "updates_this_allocation": 2
+            },
+            "runtime": {
+              "GPU": "Quadro RTX 8000",
+              "confirmation_opened": false,
+              "fresh_encoder_sha256": "181b8e3aa04573db6facdab229f02b5fd4c834aaf501a6cdcc9acefe345ea05d",
+              "job_id": "9329376",
+              "manifest_sha256": "15b29d0eb4f185fb1ea20722c06038c7385d871919b9a3e4e3a7e171a2d24f26",
+              "start_update": 0,
+              "trainable_parameters": {
+                "bridge": 19300608,
+                "conformer": 6882362,
+                "decoder": 60506624,
+                "head": 2263869
+              },
+              "validation_rows": 0
+            },
+            "training_sample": {
+              "epoch": 2,
+              "optimizer_update": 2,
+              "mode": "train",
+              "sample_rows": 4,
+              "sample_tokens_or_positions": 60,
+              "components": {
+                "code_CE": 5.224703311920166,
+                "cosine": 0.9923749566078186,
+                "contrastive": 1.294135570526123,
+                "strict_presence": 0.6944416165351868,
+                "token_CE": 5.224703311920166,
+                "weighted_code_CE": 5.224703311920166,
+                "weighted_cosine": 2.977124869823456,
+                "weighted_contrastive": 2.588271141052246,
+                "weighted_strict_presence": 0.13888832330703735,
+                "total": 10.928987646102906
+              },
+              "gradient_norms": {
+                "conformer": 51.48965707852148,
+                "bridge": 24.613998710518732,
+                "decoder": 6.768934218907513,
+                "head": 0.02079541619604464
+              }
+            },
+            "training_epoch": {
+              "epoch": 2,
+              "update": 2,
+              "rows": 4,
+              "tokens_or_positions": 60,
+              "mode": "train",
+              "complete_epoch_means": {
+                "code_CE": 5.224703311920166,
+                "cosine": 0.9923749566078186,
+                "contrastive": 1.294135570526123,
+                "strict_presence": 0.6944416165351868,
+                "token_CE": 5.224703311920166,
+                "weighted_code_CE": 5.224703311920166,
+                "weighted_cosine": 2.977124869823456,
+                "weighted_contrastive": 2.588271141052246,
+                "weighted_strict_presence": 0.13888832330703735,
+                "total": 10.928987646102906
+              }
+            },
+            "manifest_hash_matches_registration": true
+          },
+          {
+            "experiment": "NCM-287",
+            "phase": "capacity4",
+            "updates_budget": 5000,
+            "result": {
+              "confirmation_opened": false,
+              "epoch": 5000,
+              "experiment_id": "NCM-287",
+              "final_test_opened": false,
+              "gradient_seen": {
+                "bridge": true,
+                "conformer": true,
+                "decoder": true,
+                "head": true
+              },
+              "manifest_sha256": "7d3e4de9a5bf3c50380acf79874ceb9c3220e73868df2ee5847ee0dec05b24b2",
+              "phase": "capacity4",
+              "profile_metrics": {
+                "native": {
+                  "margin": 0.75,
+                  "matched": 1.0
+                }
+              },
+              "reload_identical": true,
+              "runtime_seconds": 569.2126950020902,
+              "status": "PASSED",
+              "update": 5000,
+              "updates_this_allocation": 5000
+            },
+            "runtime": {
+              "GPU": "Quadro RTX 8000",
+              "confirmation_opened": false,
+              "fresh_encoder_sha256": "181b8e3aa04573db6facdab229f02b5fd4c834aaf501a6cdcc9acefe345ea05d",
+              "job_id": "9329765",
+              "manifest_sha256": "7d3e4de9a5bf3c50380acf79874ceb9c3220e73868df2ee5847ee0dec05b24b2",
+              "start_update": 0,
+              "trainable_parameters": {
+                "bridge": 19300608,
+                "conformer": 6882362,
+                "decoder": 60506624,
+                "head": 2263869
+              },
+              "validation_rows": 0
+            },
+            "training_sample": {
+              "epoch": 5000,
+              "optimizer_update": 5000,
+              "mode": "train",
+              "sample_rows": 4,
+              "sample_tokens_or_positions": 60,
+              "components": {
+                "code_CE": 0.0002211435348726809,
+                "cosine": 0.017215967178344727,
+                "contrastive": 0.04585042595863342,
+                "strict_presence": 8.734443213143095e-08,
+                "token_CE": 0.0002211435348726809,
+                "weighted_code_CE": 0.0002211435348726809,
+                "weighted_cosine": 0.05164790153503418,
+                "weighted_contrastive": 0.09170085191726685,
+                "weighted_strict_presence": 1.746888642628619e-08,
+                "total": 0.14356991445606013
+              },
+              "gradient_norms": {
+                "conformer": 0.01558522562289136,
+                "bridge": 0.0007692033869875623,
+                "decoder": 0.0027539105320462695,
+                "head": 2.1409687966072884e-07
+              }
+            },
+            "training_epoch": {
+              "epoch": 5000,
+              "update": 5000,
+              "rows": 4,
+              "tokens_or_positions": 60,
+              "mode": "train",
+              "complete_epoch_means": {
+                "code_CE": 0.0002211435348726809,
+                "cosine": 0.017215967178344727,
+                "contrastive": 0.04585042595863342,
+                "strict_presence": 8.734443213143095e-08,
+                "token_CE": 0.0002211435348726809,
+                "weighted_code_CE": 0.0002211435348726809,
+                "weighted_cosine": 0.05164790153503418,
+                "weighted_contrastive": 0.09170085191726685,
+                "weighted_strict_presence": 1.746888642628619e-08,
+                "total": 0.14356991445606013
+              }
+            },
+            "manifest_hash_matches_registration": true
+          },
+          {
+            "experiment": "NCM-288",
+            "phase": "capacity32",
+            "updates_budget": 10000,
+            "result": {
+              "confirmation_opened": false,
+              "epoch": 10000,
+              "experiment_id": "NCM-288",
+              "final_test_opened": false,
+              "gradient_seen": {
+                "bridge": true,
+                "conformer": true,
+                "decoder": true,
+                "head": true
+              },
+              "manifest_sha256": "a7e58bec016f750b6ee55b0a51216a5fc00123bfd7b6fc5044fa2cf66dc8d9b9",
+              "phase": "capacity32",
+              "profile_metrics": {
+                "native": {
+                  "margin": 0.9346478174603174,
+                  "matched": 1.0
+                }
+              },
+              "reload_identical": true,
+              "runtime_seconds": 3767.73319813516,
+              "status": "PASSED",
+              "update": 10000,
+              "updates_this_allocation": 10000
+            },
+            "runtime": {
+              "GPU": "Quadro RTX 8000",
+              "confirmation_opened": false,
+              "fresh_encoder_sha256": "181b8e3aa04573db6facdab229f02b5fd4c834aaf501a6cdcc9acefe345ea05d",
+              "job_id": "9330191",
+              "manifest_sha256": "a7e58bec016f750b6ee55b0a51216a5fc00123bfd7b6fc5044fa2cf66dc8d9b9",
+              "start_update": 0,
+              "trainable_parameters": {
+                "bridge": 19300608,
+                "conformer": 6882362,
+                "decoder": 60506624,
+                "head": 2263869
+              },
+              "validation_rows": 0
+            },
+            "training_sample": {
+              "epoch": 10000,
+              "optimizer_update": 10000,
+              "mode": "train",
+              "sample_rows": 32,
+              "sample_tokens_or_positions": 383,
+              "components": {
+                "code_CE": 0.000341506688411812,
+                "cosine": 0.02982182428240776,
+                "contrastive": 0.06315558589994907,
+                "strict_presence": 1.703963974364342e-07,
+                "token_CE": 0.000341506688411812,
+                "weighted_code_CE": 0.000341506688411812,
+                "weighted_cosine": 0.08946547284722328,
+                "weighted_contrastive": 0.12631117179989815,
+                "weighted_strict_presence": 3.407927948728684e-08,
+                "total": 0.21611818541481273
+              },
+              "gradient_norms": {
+                "conformer": 0.05416226976324647,
+                "bridge": 0.0020881603655300406,
+                "decoder": 0.00685318230281581,
+                "head": 7.71451699784189e-08
+              }
+            },
+            "training_epoch": {
+              "epoch": 10000,
+              "update": 10000,
+              "rows": 32,
+              "tokens_or_positions": 383,
+              "mode": "train",
+              "complete_epoch_means": {
+                "code_CE": 0.00034150668841181203,
+                "cosine": 0.02982182428240776,
+                "contrastive": 0.06315558589994907,
+                "strict_presence": 1.703963974364342e-07,
+                "token_CE": 0.00034150668841181203,
+                "weighted_code_CE": 0.00034150668841181203,
+                "weighted_cosine": 0.08946547284722328,
+                "weighted_contrastive": 0.12631117179989815,
+                "weighted_strict_presence": 3.407927948728684e-08,
+                "total": 0.21611818541481273
+              }
+            },
+            "manifest_hash_matches_registration": true
+          },
+          {
+            "experiment": "NCM-289",
+            "phase": "full",
+            "updates_budget": 83220,
+            "result": null,
+            "runtime": null,
+            "training_sample": null,
+            "training_epoch": null,
+            "manifest_hash_matches_registration": true,
+            "validation": {},
+            "latest_loss": null,
+            "latest_committed_segment": null
+          }
+        ],
+        "83": [
+          {
+            "experiment": "NCM-290",
+            "phase": "smoke",
+            "updates_budget": 2,
+            "result": null,
+            "runtime": null,
+            "training_sample": null,
+            "training_epoch": null,
+            "manifest_hash_matches_registration": true
+          },
+          {
+            "experiment": "NCM-291",
+            "phase": "capacity4",
+            "updates_budget": 5000,
+            "result": null,
+            "runtime": null,
+            "training_sample": null,
+            "training_epoch": null,
+            "manifest_hash_matches_registration": true
+          },
+          {
+            "experiment": "NCM-292",
+            "phase": "capacity32",
+            "updates_budget": 10000,
+            "result": null,
+            "runtime": null,
+            "training_sample": null,
+            "training_epoch": null,
+            "manifest_hash_matches_registration": true
+          },
+          {
+            "experiment": "NCM-293",
+            "phase": "full",
+            "updates_budget": 83220,
+            "result": null,
+            "runtime": null,
+            "training_sample": null,
+            "training_epoch": null,
+            "manifest_hash_matches_registration": true,
+            "validation": {},
+            "latest_loss": null,
+            "latest_committed_segment": null
+          }
+        ]
+      }
+    }
+  },
+  "queue": "9177673|pbd056_textelf|PENDING|DependencyNeverSatisfied|0:00|/data/engs-pnpl/glandau/BrainDiffusion/ELF\n9177580_[0-2]|pbd055_eval|PENDING|DependencyNeverSatisfied|0:00|/data/engs-pnpl/glandau/BrainDiffusion/ELF\n9177581|pbd055_report|PENDING|Dependency|0:00|/data/engs-pnpl/glandau/BrainDiffusion/ELF\n9330437|PNT_O3072_s82_capacity32_10000_a1|RUNNING|None|3:07:58|/data/engs-pnpl/glandau/BrainNCM\n9330190|PNT_O768_s82_capacity32_10000_a1|RUNNING|None|3:23:01|/data/engs-pnpl/glandau/BrainNCM\n9330192|PNT_DIRECT_s82_capacity32_10000_a1|RUNNING|None|3:23:01|/data/engs-pnpl/glandau/BrainNCM\n9331548|PNT_route_T5O768|PENDING|Dependency|0:00|/data/engs-pnpl/glandau/BrainNCM\n9330438|PNT_route_O3072|PENDING|Dependency|0:00|/data/engs-pnpl/glandau/BrainNCM\n9330195|PNT_route_DIRECT|PENDING|Dependency|0:00|/data/engs-pnpl/glandau/BrainNCM\n9330193|PNT_route_O768|PENDING|Dependency|0:00|/data/engs-pnpl/glandau/BrainNCM\n9331547|PNT_T5O768_s82_full_5000_a1|PENDING|Resources|0:00|/data/engs-pnpl/glandau/BrainNCM\n",
+  "accounting": "9329368|PNT_O768_s82_smoke_2_a1|COMPLETED|0:0|00:05:18|2026-11-10T09:24:00|2026-11-10T09:29:18\n9329369|PNT_route_O768|COMPLETED|0:0|00:00:17|2026-11-10T09:30:19|2026-11-10T09:30:36\n9329370|PNT_O3072_s82_smoke_2_a1|COMPLETED|0:0|00:05:37|2026-11-10T09:24:00|2026-11-10T09:29:37\n9329373|PNT_route_O3072|COMPLETED|0:0|00:00:22|2026-11-10T09:45:01|2026-11-10T09:45:23\n9329374|PNT_DIRECT_s82_smoke_2_a1|COMPLETED|0:0|00:05:18|2026-11-10T09:24:00|2026-11-10T09:29:18\n9329375|PNT_route_DIRECT|COMPLETED|0:0|00:00:17|2026-11-10T09:30:19|2026-11-10T09:30:36\n9329376|PNT_T5O768_s82_smoke_2_a1|COMPLETED|0:0|00:03:25|2026-11-10T09:24:59|2026-11-10T09:28:24\n9329377|PNT_route_T5O768|COMPLETED|0:0|00:00:22|2026-11-10T09:45:01|2026-11-10T09:45:23\n9329490|PNT_DIRECT_s82_capacity4_5000_a1|COMPLETED|0:0|00:31:09|2026-11-10T09:30:59|2026-11-10T10:02:08\n9329491|PNT_O768_s82_capacity4_5000_a1|COMPLETED|0:0|00:31:38|2026-11-10T09:30:59|2026-11-10T10:02:37\n9329492|PNT_route_DIRECT|COMPLETED|0:0|00:00:41|2026-11-10T10:07:58|2026-11-10T10:08:39\n9329493|PNT_route_O768|COMPLETED|0:0|00:00:41|2026-11-10T10:07:58|2026-11-10T10:08:39\n9329765|PNT_T5O768_s82_capacity4_5000_a1|COMPLETED|0:0|00:10:32|2026-11-10T09:46:07|2026-11-10T09:56:39\n9329768|PNT_O3072_s82_capacity4_5000_a1|COMPLETED|0:0|00:28:59|2026-11-10T09:46:07|2026-11-10T10:15:06\n9329771|PNT_route_O3072|COMPLETED|0:0|00:00:24|2026-11-10T10:22:57|2026-11-10T10:23:21\n9329772|PNT_route_T5O768|COMPLETED|0:0|00:00:41|2026-11-10T10:07:58|2026-11-10T10:08:39\n9330190|PNT_O768_s82_capacity32_10000_a1|RUNNING|0:0|03:23:01|2026-11-10T10:09:14|Unknown\n9330191|PNT_T5O768_s82_capacity32_10000_a1|COMPLETED|0:0|01:07:01|2026-11-10T10:09:14|2026-11-10T11:16:15\n9330192|PNT_DIRECT_s82_capacity32_10000_a1|RUNNING|0:0|03:23:01|2026-11-10T10:09:14|Unknown\n9330193|PNT_route_O768|PENDING|0:0|00:00:00|Unknown|Unknown\n9330194|PNT_route_T5O768|COMPLETED|0:0|00:00:22|2026-11-10T11:17:53|2026-11-10T11:18:15\n9330195|PNT_route_DIRECT|PENDING|0:0|00:00:00|Unknown|Unknown\n9330437|PNT_O3072_s82_capacity32_10000_a1|RUNNING|0:0|03:07:58|2026-11-10T10:24:17|Unknown\n9330438|PNT_route_O3072|PENDING|0:0|00:00:00|Unknown|Unknown\n9331547|PNT_T5O768_s82_full_5000_a1|PENDING|0:0|00:00:00|Unknown|Unknown\n9331548|PNT_route_T5O768|PENDING|0:0|00:00:00|Unknown|Unknown\n"
+}

@@ -1,0 +1,50 @@
+{
+  "experiment_id": "NCM-259",
+  "registered_at_utc": "2026-11-09T22:38:00Z",
+  "authorization": "User asks for BERTScore and SBERT uplift on all400 for Sherlock hybrid ordered768 clean released XSum seed82.",
+  "stage": "posthoc_frozen_semantic_diagnostic",
+  "candidate": "NCM-237 ordered768 epochs16/update22640,32/update45280,37/update52355",
+  "principal_change": "Score three checkpoints frozen before semantic inspection using unchanged BERTScore and all-MiniLM recipes.",
+  "selection_before_scoring": {
+    "epoch16_update22640": "best observed strict-content matched-minus-shuffled uplift",
+    "epoch32_update45280": "best observed all-word matched-minus-shuffled uplift",
+    "epoch37_update52355": "latest saved checkpoint and broadest recovered vocabulary of these three"
+  },
+  "trainable_parameter_groups": [],
+  "optimizer_updates": 0,
+  "new_generations": 0,
+  "fixed_inputs": {
+    "campaign-status/ordered768_semantics_20261109/inputs/held_full_400_epoch_016.json": "117549c9411e17e20df5cacbfc9b9300f199e5e03081af914bdf2459d0019023",
+    "campaign-status/ordered768_semantics_20261109/inputs/held_full_400_epoch_032.json": "0034c513cd43445293274baf9e111350af0cc71d7842d8b2faf413e347cc5dce",
+    "campaign-status/ordered768_semantics_20261109/inputs/held_full_400_epoch_037.json": "ac902814d46a2b147273b452598f5b3cc91fccd04877bd84a9f300d563d7daeb",
+    "experiment-manifests/NCM-237.json": "113916e537ecaaf1754dc0d5b53b5dc874196e0001d2705ad29d3b83216a82eb",
+    "artifacts/NCM-229/scorer_seal.json": "104de4497bc322bdf88571ab818f38666051e8b58cfbcbfe606cda7cda527c3a",
+    "artifacts/NCM-229/NCM-206_coarse_decoding_at_parent_update60000_rows.json": "c621ef572027610a46f46d988d7850608fb092a88ca021b409645850f910e2ec",
+    "artifacts/NCM-244/row_scores.json": "e75d12f6567d9a952bf16a396698c8e285888d91f1e989cb1f033348a301fa22"
+  },
+  "sources": {
+    "scripts/score_ncm259_ordered768_semantics.py": "4678d787ed516cfc27e71da0a958695d8765294af4a57077f56ab1b68fb66ad2"
+  },
+  "metrics": {
+    "bertscore": {
+      "model": "roberta-large",
+      "revision": "722cf37b1afa9454edce342e7895e588b6ff1d59",
+      "recipe": "layer17, no IDF, raw F1, English; frozen-row replay required <=2e-6"
+    },
+    "sbert": {
+      "model": "sentence-transformers/all-MiniLM-L6-v2",
+      "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "recipe": "attention-mask mean pooling, L2 normalization, pair cosine; frozen-row replay required <=2e-6"
+    }
+  },
+  "controls": ["matched", "circular", "shuffled", "absent", "mean_prediction", "frequency_prior"],
+  "primary_metric": "Generated strict content-word F1 relative to registered controls remains primary; semantic scores are secondary.",
+  "reporting": "All400/all six controls. Lead each requested semantic metric with matched mean, shuffled mean, matched-minus-shuffled uplift, and seed82 paired-row bootstrap95 interval.",
+  "artifact_root": "artifacts/NCM-259",
+  "wandb": {"entry_role": "no_new_run_scorer_only"},
+  "completion_gate": "Exact input hashes;400 rows and six controls at every checkpoint; both scorer replays <=2e-6; finite complete row scores and aggregates.",
+  "interpretation": "EXPLORATORY_POST_SELECTION_DEVELOPMENT. Historical400 is development-exposed; checkpoint selection is not corrected; semantic metrics do not change collapse or promote the model.",
+  "resources": {"cpus": 4, "gpus": 0, "network": "OFFLINE"},
+  "final_test_opened": false,
+  "public_pretraining_text_exposure": "UNKNOWN"
+}

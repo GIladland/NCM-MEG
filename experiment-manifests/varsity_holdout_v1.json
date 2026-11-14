@@ -1,0 +1,13 @@
+{
+  "schema": "brainncm_named_development_benchmark_alias_v1",
+  "name": "varsity-holdout",
+  "authorization": "2026-11-09: user renames the current varsity to varsity-holdout while planning fresh architecture comparisons for tomorrow.",
+  "benchmark_manifest": "experiment-manifests/varsity_development_benchmarks_v2.json",
+  "points": ["NCM-206/update60000", "NCM-205/epoch43/update60845", "NCM-192/epoch23/update32545", "NCM-237/epoch16/update22640"],
+  "meaning": "User-facing name for fixed adaptation-disjoint, development-exposed held-recording benchmark points.",
+  "exposure": "All400 rows have influenced development; this alias does not establish untouched final-test status.",
+  "book_specific_recording_identity": "Subject, book/task, session, run and canonical raw file jointly identify a recording. Equal session numbers across books do not alone establish a shared acquisition session.",
+  "native_wandb_and_metric_names": "Preserve existing run identities and validation400 history.",
+  "new_formal_gate": false,
+  "final_test_opened": false
+}

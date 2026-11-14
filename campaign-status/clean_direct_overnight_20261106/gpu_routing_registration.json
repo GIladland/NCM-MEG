@@ -1,0 +1,19 @@
+{
+  "authorization": "User requested active GPU navigation and clean NCM-204 progress overnight.",
+  "source": "scripts/manage_clean_direct_gpus.py",
+  "source_sha256": "eed8ce0e0881b8681f2cace729eba89232703d7d176112f5df662740adb74a8e",
+  "reason": "ARC estimated 2026-11-15 for the fast-only root despite the overnight goal; preserve forward progress with the original compatible GPU pool.",
+  "fast_pool_wait_seconds": 900,
+  "unacceptable_start_seconds": 14400,
+  "fallback": "Original interactive,short and compatible40/48/80/94GB pool, excluding htc-g010. Modern GPUs remain eligible.",
+  "only_change": "Partition and hardware features of eligible PENDING jobs in the registered replacement chain.",
+  "windows": 8,
+  "polls_per_window": 60,
+  "interval_seconds": 60,
+  "wall_time": "01:10:00",
+  "gpus": 0,
+  "scientific_change": false,
+  "gate_waiver": false,
+  "retry_policy_changed": false,
+  "final_test_opened": false
+}

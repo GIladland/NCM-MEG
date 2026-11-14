@@ -1,0 +1,31 @@
+{
+  "status": "APPLIED_VERIFIED",
+  "at_utc": "2026-11-12T12:06:51.702389+00:00",
+  "v1_policy": "/data/engs-pnpl/glandau/BrainNCM/experiment-manifests/ada_priority_execution_v1.json",
+  "v1_policy_sha256": "2d8e6b576bbbac1f0e0cad1910722561c9694213890401e9e71e5bf0c7d045aa",
+  "v2_policy": "/data/engs-pnpl/glandau/BrainNCM/experiment-manifests/ada_priority_execution_v2.json",
+  "v2_policy_sha256": "6ae5c2bdc095a47c7435fa3af3ac62a5550e6b7cba654703010b9b1eb791cd33",
+  "failed_dispatch_exception": "NameError: name 'seed82' is not defined",
+  "t5_already_paused": true,
+  "new_model_submitted_before_correction": false,
+  "confirmation_opened": false,
+  "queue_before": [
+    "9345580|NAD_NAD_POOLED_s82_capacity32_10000_a1|RUNNING|/data/engs-pnpl/glandau/BrainNCM",
+    "9345534|PNT_O768_s82_full_45000_a1|RUNNING|/data/engs-pnpl/glandau/BrainNCM",
+    "9345844|PNT_O3072_s82_full_45000_a1|PENDING|/data/engs-pnpl/glandau/BrainNCM",
+    "9346474|PNT_ada_priority_route|PENDING|/data/engs-pnpl/glandau/BrainNCM",
+    "9346473|PNT_ada_priority_route|PENDING|/data/engs-pnpl/glandau/BrainNCM",
+    "9346472|PNT_ada_priority_route|PENDING|/data/engs-pnpl/glandau/BrainNCM"
+  ],
+  "verified_at_utc": "2026-11-12T12:07:15.521430+00:00",
+  "queue_after": [
+    "9345580|NAD_NAD_POOLED_s82_capacity32_10000_a1|RUNNING|/data/engs-pnpl/glandau/BrainNCM",
+    "9345534|PNT_O768_s82_full_45000_a1|RUNNING|/data/engs-pnpl/glandau/BrainNCM",
+    "9345844|PNT_O3072_s82_full_45000_a1|PENDING|/data/engs-pnpl/glandau/BrainNCM",
+    "9346493|NAD_NAD_COMBINED_s82_full_5000_a1|PENDING|/data/engs-pnpl/glandau/BrainNCM",
+    "9346494|PNT_ada_priority_route|PENDING|/data/engs-pnpl/glandau/BrainNCM",
+    "9346474|PNT_ada_priority_route|PENDING|/data/engs-pnpl/glandau/BrainNCM",
+    "9346473|PNT_ada_priority_route|PENDING|/data/engs-pnpl/glandau/BrainNCM",
+    "9346472|PNT_ada_priority_route|PENDING|/data/engs-pnpl/glandau/BrainNCM"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "authorization": "User requested at least a few clean NCM-204 epochs overnight and active GPU navigation.",
+  "classification": "Allocation reuse across separately initialized, scientifically unchanged stages.",
+  "sources": {"scripts/run_clean_direct_relay.py": "20ad888d0d72eeaf90fc66c90e28af32691c4ec3833e0edfe51938aed45309ed", "submit-jobs/clean_direct_relay.sbatch": "35df13513244027b1ee24b9afa36d7ad117d62e5a8790c4cc9f4447419f21d4a"},
+  "resource_predecessor": 9274874,
+  "replace_pending_jobs": [9274875, 9274876, 9274877, 9274878],
+  "successors_to_rewire": [9274879, 9224146],
+  "old_successor_barrier": 9274878,
+  "allocation": "One primary12h standard-QoS compatible GPU allocation plus one serial infrastructure-only retry/skip.",
+  "stage_order": [{"experiment": "NCM-203", "endpoint": 10000}, {"experiment": "NCM-204", "segment_endpoint": 5000}],
+  "transition_gate": "NCM203 PASSED_FITTED marker must have the original manifest hash, all10000 updates, and identical checkpoint reload.",
+  "initialization": "Separate child processes; NCM204 starts from released XSum and fresh conformer/bridge. No capacity weight is promoted.",
+  "retry_rule": "Retry only TIMEOUT/NODE_FAIL/PREEMPTED/BOOT_FAIL; at most one exact continuation. A completed negative capacity result stops the relay.",
+  "scientific_change": false,
+  "gate_waiver": false,
+  "final_test_opened": false,
+  "tests_passed": 22
+}

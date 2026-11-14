@@ -1,0 +1,292 @@
+[
+  {
+    "experiment": 196,
+    "all_complete_epochs": [
+      {
+        "epoch": 1,
+        "update": 1415,
+        "content_matched": 0.0034090909090909094,
+        "content_shuffled": 0.004371212121212121,
+        "uplift": -0.0009621212121212119,
+        "unique": 18,
+        "effective_modes": 9.544159220548433,
+        "top1": 0.2575
+      },
+      {
+        "epoch": 2,
+        "update": 2830,
+        "content_matched": 0.0018888888888888887,
+        "content_shuffled": 0.0030059523809523813,
+        "uplift": -0.0011170634920634926,
+        "unique": 19,
+        "effective_modes": 9.470044340101591,
+        "top1": 0.3375
+      },
+      {
+        "epoch": 3,
+        "update": 4245,
+        "content_matched": 0.0015476190476190477,
+        "content_shuffled": 0.0020416666666666665,
+        "uplift": -0.0004940476190476188,
+        "unique": 15,
+        "effective_modes": 6.190386377118808,
+        "top1": 0.5075
+      },
+      {
+        "epoch": 4,
+        "update": 5660,
+        "content_matched": 0.0028125,
+        "content_shuffled": 0,
+        "uplift": 0.0028125,
+        "unique": 18,
+        "effective_modes": 10.175247318494312,
+        "top1": 0.25
+      },
+      {
+        "epoch": 5,
+        "update": 7075,
+        "content_matched": 0.0018055555555555555,
+        "content_shuffled": 0.001,
+        "uplift": 0.0008055555555555555,
+        "unique": 17,
+        "effective_modes": 8.042329350902222,
+        "top1": 0.34
+      },
+      {
+        "epoch": 6,
+        "update": 8490,
+        "content_matched": 0.001496212121212121,
+        "content_shuffled": 0,
+        "uplift": 0.001496212121212121,
+        "unique": 33,
+        "effective_modes": 10.082293811550217,
+        "top1": 0.3275
+      },
+      {
+        "epoch": 7,
+        "update": 9905,
+        "content_matched": 0.0030238095238095237,
+        "content_shuffled": 0.0038472222222222224,
+        "uplift": -0.0008234126984126987,
+        "unique": 43,
+        "effective_modes": 11.281116072772786,
+        "top1": 0.455
+      },
+      {
+        "epoch": 8,
+        "update": 11320,
+        "content_matched": 0.009172619047619048,
+        "content_shuffled": 0.004418831168831169,
+        "uplift": 0.004753787878787878,
+        "unique": 42,
+        "effective_modes": 16.904132019345155,
+        "top1": 0.245
+      },
+      {
+        "epoch": 9,
+        "update": 12735,
+        "content_matched": 0.004242424242424243,
+        "content_shuffled": 0.004821428571428571,
+        "uplift": -0.0005790043290043283,
+        "unique": 47,
+        "effective_modes": 14.322647950096112,
+        "top1": 0.2525
+      },
+      {
+        "epoch": 10,
+        "update": 14150,
+        "content_matched": 0.006384615384615385,
+        "content_shuffled": 0.002708333333333334,
+        "uplift": 0.0036762820512820514,
+        "unique": 58,
+        "effective_modes": 16.26298351611893,
+        "top1": 0.3725
+      },
+      {
+        "epoch": 11,
+        "update": 15565,
+        "content_matched": 0.0064322344322344325,
+        "content_shuffled": 0.0015476190476190477,
+        "uplift": 0.004884615384615385,
+        "unique": 85,
+        "effective_modes": 26.22835453188127,
+        "top1": 0.2975
+      },
+      {
+        "epoch": 12,
+        "update": 16980,
+        "content_matched": 0.007309523809523809,
+        "content_shuffled": 0.001388888888888889,
+        "uplift": 0.00592063492063492,
+        "unique": 71,
+        "effective_modes": 20.558193173957406,
+        "top1": 0.3225
+      },
+      {
+        "epoch": 13,
+        "update": 18395,
+        "content_matched": 0.004241452991452992,
+        "content_shuffled": 0.0013333333333333335,
+        "uplift": 0.002908119658119659,
+        "unique": 86,
+        "effective_modes": 22.06767400294046,
+        "top1": 0.29
+      },
+      {
+        "epoch": 14,
+        "update": 19810,
+        "content_matched": 0.01108199643493761,
+        "content_shuffled": 0.0027976190476190475,
+        "uplift": 0.008284377387318563,
+        "unique": 79,
+        "effective_modes": 20.420434946748255,
+        "top1": 0.365
+      },
+      {
+        "epoch": 15,
+        "update": 21225,
+        "content_matched": 0.006142857142857144,
+        "content_shuffled": 0.002440476190476191,
+        "uplift": 0.0037023809523809535,
+        "unique": 79,
+        "effective_modes": 20.130977913337524,
+        "top1": 0.3775
+      },
+      {
+        "epoch": 16,
+        "update": 22640,
+        "content_matched": 0.0059250700280112055,
+        "content_shuffled": 0.0020833333333333333,
+        "uplift": 0.003841736694677872,
+        "unique": 112,
+        "effective_modes": 31.206407276178524,
+        "top1": 0.23
+      },
+      {
+        "epoch": 17,
+        "update": 24055,
+        "content_matched": 0.009022005772005771,
+        "content_shuffled": 0.0060854978354978355,
+        "uplift": 0.002936507936507936,
+        "unique": 141,
+        "effective_modes": 43.59799442620537,
+        "top1": 0.2525
+      }
+    ]
+  },
+  {
+    "experiment": 200,
+    "all_complete_epochs": [
+      {
+        "epoch": 1,
+        "update": 1415,
+        "content_matched": 0,
+        "content_shuffled": 0.000625,
+        "uplift": -0.000625,
+        "unique": 20,
+        "effective_modes": 12.991479464813413,
+        "top1": 0.2475
+      },
+      {
+        "epoch": 2,
+        "update": 2830,
+        "content_matched": 0.0005555555555555556,
+        "content_shuffled": 0.00126984126984127,
+        "uplift": -0.0007142857142857145,
+        "unique": 18,
+        "effective_modes": 8.821065370155495,
+        "top1": 0.3325
+      },
+      {
+        "epoch": 3,
+        "update": 4245,
+        "content_matched": 0,
+        "content_shuffled": 0,
+        "uplift": 0,
+        "unique": 21,
+        "effective_modes": 8.054876270228588,
+        "top1": 0.435
+      },
+      {
+        "epoch": 4,
+        "update": 5660,
+        "content_matched": 0.003125,
+        "content_shuffled": 0.0029166666666666664,
+        "uplift": 0.0002083333333333338,
+        "unique": 27,
+        "effective_modes": 13.673370401489306,
+        "top1": 0.2525
+      },
+      {
+        "epoch": 5,
+        "update": 7075,
+        "content_matched": 0.002121212121212121,
+        "content_shuffled": 0.003668831168831169,
+        "uplift": -0.001547619047619048,
+        "unique": 29,
+        "effective_modes": 13.320195188758728,
+        "top1": 0.305
+      },
+      {
+        "epoch": 6,
+        "update": 8490,
+        "content_matched": 0.003988095238095238,
+        "content_shuffled": 0,
+        "uplift": 0.003988095238095238,
+        "unique": 36,
+        "effective_modes": 10.01619318192581,
+        "top1": 0.4475
+      },
+      {
+        "epoch": 7,
+        "update": 9905,
+        "content_matched": 0.010767857142857145,
+        "content_shuffled": 0.0016666666666666666,
+        "uplift": 0.009101190476190478,
+        "unique": 39,
+        "effective_modes": 14.66556468418935,
+        "top1": 0.2175
+      },
+      {
+        "epoch": 8,
+        "update": 11320,
+        "content_matched": 0.0014267676767676768,
+        "content_shuffled": 0,
+        "uplift": 0.0014267676767676768,
+        "unique": 42,
+        "effective_modes": 10.031465691188648,
+        "top1": 0.5125
+      },
+      {
+        "epoch": 9,
+        "update": 12735,
+        "content_matched": 0.0023809523809523807,
+        "content_shuffled": 0.0007142857142857144,
+        "uplift": 0.0016666666666666663,
+        "unique": 66,
+        "effective_modes": 17.30342561786155,
+        "top1": 0.255
+      },
+      {
+        "epoch": 10,
+        "update": 14150,
+        "content_matched": 0.0027142857142857142,
+        "content_shuffled": 0.004083333333333333,
+        "uplift": -0.0013690476190476187,
+        "unique": 86,
+        "effective_modes": 23.526298908893406,
+        "top1": 0.37
+      },
+      {
+        "epoch": 11,
+        "update": 15565,
+        "content_matched": 0.005444139194139195,
+        "content_shuffled": 0.001168831168831169,
+        "uplift": 0.004275308025308026,
+        "unique": 71,
+        "effective_modes": 17.02149584005776,
+        "top1": 0.3325
+      }
+    ]
+  }
+]

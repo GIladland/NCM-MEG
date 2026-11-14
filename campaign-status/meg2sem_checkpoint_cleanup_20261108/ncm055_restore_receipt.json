@@ -1,0 +1,16 @@
+{
+  "status": "RESTORED_AND_VERIFIED",
+  "completed_at_utc": "2026-11-08T14:36:03Z",
+  "reason": "The user newly identified the Sherlock-short raw-MEG fixed-60k system as a future control after its weight had been removed by the earlier useful/varsity-only cleanup.",
+  "source": "/data/engs-pnpl/glandau/BrainNCM/.snapshot/hourly.2026-11-08_1205/artifacts/NCM-055/resume.pt",
+  "destination": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-055/resume.pt",
+  "bytes": 1283374916,
+  "sha256": "904e62c0241ecb81c4d3c80eabd5b3092a89c1fdad44fedf0b9449e0df188653",
+  "destination_inode": 9229363911413061356,
+  "restore_method": "Copy to resume.pt.restore_pending, verify SHA-256 against the pre-deletion receipt, then atomically rename to resume.pt.",
+  "original_cleanup_receipt": "campaign-status/checkpoint_cleanup_20261108/receipt.json",
+  "original_cleanup_receipt_sha256": "3d59c93b43256c057f76d3c7615e6e69215c3f4c2314d9a937043cc8354ab712",
+  "protection_role": "NCM-055 direct raw-MEG conformer-to-NCM fixed-update-60000 Sherlock control",
+  "scientific_change": "None. This restores the exact previously recorded bytes; no fitting, generation, evaluation, selection, or test access occurred.",
+  "final_test_opened": false
+}

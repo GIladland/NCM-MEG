@@ -1,0 +1,11 @@
+{
+  "amended_at_utc": "2026-11-06T23:36:21.621840+00:00",
+  "reason": "Python3.10 ast.unparse adds tuple parentheses. Replace one formatting-dependent test assertion with structural AST line-order checks.",
+  "old_registration_sha256": "c2089bf6111dc3330a9aaa0cee4eacef253e7ff7b9d8e599680a74224d1ccdf0",
+  "old_test_sha256": "736cea07c7a80582736aa24ad1e91cd68660088d4af70f24913b2efa458c55cb",
+  "new_test_sha256": "091a9dd7153142d7225870668f60cf0d81187fac6bc6793ea62597c213763776",
+  "scientific_runtime_sources_changed": false,
+  "scientific_parameters_changed": false,
+  "updates_or_development_generations_before_amendment": 0,
+  "final_test_opened": false
+}

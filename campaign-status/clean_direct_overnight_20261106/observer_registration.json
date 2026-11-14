@@ -1,0 +1,15 @@
+{
+  "authorization": "User requested overnight progress toward NCM-204 and active GPU navigation.",
+  "source": "scripts/watch_clean_direct_overnight.py",
+  "source_sha256": "9accb67b86705b5c4f778c3302c7a69ab41ebbaf8dcaaf54f90946124f50aa08",
+  "windows": 10,
+  "observations_per_window": 6,
+  "interval_seconds": 600,
+  "wall_time_per_window": "01:10:00",
+  "cpus_per_window": 1,
+  "memory_per_window": "2G",
+  "gpus": 0,
+  "mutations": false,
+  "scientific_work": false,
+  "final_test_opened": false
+}

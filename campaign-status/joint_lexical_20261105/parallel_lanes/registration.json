@@ -1,0 +1,16 @@
+{
+  "registered_at_utc": "2026-11-05T06:50:51.496243+00:00",
+  "authorization": "Continue user-authorized joint-F1/collapse experiments; prior explicit four-GPU campaign authorization persists.",
+  "reason": "Legacy decoder arms145/149 completed60000 normally; reuse their now-free serial resource lane.",
+  "override": "Original joint_lexical_v1 execution.new_serial_gpu_lanes=1 resource policy becomes2. Lane1 reference; lane2 balanced and balanced+margin interleaved.",
+  "operator_sha256": "795fc26dd0a5ee2a347f3d2da99b30412cfd73d76c660b7468a391deaa7bad68",
+  "original_contract_sha256": "35a33772c4b7a4ae7a55ac332b7e10d2d0856c7e92672e7233097636c9621570",
+  "new_scientific_jobs": 0,
+  "existing_active_jobs_interrupted": 0,
+  "existing_legacy_jobs_or_budgets_changed": false,
+  "scientific_source_model_data_controls_seed_optimizer_or_update_budget_changes": false,
+  "gate_waivers": false,
+  "gpu_campaign_cap": 4,
+  "prerequisites": "Both legacy60000 endpoints and accounting complete0; active newreference untouched; all pending newjobs held before resource rewiring; graphwidth<=4 verified before release.",
+  "final_test_opened": false
+}

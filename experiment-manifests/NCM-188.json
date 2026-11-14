@@ -1,0 +1,77 @@
+{
+  "schema": "brainncm_experiment_v1",
+  "experiment_id": "NCM-188",
+  "status": "REGISTERED",
+  "registration_date": "2026-11-04T23:24:07.392978+00:00",
+  "stage": "0-joint-lexical-provenance",
+  "campaign": "joint_lexical_v1",
+  "user_authorization": "User: create experiments to beat content words, all words, and collapse in the same run; go.",
+  "principal_change": "New released-XSum lineage; exclude exact and strong fivegram training overlaps against the exposed400 before fitting any component.",
+  "parents": {
+    "raw_asset_audit": {
+      "path": "/data/engs-pnpl/glandau/elf-cache/pbd001_simple_sentence_meg2sem_20261018/audit.json",
+      "required_now": true,
+      "sha256": "44004812655eace435660a9c5740c71a60dd1e75ebc6adfe77483b149196ddcf"
+    },
+    "raw_metadata": {
+      "path": "/data/engs-pnpl/glandau/elf-cache/pbd001_simple_sentence_meg2sem_20261018/metadata.npz",
+      "required_now": true,
+      "sha256": "ec857fb37236c60b1502fcd74ff9a571b85548432ec0fc13e81432ee811b9daa"
+    },
+    "raw_signals_manifest": {
+      "path": "/data/engs-pnpl/glandau/elf-cache/pbd001_simple_sentence_meg2sem_20261018/signals.json",
+      "required_now": true,
+      "sha256": "f468cf391250d9b797505d0357c55b9c8f5d06423e87b2ea39fce2b4b7c9f8be"
+    },
+    "raw_train_indices": {
+      "path": "/data/engs-pnpl/glandau/elf-cache/pbd001_simple_sentence_meg2sem_20261018/train_indices.npy",
+      "required_now": true,
+      "sha256": "9e7f1a533144244a044a5ea265427b46e16ba2dc645d5a2bc69d5c0fe8def36b"
+    },
+    "raw_validation_indices": {
+      "path": "/data/engs-pnpl/glandau/elf-cache/pbd001_simple_sentence_meg2sem_20261018/validation_indices.npy",
+      "required_now": true,
+      "sha256": "8532e9df02c862af231adac067f729dd4ec5c489ab0ec1972bb944e7d8581beb"
+    },
+    "xsum_manifest": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/xsum/manifest.json",
+      "required_now": true,
+      "sha256": "3289533d75e6422343ac03b0ca5222e00194e2371f62b49d8b3248029d47717a"
+    },
+    "original_training_probe_audit": {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-046/audit.json",
+      "sha256": "81bedd618c62a7775c93a739497c2dba58796e49242fda185d90caf9d1cd6108"
+    },
+    "normalization_preparation_source": {
+      "path": "/data/engs-pnpl/glandau/BrainDiffusion/ELF/scripts/prepare_sherlock_simple_sentence_meg2sem.py",
+      "sha256": "9b0ea290d5ba523121e3d24e9ff4fc06c2ae0064487bb790a9e1ecb2d0127975"
+    }
+  },
+  "sources": {
+    "scripts/prepare_joint_lexical.py": "a04b17b6c697bff41199471f29d52f8af25052ce6d5d55a7c9779f7cfdf106c8",
+    "brainncm/strict_content_words.py": "576e7f52b475b7dbca1267616103ce8dbae5c74db35438628db291775ba3624c",
+    "brainncm/frozen_text_metrics.py": "7b93dd75d0c29331b6e0a10d19abb9184475cc3dcaa75f79eb6210e211058622"
+  },
+  "data": {
+    "assets": "/data/engs-pnpl/glandau/elf-cache/pbd001_simple_sentence_meg2sem_20261018",
+    "original_train_rows": 11315,
+    "validation_rows": 400,
+    "final_test_path": null
+  },
+  "initialization": "Released XSum generator/VQ, fresh conformer/bridge/heads; no NCM034 or other fitted local initialization. Public pretraining Sherlock exposure unknown.",
+  "controls": [
+    "not applicable: audit only"
+  ],
+  "primary_metric": "Provenance and eligibility only; no model-performance metric.",
+  "completion_gate": "No row/raw-recording/exact/strong-fivegram overlap after purge; unchanged105-recording normalization excludes held groups; original training probes retained; training-only strict/allword vocab; released asset hashes.",
+  "trainable_parameters": [],
+  "wandb": {
+    "entry_role": "disabled",
+    "reason": "Audit only; no smoke/scorer entries."
+  },
+  "artifact_root": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-188",
+  "no_exact_generation": true,
+  "test_lock_state": "LOCKED_UNAVAILABLE",
+  "final_test_opened": false,
+  "generation_inputs": null
+}

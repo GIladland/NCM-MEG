@@ -1,0 +1,28 @@
+{
+  "additional_complete_epochs": 50,
+  "additional_updates": 70180,
+  "authorization": "2026-11-09: user says the ordered3072 run definitely needs 50 more epochs to be evaluated properly and requests continue.",
+  "contract_sha256": "0dc4c37ae578a88e058215ef7d0e9443257ab3dcc308d47e58eec0aa2d72f68a",
+  "experiment_id": "NCM-257",
+  "final_test_opened": false,
+  "manifest_sha256": "99f4633bf985ffb63aac33cda9f96ee6f6c31691bb1d3c64cebfb25481ea7a87",
+  "parent_complete_epochs": 42,
+  "parent_endpoint": 60000,
+  "parent_manifest_sha256": "52cb7be6fc30d0e75692aeee7c8a2b77c60103f4365fff45bd3d873d9f2bb423",
+  "registered_at_utc": "2026-11-09T11:50:49.608776+00:00",
+  "scientific_updates_before_registration": 0,
+  "source_sha256": {
+    "scripts/ordered3072_extension_support.py": "82f5bff29338ad15fe28192ae76b177beca610bfb6311fe2aadbb3862e7f4180",
+    "scripts/register_ordered3072_extension.py": "de5fbce584044e2aacdddd3f05755efae2aa00310e25b4eda0c1a7f0174995e5",
+    "scripts/run_ordered3072_extension.py": "c50f276616ec40137535cc3574132747ca88a5ce3cf63f5dd3a2b10b869b7a12",
+    "scripts/run_ordered_prefix.py": "f8e9dd7c6c355c6d533bffd817bd3f815f49eb5171bacb38d6b0eddbfc7f80b7",
+    "scripts/submit_ordered3072_extension.py": "7ed6f4999d88135ae5ead41fd525a9bab5a7d446ceff8bb86360170a78d3193c",
+    "scripts/submit_prefix2s_best.py": "0200d11ecb6a7eda0ff47128bc472b1d2fd97fffaa6a3dc165fac25be9972267",
+    "scripts/validate_ordered_prefix.py": "6bb7712e01989a84573049b6f257935caae142ba0132df79219feb8747abab6d",
+    "submit-jobs/ordered3072_extension.sbatch": "617f4a284dbe32a9b5aeec3f97915de58858dd3156030e61c691bd17d0caac1a",
+    "tests/test_ordered3072_extension.py": "c879725f05174efed313adb4cc544b9215d6989dc0081394582a76f7ed8f25f4"
+  },
+  "status": "REGISTERED_BEFORE_CONTINUATION_SUBMISSION",
+  "target_complete_epochs": 92,
+  "target_update": 130180
+}

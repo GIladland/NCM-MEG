@@ -1,0 +1,46 @@
+{
+  "schema": "brainncm_experiment_v1",
+  "experiment_id": "NCM-187",
+  "status": "REGISTERED",
+  "registration_date": "2026-11-04T13:50:17.052660+00:00",
+  "stage": "scorer-only-word-variety-coverage",
+  "user_authorization": "User requests more lexical60k word-variety ideas and explicitly instructs implementing them.",
+  "principal_change": "Availability diagnostic12 versus20 proposals and every actual selector; no oracle output or fitted selection.",
+  "sources": {
+    "scripts/score_lexical_variety_coverage.py": "cf462ebe5335de1071d2f0f958f9fc503f7fdf23a5fcf3178022b69d2be61d95",
+    "brainncm/strict_content_words.py": "576e7f52b475b7dbca1267616103ce8dbae5c74db35438628db291775ba3624c"
+  },
+  "fixed_inputs": {
+    "experiment-manifests/NCM-183.json": "67f51b0a9b269dac526cf4a5289bbbc3b8b6a016d1367f9846d34bf2b0d5353f",
+    "experiment-manifests/NCM-184.json": "55fb286a7db5b7511a129b68b008dffacc0894c62453c88841a1b3ac361a12df",
+    "experiment-manifests/NCM-185.json": "5778d4117f0546d2bd32e37d54d575b636b2c38651496b2f75862d71dd8b02d9",
+    "artifacts/NCM-138/result.json": "fed62e6d2e13a75dfaf05e897c8e9fdc6840646f5f7c54bde5269bddc3d1634f",
+    "artifacts/NCM-172/result.json": "2fea8d6b1a1cd5517d2ce811d9b1830a62025ad5afecf9c048a7aafd5f290dab"
+  },
+  "driver_sha256": "c7d8635f4955afcca854ee6ac75ad0aefac2d4dc28490b37c2080b69d5ef4b9a",
+  "data_fingerprints": {
+    "targets": "0a6a45251fd8eee9218dbaed6082f49a91c27ca0004f0152da911cb060756009",
+    "groups": "6e6745315edd0c624c2d68582e3e386423c225e1b00e88adbf172c03a722af7f"
+  },
+  "controls": [
+    "matched",
+    "circular",
+    "shuffled",
+    "absent",
+    "mean_prediction",
+    "frequency_prior",
+    "duration_matched"
+  ],
+  "primary_metric": "Actual selected strict contentF1 unchanged; candidate availability only diagnostic.",
+  "completion_gate": "Full factorial marker with checksums/replay; every arm and all400/all controls; word-type availability and actual counts; clean71 proxy explicitly separate from readability.",
+  "trainable_parameters": [],
+  "optimizer": null,
+  "wandb": {
+    "entry_role": "disabled",
+    "reason": "No scorer entry."
+  },
+  "artifact_root": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-187",
+  "no_exact_generation": true,
+  "test_lock_state": "LOCKED_UNAVAILABLE",
+  "final_test_opened": false
+}

@@ -1,0 +1,42 @@
+{
+  "experiment_id": "NCM-159",
+  "status": "COMPLETED",
+  "manifest_sha256": "13715eaeb7db4472fbdb12ac5ef92b0ca5cab3dec752b0fb5873955c311a6d9a",
+  "result_sha256": "6bcd2cf79e507cb7bf609fbe1725338c731f69da30ff827f829bf7741e5adac3",
+  "new_generations": 0,
+  "optimizer_updates": 0,
+  "new_wandb_entries": 0,
+  "raw_matched_f1": 0.8285796581282802,
+  "circular_uplift": {
+    "bertscore_raw_f1_uplift": 0.00261848345500039,
+    "paired_row_bootstrap_95ci": [
+      0.0007628915133955302,
+      0.00453072958117496
+    ],
+    "strict_f1_uplift": 0.012069375069375074,
+    "wer_reduction": 0.09594487145507569
+  },
+  "shuffle_uplift": {
+    "bertscore_raw_f1_uplift": 0.003164201386708665,
+    "paired_row_bootstrap_95ci": [
+      0.00124057375288814,
+      0.0050942655067626645
+    ],
+    "strict_f1_uplift": 0.012793276168276174,
+    "wer_reduction": 0.12059369202226344
+  },
+  "direct44_difference": {
+    "paired_row_bootstrap_95ci": [
+      -0.0016535249468545637,
+      0.0019740791520702957
+    ],
+    "per_recording_uplift": {
+      "0:11:Sherlock1:2": -0.0014915107818995036,
+      "0:12:Sherlock1:2": -0.0012196882535761438,
+      "0:6:Sherlock8:1": 0.0006063944547318803
+    },
+    "raw_bertscore_f1_uplift": 0.0001398894206350326,
+    "rows_favoring_lexical60k": 189
+  },
+  "final_test_opened": false
+}

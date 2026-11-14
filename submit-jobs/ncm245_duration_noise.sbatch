@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+#SBATCH --clusters=htc
+#SBATCH --partition=short,interactive
+#SBATCH --qos=standard
+#SBATCH --account=engs-pnpl
+#SBATCH --gres=gpu:1
+#SBATCH --constraint="gpu_mem:40GB|gpu_mem:48GB|gpu_mem:80GB|gpu_mem:94GB&os:redhat9&os_version:9.4&os_flavour:AlmaLinux"
+#SBATCH --exclude=htc-g010
+#SBATCH --cpus-per-task=4
+#SBATCH --mem=32G
+#SBATCH --time=04:00:00
+#SBATCH --job-name=NCM245_duration_noise
+#SBATCH --output=submit-jobs/%x-%j.out
+#SBATCH --error=submit-jobs/%x-%j.err
+set -euo pipefail
+project=/data/engs-pnpl/glandau/BrainNCM
+cd "$project"
+export PYTHONNOUSERSITE=1 PYTHONUNBUFFERED=1 OMP_NUM_THREADS=4
+export PYTHONPATH=$project:$project/scripts:$project/vendor/ncm:/data/engs-pnpl/glandau/MEG2SEM/MEG2SEM:/data/engs-pnpl/glandau/BrainDiffusion/ELF/scripts:${PYTHONPATH:-}
+exec /data/engs-pnpl/glandau/conda/envs/meg2sem/bin/python scripts/run_ncm245_duration_noise.py

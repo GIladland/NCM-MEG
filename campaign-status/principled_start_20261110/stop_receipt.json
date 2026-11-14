@@ -1,0 +1,1235 @@
+{
+  "authorization": "User2026-11-10: stop everything currently running and start PrincipledNCM Trials now.",
+  "scope": "/data/engs-pnpl/glandau/BrainNCM",
+  "account": "glandau",
+  "observed_at_utc": "2026-11-10T08:38:44.517292+00:00",
+  "execute": true,
+  "before": [
+    {
+      "job_id": "9185442",
+      "name": "ncm011_full_pipe",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9177673",
+      "name": "pbd056_textelf",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainDiffusion/ELF"
+    },
+    {
+      "job_id": "9177580_[0-2]",
+      "name": "pbd055_eval",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainDiffusion/ELF"
+    },
+    {
+      "job_id": "9177581",
+      "name": "pbd055_report",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainDiffusion/ELF"
+    },
+    {
+      "job_id": "9304444",
+      "name": "NCM249_t5_10000_a1",
+      "state": "RUNNING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9308227",
+      "name": "NCM256_prefix2_coarse_a2",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9308226",
+      "name": "NCM256_prefix2_coarse_a1",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9308225",
+      "name": "NCM255_prefix2_60000_a2",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9308224",
+      "name": "NCM255_prefix2_60000_a1",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9308223",
+      "name": "NCM255_prefix2_55000_a2",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9308222",
+      "name": "NCM255_prefix2_55000_a1",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9308221",
+      "name": "NCM255_prefix2_50000_a2",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9308220",
+      "name": "NCM255_prefix2_50000_a1",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9308219",
+      "name": "NCM255_prefix2_45000_a2",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9308218",
+      "name": "NCM255_prefix2_45000_a1",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9308217",
+      "name": "NCM255_prefix2_40000_a2",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9308216",
+      "name": "NCM255_prefix2_40000_a1",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9308215",
+      "name": "NCM255_prefix2_35000_a2",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9308214",
+      "name": "NCM255_prefix2_35000_a1",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9308213",
+      "name": "NCM255_prefix2_30000_a2",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9308212",
+      "name": "NCM255_prefix2_30000_a1",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9308211",
+      "name": "NCM255_prefix2_25000_a2",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9308210",
+      "name": "NCM255_prefix2_25000_a1",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9308209",
+      "name": "NCM255_prefix2_20000_a2",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9308208",
+      "name": "NCM255_prefix2_20000_a1",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9308207",
+      "name": "NCM255_prefix2_15000_a2",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9308206",
+      "name": "NCM255_prefix2_15000_a1",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9308205",
+      "name": "NCM255_prefix2_10000_a2",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9308204",
+      "name": "NCM255_prefix2_10000_a1",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9308203",
+      "name": "NCM255_prefix2_5000_a2",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9308202",
+      "name": "NCM255_prefix2_5000_a1",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9308201",
+      "name": "NCM254_prefix2_10000_a2",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9308200",
+      "name": "NCM254_prefix2_10000_a1",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9308175",
+      "name": "NCM253_prefix2_5000_a2",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9308174",
+      "name": "NCM253_prefix2_5000_a1",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9243401",
+      "name": "NCM168_rank60000",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9243399",
+      "name": "NCM166_60000",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9209426",
+      "name": "NCM107_suffix10_only_e20",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9209425",
+      "name": "NCM107_suffix10_only_e15",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9209424",
+      "name": "NCM107_suffix10_only_e10",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9209423",
+      "name": "NCM107_suffix10_only_e5",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9209422",
+      "name": "NCM106_suffix10_only_capacity32",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9209421",
+      "name": "NCM105_suffix10_only_capacity4",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9308173",
+      "name": "NCM252_prefix2_2_a2",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9308172",
+      "name": "NCM252_prefix2_2_a1",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9209420",
+      "name": "NCM104_suffix10_only_smoke",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9226395",
+      "name": "NCM127_H100_parent_replay",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9304472",
+      "name": "NCM250_t5_60000_a2",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9304468",
+      "name": "NCM250_t5_60000_a1",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9304467",
+      "name": "NCM250_t5_55000_a2",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9304466",
+      "name": "NCM250_t5_55000_a1",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9304465",
+      "name": "NCM250_t5_50000_a2",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9304464",
+      "name": "NCM250_t5_50000_a1",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9304463",
+      "name": "NCM250_t5_45000_a2",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9304462",
+      "name": "NCM250_t5_45000_a1",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9304461",
+      "name": "NCM250_t5_40000_a2",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9304460",
+      "name": "NCM250_t5_40000_a1",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9304459",
+      "name": "NCM250_t5_35000_a2",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9304458",
+      "name": "NCM250_t5_35000_a1",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9304457",
+      "name": "NCM250_t5_30000_a2",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9304456",
+      "name": "NCM250_t5_30000_a1",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9304455",
+      "name": "NCM250_t5_25000_a2",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9304454",
+      "name": "NCM250_t5_25000_a1",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9304453",
+      "name": "NCM250_t5_20000_a2",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9304452",
+      "name": "NCM250_t5_20000_a1",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9304451",
+      "name": "NCM250_t5_15000_a2",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9304450",
+      "name": "NCM250_t5_15000_a1",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9304449",
+      "name": "NCM250_t5_10000_a2",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9304448",
+      "name": "NCM250_t5_10000_a1",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9304447",
+      "name": "NCM250_t5_5000_a2",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9304446",
+      "name": "NCM250_t5_5000_a1",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9304445",
+      "name": "NCM249_t5_10000_a2",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9303925",
+      "name": "NCM233_hybrid_60000_a2",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9303924",
+      "name": "NCM233_hybrid_60000_a1",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9303923",
+      "name": "NCM233_hybrid_55000_a2",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9303922",
+      "name": "NCM233_hybrid_55000_a1",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9303921",
+      "name": "NCM233_hybrid_50000_a2",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9303912",
+      "name": "NCM233_hybrid_50000_a1",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294420",
+      "name": "NCM225_clean_coarse_a2",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294419",
+      "name": "NCM225_clean_coarse_a1",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294418",
+      "name": "NCM224_clean_coarse_a2",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294417",
+      "name": "NCM224_clean_coarse_a1",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294383",
+      "name": "NCM223_day_60000_retry",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294382",
+      "name": "NCM223_day_60000_primary",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294381",
+      "name": "NCM222_day_60000_retry",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294380",
+      "name": "NCM222_day_60000_primary",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294379",
+      "name": "NCM221_day_60000_retry",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294378",
+      "name": "NCM221_day_60000_primary",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294377",
+      "name": "NCM220_day_60000_retry",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294376",
+      "name": "NCM220_day_60000_primary",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294375",
+      "name": "NCM216_day_60000_retry",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294374",
+      "name": "NCM216_day_60000_primary",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294373",
+      "name": "NCM212_day_60000_retry",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294372",
+      "name": "NCM212_day_60000_primary",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294371",
+      "name": "NCM220_day_55000_retry",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294370",
+      "name": "NCM220_day_55000_primary",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294369",
+      "name": "NCM216_day_55000_retry",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294368",
+      "name": "NCM216_day_55000_primary",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294367",
+      "name": "NCM212_day_55000_retry",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294366",
+      "name": "NCM212_day_55000_primary",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294365",
+      "name": "NCM220_day_50000_retry",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294364",
+      "name": "NCM220_day_50000_primary",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294363",
+      "name": "NCM216_day_50000_retry",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294362",
+      "name": "NCM216_day_50000_primary",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294361",
+      "name": "NCM212_day_50000_retry",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294360",
+      "name": "NCM212_day_50000_primary",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294359",
+      "name": "NCM220_day_45000_retry",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294358",
+      "name": "NCM220_day_45000_primary",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294357",
+      "name": "NCM216_day_45000_retry",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294356",
+      "name": "NCM216_day_45000_primary",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294355",
+      "name": "NCM212_day_45000_retry",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294354",
+      "name": "NCM212_day_45000_primary",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294353",
+      "name": "NCM220_day_40000_retry",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294352",
+      "name": "NCM220_day_40000_primary",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294351",
+      "name": "NCM216_day_40000_retry",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294350",
+      "name": "NCM216_day_40000_primary",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294349",
+      "name": "NCM212_day_40000_retry",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294348",
+      "name": "NCM212_day_40000_primary",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294347",
+      "name": "NCM220_day_35000_retry",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294346",
+      "name": "NCM220_day_35000_primary",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294345",
+      "name": "NCM216_day_35000_retry",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294344",
+      "name": "NCM216_day_35000_primary",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294343",
+      "name": "NCM212_day_35000_retry",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294342",
+      "name": "NCM212_day_35000_primary",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294341",
+      "name": "NCM220_day_30000_retry",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294340",
+      "name": "NCM220_day_30000_primary",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294339",
+      "name": "NCM216_day_30000_retry",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294338",
+      "name": "NCM216_day_30000_primary",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294337",
+      "name": "NCM212_day_30000_retry",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294336",
+      "name": "NCM212_day_30000_primary",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294335",
+      "name": "NCM220_day_25000_retry",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294334",
+      "name": "NCM220_day_25000_primary",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294333",
+      "name": "NCM216_day_25000_retry",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294332",
+      "name": "NCM216_day_25000_primary",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294331",
+      "name": "NCM212_day_25000_retry",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294330",
+      "name": "NCM212_day_25000_primary",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294329",
+      "name": "NCM220_day_20000_retry",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294328",
+      "name": "NCM220_day_20000_primary",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294327",
+      "name": "NCM216_day_20000_retry",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9294326",
+      "name": "NCM216_day_20000_primary",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9291444",
+      "name": "NCM200_clean_60000_retry",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9291443",
+      "name": "NCM200_clean_60000_primary",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9291442",
+      "name": "NCM200_clean_55000_retry",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9291441",
+      "name": "NCM200_clean_55000_primary",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9291440",
+      "name": "NCM200_clean_50000_retry",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9291439",
+      "name": "NCM200_clean_50000_primary",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9291438",
+      "name": "NCM200_clean_45000_retry",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9291437",
+      "name": "NCM200_clean_45000_primary",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9291436",
+      "name": "NCM200_clean_40000_retry",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9291435",
+      "name": "NCM200_clean_40000_primary",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    },
+    {
+      "job_id": "9243400",
+      "name": "NCM166_seal60000",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainNCM"
+    }
+  ],
+  "actions": [
+    {
+      "args": [
+        "scontrol",
+        "--clusters=htc",
+        "hold",
+        "9185442,9308227,9308226,9308225,9308224,9308223,9308222,9308221,9308220,9308219,9308218,9308217,9308216,9308215,9308214,9308213,9308212,9308211,9308210,9308209,9308208,9308207,9308206,9308205,9308204,9308203,9308202,9308201,9308200,9308175,9308174,9243401,9243399,9209426,9209425,9209424,9209423,9209422,9209421,9308173,9308172,9209420,9226395,9304472,9304468,9304467,9304466,9304465,9304464,9304463,9304462,9304461,9304460,9304459,9304458,9304457,9304456,9304455,9304454,9304453,9304452,9304451,9304450,9304449,9304448,9304447,9304446,9304445,9303925,9303924,9303923,9303922,9303921,9303912,9294420,9294419,9294418,9294417,9294383,9294382,9294381,9294380,9294379,9294378,9294377,9294376,9294375,9294374,9294373,9294372,9294371,9294370,9294369,9294368,9294367,9294366,9294365,9294364,9294363,9294362,9294361,9294360,9294359,9294358,9294357,9294356,9294355,9294354,9294353,9294352,9294351,9294350,9294349,9294348,9294347,9294346,9294345,9294344,9294343,9294342,9294341,9294340,9294339,9294338,9294337,9294336,9294335,9294334,9294333,9294332,9294331,9294330,9294329,9294328,9294327,9294326,9291444,9291443,9291442,9291441,9291440,9291439,9291438,9291437,9291436,9291435,9243400"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "scancel",
+        "--clusters=htc",
+        "9185442",
+        "9308227",
+        "9308226",
+        "9308225",
+        "9308224",
+        "9308223",
+        "9308222",
+        "9308221",
+        "9308220",
+        "9308219",
+        "9308218",
+        "9308217",
+        "9308216",
+        "9308215",
+        "9308214",
+        "9308213",
+        "9308212",
+        "9308211",
+        "9308210",
+        "9308209",
+        "9308208",
+        "9308207",
+        "9308206",
+        "9308205",
+        "9308204",
+        "9308203",
+        "9308202",
+        "9308201",
+        "9308200",
+        "9308175",
+        "9308174",
+        "9243401",
+        "9243399",
+        "9209426",
+        "9209425",
+        "9209424",
+        "9209423",
+        "9209422",
+        "9209421",
+        "9308173",
+        "9308172",
+        "9209420",
+        "9226395",
+        "9304472",
+        "9304468",
+        "9304467",
+        "9304466",
+        "9304465",
+        "9304464",
+        "9304463",
+        "9304462",
+        "9304461",
+        "9304460",
+        "9304459",
+        "9304458",
+        "9304457",
+        "9304456",
+        "9304455",
+        "9304454",
+        "9304453",
+        "9304452",
+        "9304451",
+        "9304450",
+        "9304449",
+        "9304448",
+        "9304447",
+        "9304446",
+        "9304445",
+        "9303925",
+        "9303924",
+        "9303923",
+        "9303922",
+        "9303921",
+        "9303912",
+        "9294420",
+        "9294419",
+        "9294418",
+        "9294417",
+        "9294383",
+        "9294382",
+        "9294381",
+        "9294380",
+        "9294379",
+        "9294378",
+        "9294377",
+        "9294376",
+        "9294375",
+        "9294374",
+        "9294373",
+        "9294372",
+        "9294371",
+        "9294370",
+        "9294369",
+        "9294368",
+        "9294367",
+        "9294366",
+        "9294365",
+        "9294364",
+        "9294363",
+        "9294362",
+        "9294361",
+        "9294360",
+        "9294359",
+        "9294358",
+        "9294357",
+        "9294356",
+        "9294355",
+        "9294354",
+        "9294353",
+        "9294352",
+        "9294351",
+        "9294350",
+        "9294349",
+        "9294348",
+        "9294347",
+        "9294346",
+        "9294345",
+        "9294344",
+        "9294343",
+        "9294342",
+        "9294341",
+        "9294340",
+        "9294339",
+        "9294338",
+        "9294337",
+        "9294336",
+        "9294335",
+        "9294334",
+        "9294333",
+        "9294332",
+        "9294331",
+        "9294330",
+        "9294329",
+        "9294328",
+        "9294327",
+        "9294326",
+        "9291444",
+        "9291443",
+        "9291442",
+        "9291441",
+        "9291440",
+        "9291439",
+        "9291438",
+        "9291437",
+        "9291436",
+        "9291435",
+        "9243400"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "scancel",
+        "--clusters=htc",
+        "9304444"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "scancel",
+        "--clusters=htc",
+        "9304444"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "artifacts_deleted": 0,
+  "new_scientific_jobs": 0,
+  "after": [
+    {
+      "job_id": "9177673",
+      "name": "pbd056_textelf",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainDiffusion/ELF"
+    },
+    {
+      "job_id": "9177580_[0-2]",
+      "name": "pbd055_eval",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainDiffusion/ELF"
+    },
+    {
+      "job_id": "9177581",
+      "name": "pbd055_report",
+      "state": "PENDING",
+      "workdir": "/data/engs-pnpl/glandau/BrainDiffusion/ELF"
+    }
+  ],
+  "remaining_scoped_jobs": [],
+  "status": "STOPPED_BY_USER",
+  "checkpoint_inventory": [
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-192/resume.pt",
+      "bytes": 1303956747,
+      "mtime_ns": 1794091990568944263
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-192/result.json",
+      "bytes": 720421,
+      "mtime_ns": 1794092569687469423
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-204/resume.pt",
+      "bytes": 1290238929,
+      "mtime_ns": 1794020344912688847
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-204/result.json",
+      "bytes": 721898,
+      "mtime_ns": 1794020942958733400
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-205/resume.pt",
+      "bytes": 1290330961,
+      "mtime_ns": 1794047179303671372
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-205/result.json",
+      "bytes": 1026069,
+      "mtime_ns": 1794047770052608225
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-212/resume.pt",
+      "bytes": 1325825155,
+      "mtime_ns": 1794299851491502795
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-220/resume.pt",
+      "bytes": 1325790787,
+      "mtime_ns": 1794294373612722634
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-226/resume.pt",
+      "bytes": 1290468945,
+      "mtime_ns": 1794093456836167529
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-226/result.json",
+      "bytes": 1361806,
+      "mtime_ns": 1794094078911694474
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-233/resume.pt",
+      "bytes": 1346476015,
+      "mtime_ns": 1794258542888354692
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-237/resume.pt",
+      "bytes": 1346550319,
+      "mtime_ns": 1794271052934283835
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-237/result.json",
+      "bytes": 716334,
+      "mtime_ns": 1794272271611493607
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-241/resume.pt",
+      "bytes": 1473971119,
+      "mtime_ns": 1794278648686000860
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-241/result.json",
+      "bytes": 709702,
+      "mtime_ns": 1794279458320941121
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-248/resume.pt",
+      "bytes": 1016072830,
+      "mtime_ns": 1794288542713392110
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-248/last.pt",
+      "bytes": 338746962,
+      "mtime_ns": 1794288556860725295
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-248/result.json",
+      "bytes": 974,
+      "mtime_ns": 1794288556901746290
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-249/resume.pt",
+      "bytes": 1016072574,
+      "mtime_ns": 1794299926583614134
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-257/resume.pt",
+      "bytes": 1473971119,
+      "mtime_ns": 1794278648686000860
+    },
+    {
+      "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-258/resume.pt",
+      "bytes": 1346550319,
+      "mtime_ns": 1794271052934283835
+    }
+  ]
+}

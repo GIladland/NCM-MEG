@@ -1,0 +1,130 @@
+{
+  "common94_methods": [
+    "bilateral5s",
+    "content_only",
+    "direct",
+    "indicator_moth",
+    "legacy56",
+    "plain_moth",
+    "prefix10",
+    "temporal_cross_attention",
+    "temporal_margin",
+    "temporal_soft_prefix"
+  ],
+  "direct71_overlap": {
+    "bilateral5s": {
+      "clean_hit_at_least2_epochs": 0,
+      "clean_hit_at_least2_row_ids": [],
+      "ever_hit": 1,
+      "hit_at_least2_epochs": 1,
+      "hit_at_least2_row_ids": [
+        8
+      ],
+      "rows": 71,
+      "still_persistent_mode": 71
+    },
+    "content_only": {
+      "clean_hit_at_least2_epochs": 0,
+      "clean_hit_at_least2_row_ids": [],
+      "ever_hit": 0,
+      "hit_at_least2_epochs": 0,
+      "hit_at_least2_row_ids": [],
+      "rows": 71,
+      "still_persistent_mode": 61
+    },
+    "direct": {
+      "clean_hit_at_least2_epochs": 0,
+      "clean_hit_at_least2_row_ids": [],
+      "ever_hit": 0,
+      "hit_at_least2_epochs": 0,
+      "hit_at_least2_row_ids": [],
+      "rows": 71,
+      "still_persistent_mode": 71
+    },
+    "indicator_moth": {
+      "clean_hit_at_least2_epochs": 0,
+      "clean_hit_at_least2_row_ids": [],
+      "ever_hit": 0,
+      "hit_at_least2_epochs": 0,
+      "hit_at_least2_row_ids": [],
+      "rows": 71,
+      "still_persistent_mode": 70
+    },
+    "plain_moth": {
+      "clean_hit_at_least2_epochs": 0,
+      "clean_hit_at_least2_row_ids": [],
+      "ever_hit": 0,
+      "hit_at_least2_epochs": 0,
+      "hit_at_least2_row_ids": [],
+      "rows": 71,
+      "still_persistent_mode": 68
+    },
+    "prefix10": {
+      "clean_hit_at_least2_epochs": 0,
+      "clean_hit_at_least2_row_ids": [],
+      "ever_hit": 1,
+      "hit_at_least2_epochs": 1,
+      "hit_at_least2_row_ids": [
+        8
+      ],
+      "rows": 71,
+      "still_persistent_mode": 71
+    },
+    "temporal_cross_attention": {
+      "clean_hit_at_least2_epochs": 1,
+      "clean_hit_at_least2_row_ids": [
+        49
+      ],
+      "ever_hit": 3,
+      "hit_at_least2_epochs": 1,
+      "hit_at_least2_row_ids": [
+        49
+      ],
+      "rows": 71,
+      "still_persistent_mode": 42
+    },
+    "temporal_margin": {
+      "clean_hit_at_least2_epochs": 0,
+      "clean_hit_at_least2_row_ids": [],
+      "ever_hit": 0,
+      "hit_at_least2_epochs": 0,
+      "hit_at_least2_row_ids": [],
+      "rows": 71,
+      "still_persistent_mode": 20
+    },
+    "temporal_soft_prefix": {
+      "clean_hit_at_least2_epochs": 0,
+      "clean_hit_at_least2_row_ids": [],
+      "ever_hit": 0,
+      "hit_at_least2_epochs": 0,
+      "hit_at_least2_row_ids": [],
+      "rows": 71,
+      "still_persistent_mode": 38
+    }
+  },
+  "execution": "local CPU scorer-only",
+  "experiment_id": "NCM-140",
+  "final_test_opened": false,
+  "focused_tests_passed": 9,
+  "frozen_at_utc": "2026-11-02T07:18:14.683760+00:00",
+  "inventory_sha256": "35bb4e695530d5227a1eea04b2502f14635fd06b8a011a1e3d2586fc98f24406",
+  "manifest_sha256": "905b5544efbad8f34ff656695e0a2310f90018762e650440e1161c004f641301",
+  "new_generations": 0,
+  "new_wandb_entries": 0,
+  "operational_export_repair": "serialization_recovery.json",
+  "optimizer_updates": 0,
+  "primary400_methods": [
+    "bilateral5s",
+    "content_only",
+    "direct",
+    "indicator_moth",
+    "plain_moth",
+    "prefix10",
+    "temporal_cross_attention",
+    "temporal_margin",
+    "temporal_soft_prefix"
+  ],
+  "result_sha256": "5e43fb655432c94b4c5932cfeaba69b4f6020a3a0d162d903055f367cb66236b",
+  "source_or_scientific_recipe_modified": false,
+  "status": "COMPLETED_HISTORICAL_DIAGNOSTIC"
+}

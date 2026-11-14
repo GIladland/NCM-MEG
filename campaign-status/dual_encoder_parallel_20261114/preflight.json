@@ -1,0 +1,16 @@
+{
+  "at_utc": "2026-11-14T09:37:55.889685+00:00",
+  "command": [
+    "/data/engs-pnpl/glandau/conda/envs/meg2sem/bin/python",
+    "-m",
+    "unittest",
+    "tests.test_dual_encoder",
+    "tests.test_loss_dynamics_v2",
+    "tests.test_contrastive_only"
+  ],
+  "new_generations": 0,
+  "scientific_optimizer_updates": 0,
+  "status": "PASSED",
+  "stderr": ".............\n----------------------------------------------------------------------\nRan 13 tests in 59.544s\n\nOK\n",
+  "stdout": ""
+}

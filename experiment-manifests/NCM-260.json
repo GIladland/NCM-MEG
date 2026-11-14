@@ -1,0 +1,234 @@
+{
+  "schema": "brainncm_experiment_v1",
+  "experiment_id": "NCM-260",
+  "status": "REGISTERED",
+  "registered_at_utc": "2026-11-10 00:03:01 UTC",
+  "authorization": "User requests per-refinement-level matched versus shuffled MEG loss diagnostics for varsity lineages and a held-validation epoch criterion for tomorrow.",
+  "stage": "posthoc_frozen_teacher_forced_loss_diagnostic",
+  "principal_change": "Hold the same target teacher codes fixed while changing only MEG conditioning; measure all nine code-level NLLs on historical400.",
+  "models": {
+    "NCM206_exact_parent60000": {
+      "name": "NCM206_exact_parent60000",
+      "ready": true,
+      "parent_id": 204,
+      "update": 60000,
+      "epoch_cursor": 43,
+      "cursor": {
+        "manifest_sha256": "31804f0b2c7f106d3d7dfd67aaf106e4751ddb751eba6822967e6fa3d5543752",
+        "update": 60000,
+        "epoch": 43,
+        "cursor": 4560
+      },
+      "exact_varsity_point": true,
+      "manifest": "/data/engs-pnpl/glandau/BrainNCM/experiment-manifests/NCM-204.json",
+      "manifest_sha256": "31804f0b2c7f106d3d7dfd67aaf106e4751ddb751eba6822967e6fa3d5543752",
+      "checkpoint": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-204/resume.pt",
+      "checkpoint_sha256": "349276080be6640cb761746a41ee836b5c7bec46a2e820bd1fd23267477c5a72",
+      "native_panel": "artifacts/NCM-204/held_full_400.json",
+      "native_panel_sha256": "1d5ae03d7cc3a255b4d6ed3e02ff8d0a3a1cfb126779576d230aba15a132d301",
+      "lineage_audit": {
+        "status": "PASSED",
+        "experiment_id": "NCM-204",
+        "manifest_sha256": "31804f0b2c7f106d3d7dfd67aaf106e4751ddb751eba6822967e6fa3d5543752",
+        "train_rows": 11315,
+        "development_rows": 400,
+        "normalization_training_recordings": 105,
+        "row_group_and_canonical_recording_overlap": 0,
+        "foreign_fitted_initializers": [],
+        "public_pretraining_text_exposure": "UNKNOWN",
+        "final_test_opened": false,
+        "distinct_training_raw_paths": 105,
+        "distinct_development_raw_paths": 3
+      }
+    },
+    "NCM192_retained60000": {
+      "name": "NCM192_retained60000",
+      "ready": true,
+      "parent_id": 192,
+      "update": 60000,
+      "epoch_cursor": 43,
+      "cursor": {
+        "manifest_sha256": "279d93894b458708aa4387eccdf9ba52f7db568310e980469119cce7b21fe4ff",
+        "update": 60000,
+        "epoch": 43,
+        "cursor": 4560
+      },
+      "exact_varsity_point": false,
+      "manifest": "/data/engs-pnpl/glandau/BrainNCM/experiment-manifests/NCM-192.json",
+      "manifest_sha256": "279d93894b458708aa4387eccdf9ba52f7db568310e980469119cce7b21fe4ff",
+      "checkpoint": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-192/resume.pt",
+      "checkpoint_sha256": "34840c04bf752faaea77b00c561c61537980befdad1efcd7b302ef93eeb31cbd",
+      "native_panel": "artifacts/NCM-192/held_full_400.json",
+      "native_panel_sha256": "8c17d3ba8f5b40ec8c7ad75565d832ef7e1f938504074a9feec1f017b39f5027",
+      "lineage_audit": {
+        "status": "PASSED",
+        "experiment_id": "NCM-192",
+        "manifest_sha256": "279d93894b458708aa4387eccdf9ba52f7db568310e980469119cce7b21fe4ff",
+        "train_rows": 11315,
+        "development_rows": 400,
+        "normalization_training_recordings": 105,
+        "row_group_and_canonical_recording_overlap": 0,
+        "foreign_fitted_initializers": [],
+        "public_pretraining_text_exposure": "UNKNOWN",
+        "final_test_opened": false,
+        "distinct_training_raw_paths": 105,
+        "distinct_development_raw_paths": 3
+      }
+    },
+    "NCM205_retained_epoch60": {
+      "name": "NCM205_retained_epoch60",
+      "ready": true,
+      "parent_id": 205,
+      "update": 84900,
+      "epoch_cursor": 60,
+      "cursor": {
+        "manifest_sha256": "bda380cc12cb814591e4cb6539e7c46234a7377b42048c30bf73928568080f87",
+        "update": 84900,
+        "epoch": 60,
+        "cursor": 0
+      },
+      "exact_varsity_point": false,
+      "manifest": "/data/engs-pnpl/glandau/BrainNCM/experiment-manifests/NCM-205.json",
+      "manifest_sha256": "bda380cc12cb814591e4cb6539e7c46234a7377b42048c30bf73928568080f87",
+      "checkpoint": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-205/resume.pt",
+      "checkpoint_sha256": "5c6196889d2bbbc54510ef8712f2bface0d46c749bb0ac09c0e63a58783af734",
+      "native_panel": "artifacts/NCM-205/held_full_400.json",
+      "native_panel_sha256": "064a7cbd5c4418339d880124b75b227c2ae9df733e22303539ec638f1a56820f",
+      "lineage_audit": {
+        "status": "PASSED",
+        "experiment_id": "NCM-204",
+        "manifest_sha256": "31804f0b2c7f106d3d7dfd67aaf106e4751ddb751eba6822967e6fa3d5543752",
+        "train_rows": 11315,
+        "development_rows": 400,
+        "normalization_training_recordings": 105,
+        "row_group_and_canonical_recording_overlap": 0,
+        "foreign_fitted_initializers": [],
+        "public_pretraining_text_exposure": "UNKNOWN",
+        "final_test_opened": false,
+        "distinct_training_raw_paths": 105,
+        "distinct_development_raw_paths": 3
+      }
+    },
+    "ordered768_retained60000": {
+      "name": "ordered768_retained60000",
+      "ready": false,
+      "required_update": 60000,
+      "observed_cursor": {
+        "manifest_sha256": "113916e537ecaaf1754dc0d5b53b5dc874196e0001d2705ad29d3b83216a82eb",
+        "update": 58500,
+        "epoch": 42,
+        "cursor": 3880
+      },
+      "lineage_audit": {
+        "status": "PASSED",
+        "experiment_id": "NCM-237",
+        "manifest_sha256": "113916e537ecaaf1754dc0d5b53b5dc874196e0001d2705ad29d3b83216a82eb",
+        "train_rows": 11315,
+        "development_rows": 400,
+        "normalization_training_recordings": 105,
+        "row_group_and_canonical_recording_overlap": 0,
+        "foreign_fitted_initializers": [],
+        "public_pretraining_text_exposure": "UNKNOWN",
+        "final_test_opened": false,
+        "distinct_training_raw_paths": 105,
+        "distinct_development_raw_paths": 3,
+        "architecture": {
+          "mode": "ordered",
+          "side_width": 768
+        },
+        "cached_MEG_derivatives_loaded": [],
+        "fresh_semantic_branch": true,
+        "both_generation_branches_MEG_only": true
+      }
+    }
+  },
+  "unavailable_exact_varsity_weights": [
+    "NCM-192 epoch23/update32545",
+    "NCM-205 epoch43/update60845",
+    "NCM-237 ordered768 epoch16/update22640"
+  ],
+  "checkpoint_policy": "NCM206 uses exact immutable204/update60000 weights. Retained192/update60000 and205/epoch60/update84900 are explicitly later-lineage diagnostics. Ordered768 is frozen prospectively at its existing registered60000 endpoint, with exact bytes and panel sealed on worker before scoring. Never substitute a live later checkpoint.",
+  "data": {
+    "rows": 400,
+    "population": "historical development400, already exposed",
+    "groups": {
+      "0:6:Sherlock8:1": 306,
+      "0:11:Sherlock1:2": 55,
+      "0:12:Sherlock1:2": 39
+    },
+    "protected_or_final_test_access": false
+  },
+  "source_sha256": {
+    "scripts/diagnose_varsity_level_loss.py": "850a8343cdae78205936764f99fb601b03894df54626884270835fc9f3ce31d3",
+    "submit-jobs/varsity_level_loss.sbatch": "695cbcb9825b4fcdc318e23a999a0d1c9af8d7c3e26dc7ccd98ae119e66f48d5",
+    "tests/test_varsity_level_loss.py": "71c7f85bb2573540a5284eb4a8ff3c53d02b5fb6ea0c71e118b34422442395d9",
+    "brainncm/soft_prefix.py": "bf1dfb65c73a53adce02c11922ab59882a2107356c74aa3245cf9aa4b858ab6b",
+    "brainncm/ordered_prefix.py": "1b116ea819ca523bd757dfc0d4f99006fe5c99f5402350c657b185273cfccce9",
+    "scripts/train_capacity.py": "e5819b6b465a8acc63bbd8d1b279dcbd2507be6484600c88ff32c390ab83bdfb",
+    "scripts/train_validation_pilot.py": "83076c9dc6d539924141e09022e060f392cc480f2475bdc8f220bd5ef5c7150b",
+    "scripts/clean_contender_support.py": "868ff133a2a098bdfcd316ae9840602977dab31dd6f766cd56a34b094d3fdfbf",
+    "scripts/validate_no_meg_leak.py": "5940eecb3aeea797e48e72ccc2e4c5efc1067f4777dbc8214442fa82d8e8c554",
+    "scripts/validate_ordered_prefix.py": "6bb7712e01989a84573049b6f257935caae142ba0132df79219feb8747abab6d",
+    "scripts/clean_direct_extension_support.py": "f2b8a75d55d1a3ee01040c7f3f4a0320d8ce871b31bea9bb47b066aeeb90a1b8",
+    "scripts/supervise_registered_overnight.py": "5531596e38c1c72be2b9e3f4498a67095ac565262ae3a509cb6b6904fd8aad03",
+    "vendor/ncm/models/next_concept.py": "4a1c483ca3b3522adb5ee754db4917c96ce08a82e992679ad7ed79e8f8c8da9b",
+    "vendor/ncm/models/common.py": "41b7c2c653d7ba312d583caca878ea3708d83da1a770b0b39651dbfd19754b73",
+    "artifacts/NCM-172/result.json": "2fea8d6b1a1cd5517d2ce811d9b1830a62025ad5afecf9c048a7aafd5f290dab"
+  },
+  "controls": [
+    "matched",
+    "shuffled",
+    "circular",
+    "duration_matched",
+    "absent"
+  ],
+  "control_policy": "Use exact registered row maps from each native checkpoint panel; frozen NCM172 duration map. Same target labels/teacher inputs for every condition; no generation. Training-mean-prefix NLL outside this bounded contrast; retain all original generation controls including mean and frequency prior in report.",
+  "metric": {
+    "name": "teacher_forced_code_NLL",
+    "levels": [
+      4,
+      6,
+      10,
+      14,
+      20,
+      26,
+      32,
+      40,
+      48
+    ],
+    "primary_contrast": "shuffled_NLL-minus-matched_NLL per level: positive means correct MEG alignment helps given identical earlier teacher codes",
+    "aggregation": "Per-row per-level position mean then row macro mean; all400 and each recording; additionally position-weighted and equal-level total means.",
+    "scorer_only_teacher_labels": true
+  },
+  "trainable_parameter_groups": [],
+  "optimizer_updates": 0,
+  "new_generations": 0,
+  "replay_gate": {
+    "training_rows": 32,
+    "predictions_and_level_losses_reload_identical": true,
+    "archived_matched_NLL_absolute_tolerance": 0.0001,
+    "all_200_code_labels": true,
+    "checkpoint_sha256_unchanged": true
+  },
+  "completion_gate": "All400/all5 prespecified MEG routes/all9 levels; finite row scores; original row/group identity and within-recording derangements; training-only32 reload replay; archived total matched-NLL replay within1e-4; immutable parent checks before/after. Report missing exact epochs honestly.",
+  "scientific_primary": "Generated strict content F1 relative to strongest registered control remains primary; this diagnostic cannot promote a checkpoint or replace generation.",
+  "limitations": [
+    "Later-level effects are conditional on correct teacher-provided earlier codes, not free-generation attribution.",
+    "No old per-level trajectory can be recovered from aggregate losses without retained weights.",
+    "Direct206/205 inherit explicit capacity32-incomplete early-transition status; no new gate waiver."
+  ],
+  "resources": {
+    "cpus_per_job": 8,
+    "memory_GiB": 24,
+    "gpus": 0,
+    "walltime_hours": 2,
+    "qos": "standard",
+    "maximum_cpu_jobs": 4
+  },
+  "wandb": {
+    "entry_role": "disabled_frozen_loss_diagnostic_no_new_training_run"
+  },
+  "artifact_root": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-260",
+  "final_test_opened": false,
+  "public_pretraining_text_exposure": "UNKNOWN"
+}

@@ -1,0 +1,25 @@
+{
+  "status": "REGISTERED_BEFORE_CPU_RELAY_SUBMISSION",
+  "registered_at_utc": "2026-11-09T22:04:50Z",
+  "authorization": "2026-11-09: user asks to get Sherlock hybrid ordered768 to epoch60.",
+  "operation": "Submit CPU-only afterany relays that cancel an infrastructure retry only when its primary is COMPLETED/0:0 and its exact registered segment marker is present; otherwise preserve the retry unchanged.",
+  "source_sha256": {
+    "scripts/skip_completed_segment_retry.py": "5f624dbd615117edf0c72acf767d3e3b26dc25c86198639c4bed9febad04a0ce",
+    "scripts/submit_ordered768_retry_relays.py": "98306ea6dc17c5783af6c48ab8861583d270bbc6b0038be37d5f1de9289a54f2",
+    "submit-jobs/ordered768_retry_relay.sbatch": "39dad949acf0deaed31f6a773c24ff91e524fe3bb8268d3e03e10c80b10dd319"
+  },
+  "relays": [
+    {"experiment": "NCM-237", "endpoint": 55000, "primary": 9303860, "primary_name": "NCM237_hybrid_55000_a1", "retry": 9303861, "retry_name": "NCM237_hybrid_55000_a2", "manifest_sha256": "113916e537ecaaf1754dc0d5b53b5dc874196e0001d2705ad29d3b83216a82eb"},
+    {"experiment": "NCM-237", "endpoint": 60000, "primary": 9303862, "primary_name": "NCM237_hybrid_60000_a1", "retry": 9303863, "retry_name": "NCM237_hybrid_60000_a2", "manifest_sha256": "113916e537ecaaf1754dc0d5b53b5dc874196e0001d2705ad29d3b83216a82eb"},
+    {"experiment": "NCM-258", "endpoint": 65000, "primary": 9313073, "primary_name": "NCM258_ordered768_65000_a1", "retry": 9313074, "retry_name": "NCM258_ordered768_65000_a2", "manifest_sha256": "d9b6ad0e987b97472c03148bc3a4d3a8a79f63819ca3fd82ba0ce3b31e53e99e"},
+    {"experiment": "NCM-258", "endpoint": 70000, "primary": 9313075, "primary_name": "NCM258_ordered768_70000_a1", "retry": 9313076, "retry_name": "NCM258_ordered768_70000_a2", "manifest_sha256": "d9b6ad0e987b97472c03148bc3a4d3a8a79f63819ca3fd82ba0ce3b31e53e99e"},
+    {"experiment": "NCM-258", "endpoint": 75000, "primary": 9313077, "primary_name": "NCM258_ordered768_75000_a1", "retry": 9313078, "retry_name": "NCM258_ordered768_75000_a2", "manifest_sha256": "d9b6ad0e987b97472c03148bc3a4d3a8a79f63819ca3fd82ba0ce3b31e53e99e"},
+    {"experiment": "NCM-258", "endpoint": 80000, "primary": 9313079, "primary_name": "NCM258_ordered768_80000_a1", "retry": 9313080, "retry_name": "NCM258_ordered768_80000_a2", "manifest_sha256": "d9b6ad0e987b97472c03148bc3a4d3a8a79f63819ca3fd82ba0ce3b31e53e99e"},
+    {"experiment": "NCM-258", "endpoint": 84900, "primary": 9313081, "primary_name": "NCM258_ordered768_84900_a1", "retry": 9313082, "retry_name": "NCM258_ordered768_84900_a2", "manifest_sha256": "d9b6ad0e987b97472c03148bc3a4d3a8a79f63819ca3fd82ba0ce3b31e53e99e"}
+  ],
+  "target_complete_epochs": 60,
+  "target_update": 84900,
+  "gpu_jobs_added": 0,
+  "scientific_recipe_change": false,
+  "final_test_opened": false
+}

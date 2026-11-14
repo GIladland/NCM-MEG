@@ -1,6 +1,311 @@
 # BrainNCM experiment harness
 
+## 2026-11-14 contrastive-only minimum30 review
+
+The user requests at least30 full-training epochs for contrastive-only to assess
+saturation. NCM322 already has a fixed60-epoch/83220-update registration; preserve
+that budget and its exact segment/controller chain. Epoch30/update41610 is a
+minimum duration-review point, not a new early stop, gate waiver or extension.
+Retain the parallel dual arm's same60-epoch full budget after its independent
+capacity gates. Seed83 remains deferred. Record
+`experiment-plans/contrastive_minimum30_review_v1.json` as an operational review
+instruction without rewriting any scientific manifest or active source.
+
+At10:14GMT NCM322 model9361765 is RUNNING, with continuation controller9361766
+pending afterany. Its registered manifest and all110 bound scientific sources
+match. Training completed epoch10/update13870 with finite components; complete
+generated validation and loss diagnostics reach epoch9 while epoch10 evaluation
+is in progress. Loss-plateau flags do not stop training. Review both lexical
+uplifts, complete controls, sentence collapse/recovered vocabulary and objective/
+nine-level loss dynamics on complete comparable windows. See
+`campaign-status/contrastive_minimum30_20261114/verification.json`. No new model
+submission, source change, seed activation or protected-panel access occurs.
+
+## 2026-11-14 dual encoders authorized in parallel
+
+The user requests another concurrent experiment and explicitly selects dual
+encoders now in parallel with current ADA contrastive-only NCM-322. This
+supersedes only the previous after-current-arm sequencing. Preserve the old
+proposal and bind `experiment-plans/dual_encoder_parallel_v1.json` in new
+NCM335--338 stage manifests: smoke2, capacity4/5000, capacity32/10000 and fresh
+full60/83220, seed82. Seed83 remains deferred. The single principal change is
+independent semantic/temporal encoders with independent normalization buffers;
+semantic-only ADA contrastive2, cosine0, codeCE1, strict.2,16+8 prefix tokens,
+the same audited NCM261 split and native CFG0 primary decoding remain fixed.
+
+ARC CPU bootstrap9363926 completed0:0 after13 tests and the original complete
+lineage/recording/window/normalization/source guard. Preserve the earlier
+login-node import/dependency failure as preflight_attempt_01.json; no fitting
+occurred in that attempt. Smoke9363973 and controller9363974 are submitted,
+initially pending scheduler priority. Worker startup repeats provenance and
+training-only ADA/CE gradient-route checks before updates; all fitted gates
+and exact reload/resume requirements remain. No full run begins before its
+independent capacity gates pass. Bind loss_dynamics_v2 on every new stage.
+
+At09:48GMT smoke9363973 is RUNNING on htc-g076/NVIDIA L40S with both optimizer
+updates recorded, finite components and positive gradients in all five groups.
+The actual worker training-only route audit PASSED: ADA gradient norm2.3161
+in the semantic encoder and exactly0 in temporal; CE gradient norms6.7862 and
+2.1808 respectively. Independent weights/buffers and unchanged audit state
+were verified. End-of-stage free-generation/reload gate replay is still in
+progress. Keep `campaign-status/dual_encoder_parallel_20261114/execution.json`.
+
+The separate dispatcher uses the existing global lock, at most4 project GPU
+requests, at most3 NAD requests and one dual-encoder request; keep standardQoS
+and existing running jobs. Current stopped no-ADA, deferred CC10 and paused
+T5/O3072 stay as recorded. Sources, registration, preflight and lane receipts
+are in `campaign-status/dual_encoder_parallel_20261114/`. Added capacity/compute
+remain a causal caveat. Confirmation345 and final panels stay closed.
+
+The requested raw lexical tradeoff analysis uses181 saved native seed82
+validation278 checkpoints across8 arms at a frozen14November09:27GMT cutoff,
+with cohort identity verified. It finds no constant F1 sum/ratio: content and
+all-word correlation+.2366 (epoch10 onward+.2329),59 adjacent-epoch transitions
+improving both, and epoch10-onward sums.07462--.10731. These descriptive,
+correlated development observations do not change selection or scientific
+gates. Keep collapse/control endpoints alongside the raw-only scatter and
+preserve `campaign-status/lexical_tradeoff_20261114/`.
+
+## 2026-11-13 no-ADA COMBINED stopped; contrastive-only continues
+
+The user explicitly stops collapsed NCM-298/no-ADA COMBINED and requests
+continuing ADA contrastive-only. This supersedes the earlier epoch30 minimum
+for NCM-298. At22:04GMT model9357994 and controller9357995 are confirmed
+CANCELLED; preserve all artifacts, the resume and all17 completed validation
+epochs through update23579. Record USER_STOPPED_COLLAPSED_DEVELOPMENT_INCOMPLETE,
+not completion of the registered60-epoch budget. Under the dispatcher lock,
+mark the current job processed and clear its next request to prevent restart.
+
+Existing NCM-322/contrastive-only model9359258 remains RUNNING with its
+controller9359259 queued, ADA contrastive2/cosine0 and all scientific settings
+unchanged. No duplicate model is submitted. The epoch30-dependent CC10 arm
+remains registered but deferred because its prerequisite is unmet; cancel
+obsolete monitor9359525 and successor9359794 without waiving that gate.
+The dual-encoder follow-up stays planned after contrastive-only. Preserve the
+operation receipt at `campaign-status/noada_combined_stop_20261113/receipt.json`;
+confirmation345 and final data remain closed.
+
+## 2026-11-13 planned dual encoders after ADA contrastive-only
+
+The user requests recording the separate semantic/temporal encoder experiment
+as the next architecture follow-up after the current shared-encoder ADA
+contrastive-only arm (seed82 full NCM-322). The plan is
+`experiment-plans/dual_encoder_after_contrastive_v1.json`, status
+PLANNED_NOT_REGISTERED_NOT_LAUNCHED. Retain ADA contrastive2/cosine0, codeCE1,
+strict auxiliary.2 and the existing16 semantic plus8 temporal prefix tokens.
+Use two fresh encoders with independent parameters and normalization state:
+ADA contrastive gradients reach only the semantic encoder, while generation
+and the existing strict auxiliary can train both. Native CFG0 is primary.
+
+Compare the same validation278 rows and updates with the current shared arm,
+including both F1 uplifts, whole-sentence collapse and recovered vocabulary.
+Added capacity/compute must be reported; improvement alone cannot establish
+harmful ADA interference. Bind loss_dynamics_v2 and complete lineage/gradient/
+replay checks in new stage registrations before fitting. This records planning
+order only: no new IDs, implementation, launch, remote transfer, scheduler or
+current-budget change. Existing code-corruption authorization and seed83
+deferral remain; confirmation345 and final data stay closed.
+
+## 2026-11-12 frozen capability-matched T5 comparator
+
+Before the no-ADA full run produces validation results, freeze seed82 T5 native
+epoch34/update47158 as the provisional development comparator. NCM native must
+improve both absolute matched strict-content and all-word F1 and the
+matched-minus-shuffled/circular/duration-matched/absent uplifts for both metrics.
+Compare identical278 rows and definitions. Coarse12 remains a separately
+labelled additional-compute secondary profile, not the native-to-native primary.
+
+Exact T5 thresholds and panel/model hashes are registered in
+`experiment-plans/ncm_vs_t5_capability_matched_v1.json`. Preserve every absolute
+operand, both recording slices and existing collapse screen. Frequency prior is
+excluded as a privileged corpus-statistics reference. This is a seed82
+development criterion; it does not waive seed83 replication or authorize
+confirmation/final access.
+
+## 2026-11-12 capability-matched controls; frequency prior is reference only
+
+The user rejects frequency-prior performance as a decoder-success requirement.
+The frequency output is a fixed string built from an explicit training-corpus
+content-word frequency table and median content-length budget. Although it does
+not use validation targets, this is privileged corpus vocabulary/statistics not
+available as an inference input to the MEG-conditioned generator. It is not an
+input-assignment or null MEG control and there is no expectation that a decoder
+must beat it.
+
+Retain its absolute score in complete reports, labelled
+`PRIVILEGED_TRAINING_CORPUS_STATISTICS_LEXICAL_REFERENCE`, but exclude it from
+epoch choice, primary conditioning margin and decoder-success interpretation.
+Use matched minus the strongest of shuffled, circular, duration-matched, absent
+and mean-prediction controls. Lead with matched/shuffled absolute content and
+all-word F1 plus uplift and collapse as before. Preserve the original v1 plan
+and frequency-inclusive calculation only as a legacy audit statistic; never
+silently rewrite saved results. The user-directed v2 policy is
+`experiment-plans/capability_matched_epoch_selection_v2.json`. No training,
+artifact control, replication requirement or protected-data boundary changes.
+
+## 2026-11-12 no-ADA signal deadline and guided DIRECT deferral
+
+The user requires no-ADA information by13 November and asks that these jobs be
+expedited. Capacity stages intentionally create no W&B run; a full-run entry
+appears only when its worker starts. At14:31GMT, POOLED capacity32 NCM305 is
+running at update8623/10000, while COMBINED full NCM298 is the highest-priority
+pending GPU request and TEMPORAL capacity32 NCM313 is next.
+
+The v3 dispatcher automatically submitted an unstarted guided DIRECT
+continuation after O768 completed its45000 segment. Defer only zero-runtime job
+9347320/controller9347321, preserve exact NCM281/end45000/attempt1 and committed
+update40000, and consume no retry. No running job is cancelled. This leaves only
+the three fully no-ADA jobs competing for the available GPUs. Preserve receipt
+`campaign-status/noada_priority_20261112/direct_deferral_for_noada_signal.json`.
+
+## 2026-11-12 expedite all three fully no-ADA seed82 arms
+
+The user requests immediate priority for fully no-ADA development. Preserve the
+unstarted O3072 seed82 end45000/attempt1 request and defer its zero-runtime job
+9345844 without consuming a retry or recording a scientific failure. Keep T5
+paused and seed83 disabled. Operational policy
+`noada_priority_execution_v3.json` retains the four-GPU global cap and permits
+three fully no-ADA jobs: COMBINED full NCM298/9346493, POOLED capacity32
+NCM305/9345580, and TEMPORAL capacity32 NCM313/9346863. Contrastive-only is not
+fully no-ADA and remains ready rather than taking one of these three slots.
+
+All9 routing tests passed before adoption. No registered scientific source,
+stage order, capacity gate, full60 budget, control, metric, initialization or
+data boundary changed. Confirmation and final panels remain closed. Preserve
+the adoption receipt under `campaign-status/noada_priority_20261112/`.
+
+## 2026-11-12 user-directed T5 pause and reduced-ADA priority
+
+The user pauses seed82 T5 development after matched validation token CE reached
+its minimum at epoch17 and remained flat/slightly worse through epoch35, while
+the registered NCM ablations still lack full-corpus validation evidence. Stop
+only active T5 job9345531. Preserve NCM289's last committed update45000 and the
+exact end50000/attempt1 request as resumable; record partial telemetry through
+epoch35/update48545 without treating it as a committed segment, scientific
+failure or consumed retry. Do not start seed83.
+
+Operational policy `ada_priority_execution_v2.json` excludes the paused T5
+lane, retains the global four-GPU cap, and permits at most two registered
+reduced-ADA jobs. The first freed slot goes to NCM298 no-ADA COMBINED seed82
+full60, freshly initialized after its independently completed capacity32 gate;
+NCM305 pooled no-ADA capacity32 continues. No scientific manifest, trainer,
+gate, budget, control, metric or data boundary changes. Confirmation345 and
+all final panels remain closed.
+
+The initial operational wrapper paused T5 and replaced callbacks but stopped
+before any new model submission with a missing namespace binding. Preserve v1
+and the failure receipt. Register v2 before submission, rerun all seven routing
+tests, and verify the corrected dispatcher. Job9346493 is the resulting NCM298
+full update5000 request; the immutable correction/adoption receipts are under
+`campaign-status/ada_priority_20261112/`.
+
+## 2026-11-12 user-directed seed82 development focus; replication deferred
+
+The user says not to run second-seed/full replication yet because NCM must
+first improve against T5. This supersedes automatic seed83 progression in
+the existing PNT/no-ADA/contrastive-only execution policies. Preserve all
+scientific registrations and results; mark seed83 deferred, never completed,
+failed or cancelled scientific evidence. Verification found no queued/running
+seed83 job and no fitted artifact in any registered seed83 stage.
+
+`experiment-manifests/seed82_focus_execution_v1.json` registers an operational
+seed82-only dispatcher. Continue exact seed82 stages, gates, retries, controls
+and60-epoch budgets. At a terminal seed82 endpoint/failure, stop that arm's
+automatic progression instead of starting seed83. An independent submission
+guard rejects any model manifest with a non82 seed. Five routing regression
+tests passed; only pending zero-runtime CPU callbacks were replaced, with
+original details preserved. No model job was stopped or scientific source
+modified. Keep four total GPUs/one ablation GPU, both-layer source/manifest
+guards, and the same audited data boundaries.
+
+Replica training may resume only after explicit user direction. Missing seed83
+does not waive the registered replication, epoch-lock or final-test criteria;
+continue development-only seed82 reporting and keep confirmation/final panels
+closed. Priority remains comparing NCM with T5, fully no-ADA O768/pooled/temporal,
+and ADA contrastive-only O768; cosine-only remains deferred.
+
+## 2026-11-11 explicit ADA contrastive-only priority
+
+The user's clarification selects ADA contrastive only with cosine off,
+alongside the fully no-ADA study; cosine-only is deferred. Register NCM319–326
+before fitting: exact current ordered768 combined architecture and all fixed
+PNT data/control/gate/optimizer/budget rules, with only cosine3 removed.
+Retain ADA contrastive2, NCM codeCE1 and strict-content auxiliary.2. This is a
+separate ADA-guided arm, not a no-ADA or NCM-likelihood-margin experiment.
+All operative MEG encoder/bridge/NCM parameters remain end-to-end trainable;
+released VQ/codebooks remain frozen. Independently restart every smoke/capacity
+stage and full60 at seeds82/83. No fitted MEG ancestor, capacity warm-start,
+target-derived generation or confirmation access is permitted. Repeat the
+complete raw-recording/window/normalization/derivative/source audit on workers.
+
+The authorized priority operation defers only the unstarted pending T5 GPU
+job9342930, preserving its exact NCM289/end40000/attempt1 request and committed
+35000 parent. Its unused CPU callback9342947 is replaced by the global ready
+request; record administrative deferral, never scientific failure or retry.
+No running model is stopped. This yields a real queue slot for no-ADA combined
+smoke9343069, now running. Existing full budgets stay intact.
+
+The separately hash-bound `dispatch_ada_ablation_v2.py` wraps the unchanged
+registered dispatcher, adding only the new contrastive registration, trainer
+mapping and CPU callback version. Validate16 CPU tests and new lineage before
+adoption. Replace only identity-checked pending zero-runtime CPU callbacks;
+preserve originals and all receipts. At most4 total BrainNCM GPU jobs and1
+shared ablation GPU job; existing trials rotate remaining slots. Keep cosine-only
+out of immediate scheduling. Preserve all failed gates, independent seeds,
+60epochs83220updates, lexical/collapse/loss monitoring, validation-only selection
+and locked confirmation345/final data.
+
+## 2026-11-11 user-authorized complete ADA-loss ablation
+
+The user requests priority temporal/pooled/combined experiments removing ADA
+guidance entirely, alongside the current PrincipledNCM trials. Register
+NCM295–318 before fitting: three architecture arms, seeds82/83 and independently
+restarted smoke/capacity4/capacity32/full60 stages. COMBINED is current O768
+with both ADA losses removed; POOLED is current DIRECT with both removed.
+TEMPORAL keeps only the existing eight ordered true-length Conformer bins and
+768-hidden side bridge; this is a new route ablation, not the old32-token
+temporal resampler/cross-attention. Its unused pooled modules are frozen.
+
+Every operative encoder/bridge is fresh, only released XSum model initialization
+is permitted, target ADA arrays are absent from the data loader, and no cosine
+or contrastive ADA objective is evaluated. COMBINED retains the current.2
+strict-content auxiliary; POOLED and TEMPORAL have none. Pooled/combined latent
+width1536 is an unconstrained learned representation after ADA-loss removal,
+not a target ADA input. No fitted capacity or varsity ancestor initializes a
+full stage. Repeat complete lineage/raw-window/normalization audit on workers.
+
+Reuse NCM261 audited11092 training/278 validation rows,104 training recordings,
+fresh training-only normalization and canonical acquisition-order controls.
+Keep345 retrospective confirmation and every final panel closed. Preserve
+2/5000/10000 fitted-stage budgets, native/coarse12 gates, full60epochs83220
+updates,5000-update segments,60000 cosine horizon/.1 floor, exact resumes,
+all controls, complete lexical/collapse/vocabulary reporting and all9-level
+loss trajectories. Bind the existing two-seed validation278 epoch rule.
+
+`experiment-manifests/no_ada_execution_v1.json` additionally registers an
+operational-only global dispatcher: at most4 submitted BrainNCM GPU jobs,
+at most1 noADA job. The first available boundary slot goes to noADA; remaining
+slots rotate existing trials. Running workers finish their allocations; exact
+lineages, budgets and pinned scientific sources remain unchanged. Only
+zero-runtime, identity-checked CPU continuation jobs may be replaced after
+CPU/runtime/provenance preflight passes. Preserve old controller details and
+replacement receipts. Preserve failed gates/both seeds and the single bounded
+infrastructure retry; no new confirmation automation. The added work changes
+timing estimates and cannot guarantee Friday completion.
+
 Contract date: 2026-10-25. Status: defined; assets and runtime checks pending.
+
+## Mandatory complete-lineage leakage prevention, 2026-11-06
+
+Read and enforce `NO_MEG_LEAK_POLICY.md` before every experiment action. Its
+complete-ancestry, canonical-recording/window, cached-derivative, normalization,
+supervision/generation and protected-panel rules apply to every new launch and
+resume. A clean current split cannot sanitize an exposed encoder, bridge, NCM,
+VQ model or other fitted ancestor. Unknown local provenance fails closed.
+NCM-034 descendants are prohibited initializers for clean historical400 runs.
+Released XSum public-pretraining exposure remains explicitly UNKNOWN. Require
+hash-bound audit receipts before submission and at worker start; preserve
+immutable historical registrations and contamination labels.
 
 ## Objective and governing decisions
 
@@ -1841,3 +2146,3162 @@ but fewer hit rows and worse collapse. This is an explicit post-inspection
 development baseline, not a preregistered selection or scientific pass. The
 machine-readable publication receipt is
 `campaign-status/git_publication_20261029.json`.
+
+
+## 2026-10-30 unified W&B validation trajectories and lexical-count schema
+
+The user reports that incompatible historical W&B names make the active NCM
+trajectories difficult to compare and requests one content-match F1 name,
+repetition diagnostics, and the number of matched content words rather than
+only rows containing at least one hit. Register NCM-095 as visualization-only.
+It reads immutable saved generation artifacts and never trains, generates,
+selects, calibrates, changes a checkpoint, or opens prospective-test data.
+
+The exposed400-row development panel is deliberately named `validation400`,
+not holdout. The exact shared primary alias is
+`validation400/content_match_f1`, with epoch as the W&B step. Every series also
+publishes matched row count/rate, multiset-aware total overlap tokens, distinct
+overlap word types, target/generated content-token totals, micro token
+precision/recall, all six control F1 values and hit/token counts, strongest-
+control margin, WER, all-word F1, unique output count/fraction, effective modes,
+top1/top5/top10 concentration, adjacent-token repetition and empty-output rate.
+The exact94-row exposed subset uses the same names under `validation94/`.
+
+Five append-only comparison runs share W&B group
+`ncm095-unified-validation-trajectories`: deterministic corrected direct60k
+NCM-069; separately labeled invalid dropout-active NCM-055; temporal cross-
+attention NCM-064→075; temporal soft-prefix NCM-094; and pooled bilateral5s
+NCM-087→088. Never splice NCM-055 into the deterministic direct series.
+NCM-088 is dynamically admitted only after its registered manifest proves the
+frozen NCM-087 parent hash. The NCM-095 manifest SHA-256 is
+`5e7271e324f761465fe91b2c805c94bbcb6851c3ad9c16796bf3db6f994ae797`.
+
+Local metric-schema tests passed5/5. Remote syntax and complete artifact
+preflight validated direct archived epochs1–42, corrected direct epochs43–50,
+temporal cross-attention epochs1–30, temporal-prefix epochs1–10 and pooled5s
+epochs1–2. Standard-QoS job9209338 completed the initial publication. Standard-
+QoS refresh jobs9209342/9209344/9209347–9209357 are attached after every
+remaining temporal cross-attention and temporal-prefix segment. Standard-QoS
+job9209358 follows the NCM-088 registration controller and atomically attaches
+the same refresh launcher after every dynamically assigned pooled segment. The
+exact mapping and run URLs are preserved in
+`campaign-status/ncm095_unified_wandb/registration.json`.
+
+The like-for-like two-epoch comparison does not support an early bilateral5s
+benefit. Original pooled NCM-067 improved from matched strict F1 .005792 at
+epoch1 to .009999 at epoch2 with14/400 unique outputs at epoch2. Bilateral5s
+NCM-087 remained at .002538 for both epochs with one output for all400 rows;
+matched, circular, shuffled, absent and mean conditions were identical. This is
+an early optimization/collapse observation, not the fixed epoch50 conclusion.
+Longer context can dilute sentence-aligned MEG when pooled across irrelevant
+pre/post-sentence activity; the registered continuation remains unchanged so
+that the trajectory can show whether it escapes this state.
+
+
+## 2026-10-30 bounded twenty-epoch overnight experiments
+
+The user authorizes creative experiments now, each at least20 complete epochs,
+with limited compute and a focus on strict content F1, uniqueness and fewer
+duplicate outputs. The user suggests10-second prefix/suffix-only MEG. Register
+`overnight_content20_v1`, NCM-096–107, with the complete fixed protocol in
+`experiment-manifests/overnight_content20_v1.contract.md`.
+
+Three arms independently restart from the same sealed NCM-055 epoch14 model
+weights and fresh seed82 optimizer/conditioning modules. NCM-096–099 add a
+fixed.2-weight/.2-margin matched-versus-shifted MEG target-code likelihood
+loss to the temporal cross-attention recipe. NCM-100–103 use only10 seconds
+before the entire original MEG crop. NCM-104–107 use only10 seconds after
+that crop, an offline future-context diagnostic. Both exclude the original
+sentence crop and keep2500 padded samples at250Hz, original normalization,
+rows, split, architecture and losses. Audit recording boundaries; retain every
+row and right-pad any available clipped signal with its true-length mask;
+reject empty windows. Never read protected confirmation or final-test signals.
+
+Each arm repeats2-update smoke, independent4-row5000-update and32-row10000-
+update fitted gates at the original thresholds before full training. Full arms
+independently run20 epochs/28300 updates, segmented5/10/15/20 with complete
+state and runtime receipt checks. These are explicitly short-budget historical
+warm-start pilots, not formal Stage3. Capacity weights are never promoted.
+
+New resource use is capped at two simultaneous single-GPU jobs,24GB host RAM
+and four CPUs each, all standard QoS. The margin lane and prefix10 lane can
+start together; suffix10 follows the prefix lane. Total authorized updates,
+including all gates, are129906. No additional sweep, seed or extension is
+authorized. Queueing the full path is not a promise that every arm finishes
+overnight. Existing trajectories continue unchanged. The scheduler receipt
+will be preserved under `campaign-status/overnight_content20_v1/` before held
+jobs are released.
+
+The NCM-095 metric schema is now a standing requirement for future NCM runs:
+every completed validation epoch logs identical `validation400/*` and
+`validation94/*` keys with epoch axis directly in the source training run,
+including content F1, strongest-control margin, exact hit rows/rate, multiset
+overlap tokens, distinct overlap word types, micro token precision/recall,
+all controls, unique output count/fraction, effective modes, concentrations,
+adjacent repetition, WER and all-word F1. New full runs share W&B group
+`ncm095-unified-validation-trajectories`; fitted gates use a separate group.
+
+Both context audits passed before submission. Prefix10 has zero boundary-
+clipped rows; suffix10 has12 clipped rows, all retained under the prespecified
+available-samples/right-padding/mask policy. Complete source/data/lineage
+preflights for all12 stage manifests passed in the submission process before
+any GPU job was released. All21 standard-QoS jobs9209406–9209426 were then
+released. Margin jobs9209406–9209412 and prefix jobs9209413–9209419 form the
+two GPU lanes; suffix jobs9209420–9209426 follow prefix endpoint9209419.
+The exact manifest hashes, stage/epoch dependencies and release receipt are
+saved locally and remotely in `campaign-status/overnight_content20_v1/jobs.json`.
+At the first queue check the initial smoke jobs were pending; training has
+not been represented as started or its fitted gates as already passed.
+
+
+## 2026-10-30 overnight evidence and NCM-098 timeout recovery
+
+The first overnight status audit found NCM-075 generations through epoch40,
+NCM-094 through22 and NCM-088 pooled bilateral5s through9. Temporal mean strict
+content F1 declined .00962558→.00758274 between epochs21–30 and31–40 while
+mean unique-output fraction increased .424→.5055. This is descriptive evidence
+that improved diversity has not ensured improved literal content. The pooled
+bilateral5s arm still produced one matched sentence for all400 rows through9.
+All failed controls and exposed-development labels remain preserved.
+
+NCM-100/101/102 passed smoke/capacity4/capacity32 with identical checkpoint
+replay; NCM-103 entered full training, with no completed validation generation
+at this snapshot. NCM-104–107 remain dependent on the context lane endpoint.
+NCM-096/097 passed smoke and4-row capacity. NCM-098 job9209408 timed out after
+4h, with a complete atomic resume at update9750/10000, epoch cursor2438 and
+row cursor16. This is interrupted infrastructure, not a completed failed gate.
+Its immutable manifest and all scientific settings remain unchanged.
+
+Seal resume SHA256
+`2b3a975222946ee06b93c87de2f2bafc415801e1c4611d774917b1910020f7e7`,
+verify the scalar cursor through nonexecuting pickle-opcode inspection, and
+register one standard-QoS one-hour exact continuation as held job9210779.
+After recording that job, rebind existing NCM-099 first segment9209409 from the
+timed-out predecessor to `afterok:9210779`, then release the recovery. Original
+full20 jobs9209409–9209412 remain otherwise unchanged and require the original
+10000-update PASSED_FITTED gate. There is no new optimizer, initialization,
+source, loss, threshold, budget, W&B identity, test access or duplicate writer.
+The recovery receipt is
+`campaign-status/overnight_content20_v1/ncm098_timeout_recovery_20261030.json`.
+At verification job9210779 was pending on standard QoS; no gate-pass claim is
+made before its complete result exists.
+
+The subsequent operational audit confirmed update progress in NCM-075 job9205356,
+NCM-094 job9207275, NCM-088 job9209380 and NCM-103 job9209416. To reduce the
+interactive-only GPU bottleneck, extend existing recovery9210779 and the14
+pending overnight campaign jobs to `interactive,short`, preserving standard
+QoS and all dependency/resource/scientific settings. Both partitions permit the
+existing wall times. Register before mutation, verify preserved fields after
+each update, and retain the two dependency lanes and their two-GPU concurrency
+cap. No running allocation, scientific budget, source, threshold or test access
+changes; no duplicate job is submitted. Receipts:
+`campaign-status/overnight_content20_v1/ncm098_scheduler_eligibility_20261030.json`
+and `pending_scheduler_eligibility_20261030_verified.json` in the same directory.
+Recovery9210779 remained pending for a standard GPU at this audit.
+
+
+## 2026-10-30 Sherlock + clean MOTH dataset arm
+
+The user confirms that the experiment set should include one dataset-expansion
+run adding TheMoth. NCM-108–112 register the natural training-only union of all
+11,315 Sherlock rows and the leakage-audited2,652-row clean MOTH training pack.
+This is one principal change from the direct60k recipe. Keep the NCM-034 epoch20
+initialization, fresh seed82 conformer, optimizer, losses, controls, decoding and
+fixed60,000-update horizon unchanged. Do not warm-start from any completed direct
+or temporal checkpoint.
+
+NCM-108 audits shapes, train-only domain normalization, GPT-2 length coverage,
+recording identities, and exact/eight-gram overlap with Sherlock400. It reads no
+MOTH test signal. MOTH val110 is excluded from training, model selection and
+generation. NCM-109 repeats the two-update technical smoke; NCM-110 and NCM-111
+restart independently for the original4-row/5,000-update and32-row/10,000-update
+fitted gates. NCM-112 restarts independently only after both gates pass and runs
+the fixed60,000-update endpoint. Fitted weights are never promoted.
+
+Full evaluation remains the exposed Sherlock400 panel plus its exact94-row
+subset. Every complete epoch logs the NCM-095 `validation400/*` and
+`validation94/*` schema, including strict content F1 and strongest-control
+margin, overlap-token/type and hit-row counts, micro precision/recall, WER,
+unique fraction/effective modes/concentration, and adjacent repetition. The
+training-frequency and mean-prediction controls are recomputed from the expanded
+training corpus. Absolute matched content F1 and hit counts must be reported
+alongside margin so a changed lexical prior cannot manufacture a gain.
+
+The fixed endpoint is segmented every5,000 updates for infrastructure only. One
+standard-QoS GPU dependency lane begins after existing context endpoint
+job9209426; it cannot crowd the already queued prefix/suffix campaign. MOTH
+test26 and the prospective final test remain closed. All five manifest preflights
+passed remotely before queue submission.
+
+Submission released standard-QoS audit job9211131 and GPU jobs9211132–9211146.
+The audit completed successfully in1m56s:13,967 combined training rows, MOTH
+shape2652x306x2500, all2,652 MOTH sentences inside the48-token schedule, and
+zero exact or eight-gram MOTH-train overlap with Sherlock400. It confirms no
+MOTH validation rows were used and test26 remained unopened. Smoke job9211132
+now waits only for scheduler-pacing `afterany:9209426`; the satisfied NCM-108
+audit prerequisite has been removed by Slurm. Gates and all twelve5k full-run
+segments retain fail-closed `afterok` dependencies through job9211146.
+Receipts are under `campaign-status/raw_meg_sherlock_moth_60k_v1/`.
+
+
+## 2026-10-30 standing one-entry W&B trajectory contract
+
+The user requires a simple, principled W&B view for all future experiments:
+one entry per experimental arm, not a collection of smoke-test and scheduler-
+segment entries, with the same complete400-row trajectory metrics at every
+completed validation epoch. This is a reporting/observability rule and does not
+authorize a scientific launch, remote transfer, generation, or test access.
+
+Starting with NCM-113, audit, smoke,4-row gate,32-row gate, full training,
+exact-resume segments and operational retries for one arm must share one stable
+W&B project/group/run ID and explanatory run name. Gate stages write only
+compact `gate/*` completion summaries; their independent fitted trajectories
+must never be spliced into the full learning curve. Full training writes one
+row only after a complete validation epoch, indexed by `epoch`, and every
+scheduler segment resumes the same W&B identity. A second full-trajectory run
+for the same arm is rejected by preflight.
+
+The historical400 rows are development-exposed and must be labeled
+`validation400`, never holdout or test. The fixed simple scalar names are
+`f1_content`, `precision_content`, `recall_content`,
+`margin_vs_strongest_control`, `rows_hit`, `rows_hit_fraction`, `words_hit`,
+`different_words_hit`, `wer`, `f1_all_words`, and the collapse operands:
+unique count/fraction, effective modes, top-output/top10 concentration,
+adjacent-repetitive-row fraction and empty-output fraction. Every registered
+control also logs content F1, hit rows and overlap-token count under the same
+panel namespace. The exact94-row slice may be logged under `validation94` but
+cannot replace the400-row view.
+
+`brainncm/wandb_validation_contract.py` is the canonical implementation.
+`scripts/validate_wandb_contract.py` and the repository test suite reject
+partial400-row points, missing controls, gate trajectories in the shared view,
+inconsistent phase identities, multiple full entries for one arm, or any
+NCM-113+ manifest lacking the contract. Existing immutable NCM-001–112
+registrations and W&B history remain preserved rather than rewritten.
+
+
+## 2026-10-30 authorized Sherlock/MOTH indicator experiment and interleaved recovery
+
+The user explicitly requests the indicator experiment, retains natural mixing
+and rejects50/50 sampling. Similarity-weighted MOTH selection is an idea for a
+separate future experiment; no weighting or selection is added here.
+The complete paired registration is
+`experiment-manifests/sherlock_moth_indicator_v1.contract.md`.
+
+The original interleaved GPU chain NCM-109–112 has no artifact roots or completed
+updates and all15 jobs9211132–9211146 remain pending at replacement preflight.
+Source inspection found two deterministic prerequisite-interface failures:
+the trainer requires PASSED_FITTED even after a SMOKE_PASSED predecessor, and
+capacity manifests name PASSED.json while their trainer writes
+PASSED_FITTED.json. NCM-113/114/115/116 are operational replacements with the
+identical data, initialization, seed, losses, optimizer, order, controls,
+normalization and60000-update endpoint. They correct those marker interfaces
+and use one W&B identity across phases. Preserve original registrations;
+cancel the verified zero-runtime old GPU chain only after the new mapping is
+recorded. NCM-108's successful audit and immutable selections are reused.
+
+NCM-117/118/119/120 repeat smoke, independent4-row5000-update and32-row10000-
+update gates, then independent60000-update full training with the same natural
+11315+2652 union. Their sole scientific change is a zero-initialized learned
+2x16x384 dataset bias added to the existing16 active prefix tokens. Source
+membership supplies Sherlock=0/MOTH=1; every other prefix position stays
+masked. The dataset signal survives MEG dropout and absent-MEG generation.
+All permutation and mean controls retain each scored row's dataset ID while
+only MEG changes. Thus absent supplies an indicator-only prior control. All six
+controls remain in the strongest-control margin. No target-derived generation
+input, MOTH val/test or prospective final test is used.
+
+Both arms retain fresh seed82 conformers and fixed NCM-034 epoch20 bridge/NCM
+weights. Zero indicator initialization consumes no RNG; paired base-model
+initialization and row order are preserved. Gate weights are never promoted.
+Local focused tests passed14/14 for initialization identity, gradients, null/
+dropout behavior, control identity, replay and W&B schema. The ARC login node
+has no pytest and cannot map its CUDA-linked PyTorch library; no optimizer or
+generation ran in those environment checks. A hash-bound synthetic CPU
+integration check executes on the allocated worker before every trainer.
+Complete source/data/parent/selection/W&B preflights passed for all8 manifests
+before held submission. Normal runtime preflight remains mandatory.
+
+Held standard-QoS jobs9211640–9211654 implement interleaved smoke/gates/full60k
+and9211655–9211669 implement indicator smoke/gates/full60k. Initial pacing is
+afterany context endpoint9209426 for plain interleaving and afterany margin
+endpoint9209412 for the indicator, retaining the two campaign GPU lanes.
+Within each arm all gates and5000-update segments are chained afterok. No
+priority QoS, duplicate writer, gate bypass or scientific budget extension.
+The30-job mapping and all8 manifest hashes were saved locally/remotely before
+release in `campaign-status/sherlock_moth_indicator_v1/jobs.json`.
+
+The context lane had timed out in NCM-103 job9209416 after4h, with complete
+generations through epoch4 and saved full state at update7000/epoch5/cursor
+10720. One bounded standard-QoS recovery9211639 targets the original epoch5/
+update7075 endpoint from the sealed checkpoint SHA256
+`d2733050bbc7e6f3d3dee1ffc862b0370b31906e317f1c919331e85887c57e3a`.
+It preserves the original manifest, source, W&B identity and all optimization
+state. Existing next job9209417 is rebound afterok that recovery before release,
+restoring the existing prefix/suffix path and eventual interleaved pacing.
+The held recovery mapping was saved locally/remotely in the same campaign
+directory's `context_recovery.json`; this is infrastructure recovery.
+
+All30 paired-arm jobs were released after their mapping was preserved; only
+the verified zero-runtime original15 MOTH GPU jobs were canceled. Their records
+remain preserved. A final static trainer-field audit found an additional
+inherited reporting omission: the mixed manifest lacked `data.text_overlap_audit`
+although the scorer reads it. Before any arm started, all30 jobs were held,
+zero runtime and absence of all8 artifact roots were verified, the NCM-108
+audit reference was added, and preflight was strengthened to require it.
+Original prelaunch manifests/hashes remain under the campaign's `prelaunch/`
+directory and `prelaunch_revision.json`. No optimizer, model, sampling, metric,
+control, initialization, budget or outcome changed. All8 complete preflights
+passed again before release of the same30 job IDs. Their current manifest
+hashes and released state are in `jobs.json`. Recovery9211639 is also released,
+and controller verification confirms9209417 now depends afterok9211639 rather
+than the timed-out predecessor. At this check the new MOTH arms have no
+training or validation result; pending scheduling is not represented as running.
+
+
+## 2026-10-30 user-authorized active queue management
+
+The user asks to manage the queued experiments and make progress. Register a
+scheduler-only reordering in
+`campaign-status/sherlock_moth_indicator_v1/progress_management_20261030.json`.
+The previous initial MOTH pacing waited for entire20-epoch context and margin
+campaigns, although all scientific source/audit prerequisites for smoke already
+passed. Replace that operational pacing with alternating existing segments.
+Every own-arm afterok gate/state-continuation edge remains mandatory.
+
+The context/interleaved lane begins with plain smoke9211640, exact prefix
+recovery9211639, plain capacity4 job9211641, prefix epoch10, plain capacity32,
+prefix epoch15, plain first5000 updates, prefix epoch20, then alternates already
+registered plain5000-update segments with suffix smoke/gates/epoch segments.
+The margin/indicator lane leaves active9209409 untouched, then runs indicator
+smoke/capacity4 before margin epoch10, indicator capacity32 before margin
+epoch15, indicator first5000 updates before margin epoch20, then the remaining
+indicator5000-update segments. The exact acyclic ordered job lists are in the
+registration; all44 mutated allocations must be pending at zero runtime.
+
+The two new-campaign GPU-lane limit remains unchanged; preexisting temporal/
+pooled jobs keep their separate existing allocations. All work remains standard
+QoS with identical GPU/CPU/RAM eligibility and resource counts. Only the two
+pending2-update dataset smokes shorten from30 to20 minutes for backfill.
+No scientific threshold, optimizer budget, model, initialization, seed, row,
+normalization, control, metric, W&B identity or final-test boundary changes.
+All14 participating scientific manifest hashes are recorded and verified
+unchanged after scheduler mutation. No new scientific job or duplicate writer.
+The management script holds pending jobs, validates own-arm ordering and the
+two-lane acyclic graph, applies the registered dependencies, verifies preserved
+resources, and records controller states before releasing them.
+
+The first intermediate dependency update was rejected as circular because the
+old whole-campaign pacing edges were still present. All affected jobs remained
+held at zero runtime and no training was affected. Clearing obsolete pacing
+edges while retaining own-arm afterok requirements, then installing the new
+acyclic graph, resolved this scheduler transition. All44 allocations were then
+verified and released; the14 scientific manifest hashes remain unchanged.
+At the final controller check plain smoke9211640 has no dependency and is
+pending only standard priority; indicator smoke9211655 waits on the current
+margin segment9209409. No MOTH training start is claimed. The existing margin
+writer remains healthy and saved its third complete400-row epoch artifact
+during management. The released before/after receipt is preserved locally and
+remotely in the registered campaign directory.
+
+## 2026-10-30 user-authorized checkpoint storage cleanup
+
+Following verified shared-filesystem exhaustion and failed mixed-arm smoke
+checkpoint reloads, the user explicitly requests cleaning all checkpoints other
+than the baselines. Remove obsolete model checkpoint files only inside
+BrainNCM-owned `artifacts/NCM-NNN/` directories. Preserve the available direct
+NCM-069 baseline lineage state, legacy NCM-050 epoch40/epoch50/full-state
+baselines, immutable initialization checkpoints required by queued experiments,
+and current resume files for ongoing work. Preserve public pretrained weights,
+the sealed temporal parent, all datasets and all adjacent ELF assets.
+
+This explicit storage policy supersedes historical retention of obsolete model
+weights; it does not remove or alter any condition, seed, negative result,
+generation table, metric, W&B history, log, manifest or provenance record.
+Deleted weights are unavailable for replay; preserve a precise tombstone list
+with original sizes, file identities and reasons for retained checkpoints under
+`campaign-status/checkpoint_cleanup_20261030/`. No scientific recipe, gate,
+budget, scheduler dependency or test boundary changes. The cleanup utility
+rechecks the live queue and immutable parent paths before deletion, rejects
+changed candidate files, and verifies retained checkpoint hashes afterward.
+
+Cleanup completed:107 obsolete checkpoint files totaling86,977,424,338 bytes
+(81.004GiB) were removed;12 required checkpoint files were retained in the NCM
+experiment directories. All eight immutable retained baseline/parent file
+SHA-256 values agree before and after cleanup; the four active resume files
+are excluded from byte-equality checks because their writers may advance them.
+All non-checkpoint results remain preserved. Final filesystem observation was
+118GiB available (the shared filesystem can also change through other users).
+The receipt enumerates every removed path and retained-file reason. Baseline
+availability is documented separately: no epoch44 NCM-069 weight file existed
+in the inventory; its saved metrics/outputs and later lineage resume remain.
+
+## 2026-10-30 authorized MOTH recovery and strict-word auxiliary arm
+
+The user requests recovery of blocked work, prioritizing both MOTH arms, and
+one additional content/anti-collapse loss experiment. Recheck all eight original
+MOTH manifests and their data/source/parent hashes without modifying them.
+Archive the failed NCM-113/117 non-checkpoint artifacts under attempt-specific
+directories, retain original scheduler/error/W&B histories, then repeat each
+two-update smoke deterministically from its registered initialization because
+the unusable checkpoints were explicitly removed. No fitted weights enter the
+next stage. Standard-QoS retries9216452 and9216453 replace failed9211640 and
+9211655 as the afterok prerequisites of capacity4 jobs9211641 and9211656.
+The original margin/context continuations remain connected through their
+existing pacing/gate paths; healthy pooled/temporal writers are unchanged.
+Receipt: `campaign-status/sherlock_moth_indicator_v1/storage_recovery_20261030.json`.
+
+Register NCM-121/122/123/124 under `content_word_auxiliary_v1`: independent
+smoke, four-/32-row gates and fixed60000-update full training. Their only
+scientific loss change to the direct Sherlock recipe is weight.20 balanced
+strict-word presence supervision from the mean of16 active MEG prefix tokens,
+through a training-only linear head. The vocabulary contains4454 words, derived
+only from the11315 training sentences with document frequency>=2. Validation
+text supplies no vocabulary or training labels; all protected panels stay shut.
+Repeat the original2/5000/10000-update gates and thresholds before full training;
+all stages restart independently from fresh seed82 conformers and fixed
+NCM-034 epoch20 bridge/NCM initialization. Preserve the60000-step cosine horizon,
+base losses/rates and all six controls. Checkpoint fsync/archive validation is
+an operational safeguard; save/restore the auxiliary head and all full state.
+The complete contract is `experiment-manifests/content_word_auxiliary_v1.contract.md`.
+
+Use one W&B identity `ncm124-content-word-auxiliary-s82` across all phases,
+with compact gate summaries and every complete epoch on validation400_simple_v1.
+The fixed epoch44 reference is recomputed from its immutable400-row generation
+artifact, including exact word counts and collapse operands; preserve this source
+hash. The baseline challenge requires improvements in strict F1, hit rows,
+overlap tokens/types plus non-worsening collapse. It is a development target,
+not a strongest-control/scientific gate waiver or final-test promotion.
+
+This new arm shares the existing indicator GPU lane: smoke after the indicator
+retry, then both MOTH fitted paths and first5000 full updates have precedence
+over auxiliary fitted gates. Alternate subsequent existing indicator segments
+with auxiliary stages/segments while preserving every own-arm afterok edge.
+Use standard QoS, one GPU/4 CPUs/24GB per allocation and at most the existing
+two campaign GPU lanes; preexisting healthy trajectories retain their separate
+allocations. Register held mappings and preserve old/new states before release.
+All existing scientific manifests and budgets remain unchanged. Twelve local
+focused tests and the synthetic CPU integration check passed; the worker repeats
+the synthetic check and full frozen-source preflight before scientific updates.
+
+Both MOTH retries subsequently completed SMOKE_PASSED with identical checkpoint
+replay. Capacity4 jobs9211641 and9211656 are running. The new lexical arm also
+completed its real-model smoke121/job9216599 with identical replay and finite
+nonzero auxiliary-head gradient1.3447758; all15 downstream/new-arm allocations
+remain released behind their original fitted prerequisites. Neither smoke is
+reported as400-row evidence. The new-arm scheduler mapping is
+`campaign-status/content_word_auxiliary_v1/jobs.json`.
+
+NCM-125 registers a visualization-only comparison of the fixed direct epoch44
+reference and the three native arm entries. Reuse the existing NCM-095 direct
+comparison run for separate `baseline400/*` reference keys; never fabricate a
+direct training trajectory or create duplicate arm runs. The report contains
+ten epoch-axis panels for strict F1, hit rows, overlap tokens/types, four collapse
+operands, WER and strongest-control margin, with a four-ID run filter. All50
+constant-reference points across35 metric keys were verified against the
+immutable baseline artifact. All ten chart definitions were reloaded and checked.
+Native browser verification confirmed four selected runs and all ten panel titles.
+
+The reporting-only login attempt failed in wandb-core memory allocation;
+its retry used a standard CPU allocation with no GPU. That job published the
+report, then failed only in verification because the optional newer SDK tried
+to cache history under a quota-limited home directory. Preserve both failures.
+Use the unchanged training SDK's read-only history API and project-local caches
+for successful final verification; no score/model/data changes or repeated
+reference epochs. The returned SDK Forge URL omitted the required `/wandb/`
+application prefix. Follow the actual project report link observed in the browser:
+<https://forge.coreweave.com/wandb/giladland-university-of-oxford/Principled_BrainNCM/reports/MOTH-and-content-word-loss-vs-direct-epoch44-Sherlock400--VmlldzoxODIxMDQyNg>.
+Report metadata is `artifacts/NCM-125/publication.json`; no new400-row arm result
+or final-test access occurred during recovery and publication.
+
+## 2026-10-30 user-closed bilateral-five-second negative result
+
+The user explicitly closes NCM-088 after the last complete validation boundary
+at epoch26/update36790. The registered epoch50 endpoint was not completed and
+must not be represented as completed. Classify the preserved arm as
+`COMPLETED_FAILED_GATE_USER_CLOSED`: a negative result for this pooled
+bilateral-five-second interface, not evidence that MEG lacks lexical content.
+
+Every complete full400 evaluation from epoch3 through26 produced exactly one
+unique matched output. At epoch26, matched strict content F1 was .00253788,
+3/400 rows had an overlap, three content tokens and one distinct content word
+were matched, and matched outputs were exactly identical to circular, shuffled,
+absent and mean-prediction outputs. The strongest control remained the lexical
+frequency prior at .04134955, for margin -.03881167. The best observed epoch15
+was still a one-output collapse: F1 .00337121, four hit rows, four tokens and
+two distinct words, with margin -.03797834.
+
+Cancel the active epoch29 segment and the pending epoch32--50 segments, plus
+only their bilateral-specific NCM-095 sync jobs. Preserve the complete epoch26
+artifact, all earlier generations/metrics/W&B history, the immutable manifest,
+and the partial resumable state left by the canceled segment. The closure
+receipt is
+`campaign-status/pooled_bilateral5s_recovery_v1/user_closure_20261030.json`.
+No MOTH, direct-baseline, temporal, margin, strict-word auxiliary or ten-second
+prefix/suffix allocation is changed by this closure.
+
+The existing ten-second prefix-only and suffix-only arms remain distinct future
+comparisons and should be evaluated after the MOTH comparison. This ordering
+note does not authorize a new variant, alter either registered recipe, or open
+any protected panel.
+
+## 2026-10-31 user-authorized exact recovery of the MOTH capacity gates
+
+The user requests starting both registered MOTH arms now. NCM-114 plain natural
+interleaving and NCM-118 dataset-indicator capacity4 jobs ended only because
+their three-hour allocations expired, at exact full-state updates1936 and1948.
+Their registered5000-update budgets remain incomplete; neither timeout is a
+scientific failure or a gate pass.
+
+Submit one standard-QoS exact continuation per arm from the saved model,
+optimizer, scheduler, RNG and sampler state, preserving the original manifest,
+data, initialization, loss, controls, thresholds, W&B identity and total budget.
+Allow six hours only as an infrastructure wall-time correction; do not add
+optimizer updates. To preserve the registered two-lane campaign cap, each
+recovery waits for its currently running lane segment (prefix10 epoch10 for
+plain, margin epoch10 for indicator). Rebind each existing capacity32 job to
+`afterok` its recovery before release. No protected panel is opened and no
+capacity result is promoted before all5000 registered updates complete.
+
+Exact-resume jobs9217355 (plain, checkpoint SHA256 `9e16c6fb...9659c`) and
+9217356 (indicator, `11c80db1...0052`) were released behind jobs9209417 and
+9209410 respectively. Existing capacity32 jobs9211642 and9211657 now depend
+`afterok` on those recoveries; their prior `DependencyNeverSatisfied` states
+are cleared. The full scheduler states and hashes are preserved in
+`campaign-status/sherlock_moth_indicator_v1/capacity4_timeout_recovery_20261031.json`.
+
+## 2026-10-31 user-authorized margin continuation through epoch 30
+
+The user explicitly requests continuing the existing NCM-099 likelihood-margin
+arm through at least epoch30. Register this as an outcome-aware development
+extension, not prospective confirmation. Preserve all generated epochs and the
+fixed direct comparison; do not open any protected panel.
+
+First repair the scheduler-only epoch10 timeout edge: the complete epoch10/
+update14150 validation artifact and segment marker exist, even though Slurm
+timed out after writing them. Existing jobs9209411 and9209412 remain the exact
+epoch15 and epoch20 continuation, with five-hour wall times but unchanged
+optimizer endpoints. Retain the indicator-lane alternation when its fitted
+gates pass. CPU controllers may remove only the optional MOTH pacing dependency
+when a fitted gate completes without passing, so an unrelated negative MOTH
+gate cannot strand the margin continuation.
+
+After epoch20 completes, a CPU-only handoff must hash the exact NCM-099 model,
+optimizer, scheduler, RNG and sampler state before it finalizes NCM-126 and
+submits epoch25 and epoch30. NCM-126 has a separate artifact root but uses the
+same W&B run ID, producing one continuous validation400 trajectory. Its sole
+scientific change is the fixed total budget from20/28300 to30/42450 epochs/
+updates. The cosine horizon, loss and weight, data, row order, controls,
+decoding, seed, metrics and trainable groups remain identical. Selection is
+greatest strongest-control margin, then matched strict F1, then earliest epoch
+across complete epochs1--30; also report the fixed epoch30 endpoint. The full
+contract is `experiment-manifests/margin_epoch30_extension_v1.contract.md`.
+
+The epoch10 checkpoint was sealed at SHA256 `18c92bde...184df`. Existing
+epoch15/20 jobs9209411/9209412 were repaired and extended to five-hour wall
+limits without changing their optimizer endpoints. CPU fallback controllers
+9218420/9218421 preserve the original MOTH alternation when fitted gates pass
+and remove only an unsatisfiable pacing edge after a completed failed gate.
+CPU registrar9218422 waits `afterany` on epoch20, verifies its completed result,
+hashes the full state, finalizes NCM-126, and only then submits the held epoch25
+and epoch30 GPU segments. The registered before/after scheduler state and all
+source hashes are in
+`campaign-status/margin_epoch30_extension_v1/registration.json`.
+
+## 2026-10-31 user-authorized four-lane acceleration
+
+The user explicitly raises the active campaign cap from two to four concurrent
+GPU writers, prioritizes completion of the margin trajectory through epoch30,
+and requests the earliest valid evidence about whether MOTH helps. This is a
+scheduler/resource-policy change, not authorization to bypass fitted gates or
+open MOTH validation/test or any prospective panel.
+
+Remove cross-arm pacing from margin jobs9209411/9209412 after verifying the
+complete epoch10 endpoint, so epochs11--20 proceed independently. The registered
+NCM-126 handoff then continues epochs21--30 exactly as specified above. Remove
+the prefix/margin pacing operands from the first plain/indicator MOTH full
+segments, while retaining each arm's own mandatory `afterok` capacity4 and
+capacity32 gates.
+
+ARC limits each allocation to12 hours. Give both capacity32 jobs and both first
+full5000-update jobs that maximum wall time and prefer the already-eligible
+Ampere, Hopper or Lovelace GPUs over the currently slow RTX8000 workers. Hardware
+selection is operational and stays within the registered GPU eligibility; model,
+data, seed, optimizer, budget and metrics do not change. Capacity gates cannot
+be subdivided. Attach CPU `afterany` controllers that create one exact-resume
+allocation only when a capacity32 job ends infrastructurally incomplete with a
+valid full-state checkpoint. A scientifically completed failed gate remains a
+negative result and must not be bypassed. Full Sherlock400 epoch1 may begin only
+after the corresponding10000-update gate passes.
+
+The four-lane scheduler mutation completed at05:00:55Z. Margin epoch15/20 jobs
+9209411/9209412 are now independent of MOTH and retain only their own exact
+lineage edge. Plain/indicator capacity32 jobs9211642/9211657 and first-full
+jobs9211643/9211658 have12-hour limits, prefer faster eligible GPU generations,
+and retain only same-arm `afterok` gates. CPU watchers9218453/9218454 recover
+an infrastructurally incomplete capacity32 allocation exactly but do nothing
+after a completed scientific gate result. The complete before/after state is
+`campaign-status/four_lane_acceleration_20261031/registration.json`.
+
+Controller verification found the initial `gpu_gen` OR expression produced a
+Slurm `BadConstraints` state for plain capacity32 before it ran. Correct all
+four pending MOTH capacity32/first-full jobs to the project's known-valid
+GPU-memory/OS expression, retaining40/80/94GB workers and excluding the slow
+48GB RTX8000 class. Apply the same correction to any automatic capacity32
+recovery. This is a zero-runtime scheduler implementation correction; its
+before/after receipt is
+`campaign-status/four_lane_acceleration_20261031/constraint_correction.json`.
+
+The GPU-memory correction alone remained `BadConstraints` because the four
+jobs still advertised the mixed `interactive,short` partition list, while the
+40/80/94GB workers are carried by `short`. Narrow jobs9211642,9211657,9211643
+and9211658 to `short`, preserving the same feature expression, resources,
+12-hour wall time, dependencies and all scientific settings. Automatic
+capacity32 recovery jobs must also request `short`. This is a scheduler-only
+implementation correction recorded in
+`campaign-status/four_lane_acceleration_20261031/partition_correction.json`.
+
+Once the `short` partition correction makes the jobs schedulable, restore the
+registered Ampere/Hopper/Lovelace eligibility expression. This adds the large
+L40S pool while continuing to exclude RTX8000/Turing and does not alter the
+scientific run. Use the same expression for exact capacity32 recovery jobs.
+Record the scheduler state in
+`campaign-status/four_lane_acceleration_20261031/fast_gpu_set.json`.
+
+## 2026-10-31 indicator-MOTH capacity-4 negative gate
+
+NCM-118 completed all5000 registered capacity-4 updates with matched strict F1
+`0.9642857143` but worst-control margin `0.4642857143`, below the registered
+`0.5` threshold. Its scientific status is `COMPLETED_FAILED_GATE`; this is a
+completed negative result, not an infrastructure failure and not eligible for
+capacity32 promotion.
+
+The batch process exited successfully after recording the negative result, so
+the scheduler's `afterok` edge released NCM-119 even though the scientific gate
+failed. Before NCM-119 started, place jobs9211657,9211658 and its recovery
+watcher9218454 on reversible user hold. Do not release them without a new,
+explicitly registered scientific decision from the user. Preserve the result
+and hold receipt in
+`campaign-status/four_lane_acceleration_20261031/indicator_capacity4_failed_gate_hold.json`.
+
+## 2026-10-31 user-directed indicator fitted-gate corrigendum
+
+The user clarifies that learning dataset identity is the intended function of
+the indicator and explicitly instructs us to check capacity32 quickly and run
+the full Sherlock + MOTH indicator experiment. Register this as an
+outcome-aware semantic correction, not a claim that the original strongest-
+control gate prospectively passed.
+
+For fitted indicator gates only, retain absent-MEG-with-indicator as a visible
+dataset-prior diagnostic. Test sentence identification given the dataset using
+the stronger of the registered within-recording circular and shuffled MEG
+routes, both of which preserve the scored row's dataset ID. Keep the original
+numeric thresholds: capacity4 matched F1 `>=0.8` and sentence-permutation
+margin `>=0.5`; capacity32 matched F1 `>=0.5` and sentence-permutation margin
+`>=0.25`.
+
+NCM-118 has matched `0.9642857143`, circular `0`, shuffled `0`, and therefore
+passes this corrected sentence-identification gate. Preserve its original
+`COMPLETED_FAILED_GATE` result and absent diagnostic `0.5`; add a transparent
+promotion receipt rather than rewriting either observation.
+
+Release the exact registered NCM-119 capacity32 job and its infrastructure
+watcher. Keep NCM-120 held until a CPU controller verifies the complete10000-
+update NCM-119 endpoint and corrected gate. On pass, release the existing
+fixed60000-update NCM-120 chain using the same one-entry W&B identity. All data,
+sampling, initialization, models, optimizer, seeds, budgets, controls and test
+locks remain unchanged. The binding details are in
+`experiment-manifests/sherlock_moth_indicator_sentence_gate_corrigendum.contract.md`.
+
+## 2026-10-31 user-authorized margin continuation through epoch 44
+
+The user explicitly extends the existing NCM-099 likelihood-margin trajectory
+through at least epoch44 after inspecting the development results. This
+supersedes the still-pending epoch30 endpoint before NCM-126 is finalized. It is
+an outcome-aware Sherlock400 development extension, not prospective evidence.
+
+Preserve the exact epoch20 full-state handoff and change only the fixed total
+budget from20/28,300 to44/62,260 epochs/updates. Submit sequential segments
+ending25,30,35,40,44. Keep the original60,000-update cosine horizon, loss,
+margin weight, data, seed, ordering, controls, decoding, trainable groups,
+metrics, selection rule and single W&B run ID. Select by strongest-control
+strict-content margin, then matched strict-content F1, then earliest epoch; WER
+is secondary and never replaces content or collapse endpoints.
+
+At registration time margin epoch13 has lower WER than deterministic direct
+epoch44 (`1.0108667` versus `1.0893188`) and slightly higher content F1
+(`0.0164489` versus `0.0152239`), but fewer hit rows/words/types and substantially
+worse diversity. Preserve all of these facts; do not call WER alone a win.
+
+The W&B `Crashed` badge is attributable to the epoch10 Slurm allocation timing
+out after the complete epoch10 artifact was written. The exact lineage resumed
+and is actively training; preserve the timeout record and the same W&B entry.
+The binding extension contract is
+`experiment-manifests/margin_epoch44_extension_v2.contract.md`.
+
+## 2026-10-31 MOTH capacity/full-chain activation
+
+The user reiterates that both +MOTH experiments must run. Their capacity32 jobs
+remain scientifically valid but have waited on fast-pool priority while three
+eligible RTX8000 GPUs are idle on the healthy interactive node. Under the
+already authorized four-lane cap, broaden plain and indicator capacity32 plus
+all registered full segments to the known-valid40/48/80/94GB GPU pool on
+`interactive,short`, retaining the exclusion of htc-g010. This is hardware
+scheduling only; data, sampling, model, seed, optimizer, budgets and gates do
+not change.
+
+Give each allocation the12-hour maximum to avoid predictable interruption on
+slower hardware. Remove all remaining cross-arm pacing dependencies from the
+plain and indicator full chains and preserve only same-arm `afterok` order.
+Keep the first indicator full segment held until the corrected capacity32
+sentence-identification controller passes it. Keep both exact-resume watchers
+and update capacity32 recovery to the same broader hardware pool. Record all
+before/after scheduler state in
+`campaign-status/moth_full_chain_activation_20261031/registration.json`.
+
+## 2026-10-31 user-authorized margin continuation through epoch 50
+
+The user requests following the margin arm through epoch50 because the latest
+diversity increased. This supersedes the pending epoch44 endpoint before
+NCM-126 is finalized and remains an outcome-aware development extension.
+
+Change only the fixed total budget from20/28,300 to50/70,750 epochs/updates.
+Submit exact sequential endpoints25,30,35,40,45,50 and evaluate all400 exposed
+development rows after every complete epoch. Preserve the original cosine
+horizon, objective, weights, data, order, seed, controls, metrics, decoding,
+trainable groups, selection rule and single W&B identity.
+
+The diversity observation is real but noisy: unique matched outputs were
+139,126,137,163,147,107,134,184 across epochs11--18. Continue to measure it,
+but select by strongest-control strict-content margin, then matched strict F1,
+then earliest epoch. WER and diversity remain secondary. The binding contract
+is `experiment-manifests/margin_epoch50_extension_v3.contract.md`.
+
+## 2026-10-31 user-authorized speculative MOTH full start
+
+The user explicitly requests starting plain interleaved MOTH full training
+first and the indicator full arm soon after, without waiting for capacity32 to
+finish. Register this as an outcome-aware speculative execution override, not
+a completed capacity pass.
+
+At update4000/10000 both fitted capacity32 arms have matched strict F1
+`0.9470543`. Plain strongest-control margin is `0.8778083`; indicator
+within-recording sentence-permutation margin is `0.9408043`. Create transparent
+provisional prerequisite markers, start NCM-116 on the fourth GPU lane, and
+release NCM-120 after NCM-116 starts so it can take the next available lane.
+
+Keep both capacity jobs running to their registered10000 endpoints. Attach
+final audit controllers after all exact-resume and corrected-gate controllers.
+On pass, finalize the marker and retain the full trajectory. On failure,
+cancel and invalidate the corresponding speculative full chain. All full
+results are provisional until that audit. Preserve data, models, seeds,
+optimizer, budgets, controls, endpoints, W&B identities and test locks. The
+binding details are
+`experiment-manifests/moth_speculative_full_start_v1.contract.md`.
+
+## 2026-10-31 user-authorized soft-prefix CFG diagnostic
+
+The user requests queueing classifier-free MEG guidance while the current MOTH,
+margin and content-word experiments continue. Register NCM-127 as a decoding-
+only diagnostic on the complete deterministic NCM-069 epoch50/update70750 state.
+No active training lineage, optimizer, data or scheduler is changed.
+
+Freeze every model parameter and evaluate fixed guidance scales0,.5,1,2 on the
+development-exposed validation400 panel and exact94 subset. Scale1 is primary;
+scale0 must exactly replay the saved epoch50 outputs; the other scales are fixed
+sensitivity checks and cannot select a winner. Use the released NCM level-
+annealed conditional-minus-null logit rule, all six registered conditions and
+the canonical content, count, WER and collapse metrics. Create one W&B entry
+with scale as its diagnostic axis.
+
+Target text and codes remain scorer inputs only. Generation receives predicted
+MEG or registered negative controls. No prospective test is opened. The binding
+contract is `experiment-manifests/soft_prefix_cfg_epoch50_v1.contract.md`.
+
+## 2026-11-01 locally prepared direct soft-prefix loss comparisons
+
+At the user's request to prepare the next runs, register NCM-128--135 locally
+as `REGISTERED_PREPARED_NOT_SUBMITTED`. No new job, transfer, GPU allocation,
+generation or final-test evaluation occurs during preparation. Existing
+content-only NCM-124 is already queued and is not duplicated.
+
+NCM-128--131 repeat smoke, four-/32-row fitted gates and full60000 updates for
+direct soft-prefix matched-versus-shifted target-code likelihood margin.
+NCM-132--135 repeat the identical sequence with the existing .20 strict-word
+presence loss added. This controls the architecture/initialization difference
+between the prior temporal-margin arm and the direct/content/MOTH arms.
+Use fresh seed82 conformers and fixed NCM-034 epoch20 bridge/NCM weights for
+each independent stage. All six controls, original training rows, protected
+data boundaries, strict endpoint, fixed budgets and fitted thresholds remain.
+
+The new margin uses weight.20 and NLL gap.20 on non-dropped training rows,
+with a one-position prefix derangement and unchanged target-code labels.
+Both margin-loss branches use eval-mode NCM with autograd retained; the ordinary
+code loss keeps train-mode dropout. Preserve complete nested modes afterward.
+The combined arm alone trains the strict-word auxiliary head. No head or
+teacher-forced target enters free generation. These are development pilots,
+not formal Stage3 or final-test evidence.
+
+Each arm has one W&B run across phases/resumes with full validation400/94
+epoch trajectories and compact gate summaries. Local tests and local-source
+preflight do not satisfy the required remote model/data checks or GPU smoke.
+The read-only planner proposes one replacement lane after an existing campaign
+terminal job; a future submission must verify the four-lane cap and preserve
+every active writer. Contract and preparation receipt:
+`experiment-manifests/soft_prefix_loss_pair_v1.contract.md` and
+`campaign-status/soft_prefix_loss_pair_v1/`.
+
+## 2026-11-01 authorized monitoring and continuation
+
+The user now requests "monitor and continue", authorizing execution of the
+prepared loss pair and recovery of verified infrastructure interruptions.
+Scientific recipes, protected panels, gates and W&B identities remain fixed.
+
+Content capacity32 NCM-123 timed out after six hours at full-state update9648
+of10000. Its sealed checkpoint SHA256 is
+`e521e42b9f7c11e578cc6e0d9e1f4e4cb4de8c9d9479c915c72103d70c29fc73`.
+Exact continuation9224116 targets the remaining352 updates; existing NCM-124
+first-full job9216602 now depends afterok that recovery. No fitted pass is
+claimed until the complete original endpoint and replay receipt exist.
+
+All eight NCM-128--135 manifests passed the full remote source/data preflight.
+Thirty held jobs9224117--9224146 were registered then released as one lane
+after existing plain-MOTH60k job9211654. Each arm retains its own afterok
+gates/segments; afterany pacing alternates the two arms. The four-lane cap
+is preserved by replacing a terminal existing lane rather than adding a fifth.
+The actual job/dependency map is
+`campaign-status/soft_prefix_loss_pair_v1/submission_20261101.json`.
+
+CFG NCM-127 still fails its exact scale0 replay gate on five matched rows
+and their permutation counterparts after restoring the original batch size.
+The earlier proposed batch-size explanation is therefore unconfirmed. Keep
+the gate and save the failed attempts. Instrumented job9224151 follows the
+indicator-MOTH60k endpoint9211669. On a replay mismatch it records row-level
+saved/new strings and compares the original parent-generation helper against
+the CFG helper on identical MEG predictions, then refuses the scientific grid.
+The numerical environment is recorded for diagnosis; no threshold or frozen
+model is changed. This uses the indicator lane once its current work ends.
+
+A CPU-only standard-QoS monitor records scheduler states and complete saved
+validation400 metrics every ten minutes for sixty observations, with an
+initial read-only W&B history audit. It has no model/generation interface and
+performs no scientific or scheduler mutation. Failed states and unsatisfied
+dependencies are recorded as alerts. Monitoring configuration and observations
+are under `campaign-status/monitor_continue_20261101/`.
+
+## 2026-11-02 overnight joint content/collapse execution
+
+The user explicitly requests reliable overnight execution, permits useful new
+experiments including margin plus content, and requires beating direct in both
+collapse and strict content F1. The already registered NCM-128--135 loss pair
+implements the combination with a matched margin-only comparator; do not add
+a redundant arm or a discretionary weight sweep before its evidence exists.
+
+Remove only cross-arm pacing among the still-pending loss-pair jobs, retaining
+their own afterok gates and segment order. Together with existing content-only
+and context trajectories this gives four independent campaign GPU lanes under
+standard QoS. Existing writers, immutable scientific manifests and budgets
+remain unchanged. The source/data and generation boundaries continue to apply.
+The scheduler amendment is
+`campaign-status/soft_prefix_loss_pair_v1/two_lane_overnight_20261102.json`.
+
+Add a bounded CPU supervisor for exact infrastructure recovery: at most two
+attempts per registered segment following TIMEOUT, NODE_FAIL, PREEMPTED or
+BOOT_FAIL, with full-state/manifest/source/gate checks, stopped-checkpoint
+sealing, held registration and successor repair before release. Scientific
+negative gates and generic implementation errors are alert-only; never tune
+or bypass a failed gate. A single-controller lock prevents duplicate recovery
+writers. CPU windows share an exact-recovery ledger and timestamped logs.
+Short one-hour allocations avoid the scheduler's next-day start for long CPU
+reservations. Register twelve supervisor and twelve metric windows; each polls
+six times at ten-minute intervals, with no GPU requested. The metric chain
+follows the existing monitor and tracks recovery job IDs dynamically.
+
+The monitor's direct challenge requires content F1 and hit rows/tokens/types
+to exceed the fixed epoch44 reference, all monitored collapse operands to be
+non-worsening and at least one to improve strictly. This is a development
+comparison, not a changed training/selection rule, strongest-control waiver
+or formal scientific pass. Preserve every condition and failed observation.
+
+The NCM-069 parent ran on H100 NVL, while failed CFG replays used RTX8000.
+Register H100/94GB job9226395 in the context lane after prefix20 and before
+suffix smoke, with the same frozen NCM-127 manifest and exact replay gate.
+This is a hardware-matched implementation diagnosis, not confirmation of the
+cause. Preserve the prior failed directory. Suffix retains afterok prefix20
+and afterany the CFG diagnostic so its gates remain independent of CFG outcome.
+
+Execution policy, local verification, exact job mappings and paths are under
+`campaign-status/overnight_20261102/`. No new test access is authorized.
+
+### Prefix endpoint completion recovery, 2026-11-02
+
+NCM-103 job9209419 timed out after its complete epoch20/update28300 training
+budget and both registered development panels were saved, before its final
+reload replay and completion receipt. Register completion-only job9234501 in
+the stopped context lane. The original source, manifest, checkpoint and panels
+are hash-sealed. A guarded wrapper restores the saved endpoint outputs as the
+replay reference, skips the redundant checkpoint rewrite and forbids optimizer
+steps. The original all-condition replay, complete history/budget guards and
+completion receipt remain required. No scientific gate or generation rule is
+changed. H100 CFG9226395 and suffix smoke9209420 now depend afterok9234501;
+suffix also retains afterany9226395. The recovery and immutable seal are in
+`campaign-status/overnight_20261102/prefix20_completion_recovery.json` and
+`prefix20_completion_seal.json`. No test is opened.
+
+## 2026-11-02 authorized frozen MEG lexical decoding comparison
+
+The user requests learning from MOTH/content/margin and creative follow-up
+experiments, with execution before reviewing later today. Keep the active
+direct soft-prefix margin-only and margin/content gates/full runs and existing
+content-only60k trajectory. Completed MOTH results do not isolate a universal
+negative MOTH effect: domain changes and Sherlock exposure differ. Do not add
+a discretionary loss-weight sweep or repeat natural mixing without a new test.
+
+Register NCM-136/137, fixed frozen candidate-ranking control and MEG lexical
+ranking respectively. Both use content-only NCM-124 checkpoints at exactly
+30000 and60000 updates, chosen before new decoding outcomes. They share four
+CFG candidates0/.5/1/2 and the same code-likelihood/repetition score. NCM-137
+alone adds frozen word-head evidence relative to the training-mean condition.
+The original head becomes an inference component only under this new recipe;
+original NCM-124 generation/training remains unchanged. No retrieved text or
+target code/text/ADA/length can enter candidate generation or ranking. No
+parameter is trained and no capacity-fitted weights are promoted.
+
+Inherit the completed original parent gates, then require a new training-only
+32-row all-condition candidate/code/decision replay before development access.
+Score every400-row condition and exact94 projection, keep all candidates and
+greedy references, and preserve both checkpoints irrespective of results.
+The primary endpoint remains60000 strict F1 relative to the strongest control;
+the joint direct content/collapse challenge remains secondary. Canonical
+validation400/validation94 names are preserved in one W&B entry per arm.
+The axis is checkpoint_update, explicitly identifying frozen snapshots rather
+than falsely adding complete-epoch points to parent training history. The
+dedicated preflight extends the W&B contract to this declared decoding phase;
+the shared active-training module remains byte-identical.
+
+Use one GPU job for both paired arms between content30k and35k, and another
+after content60k. CPU snapshot jobs seal the stopped full state before its next
+writer proceeds. A lock-protected CPU handoff registers these jobs with the
+existing exact-recovery supervisor and records prefix completion job9234501.
+Extend the same supervisor/metric chains by eight bounded hourly windows each
+for today's review. Preserve the four GPU lanes, standard QoS, every original
+scientific gate and all test locks. The binding scientific protocol is
+`experiment-manifests/meg_lexical_rerank_v1.contract.md`; execution receipts
+are under `campaign-status/meg_lexical_rerank_v1/`.
+
+This independent NCM-124 decoding pair does not promote or replace NCM-127:
+the latter's NCM-069 archived scale0 replay remains an unresolved implementation
+gate pending its hardware-matched retry. Reusing the audited CFG helper on a
+new fixed parent does not establish that historical replay. NCM-136/137 instead
+require their own original-greedy code identity and all-condition train-only
+reload checks on each sealed NCM-124 checkpoint; neither claims NCM-127 passed.
+
+## 2026-11-02 direct-row persistence and content rescue diagnostics
+
+At the user's clue that the same sentences may always collapse, NCM-138 is a
+registered local CPU-only scorer analysis of the saved deterministic NCM-069
+epochs43--50. Exclude earlier dropout-active NCM-055 generations. Bind all eight
+input hashes, exact400-row identities, every control and metric source before
+scoring. No new generation, fitting, calibration or model selection occurs.
+
+Prespecify exact-output mode membership as multiplicity>=5 at an epoch, and
+persistence as membership in>=6/8 epochs, with8/8 also reported. Distinguish this
+from adjacent-token repetition, literal no-hit rows and null/mean agreement.
+Compare recurrence against5000 seed82 independent within-recording permutations
+per epoch; additionally condition hit recurrence on scorer-only reference length
+and frequency-prior hit status. These are descriptive row-exchangeability checks
+on correlated checkpoints, not independent recording or causal evidence.
+
+The completed diagnostic identifies71 persistent-mode rows, all with zero hits
+in all eight epochs. Thirty-nine rows are in large modes at every epoch;31 rows
+keep one exact output throughout. The fixed71-row set is post-hoc exposed-
+development evidence and must never become a training list, calibration input,
+retrieval bank or targeted decoder prompt. Full metrics, per-row tables and
+standing good/medium/bad examples are in artifacts/NCM-138.
+
+NCM-139 adds a CPU-only saved-output report after each already registered
+NCM-136/137 checkpoint job. Freeze the NCM-138 result hash and71-row membership
+before seeing those new outcomes. Report literal hit recovery, recovery without
+mode collision/repetition, escape without content, and failures among all other
+329 rows; retain canonical whole400/94 evidence and examples. This is a
+descriptive error slice and cannot replace full-population primary selection or
+promote a scientific pass. It introduces no generation, optimizer update or
+extra W&B run. Both checkpoints remain required and all tests stay closed.
+
+## 2026-11-02 cross-run collapse persistence
+
+The user asks whether other runs collapse on the same inputs and output modes.
+NCM-140 freezes a source/input inventory at2026-11-02T07:18:14Z and scores saved
+generations only. Use the latest8 complete consecutive epochs available at that
+cutoff, without consulting their scores: direct43--50, temporal cross-attention
+43--50, temporal prefix43--50, temporal margin43--50, prefix-only13--20,
+bilateral5s19--26, plain/indicator MOTH27--34 and ongoing content-only14--21.
+Different training durations and shared ancestors prevent causal method claims.
+The new direct margin/content arms have no full400-row trajectory at cutoff;
+missing outcomes are not negative results. Earlier dropout-active direct panels
+remain excluded.
+
+All nine400-row series must match exact ordered recording/target identities.
+Apply the existing exact-output multiplicity>=5 and persistence>=6/8 rule.
+Report pairwise intersections/Jaccard and5000 seed82 independent within-recording
+permutations that preserve each run's per-recording persistent-set sizes.
+An all-row collapse supplies no row-specific overlap evidence. Preserve every
+condition, hit count/rate, word count, collapse operand and fixed example.
+The fixed direct71-row set remains scorer-only; distinguish repeated content
+recovery from escape into another wrong output, and inspect the other329 rows.
+
+Also map legacy NCM-050 epochs43--50 one-to-one onto the exact94 shared rows.
+Compare every method on that same94 population separately, using repeated-output
+multiplicity>=2 and the same6/8 persistence criterion. Original control maps are
+retained; only matched row identities are directly aligned between the native
+425-/400-row panels. Never mix425/400 denominators or substitute this projection
+for the whole400 working challenge.
+
+The diagnostic completed locally on CPU. A NumPy-scalar JSON export failure
+occurred after computation but before any scientific output file was written.
+Preserve the immutable manifest, scientific source, input hashes, definitions
+and seeds. A separately hash-registered wrapper only converts NumPy scalars to
+identical native JSON values; it changes no statistic or outcome selection.
+Registration and repair receipts are under
+`campaign-status/cross_run_row_persistence_v1/`; full results/examples are under
+`artifacts/NCM-140/`. No generation, optimizer step, new W&B entry or protected
+test access occurs.
+
+## 2026-11-02 authorized decoder-connected word-supervision pair
+
+The user authorizes deciding, registering and executing the next experiments
+toward strict content matches and non-collapse. NCM-141 is a frozen training-only
+generation audit on512 outcome-independent training rows for direct50 and
+content30k. Require exact32-row all-control reload replay, report teacher-label
+NLL separately from free generation, construct no development/test loader and
+make no optimizer update or W&B entry. Fitted diagnostics cannot establish
+held-MEG evidence or promote a checkpoint.
+
+NCM-142--145 move the existing .20 strict-word supervision from pre-NCM features
+to the mean of four first-level query hidden states at the final NCM layer norm,
+with the necessary768-wide head. This tests decoder-connected lexical gradients.
+NCM-146--149 freeze and exclude NCM weights from the optimizer under the same
+recipe and train-mode dropout; conformer, bridge and word head remain trainable.
+The head is training-only. Generation retains ordinary greedy MEG/control inputs.
+Before any update, assert target-free query/mask construction, perturb later
+teacher inputs to establish feature invariance within1e-6, and verify finite
+nonzero lexical gradients through every intended trainable group.
+
+Every stage independently initializes from the registered original parent and
+fresh conformer. Retain original11315 training rows, training-only4454-word
+vocabulary, seed82 and private head seed10082, all controls, optimizer rates and
+semantic losses. Repeat2-update smoke, full5000-update capacity4 and full10000-
+update capacity32 with unchanged .80/.50 F1 and .50/.25 control-margin gates.
+Failed scientific gates stop that arm. Full arms independently run60000 updates
+in5000-update exact-resume segments, preserving whole400 and exact94 complete-
+epoch trajectories. No validation-derived hard-case sampling or mined output
+list is used. Protocol: experiment-manifests/decoder_lexical_v1.contract.md.
+
+One W&B identity per arm spans gates and resumes: ncm145-decoder-word-supervision-s82
+and ncm149-frozen-decoder-word-supervision-s82. Gate summaries cannot substitute
+for generated validation400 strict F1, rows hit, matched tokens/types and collapse
+metrics against every control and the registered direct44 joint challenge.
+
+Scheduler amendment at submission: live accounting showed original content35k,
+40k and45k already completed. Preserve them and insert new fitted stages at the
+still-pending50k/55k/60k boundaries. The training audit occupies the context lane
+before CFG; the new smokes share the paused content lane and may overlap the
+audit, with the two existing margin lanes unchanged. This supersedes the
+protocol's earlier serial probe/smoke and35k insertion description only for
+operational pacing. Preserve four campaign GPUs, standard QoS, all scientific
+afterok gates, common content60k/ranking barriers and exact-state recovery.
+Intentional scientific stops relax only registered outgoing pacing edges.
+
+All30 new scientific jobs are registered held before release in
+campaign-status/decoder_lexical_v1/jobs.json. A scheduler-only completion helper
+handles the original CPU chain having reached its last running window; it
+changes no scientific source, model, budget or existing active writer. Extend
+bounded monitoring and exact-recovery windows after a lock-protected handoff.
+All final tests and protected MOTH panels remain closed.
+
+## 2026-11-02 user-designated lexical candidate and MOTH/content execution
+
+After inspecting the literal hit generations and controls, the user marks the
+NCM-137 fixed30k result as one of the best current development candidates and
+explicitly requests further training, MOTH interleaving and semantic/word-error
+comparisons. Preserve the30k full-state seal and every candidate/output, keep
+the working direct44 joint reference, and do not infer a scientific promotion.
+
+NCM-150 is a local CPU-only offline RoBERTa-large layer17/no-IDF BERTScore
+diagnostic of immutable NCM-094epoch50 and NCM-137update30000 strings. Use the
+same pinned model revision/config as NCM-089, every400-row condition, raw and
+rescaled scores, descriptive paired-row intervals and per-recording operands.
+References remain scorer-only; no generation, update or new W&B run occurs.
+Preserve WER and exact/all-word overlaps from the saved panels. Semantic metrics
+cannot change gates, training, decoding scales, weights or endpoint selection.
+
+Further training retains existing NCM-124 fixed60000 updates and required
+NCM-136/137 fixed60000 reranking. No discretionary budget extension or favorable
+checkpoint substitution is made. After the live decoder capacity4 finishes,
+prioritize pending original content50k/55k/60k and its ranking consecutively;
+move unstarted decoder gates after that boundary, serializing their shared lane
+with declared optional afterok pacing and unchanged own-arm scientific gates.
+
+NCM-151--154 repeat independent smoke/capacity4/capacity32/full stages of the
+same .20 word-loss recipe with natural11315-Sherlock/2652-MOTH interleaving.
+Retain the audited mixed training selections, domain normalization, frozen4454-
+word Sherlock training vocabulary, seeds, losses, optimizer and trainable groups.
+No50/50 sampling, indicator or fitted capacity warm start is added. Independent
+initialization,2/5000/10000 gate budgets and .80/.50 F1 plus .50/.25 strongest-
+control margins remain required. Full work is fixed60000 updates and preserves
+complete-epoch400/94 trajectories. Different Sherlock exposure per update is
+reported and prevents an equal-dose causal interpretation of natural mixing.
+
+NCM-155/156 apply the unchanged paired code/repetition and lexical ranking rules
+to fixed NCM-154updates30000/60000, with immutable snapshots and a training-only
+32-row all-condition replay before development generation. The ranker's mixed
+MEG view never loads target-ADA/code arrays. Mean/frequency controls are derived
+only from this mixed training population. Keep all scales, coefficients, ties,
+conditions and both checkpoints regardless of the first outcome.
+
+One W&B identity per arm spans its stages/resumes. New work replaces the idle
+context lane, with pending CFG/suffix paced after every mixed allocation, keeping
+four campaign GPUs and standard QoS. Preserve active writers and register jobs
+held before release. An intentional negative gate cancels only that arm's pending
+successors; infrastructure interruption follows bounded exact-state recovery.
+Protocol: experiment-manifests/moth_content_v1.contract.md; receipts under
+campaign-status/moth_content_v1/. All protected panels remain closed.
+
+## 2026-11-03 capacity checkpoint I/O execution amendment
+
+The user asks us to consider further useful action while the authorized campaign
+continues. Inspection finds that the immutable capacity trainers save full state
+at every tiny epoch boundary: every update for capacity4 and every four updates
+for capacity32. This adds redundant serialization/fsync beyond the registered
+250-update interval, fixed evaluation saves and endpoint. Fix execution overhead
+before adding another scientific loss arm or changing an optimization budget.
+
+Register a separate I/O-only wrapper for NCM-143/144/147/148 and NCM-152/153.
+Original scientific source/manifests remain byte-identical. Original save calls
+still construct the full state and query all RNGs; skip only the disk write away
+from250 multiples, every original evaluation update and the full endpoint.
+Repeated saves at an evaluation update retain post-evaluation history. Do not
+change data-loader workers, data/order, losses, models, optimizer, scheduler,
+initialization, seeds, controls, evaluation schedule,5000/10000 budgets, gates,
+W&B identities or full-training epoch saves. No capacity result is promoted early.
+
+Five controlled tests verify mandatory saves, no state retention, rejection of
+wrong lineage/budget and identical stochastic-training model/optimizer/scheduler/
+Python/NumPy/Torch RNG results with original versus reduced writes. The production
+wrapper also checks the original serializer's RNG neutrality on the actual GPU
+before the original main resets its seed/restores its exact scientific state.
+
+Apply as a documented operational transition, not an infrastructure failure or
+negative scientific result. Under the existing controller lock, preserve the
+last complete stopped atomic archives and all prior logs, register replacements
+held and rewire every own-arm scientific and optional pacing successor plus
+the recovery ledger before release. Only the two affected capacity writers may
+be briefly stopped for exact continuation; full margin/combined writers remain
+untouched. Preserve independent initialization of still-unstarted capacities.
+Conservatively charge retired job identities to the existing bounded retry cap.
+Resume unchanged monitoring after releasing the lock. Keep four campaign GPUs,
+standard QoS, all scientific gates and every protected-test lock. Contract,
+source bindings, checkpoints/cursors and execution receipts live under
+campaign-status/capacity_checkpoint_cadence_v1/.
+
+Before any replacement starts, preserve I/O wrapper/registration version1 and
+verify all six replacements are held PENDING at RunTime0. Version2 keeps technical
+proof files outside the scientific output root, preserving original fresh-stage
+initialization; a sixth test checks this boundary. The initial extra same-node
+pins encounter a fully occupied htc-g011 allocation, so restore the original
+registered40/48/80/94GB pool and htc-g010 exclusion. Recheck both original science
+families before releasing the same job identities. An unrelated compressed Slurm
+array ID caused a controller parsing error before any scientific writer stopped;
+retain its receipt and separately hash-register the guarded ID-filter repair.
+Neither prelaunch correction changes a model, manifest, budget, gate or outcome.
+
+Queue-only follow-up at2026-11-02T22:52:47UTC prioritizes the shortlisted
+content parent's fixed60000 endpoint. Transfer the next completed NCM131/full
+segment's logical slot to NCM124 update50000 (9216612 afterok9224127).
+NCM131 update20000 (9224129) retains its own15000 prerequisite and additionally
+waits for decoder capacity4 (9241046). Replace only the corresponding optional
+decoder-to-content pacing edge with decoder-to-margin; preserve the original
+source identity9237789 for negative-gate cleanup and exact-recovery resolution.
+No active full writer is stopped; no scientific prerequisite, model, budget or
+four-GPU limit changes. Both mutations were read back successfully.
+
+Allow the two pending exact capacity continuations to backfill on short with
+minimum1h allocations and maximum4h/6h, retaining complete5000-update endpoints
+and the existing bounded timeout recovery. Twelve bounded CPU-only allocation
+watch windows may restore these resource preferences only for pending unheld
+continuations; they cannot create GPU jobs or alter running jobs or science.
+Hash registration and actual status receipts remain in the I/O amendment's
+directory. At22:57UTC both continuations are pending Priority, so production-GPU
+serializer validation and any measured speedup remain unverified.
+
+## 2026-11-03 persistent MEG window diagnosis
+
+At the user's request to identify specific repeatedly collapsing MEGs and
+remedies, NCM-157 registers a metadata/scorer-only follow-up before execution.
+Bind the completed NCM-138/139(30k)/140/141 reports, source code and original
+signal-manifest/validation-index hashes. Export only cached duration, padding
+and voiced-span metadata for the exact400 development-exposed rows, checking
+recording and sentence identity against the frozen audit. Read no raw signal
+values, target ADA, protected panel or new model prediction; make no optimizer
+update, generation, model selection or new W&B entry.
+
+Keep the exact original71-row error set. Prespecify duration, padding fraction
+and voiced-span/window fraction; compare their distributions and within-recording
+midranks, with5000 seed82 label permutations preserving each recording's error
+count. These are descriptive associations on exposed correlated data. Duration
+and padding are mathematically redundant, not two independent discoveries.
+Neither these metadata nor persistent failure establishes bad MEG quality.
+
+The completed report finds median duration2.032s on the71 versus3.312s on the
+other329, with the same direction within all three recordings. The within-
+recording rank difference is-.38438 versus the descriptive null95% range
+[-.07316,.07570]. Six rows remain persistently in modes across all seven
+non-globally-collapsed methods. The30k greedy/code-ranking/lexical-ranking
+comparison rescues0/71 content hits despite22/71 escaping shared modes.
+The existing training probe also shows direct collapse104/512 and hits56/512;
+content30k collapse206/512 and hits29/512. Training and development populations
+remain separate; no development identity may become a training weight or prompt.
+
+Source inspection confirms true-length masks reach conformer attention and
+pooling. Frontend and conformer convolution BatchNorm still aggregate padded
+time positions. This motivates a separate training-only padding-sensitivity
+check and, if supported, an independently registered mask-aware normalization
+arm; it does not establish causation or authorize an in-place encoder fix.
+Complete the existing decoder-connected lexical arms and fixed60k comparisons.
+If needed, propose training-only incorrect-mode mining/unlikelihood as a separate
+recipe with independent gates. Neither proposed new training arm is launched by
+this diagnostic. Preserve current jobs, budgets, baselines and all test locks.
+Artifacts: artifacts/NCM-157/; compact receipts:
+campaign-status/persistent_meg_followup_20261103/.
+
+## 2026-11-03 morning monitoring, fixed60k decision and padding probe
+
+The user authorizes monitoring, reporting and deciding next work. NCM-124 has
+completed its unchanged60000-update budget; both NCM-136/137 fixed60k decoding
+conditions and the frozen71-row NCM-139 report are complete. NCM-137 has strict
+F1 .0182833555,23/400 hits (5.75%),27 matched words,15 types,247 unique outputs,
+165.773 effective modes, top-mode fraction .06 and repetition .3425. Its F1 is
+20.1% above the working direct44 reference, but coverage23/27/15 and diversity247/
+165.773 still trail direct24/28/16 and250/168.187. The strongest-control margin
+is-.0230662. Retain both30k and60k snapshots as shortlisted development candidates;
+neither replaces direct as a joint content/collapse winner or scientific pass.
+The60k lexical candidate rescues0/71 content hits despite31 escaping shared modes.
+
+NCM-147 frozen-decoder capacity4 completed all5000 updates, F1 .9833333 and
+margin+.7333333, with exact replay and unchanged frozen NCM weights. Its actual
+GPU serializer-RNG check passed. Other capacity continuations remain incomplete;
+no early promotion or measured speedup claim follows from this fitted result.
+
+Read-back found the prior short-only backfill policy excluded htc-g011, which
+belongs only to interactive. Register and stop only that bounded CPU resource
+watcher's remaining windows; preserve its history and the normal recovery
+supervisor. Restore original interactive,short eligibility for pending NCM-143/
+152 with identical features, limits, gates and states. With content/ranking now
+complete, remove only the obsolete decoder-to-margin pacing edge, retaining the
+completed own-arm15000 prerequisite. Four independent GPU lanes are now decoder
+gates/full145+149 (serialized), margin131, combined135, and MOTH-content154 plus
+its gates/ranking. Do not interrupt active GPU writers or use priority QoS.
+Margin131 subsequently resumed. All before/after mutations and manifests are
+recorded under campaign-status/status_decisions_20261103/.
+
+Register NCM-158 before a bounded30-minute/four-CPU/24GB/no-GPU allocation. It
+reads only eight prespecified short training MEG examples from the existing
+outcome-independent512-row probe: first eligible source index per sorted
+training recording, true length<=750 samples, first eight recordings. Compare
+direct50 and content30k fixed encoders with the same valid samples/lengths under
+original2500 padding versus maximum true length rounded to8 plus256 zero samples.
+All attention masks remain intact. Report eval mode separately from a mechanism
+probe that enables only temporal BatchNorm training statistics while keeping
+dropout off. Restore and verify all parameters/buffers after every forward,
+require exact repeated-original replay, and save only scalar predicted-vector
+differences/cosines and normalization-stat differences. No text generation,
+target ADA/code conditioning, optimizer update, fitted artifact, W&B run,
+development loader or protected-test access is permitted. A sensitivity result
+is not proof of the development-collapse cause or of a successful new loss.
+
+All registered source/data/checkpoint hashes passed before held CPU submission
+9243280 and were recorded before release; runtime repeats these checks. Existing
+scientific trainers/manifests, full budgets and test locks remain unchanged.
+Next full-arm decisions wait for this diagnostic and current decoder/margin/
+MOTH evidence; no discretionary loss sweep or encoder rewrite is launched.
+
+Scheduling preference only: set Nice=100 for own still-pending NCM-131/135
+full segments ending25000 or later, so already eligible decoder/MOTH gates can
+take the next ordinary GPU before those later segments. Preserve any already
+lower preference, every dependency/resource/gate/budget and all active writers.
+Do not raise privileged priority or QoS or change other users' allocations.
+Read-back receipt: status_decisions_20261103/gate_priority_preference.json.
+
+NCM-158 CPU job9243280 subsequently completed both fixed encoders and all eight
+training rows. Padding envelopes were2500 versus992 samples. Maximum normalized
+prediction L2 changes were direct50 .00034979 in eval versus .73015445 with only
+temporal BatchNorm statistics in training mode; content30k .00320747 versus
+.69814140. Every repeated-original replay and exact parameter/buffer restoration
+passed. Eval sensitivity is small but nonzero; no optimizer step or text
+generation occurred. This demonstrates a padding-sensitive normalization
+mechanism on the fitted training probe, not the cause of development collapse.
+
+Decide the next full scientific hypothesis as masked temporal BatchNorm only,
+with unchanged decoder/loss recipe and independent ordinary smoke/4-/32-row
+gates before full training. Its plan is explicitly preimplementation, unregistered
+and unlaunched at experiment-plans/masked_temporal_normalization_v1.json. Do not
+rewrite existing encoders, change current budgets, or train from the frozen71.
+Current registered decoder/MOTH gates retain GPU priority. Completion receipt:
+campaign-status/status_decisions_20261103/padding_probe_completion.json.
+
+## 2026-11-03 user-authorized lexical continuation and masked BatchNorm campaign
+
+The user designates lexical60k as a possible best candidate and requests
+BERTScore uplift, continued BatchNorm investigation, possible further training,
+and autonomous decisions for the rest of the day. Preserve direct44 as the
+working joint reference and all fixed30k/60k outcomes; this is outcome-aware
+development work, not prospective confirmation or a formal gate pass.
+
+NCM-159 scores the fixed lexical60k and same-parent code-control60k outputs
+using the unchanged RoBERTa-large/layer17/no-IDF recipe, all400 rows/six original
+controls, raw/rescaled scores, recording operands and20000 seed82 paired-row
+bootstrap draws. Reuse pinned identical-recipe row scores for direct44 and
+lexical30k, checking exact reference/group fingerprints before paired contrasts.
+No generation, training, selection or new W&B entry occurs. Semantic60k summaries
+are appended only to existing136/137 entries and read back against artifacts.
+Matched raw BERTScore .82857966 exceeds circular by+.00261848
+[.00076289,.00453073] and shuffled by+.00316420 [.00124057,.00509427]. Versus
+direct44 the difference is+.00013989 [-.00165352,.00197408]; versus lexical30k
+it is-.00008959 [-.00172624,.00155502]. These are descriptive exposed-row
+intervals, not independent recording inference. The strict-content endpoint
+remains primary and its strongest-control margin remains negative.
+
+NCM-160 continues the exact sealed NCM-124 update60000 full state to fixed80000,
+20000 extra updates in65000/70000/75000/80000 segments. Preserve every model,
+word head/vocabulary, AdamW state, scheduler state, Python/NumPy/CPU/CUDA RNG,
+row order and partial-epoch cursor. Keep the original60000 cosine horizon and
+.1 LR floor; never restart or stretch the schedule. The initial parent header
+is accepted only at the registered exact60000 handoff; subsequent saves bind
+the continuation manifest. Preserve the original parent file and completion.
+New complete epochs continue the existing NCM124 W&B identity/axis.
+
+NCM-161/162 apply the unchanged paired code/repetition versus MEG-lexical ranking
+rules at fixed70000/80000 snapshots, retaining original136/137 W&B identities
+on checkpoint_update. The continuation registrations create no new W&B entries;
+their explicit execution_wandb fields bind the exact original identities.
+Do not overwrite historical config or duplicate30k/60k history. Both snapshots
+and all six conditions remain required regardless of earlier outcomes. Each
+requires the original32-row training-only all-condition candidate/decision replay
+before development generation. No target-derived conditioning or retrieval.
+
+NCM-163--166 test masked temporal BatchNorm as the sole change to the unchanged
+content-word recipe, giving a controlled comparison with NCM121--124 and the
+user-shortlisted lexical candidate. Exclude padded positions from batch/running
+statistics in the two frontend and three conformer convolution BatchNorm layers.
+Preserve affine parameters, epsilon/momentum, initialization RNG, projection-head
+normalization, losses, optimizer, vocabulary, all data/controls and decoder.
+This supersedes only the prior unimplemented plan's direct-only comparator;
+the user now prioritizes the content/lexical recipe. Use BrainNCM-owned wrappers;
+original MEG2SEM/ELF/scientific sources remain byte-identical.
+
+Repeat independent fresh2/5000/10000 stages with original .80/+.50 and
+.50/+.25 fitted gates, then fresh full60000 updates. No fitted capacity weights
+are promoted. NCM-167/168 prescribe the identical frozen paired ranking at
+masked-parent30000/60000, including independent per-snapshot train-only replay.
+One native W&B identity spans163--166 phases/resumes; no smoke-only entry or
+capacity trajectory is spliced into development history. Ranking arms each have
+their own single scientific identity. Complete400/94 metrics and deterministic
+examples remain required; frozen71 IDs never supply fitting weights or prompts.
+
+Fourteen local checks pass across normalization, continuation-source invariants,
+resume-state guards and checkpoint cadence. All nine actual data/parent/source
+preflights passed. A login-only libcurand import failure occurred before model
+computation; preserve its receipt. The actual pinned encoder integration then
+passed on allocated CPU job9243339 and independently on a local source mirror:
+exact initial parameters/RNG, all-valid training output/state and mixed-length
+eval/checkpoint equivalence. Every allocated scientific worker repeats the check
+before updates. This verifies implementation, not a generated-content benefit.
+
+The registered schedule inserts one shared GPU lane only at a completed combined-
+loss segment boundary; active writers remain untouched. It prioritizes65k,
+masked smoke/capacity4,70k/ranking, masked capacity32/first full segment, then
+75k/80k/ranking, and interleaves preserved remaining combined-loss segments with
+masked full training. Existing margin, MOTH and decoder lanes retain their
+budgets. Prefix barriers retain at most one live allocation on the shared lane
+even after own-arm negative gates cancel descendants; only declared optional
+pacing may be relaxed. Four campaign GPUs/standard QoS remain the cap. Register
+all jobs held, update exact-recovery/metric ledgers under the controller lock,
+verify the graph, then release. Extend bounded supervisor/metric CPU windows
+through the rest of the day; retain the existing two-exact-retry policy.
+Protocol: experiment-manifests/lexical_bn_day_20261103.contract.json. Execution,
+preflight and publication receipts: campaign-status/lexical_bn_day_20261103/.
+All prospective tests and protected MOTH/confirmation panels remain closed.
+
+## 2026-11-03 persistent71 candidate audit and per-run recovery follow-up
+
+The user authorizes improvements across current runs and investigation of the
+71 persistent direct shared-output failures. NCM-169 is a registered scorer-only
+audit of the immutable60k candidate pool, all400 rows/all six original controls,
+with all four original CFG candidates retained. Matched candidates have zero
+strict content hits on the frozen71, including all55 rows with distinct candidate
+strings. Across400, candidate availability is25 hit rows and lexical selection23;
+these are availability counts, not reference-based deployable model performance.
+Forty-one of71 never repeat adjacent tokens across the eight direct epochs.
+Seventy have eligible strict reference words; row52 has none. Retain all71 in the
+denominator. Stronger repetition penalties or reranking weights alone cannot
+supply the absent candidate content. Report: artifacts/NCM-169/report.html;
+interpretation addendum: artifacts/NCM-169/interpretation.json.
+
+Prioritize the existing registered upstream masked-normalization and decoder-word
+supervision hypotheses. The pending shared-lane startup graph is operationally
+reordered from combined20k -> content65k -> masked2 -> masked4 to combined20k ->
+masked2 -> masked4 -> content65k. All three affected jobs were verified pending
+and held during the guarded change; active writers were untouched. Scientific
+own-arm gates, source hashes, full budgets, four-GPU cap and later prefix barrier
+sets remain unchanged. A negative masked gate never waives its own descendants;
+optional pacing may release independent content continuation. Before/after
+receipt: campaign-status/persistent_failure_followup_v2/masked_gate_priority.json.
+
+NCM-170 is a registered bounded CPU-only saved-panel observer: eight windows of
+six observations at ten-minute intervals. Complete400/all-six-control panels
+must match frozen row/group and scientific-manifest identities. Separately track
+content hits/tokens/types, shared-mode rows, adjacent repetition, clean hits,
+repeated recovery at distinct optimizer updates, and new/lost hits among the329
+versus direct44. Same-update aliases never count as repeated recovery. Keep full
+controls, deterministic examples and immutable panel hashes; flag changed saved
+panels. The71 remain scorer-only, never fitting weights, prompts or a replacement
+selection endpoint. Two focused scorer tests pass. No generation, optimizer
+updates, new W&B entry or final/protected-test access is introduced. Existing
+whole400 W&B curves and strict-content/strongest-control selection remain primary.
+
+## 2026-11-03 bounded collapse-observer continuation
+
+The user requests operational health and continued progress toward understanding
+collapse. The original NCM-170 eight CPU windows completed normally at14:46UTC;
+main recovery and metric monitors remain active. Register eight additional
+serial CPU-only one-hour windows, six observations at600-second intervals,
+starting afterany the original final window. Preserve the original NCM-170
+manifest, scorer source, input identities, all scientific runs/budgets/gates,
+whole400 endpoint,71/329 diagnostics, and every protected-test lock. No model
+updates, new generation or new W&B entry. Source hashes and bounded resource
+registration: campaign-status/persistent_failure_followup_v2/observer_extension_registration.json.
+Held job/resource checks and release IDs are recorded separately before release.
+
+## 2026-11-04 bounded continuation of registered observation
+
+At the user's results/next-actions request, verify all previous recovery, metric
+and NCM-170 continuation windows completed normally. Scientific training and
+fixed evaluations remain active. Register eight serial CPU-only windows, each
+with six observations at600-second intervals and a70-minute wall limit. One
+allocation runs the three unchanged registered observers concurrently, retaining
+the existing controller lock, source/manifest checks, two exact infrastructure
+retries, four-GPU campaign cap, all scientific budgets and own-arm gates.
+No scientific recipe, normalization, sampler, checkpoint selection, generation
+input, W&B identity or protected-test policy changes. The original NCM-170
+manifest/source remain byte-identical. Record source hashes, held jobs/resource
+audits and release IDs under campaign-status/monitor_continue_20261104/.
+Stop duplicate submission if any previous observer is still queued or active.
+
+## 2026-11-04 content-opportunity check on collapse duration association
+
+Register NCM-171 before executing a local scorer-only diagnostic of the same400
+exposed development rows and frozen71. Pin original138 audit,157 cached metadata
+and direct44 all-control panel. Report strict reference-word count summaries and
+all six control scores for71/329. Recompute normalized duration midrank contrasts
+with recording only, recording plus original138 word-count bins0/1/2-3/4-7/8+,
+and both plus deterministic training-frequency-prior hit status. Report every
+variant with5000 seed82 within-stratum label permutations preserving membership
+counts, mixed-strata support and all400 denominator rows including empty strict
+references. Reconcile the recording-only observed statistic with NCM157. This
+is outcome-aware descriptive scorer analysis, not a MEG cause or independent
+inference. Reference covariates never enter training, normalization, sampling,
+prompts, filtering, generation or model selection. No optimizer step, new model
+generation, GPU allocation, W&B entry or test access. Sources and input hashes:
+experiment-manifests/NCM-171.json; results: artifacts/NCM-171/.
+
+NCM-171 completes: the71 have median2 strict reference words versus4 on329.
+The recording-only duration midrank difference reconciles original157 exactly
+(-.3843771303); recording plus original word-count bins gives-.2528072792, and
+adding training-frequency-prior hit status gives-.2505901168 (descriptive null95%
+[-.068849,.068088]). All400 remain in each statistic;342 rows lie in mixed
+strata in the most conditioned analysis. This is coarse-bin conditioning, not
+proof of residual MEG causation or a causal fraction explained by language.
+Known pairwise ranks, all-tie observed/null values, bin edges and original157
+reconciliation pass. No generation/training/W&B/test use.
+
+Prepare experiment-plans/duration_matched_control_v1.json as PLANNED, NOT
+REGISTERED OR LAUNCHED. It proposes an additional within-recording duration-only
+MEG derangement on the frozen lexical60k model, retaining every original control,
+with deterministic mapping rules, training-only replay and a separately frozen
+source/manifest before any development generation. It may not silently replace
+original control maps, denominators, stage gates or historical primary endpoints.
+
+Under the existing user cleanup authorization, remove50 explicitly inventoried
+completed smoke/capacity weight files (41.03675556GiB), after live-queue and every
+manifest weight-path/inode checks. All active/queued stages, full-training states,
+baselines, initialization parents, reports, logs, conditions and provenance remain.
+Six retained baseline/init/content-parent SHA256 values agree before and after.
+Tombstones and exact file identities: campaign-status/checkpoint_cleanup_20261104/.
+Post-cleanup free space59.76GiB. Completed fitted weights are unavailable for
+replay; no scientific source, model budget, dependency, W&B or test policy changes.
+
+## 2026-11-04 user-authorized overnight71 investigation and contender comparison
+
+The user requests sustained overnight attempts to resolve the71, with meaningful
+semantic/overlap/qualitative reporting even when strict content remains zero,
+and a decision across current contenders. The71 remain development-exposed
+evaluation identities, never training rows, prompts or fitted sampling weights.
+
+NCM-172 registers a duration-near derangement using cached input-bound outputs.
+Source inspection establishes that original circular/shuffled routes are exact
+permutations of matched candidate pools, so no new model generation is needed.
+Before400 scoring,32 original training-probe metadata rows exercise deterministic
+map/save/reload; original model32-row all-condition replay is inherited. Sort
+(duration,originalrow) within recording, partition into contiguous2/3 cycles by
+minimum summed absolute log-duration cost, with fixed ties; no singleton groups
+on400. This is a restricted matching family, not a claimed global optimum.
+Retain all original controls and historical endpoints. Mean absolute duration
+difference is.03448s; lexical60 strictF1 .0182834 versus newcontrol .00668734,
+23 versus9 hit rows. Descriptive development control, not a formal promotion.
+
+NCM-173 freezes16 contender points before semantic inspection, including the
+already registered fixed80k endpoints pending upstream completion. Seal actual
+output bytes before scoring; do not choose substitute epochs or omit negatives.
+All original six controls plus frozen172 mapping,400/71/329 and recording slices,
+pinned RoBERTa-large/layer17/no-IDF raw/rescaled BERTScore,20000 seed82 paired-row
+descriptive intervals, explicit BLEU1 sentence/corpus tokenization, ROUGE1
+alphanumeric/no-stem P/R/F1, word/strictF1, hits/tokens/types, collapse and fixed
+qualitative rows are required. Historical row caches may be reused only after a
+fixed eight-pair same-recipe numerical probe; otherwise recompute all pairs.
+No new scorer W&B entry/history. No changed primary endpoint or gate.
+
+NCM-174/175 freeze the existing content60k checkpoint and change only the
+proposal family. Current level-annealed CFG has zero guidance at level0, leaving
+all four old proposals with the same first four code decisions. Retain those
+four anchors and add eight deterministic one-position alternatives: positions
+0--3, descending-logit ranks2/3, stable ties by code index; remaining eight
+levels use originalCFG1 unchanged. Paired code/repetition versus MEG-lexical
+selection uses the same12 candidates and unchanged weights/ties. All generated
+codes originate from MEG-predicted representations or registered negative
+controls. Teacher labels and target words/codes/ADA never enter generation or
+selection. Freeze every parameter; no optimizer update.
+
+Before development construction require rank0 bitwise equivalence to original
+CFG1, original four ranking equivalence, exact all-condition candidate/decision
+checkpoint-reload replay on32 training rows, and exactly one intended first-code
+change per alternative. Preserve both expanded arms, same-allocation four-only
+anchors, every condition/row and all failed checks. Keep one actual400-row W&B
+entry per174/175 arm on checkpoint_update; create no smoke-only entry. This
+uses the existing136/137 frozen-decoding specialization rather than inventing
+epochs for a zero-training experiment. Prelaunch metadata/validation correction
+is archived before any174/175/176 submission.
+
+Insert one bounded2.5h GPU evaluation plus one serial2.5h infra-only retry/skip
+node on an existing shared lane at a completed boundary. Retry onlyTIMEOUT,
+NODE_FAIL,PREEMPTED,BOOT_FAIL; never implementation/scientific gate failure.
+Every future shared-lane allocation directly waits on the retry/skip node,
+retaining original scientific prerequisites and four-GPU maximum. Stop only
+CPU observation during guarded ledger handoff; active scientific writers and
+all original budgets remain intact. NCM-176 predeclares the16 old snapshots plus
+expanded174/175 and four-only anchors, then applies the identical173 scorer.
+No partial upstream result is scored. Sources, held graph/resource audits and
+release receipts: campaign-status/collapse_night_20261104/. All final/protected
+panels remain closed.
+
+NCM-177 separately freezes a scorer-only candidate-availability audit of the
+same12 proposals versus their original four anchors, including400/71/329 and
+all conditions. Require the original paired completion marker, source/data/map
+lineage and parent checksum before scoring. Any-candidate reference overlap is
+an availability diagnostic only; it never selects outputs or counts as model
+performance. Retain actual code/lexical selections and all zero outcomes.
+
+NCM-173 completes without changing any endpoint or scientific gate. Lexical60k
+remains the content/noncollapse development shortlist; direct44 leads BLEU1,
+ROUGE1, all-word overlap and content-hit counts. Lexical30k has the largest
+numerical minimum BERTScore uplift over circular/shuffle/duration matching.
+These are exposed-development point estimates, not independent evidence or
+formal promotion. None of the16 has clean content recovery on the71. Softer
+71 metrics remain visible even at zero strict content, with duration controls
+and uncertainty; raw BERTScore alone cannot establish rescue.
+
+Postprocessing publishes compact comparison fields on existing finished model
+W&B entries only, preserving native trajectories and identities. Defer active
+native writers after an observed API-summary overwrite; retain the original
+failure receipt and verify every finished-run value. Corrected publisher9250515
+verifies eight entries and explicitly defers four active writers, with zero new
+entries/history points. Future176 publisher9250368 uses this same policy.
+The initial unstarted176 scorer9250232 is retired in favor of9250428 to enforce
+the already-required paired completion marker. This operational correction
+changes no model, metric, candidate or budget. A bounded local report-only
+mirror retrieves no checkpoint or raw MEG and changes no scientific state.
+
+## 2026-11-04 authorized coarse-code and collapse follow-ups
+
+The user authorizes continuing coarse-code experiments while addressing collapse.
+Register NCM-178 and179 as separate single-change frozen-decoding arms on the
+exact content60k parent and original17512-proposal cache. No optimizer update,
+fitted weight promotion, reference-based selection or new final-test access.
+
+NCM-178 retains exactly12 candidates, lexical evidence, repetition weight and
+all ties. Replace only the .25-weight absolute code log-likelihood contribution
+with conditional minus training-mean-condition log-likelihood of the same
+self-generated candidate codes, averaged over all original code positions.
+The existing lexical term already subtracts mean predicted-word logits; this
+is a change to code scoring. Cached/current conditional scores must agree
+within1e-4 before reuse. Equal prefix/mask conditions use exact zero evidence.
+
+NCM-179 retains the original12 and adds two deterministic candidates whose
+first-level logits are conditional+s*(conditional-null), s=.5/1. The remaining
+eight levels retain original scale1 annealing. The existing absolute code,
+lexical and repetition selector and weights remain unchanged. First-max ties
+prefer the original12. This changes proposals separately from178's selection.
+
+Both arms require the original parent fitted prerequisites and fresh32-row
+training-only all-condition candidate/decision/prediction save/reload replay
+before development construction. Zero first-level guidance must reproduce
+originalCFG1. All original12 held anchor choices must reproduce175 under every
+condition. Keep full400 and original94, every original control, and additional
+frozen172 duration mapping. Report strongest-all7 margin alongside original
+native margin; no historical aliases or thresholds change. Preserve parent
+weights by final checksum. One real W&B entry per arm, no smoke/scorer entry.
+
+NCM-180 freezes all20 completed176 points plus178/179, with actual old output
+hashes fixed and new bytes sealed before scoring; identical BERT/BLEU/ROUGE/
+wordF1 recipe, now displaying WER in HTML too. NCM-181 audits12/14 availability
+and both actual choices on400/71/329. Availability never becomes an oracle
+model performance claim. The71 supply no training, weighting, calibration,
+prompts, generation filtering or alternative selection endpoint. Track matched
+word types, global sentence modes and adjacent repeats separately, retaining
+negative, zero and incomplete outcomes. All formal gates remain unchanged.
+
+Execution inherits the terminal margin60000 GPU lane after successful completion,
+with one3h allocation and at most one serial3h infrastructure-only retry/skip.
+The existing recovery supervisor may rewire that predecessor to its exact
+replacement before launch. Preserve all other lanes/budgets and four-GPU cap.
+Register eight further bounded serial CPU observer windows after original
+windows have ended, using unchanged observer sources/arguments and existing
+two-exact-training-retry policy. The observer submitter's receipt directory is
+redirected explicitly; its runtime contract and sources remain unchanged.
+Registration/source/resource/release receipts:
+campaign-status/coarse_followup_20261104/. Contract:
+experiment-manifests/coarse_followup_v1.contract.json. Protected tests stay closed.
+
+2026-11-04 operational pacing amendment:178/179 remain queued behind unrelated
+margin60k while only three campaign GPUs run. The completed MOTH lane waits on
+H100-only replay127 priority. Register a resource-lane reassignment before its
+mutation: move the identical178/179 pair before pending127 and suffix104--107,
+after successful completed MOTH lexical60k allocation9238294. That predecessor
+is resource pacing only, never a model/data/initialization parent. Preserve
+every original scientific prerequisite; all later MOTH-lane allocations receive
+a direct afterany barrier on the existing serial retry/skip9256218. All original
+model manifests, science sources, gates, budgets, data, controls and W&B identities
+stay immutable. Retain the original terminal-margin scheduling record and this
+explicit override; do not silently rewrite the scientific contract. Hold future
+observation windows, stop only the current CPU observer, update ledgers under
+the existing lock and resume the remaining bounded windows. No new job, training
+update or protected access. Registered operator and complete before/after graph:
+campaign-status/coarse_followup_20261104/lane_reassignment_registration.json
+and lane_reassignment.json. Four-GPU cap and all active model writers preserved.
+
+2026-11-04 afternoon observation extension: before terminal window9256227 ends,
+register eight additional serial bounded CPU-only windows9259007--9259014 with
+first afterany9256227. Preserve the unchanged recovery/whole400/collapse observer
+sources, six observations per family per window,600-second interval,70-minute
+wall limit, original two exact training-recovery retries and four-GPU cap.
+Held CPU-only resource and serial dependency checks precede release. No model,
+scientific budget/gate, selection rule, generation, optimizer update, W&B entry
+or protected-panel access changes. Registration and exact source/graph receipts:
+campaign-status/monitor_continue_20261104_afternoon/.
+
+## 2026-11-04 requested lexical word-variety expansion and full word audit
+
+The user explicitly asks for more ideas to broaden correctly matched vocabulary,
+implementation, and every instantiation of the11 matched words. Register182
+before a scorer-only audit of frozen175 and original13760k outputs. Reconcile
+11 types/30 credited tokens/26 rows on all400, retaining multiset counts, all
+credited instances, every generated use (including false positives), every
+eligible reference use (including misses), all original controls plus172
+duration matching. Word audit182 produces no model input, fitting weight,
+prompt, filter, W&B entry or new generation. Preserve its full HTML/JSON.
+
+Register183--185 as a two-factor frozen-decoding study on the exact original
+content60k parent.183 changes only lexical weighting on the original12 pool:
+IDF=log((11315+1)/(training_document_frequency+1)), normalized to vocabulary
+mean1. Derive frequencies from original training strict-word sets only; the
+entire original minimumDF2 vocabulary must reconcile. Multiply the existing
+MEG-minus-training-mean word-logit evidence by these weights and retain the
+original generated-distinct-word denominator, including OOV words. Original
+code.25/repetition1/lexical1 weights and first-max ties remain. No weighting
+from the11 audit words, development frequencies,71 IDs or references.
+
+184 changes only proposals: retain original12 and add eight deterministic
+one-position fourth/fifth-ranked alternatives among the first4 codes; all later
+levels keep originalCFG1.185 applies183's same IDF rule to184's identical20 pool,
+completing the2x2 interaction with one principal change relative to184. No new
+optimizer update or trainable parameter. Neither rare-word count nor an IDF
+metric replaces original strictF1/strongest-control selection or formal gates.
+
+Require original parent fitted prerequisites and fresh32 training-only all-
+condition candidate/decision/prediction reload before development construction.
+New rank0 must equal oldCFG1; rank2/3 branches must equal the old implementation;
+uniform lexical weights must equal old scores/choices. Save/reload training-only
+IDF before development; mean-condition lexical evidence must remain0. Cached
+conditional score agreement tolerance1e-4 and exact original12 held anchor
+choices are mandatory. Require exactly one intended first-code change for each
+new branch and final parent checksum. Preserve all arms, every400/94 row and
+original control, plus additional frozen172 duration metrics and all7 margin.
+
+186 freezes the22 complete180 points plus183--185 before their outcomes, with
+old bytes fixed and new bytes sealed before scoring. Same semantic/BLEU/ROUGE/
+wordF1/WER recipe and fixed qualitative rows.187 reports12/20 available hit rows
+and available word types versus every actual selector on400/71/329 and all7
+controls. Availability is diagnostic, never oracle model performance. Separately
+report71 clean-hit proxy (strict hit, whole400 shared count<5, no casefolded
+adjacent repeat), with no readability certificate. The71 never affect fitting,
+sampling, calibration, prompts or generation choices. Keep every zero/negative.
+One actual60000 W&B entry per arm, none for smoke/audit/scorers; semantic fields
+are added to completed real entries and read back.
+
+Use one3h GPU allocation and one serial3h infrastructure-only retry/skip on the
+completed margin lane, preserving all other budgets and four-GPU maximum.
+The live scheduler has purged completed margin9224145: validate sacct COMPLETED
+exit0:0 and its registered60000 endpoint/manifest; the resource predecessor is
+fulfilled and does not require an impossible live afterok edge. Preserve the
+failed prelaunch lookup and operational correction; no scientific source or
+gate changes. Pause only CPU observation for a locked ledger handoff, then
+resume remaining registered windows. Sources/contracts/registration and held
+resource/release evidence: experiment-manifests/lexical_variety_v1.contract.json
+and campaign-status/lexical_variety_20261104/. Protected tests remain closed.
+
+2026-11-05 (Asia/Jerusalem) operational observation renewal: the prior eight
+windows9259007--9259014 completed normally, last observation21:00UTC Nov4.
+Register eight more bounded serial CPU-only windows9264731--9264738 using the
+same original recovery/metric/collapse worker sources and six observations per
+family at600-second intervals,70-minute wall limit. Validate the completed
+prior observer through sacct; its resource dependency is already fulfilled and
+need not reference a purged live scheduler record. Duplicate-active-window and
+held CPU-only resource/serial-graph checks remain mandatory. Keep original two
+exact-training-retry policy, four-GPU cap and every scientific/data/W&B gate and
+budget. No new scientific job, generation, model update or test access.
+Registration/source/release evidence: campaign-status/monitor_continue_20261105/.
+
+## 2026-11-05 parent-training contamination correction for the historical400
+
+The user requested a leakage audit of IDF lexical12/20. Comparing the unchanged
+registered NCM-020 inventory (rows.json SHA256
+180a3091c3b639a67dbf71933faecaccab79dc310f81f85df1355dbfb2e9ce4b)
+against the unchanged historical400 reference panel establishes that306/400
+normalized reference sentences occur in the32602 eligible training rows used
+by NCM-034. All306 are from0:6:Sherlock8:1, itself a parent-training recording.
+NCM-034's own eight-recording development split is different from this400-row
+panel. Its internal text-overlap purge therefore did not protect these306 rows.
+
+NCM-124 loads NCM-034 bridge/NCM weights; NCM-183/185 inherit NCM-124. Their
+new IDF statistics use only the11315 current training sentences and their
+reranker does not receive reference text. This does not remove inherited decoder
+training exposure. Zero current train/validation row or recording intersection
+cannot establish disjointness across the complete fitted lineage. This correction
+also applies to other descendants of NCM-034 evaluated on the same400.
+
+Preserve all original artifacts and outcomes. Label these results inherited
+training-contaminated development diagnostics; they cannot demonstrate unseen
+sentence or clean held-MEG generalization, including when permutation uplift is
+positive. Do not promote a descendant on this panel to clean held-MEG evidence.
+Any future clean lineage must audit every fitted ancestor against its evaluation
+population before launch. The other94 development-exposed rows do not become a
+new untouched test. No protected/final data was opened, no new generations or
+optimization performed, and no scientific jobs submitted by this audit.
+
+Reproducible read-only comparison and compact results:
+campaign-status/idf_leakage_audit_20261105/check_existing_artifacts.py,
+parent_overlap.json, and metric_summary.json. Existing NCM-186 scores are
+reported unchanged, including all controls and negative strongest-control margin.
+
+## 2026-11-05 required paired all-word and strict-content F1 inspection
+
+The user requests both all-word F1 and strict content-word F1 in every future
+contender inspection, including new coarse/IDF decoding arms. Show both matched
+scores side by side on the same registered rows and show each metric's paired
+uplift over every available registered control. Identify absent-MEG generation,
+training-mean prediction, and fixed training-frequency word baseline separately.
+Do not silently substitute ROUGE1 F1 for all-word F1: tokenization differs.
+Both F1 measures retain their pinned row-macro definitions and denominators.
+
+This reporting requirement changes no scientific primary endpoint, stage gate,
+training budget, condition, checkpoint, registered scorer or native W&B history.
+Generated strict content F1 relative to the strongest registered control remains
+the selection endpoint. Preserve the parent-training contamination correction.
+The first paired view reuses all25 unchanged NCM-186 comparison points, including
+the two four-proposal anchor replays. Full scores, every available control, and
+paired differences are saved under
+campaign-status/paired_f1_comparison_20261105/. It does not claim that historical
+snapshots are the latest epochs of any still-running training lineage.
+
+## 2026-11-05 authorized joint all-word/content/collapse study
+
+The user explicitly requests creating and running experiments that improve
+all-word F1, strict content F1 and collapse in the same run. Register NCM-188
+before its CPU-only provenance audit, then NCM-189--200 as three independently
+restarted four-stage lineages after that audit passes. All400 remain development
+exposed; no final/protected panel is opened or substituted. Public released-NCM
+Sherlock text exposure remains unknown.
+
+Remove the known local fitted ancestor: initialize only from the original
+matching released XSum generator/VQ pair, with fresh conformer and bridge at
+seed82. Do not load NCM-034 or any descendant. NCM-188 purges normalized exact
+and strong fivegram-Jaccard>=.8 (at least8 words) training overlaps against the
+entire existing400 before any fitting; retain every development row. Rebuild
+strict/all-word minimumDF2 vocabularies from retained training sentences only.
+Verify disjoint row IDs, raw recording paths and groups, and provenance of the
+unchanged105-training-recording normalization. References are eligibility/scorer
+inputs only; no exact ADA/text/codes ever enter free generation. Exact training
+ADA and target codes remain supervised loss labels only.
+
+NCM-189/190/191/192 form the fresh content reference. NCM-193/194/195/196 add
+only weight.10 balanced all-word presence supervision alongside existing.20
+strict-word supervision. NCM-197/198/199/200 add only weight.10 of the existing
+correct-versus-shifted-MEG teacher-forced NLL margin, fixed gap.20, to that dual
+word objective. All arms use the same fresh-adaptation optimizer recipe,
+training rows, frozen released VQ model, trainable NCM/conformer/bridge, seeds,
+greedy generation and controls. Auxiliary heads consume MEG prefixes only and
+provide training losses, never generation inputs. This is a new adaptation
+reference; old contaminated checkpoint scores are descriptive challenges,
+not causal clean-initialization comparators.
+
+Repeat smoke2, fitted4/5000 and fitted32/10000 updates in order for each arm,
+with original.80/+.50 and.50/+.25 strict-F1/strongest-control thresholds and
+fresh initialization every stage. Accumulate all32 fitted rows per optimizer
+update in microbatches<=8. Failed scientific gates stop that arm. Full training
+is the predeclared60000-update development diagnostic, every complete epoch on
+the unchanged400 and exact94 secondary slice,12 exact-state5000-update
+allocations; no new formal promotion or gate waiver. Keep every condition,
+failure, negative endpoint and full state/cursor/RNG across interruption.
+
+Publish both F1 trajectories, all control values and uplifts including frozen
+NCM-172 duration matching, counts/types/WER and all canonical collapse measures.
+Report joint challenges at the same completed epoch, never from different
+checkpoints: all-wordF1>.08974706935, contentF1>.02322059885; separately record
+the stronger collapse-frontier challenge (unique>=277, adjacent-repeat<=.01,
+effective modes>=200.21017, top1<=.0475, empty0). Also display joint progress
+against direct44's own collapse/content operands. These descriptive flags do
+not replace strict content F1 against the strongest control as primary metric.
+
+No audit/smoke/capacity W&B entries. Exactly one actual full-training entry per
+arm, stable across allocations, with existing simple metric names and explicit
+gate manifest lineage. Schedule one new serial GPU lane after the verified
+completed terminal margin/variety lane; preserve old jobs/budgets and prove
+global pending/running GPU dependency-graph width<=4 before release. At most
+one exact-state retry per allocation, only TIMEOUT/NODE_FAIL/PREEMPTED/BOOT_FAIL;
+no automatic model/scientific-failure retry. Sources and all operands are frozen
+in experiment-manifests/joint_lexical_v1.contract.json and stage manifests;
+registration/job/resource/audit receipts live in
+campaign-status/joint_lexical_20261105/.
+
+Control-routing declaration for this study: the hash-bound original evaluator
+uses fixed seed82 global circular/deranged assignments on fitted4/32 probes
+with singleton recording groups, as permitted by the capacity-only fallback
+above. Full400 controls remain within recording, plus the registered duration
+mapping. This explicitly records the unchanged frozen evaluator routing before
+the new capacity stages execute; no new seed, map-selection policy, source,
+data, budget or threshold change. Receipt:
+campaign-status/joint_lexical_20261105/capacity_control_declaration.json.
+
+2026-11-05 morning operational resource amendment: legacy decoder145/149
+completed their registered60000-update endpoints normally, confirmed through
+accounting and immutable manifest-bound results. Their campaign lane is now
+available. Override only the joint study's original one-serial-lane resource
+policy: use two serial new-study lanes, reference alone on one and balanced/
+balanced+margin interleaved on the other. Existing margin+content/context lanes
+remain unchanged. Hold pending new jobs before rewiring, leave running models
+untouched, and prove the complete GPU dependency graph has width<=4 before
+release. No model, initialization, source, data, control, seed, update budget,
+gate threshold, retry allowance or W&B identity changes; no new scientific job.
+Registration precedes mutation and the original contract/manifests remain
+immutable: campaign-status/joint_lexical_20261105/parallel_lanes/.
+
+The original six-hour new-study observer and eight legacy observer windows
+ended normally. Renew bounded read-only new-study observation and the unchanged
+legacy observation/recovery bundle using original source hashes, retaining all
+original snapshots and recovery limits. No model or test work is added by the
+CPU observation renewal. Registration/receipts:
+campaign-status/report_20261105_morning/.
+
+## 2026-11-05 user-authorized clean direct retraining
+
+After the parent-lineage contamination correction, the user explicitly directed
+retraining the best models from scratch without the inherited leak. NCM-201--204
+add the missing direct raw-MEG lineage alongside the already-running fresh-XSum
+joint lexical arms. The principal change relative to the historical direct
+recipe is removal of every locally fitted ancestor: initialize the matching
+released XSum NCM/VQ pair only, with fresh seed82 conformer and bridge. Never
+load NCM-034 or a descendant. Public-pretraining Sherlock exposure remains
+unknown, and the historical400 remain development-exposed rather than a final
+test.
+
+Reuse the passed NCM-188 provenance assets:11315 training rows,400 development
+rows,105 training recordings, zero row or recording overlap, and zero normalized
+exact or registered strong fivegram-Jaccard overlap. Exact training ADA and
+target VQ codes are supervised labels only. Free generation receives the
+raw-MEG-derived prediction or one registered control; no reference, exact ADA,
+target code, sentence identity, or protected data enters generation.
+
+NCM-201 is a two-update technical smoke. NCM-202 is the fixed5000-update
+four-row fitted gate with strict F1>=.80 and margin>=.50. NCM-203 is an
+independent fixed10000-update32-row fitted gate with strict F1>=.50 and
+margin>=.25. NCM-204 is an independent fixed60000-update full development run,
+split into twelve exact-state5000-update allocations. Every stage restarts from
+the registered released initialization; fitted-gate weights never initialize a
+later stage. A failed gate stops the lineage. The direct objective contains
+teacher-forced code loss plus the registered semantic cosine and contrastive
+losses, with no lexical auxiliary or matched-versus-shifted margin.
+
+NCM-204 uses one stable W&B identity across exact-state resumes and publishes a
+complete epoch-indexed validation400 trajectory with both F1 measures, every
+registered control, collapse operands and fixed duration-matched diagnostics.
+Strict content F1 against the strongest control remains primary. Fixed lexical,
+code and coarse decoding recipes will be applied only after their clean content
+parent and NCM-204 exist; they are decoding evaluations, not separately trained
+models, and require their own preregistration before development generation.
+Final/protected panels remain closed.
+
+Registration and source hashes are frozen in
+`experiment-manifests/clean_direct_retrain_v1.contract.json` and NCM-201--204.
+The first scheduler call created no job and was rejected for the operational
+typo `os_flavour=AlmaLinux`; the prelaunch correction to ARC's valid
+`os_flavour:AlmaLinux` syntax, old/new hashes, and zero-work confirmation are
+preserved under `campaign-status/clean_direct_retrain_20261105/`. Thirty bounded
+primary/retry-or-skip allocations9269562--9269591 are released as a strict
+serial continuation of the existing NCM-192 resource lane after job9265421, so
+they add no GPU dependency-graph width. Retries are allowed only after a listed
+infrastructure state; no automatic scientific-failure retry or gate waiver.
+
+2026-11-05 13:50 UTC operational expedite amendment: the user explicitly asked
+to expedite the clean direct lineage. A live scheduler audit found three running
+GPU jobs against the registered campaign cap of four. Register the scheduler-only
+change before mutation, then remove only job9269562's obsolete wait on the
+NCM-192 full60k tail. Preserve every internal NCM-201 -> NCM-202 -> NCM-203 ->
+NCM-204 dependency, gate, independent restart, source, control, seed, objective,
+budget, retry rule and W&B identity. Job9269562 became immediately eligible at
+13:51:14 UTC and was pending for scheduler priority at13:52:32 UTC. No new job,
+scientific change or test access occurred. Receipts:
+campaign-status/clean_direct_retrain_20261105/expedite_registration.json and
+expedite_execution.json.
+
+## 2026-11-06 overnight clean-direct execution and leakage guard
+
+The user explicitly requires leakage safeguards throughout the project and
+overnight progress toward NCM-204, navigating available GPUs. The policy at
+the top of this harness and `NO_MEG_LEAK_POLICY.md` is mandatory for future
+work. Add an independent worker/submission guard for the existing immutable
+NCM-201--204 registrations. It checks the pinned released XSum weights, rejects
+renamed local fitted checkpoints, revalidates NCM-188 and training-only
+normalization provenance, and compares row, recording-group and canonical raw
+file identities. No raw signal values or protected data are read by this audit.
+
+Register an execution-only amendment before mutation. Migrate only the active
+NCM-202 writer to its exact full-state checkpoint, preserving a sealed snapshot
+and all old allocations/logs/results. Apply the already-tested capacity I/O
+writer: keep250-update, every original evaluation/post-evaluation and final
+checkpoint; suppress redundant tiny-epoch disk writes only. The original
+trainer still constructs every state and queries RNG; the allocated worker
+must verify serializer RNG neutrality before the original seed/reset/restore.
+The original scientific sources/manifests, model, optimizer, rows/order,
+initialization, controls, all5000/10000/60000 budgets and thresholds remain
+immutable. Later stages restart independently; failed gates stop that lineage.
+
+Replace unstarted direct allocations with a serial standard-QoS short-partition
+Ampere/Hopper/Lovelace chain,12h per allocation. Charge the NCM-202 migration to
+its remaining attempt. NCM-203 and each original NCM-2045000-update segment retain
+one retry only for TIMEOUT/NODE_FAIL/PREEMPTED/BOOT_FAIL. Keep the global GPU
+dependency graph at width<=4; pace the pending legacy combined writer after the
+new NCM-202 allocation and legacy context replay after the masked/ranking lane's
+terminal9243401, preserving own-arm prerequisites. All other active writers
+remain untouched. Record held states, exact checkpoint hash/cursor, original
+cancelled-for-migration states, replacements and graph proof before release.
+
+The operational goal is at least two complete NCM-204 development epochs during
+the night, conditional on completed original capacity passes and scheduler
+availability. A deadline does not waive a scientific gate. Ten serial bounded
+CPU-only observation windows record saved results/accounting at600-second
+intervals, six observations each, without model/scorer/scheduler mutation.
+Registration, execution, guard receipts and observations:
+`campaign-status/clean_direct_overnight_20261106/`. NCM-204 retains its original
+single W&B identity. Final/protected panels remain closed and released public
+pretraining text exposure remains UNKNOWN.
+
+Overnight backfill follow-up: the fast-only NCM-202 root was predicted to start
+on2026-11-15. Register pending-only routing before mutation: modern GPUs remain
+eligible, but restore the original interactive,short40/48/80/94GB pool (excluding
+htc-g010) when an eligible job waits15min or its predicted start exceeds4h.
+Eight bounded CPU-only routing windows poll once per minute for60 polls each.
+They can change only partition/features of pending allocations in this exact
+replacement chain; running jobs, dependencies, scientific budgets/gates and
+retry limits cannot change. This preserves the width<=4 graph. First pending
+NCM-202 continuation requests4h at the same5000-update endpoint; full segments
+restore original6h requests and NCM-203 keeps12h. Receipts are
+backfill_registration/execution.json and gpu_routing_registration/execution.json
+under campaign-status/clean_direct_overnight_20261106/.
+
+Overnight allocation-reuse refinement: after the guarded NCM-202 continuation
+9274874 started on htc-g011, register relay9275086 and infrastructure retry/skip
+9275087, replacing unstarted203/first204 allocations9274875--9274878. The relay
+executes203 through its original10000-update endpoint in one child process,
+requires the original manifest-bound PASSED_FITTED marker and identical reload,
+then starts204 independently in a new child process through its original first
+5000-update segment. This reuses a GPU allocation, never capacity-fitted weights,
+and removes an intermediate scheduler wait. Full10000 continuation9274879 and
+legacy resource pacing wait on relay retry/skip9275087. Serial path substitution
+preserves the verified width<=4 graph. Negative/implementation outcomes do not
+trigger infrastructure retries. Sources, held/cancelled/released records and
+tests are in relay_registration.json/relay_execution.json;22 focused checks pass.
+
+The still-pending relay is amended before execution to warm only the existing
+NCM-203 capacity32 training cache. The immutable scientific source, manifest,
+four loader workers, ordering, updates, loss, initialization and gates remain
+unchanged. After the original no-leak audit, construction reads exactly the
+registered32 training rows, closes HDF5 handles, and requires bitwise-identical
+row values and unchanged Python/NumPy/CPU/CUDA RNG before training proceeds.
+Workers inherit the same deterministic cache instead of rereading raw signals
+every tiny epoch. No development/test row is warmed. Sources and proof rules are
+in capacity_cache_registration.json; prior relay bytes/registration are archived.
+The focused suite passes25 tests. Runtime proof failure stops execution.
+
+## 2026-11-06 explicit user amendment: early NCM-204 full training
+
+After inspecting NCM-203 interim fitted32 scores, the user explicitly selected:
+"Start NCM-204 now; explicitly amend the capacity prerequisite and preserve
+NCM-203 as incomplete." This overrides only the original requirement to finish
+NCM-203 before NCM-204. Stop that capacity writer, preserve its original
+manifest, all scores, and a sealed exact-state checkpoint, and label it
+INCOMPLETE_USER_EARLY_TRANSITION. Never manufacture a PASSED_FITTED marker or
+claim that its original10000-update gate completed.
+
+Before any full-training update, archive NCM-204's original manifest and guard
+registration, register the explicit prerequisite amendment, and recheck all
+unchanged leakage/source/data/weight hashes. The immediate runtime prerequisite
+becomes the completed NCM-202 gate plus this user-authorized amendment. NCM-204
+starts independently from released XSum and fresh seed82 conformer/bridge;
+no NCM-203 state initializes it. Preserve the original objective, trainable
+groups, audited11315/400 populations, normalization, controls, optimizer,
+60000-update fixed budget, every-epoch paired-F1 trajectory and stable W&B ID.
+The result remains development evidence with an incomplete capacity32 protocol,
+not a completed original sequential-gate claim. Public pretraining text exposure
+remains UNKNOWN and protected/final tests remain closed.
+
+Replace only the current relay and its unstarted retry with a serial full5000
+primary/infrastructure-only retry pair. Rewire existing10000 continuation and
+legacy resource pacing onto that pair; preserve later full segments and prove
+the complete GPU resource graph remains at width<=4 before release. Registration,
+archived originals and execution receipts are under
+campaign-status/clean_direct_overnight_20261106/early_transition_20261106/.
+
+Pending-only GPU preference follow-up for9280307/9280308: non-submitting probes
+favored short-first scheduling. Register partition order short,interactive,
+retaining the identical eligible partition/node set, standard QoS,6h wall,
+all dependencies, original5000/60000 endpoints and one infrastructure-only retry.
+Do not modify an allocation that has already started. The existing bounded
+router may restore its canonical equivalent pool ordering. Registration and
+before/after receipts: early_transition_20261106/short_first_*.json.
+
+2026-11-06 tracking renewal, explicitly requested by the user: the ten previous
+CPU-only observation windows completed. Register30 serial bounded CPU-only
+windows, six saved-artifact observations per window at600-second intervals,
+with a fixed24h expiry and early stop on the manifest-bound60000-update result.
+One CPU/2GiB and no GPU per window; no scientific scheduler mutation, new
+generation, tuning, model selection or protected-panel access. Preserve the
+original logs/registrations. Verify prior completion, duplicate absence and
+held CPU-only resources before release. Save optimizer/accounting state, every
+completed400-development epoch, both F1 scores, every available control and
+duration-matched uplift, and all collapse operands. Match original NCM-055
+comparisons only at equal updates with identical ordered references/groups;
+retain its inherited-contamination, active-inference-dropout and changed-LR
+caveats. Sources, observations and full trajectory are under
+campaign-status/ncm204_tracking_20261106/. This renewal changes no training
+recipe, original full60k budget, stable W&B identity, retry allowance or seal.
+
+## 2026-11-06 requested continuation to60 completed epochs
+
+The user proposes training through60 epochs, possibly more. Register the
+defined60-epoch continuation as NCM-205; do not infer an unbounded extension.
+With11315 rows, batch8 and an included final partial batch, one complete epoch
+is1415 updates and60 complete epochs is84900 updates. NCM-204's immutable
+60000-update budget, cosine path and diagnostic endpoint remain unchanged.
+NCM-205 starts only after the manifest-bound NCM-20460000-update result and
+full-state checkpoint exist. Keep that original endpoint and report both;
+never choose the more favorable endpoint after inspection.
+
+Before any continuation update, seal the completed parent checkpoint hash and
+exact model/optimizer/scheduler/Python/NumPy/CPU/CUDA RNG/order/cursor state.
+Hard-link exact bytes initially; atomic child saves preserve the parent. Permit
+only that known clean fitted parent, with the complete released-XSum ancestry,
+recording/normalization exclusions and every source/data hash rechecked. No
+NCM-034, NCM-203 or other foreign fitted initializer is permitted. Resume from
+the exact partially completed epoch43; do not restart or replay its rows.
+
+Keep the original cosine horizon60000 and minimum ratio.1. Extra updates hold
+that existing floor, without a new decay horizon or LR restart. All objectives,
+trainable/frozen groups, rows, seeds, controls, free-generation inputs and
+metrics remain unchanged. This is the same experimental arm and actual W&B
+entry ncm204-clean-direct-s82, not a new independent full-training entry or seed.
+The inherited capacity32-incomplete protocol status remains explicit. Continue
+the single epoch-indexed400 trajectory through epoch60; final/protected tests
+stay closed and public pretraining text exposure stays UNKNOWN.
+
+Append five serial extension segments65000/70000/75000/80000/84900 after the
+existing204 terminal retry/skip9274900, each with one infrastructure-only retry,
+standard QoS, one compatible GPU,4CPU/32GiB and6h. Hold/audit all new resources
+and prove global GPU graph width<=4 before release; mutate no existing model
+job. Add bounded CPU-only continuation observations, starting after the first
+extension allocation starts,24 windows with six600-second observations,48h
+expiry and stop on84900. Compare original corrected NCM-069 only at identical
+updates/ordered400 rows where available; never splice dropout-active history
+into that deterministic series. Exact-state, scheduler, final-remainder and
+observer checks pass31 focused tests. Manifests, sources and receipts:
+experiment-manifests/NCM-205.json and
+campaign-status/clean_direct_extension60_20261106/.
+
+## 2026-11-07 clean loss and coarse-code repeats
+
+The user explicitly requests uncontaminated repeats of the previously useful
+coarse-code and loss ideas while clean direct training continues. Preserve the
+current NCM-204/205 recipe, queue and endpoint definitions. Recover the existing
+registered independent loss lineages rather than duplicate or reinitialize
+them: strict content189--192; balanced strict/all-word193--196; balanced words
+plus fixed MEG margin197--200. All original fitted gates, seeds, objective
+weights,10000 capacity updates and60000 full updates remain binding. The
+NCM203 early-transition waiver does not apply to these arms. Full192/196/200
+restart independently from released XSum and fresh conformer/bridge after their
+own completed capacity passes; capacity weights never initialize full training.
+
+NCM191 exhausted two12h infrastructure allocations with optimization incomplete.
+Register explicitly one additional bounded6h exact-state recovery, preserving
+both TIMEOUT records, original scientific manifest, interrupted checkpoint and
+scores. Migrate only NCM195's current capacity writer using its exact state and
+no more than the unconsumed wall time of its second12h allocation. Replace the
+unstarted199/full196/full200 jobs and already completed zero-work full192 skips
+with guarded allocations; keep all original scheduler records. Use the proven
+32-training-row existing-cache warmup, unchanged four workers and bitwise/RNG
+checks. Suppress redundant tiny-epoch checkpoint writes while retaining every
+250 updates, all evaluation boundaries and the fixed endpoint. A checkpoint at
+10000 without its fixed evaluation may finish that evaluation with zero extra
+optimization. These are explicit execution amendments, not gate or scientific
+budget amendments. No scientific/implementation failure receives an automatic
+retry. Other new capacity/full segments retain at most one infrastructure-only
+retry for TIMEOUT/NODE_FAIL/PREEMPTED/BOOT_FAIL.
+
+Register frozen decoders206 on clean direct20460000, and207/208 on clean strict
+loss19260000. NCM206/207 use fixed code/repetition ranking;208 adds clean trained
+strict-head evidence on exactly207's candidate pools. Each pool contains four
+CFG anchors0/.5/1/2 and eight first-four-position rank1/2 coarse alternatives,
+with later-level CFG1, fixed historical ranking weights and stable ties. Never
+reuse contaminated pools, heads, VQ state or checkpoints. The direct arm has
+no trained lexical head and supplies no lexical evidence. Only model-generated
+codes enter likelihood ranking. Training-only vocabulary and training-mean
+predicted-MEG logits provide lexical deltas; no reference/ADA/target codes or
+target length enters generation or selection.
+
+Require the manifest-bound completed clean60000 parent, mandatory byte seal,
+complete released ancestry and canonical recording/normalization exclusions on
+the worker. Replay all32 training rows, conditions, candidates and selections
+after checkpoint reload before constructing a development loader. Native greedy
+must equal the parent's complete ordered400 outputs in every condition before
+coarse development generation. Keep400/94 development exposed; protected tests
+remain closed. This is zero-optimization frozen decoding under the existing
+174/175 W&B convention: one actual run per decoder, phase
+frozen_decoding_snapshots, step checkpoint_update, complete fixed60000 panels;
+never fabricate an epoch-indexed training trajectory. Preserve the trained
+parents' native every-completed-epoch trajectories and single stable W&B runs.
+
+The initial home-storage registration could not launch because account quota
+was exhausted despite filesystem headroom. Archive that unlaunched registration
+and its exact sources before the explicit storage-only correction; no science
+ran under it. Keep original project artifact paths and require20GiB free after
+the separately inventoried redundant-export cleanup. Apply the existing user's
+checkpoint cleanup policy only to completed clean gates189/190/193/194/197/198/
+201/202 last.pt exports; retain every complete manifest-bound resume, original
+released VQ, baseline, fitted-parent path/inode, score, control and gate marker.
+Seal/hardlink interrupted191/195 bytes on the same filesystem before atomic
+recovery writes. Create new output directories in the trainer itself. Move no
+existing fitted artifact or raw MEG. Preserve unrelated active writers and
+all direct jobs. Add a pending-only resource edge from legacy9226395 to the new
+200 terminal, retaining its original9243401 dependency and scientific operands.
+Hold/audit the replacement queue and prove the full GPU graph width<=4 before
+release. Register bounded CPU-only saved-artifact observations,48 serial windows
+of six600-second observations,96h expiry, no generation or scheduler mutation.
+Sources, original-accounting/state/storage/graph receipts and observations:
+campaign-status/clean_contenders_20261107/.
+
+Execution record2026-11-07: all80 segmented/retry GPU allocations and48 bounded
+CPU observation windows were released after the complete GPU graph passed at
+width4. These are three independent full-training loss arms and three frozen
+decoder arms, not80 independent models. Exact committed capacity states are
+sealed at191/update8247 and195/update6425. Recovery allocations9291364 and9291365
+retain the original10000-update gates; full192/196/200 retain60000 updates and
+independent released-only initialization. All27 distinct focused checks pass;
+the test-only Python3.10 AST-formatting repair is explicitly archived and
+changes no scientific runtime. Initial scheduler state is waiting for GPUs.
+
+The reviewed cleanup removed only eight redundant clean gate last.pt exports,
+freeing5.50784GiB; every complete resume and every scientific result remains.
+A separately registered120-second wait handles temporary dips below the same
+20GiB threshold during an existing checkpoint write. It returns genuine current
+free space and never lowers the threshold. No scientific job was submitted by
+the preceding failed storage preflight.
+
+Pending-only priority amendments preserve every active writer, all direct204/
+205 jobs, all original scientific prerequisites, wall limits and update budgets.
+First add clean capacity roots9291364/9291365 before unstarted legacy9243399.
+Then reorder that same future resource lane: current16655000 -> clean206 ->
+clean200 -> remaining16660000 -> legacy168. NCM206 still requires its completed
+clean20460000 parent; its resource predecessor becomes the already-running or
+terminal9243398, replacing unrelated legacy ranking9243401. Legacy9243399 keeps
+its original scientific dependencies and additionally waits for the new200
+terminal. This avoids making clean decoding wait for legacy optimization and
+ranking. Re-audit the held graph for cycles and width<=4 before release. All
+reorders use afterany for resource pacing and never use other arms' scores or
+fitted weights. Original execution snapshots remain intact; current overrides
+are in pending_legacy_pacing/ and clean_first_resource_lane/ under the campaign.
+The saved-artifact observer recorded its first observation at00:07:11UTC.
+
+2026-11-07 user priority clarification: row-capacity work must not distract from
+delivering the new NCM-204 direct60000 result. NCM-204 is already full-training;
+its saved state at00:31UTC is52250 updates, with no capacity dependency in its
+remaining55000/60000 chain. Register pending-only pacing before mutation: add
+the existing204 terminal9274900 as an afterany resource predecessor of auxiliary
+capacity roots9291364/9291365. Their scientific gate statuses remain unchanged;
+do not invent completed capacity passes. Preserve every direct job, manifest,
+optimizer/initialization,60000 budget, retry and W&B identity. Re-prove the full
+GPU graph at width<=4 and retain the existing exact60000 checkpoint/evaluation
+before205 continuation. Source and before/after receipts:
+campaign-status/ncm204_endpoint_priority_20261107/.
+
+
+## 2026-11-07 authorized coarse-loss collapse study
+
+The user requests carrying out today's experiments to fight collapse while
+maintaining both all-word and strict content F1. Register three independent
+released-only lineages209--220 and frozen decoders221--223 before any updates.
+All reuse the audited18811315 training rows,105-training-recording normalization,
+released matching XSum weights and fresh seed82 conformer/bridge/word heads.
+No local fitted initializer, capacity-weight promotion or protected panel.
+Public pretraining text exposure remains UNKNOWN; all400/94 remain development.
+
+209/210/211/212 replace only per-position code CE with equal-per-level CE
+relative to clean balanced-word196. The fixed nine-level schedule totals200
+positions; four coarse queries change from2percent of CE to one ninth.
+213/214/215/216 add only weight.10 correct-versus-shifted-MEG NLL hinge on the
+first four queries, gap.20, relative to196. Existing200 is the separate all-code
+margin comparator.217/218/219/220 add only equal-level CE to216, completing the
+2x2 with196/212/216. All retain strict-word.20/all-word.10 presence supervision,
+semantic losses, optimizer, dropout, seeds, rows and all trainable groups.
+The paired coarse margin uses deterministic dropout-free NCM forwards,
+non-dropped training rows only and the existing cyclic reassignment. Training
+labels never become free-generation inputs. Do not penalize repeated VQ IDs or
+reward output diversity alone. Decoded-text policy-gradient/unlikelihood work
+is deferred to a separate study after these conditioning comparisons.
+
+Each stage independently restarts from released initialization: smoke2,
+capacity4/5000 and capacity32/10000, original.80/+.50 then.50/+.25 gates. No
+waiver is inferred from203's earlier user exception. Full212/216/220 have fixed
+60000 updates and complete epoch-indexed400 trajectories, all controls plus
+frozen172 duration matching, both F1s/uplifts, WER/hits/types and every canonical
+collapse measure. Report equal-update, same-checkpoint joint progress against
+clean196 and204; strict content relative to strongest control remains primary.
+No outcome-dependent early stop or mixing different peaks. One stable actual
+W&B entry per full arm, none for smoke/capacity. Preserve failed/negative arms.
+
+221/222/223 apply exactly206's twelve-candidate code.25/repetition1 decoder to
+212/216/220 at60000, without lexical ranking or optimizer updates. Require own
+completed clean parent, mandatory byte seal, full ancestry/recording audit,
+32-training-row all-condition/candidate reload replay and native400 equality
+before development pools. No contaminated candidate cache is reused.
+
+Keep complete new resume/optimizer/RNG/order states and hash-pinned frozen VQ;
+prospectively omit redundant last.pt exports. Under the standing2026-10-30 user
+cleanup policy, inventory only obsolete completed113/114/115/117/119/128 smoke/
+capacity checkpoints, rechecking live queues, immutable parent paths/inodes and
+baseline hashes. Retain every current clean gate resume, all baselines, every
+result/control/generation/log and all datasets. Require22GiB prelaunch headroom
+and5GiB per-worker atomic-save floor. Preserve precise cleanup tombstones.
+
+Resource-only pacing: use one serial smoke/capacity4 lane before unstarted
+NCM200 root9291418, retaining every original dependency and its own199 gate.
+After both this lane and205 terminal9288737, reuse the freed205 lane for serial
+capacity32 gates, round-robin5000-update full segments and fixed decoding.
+All active writers stay intact. Hold/audit global graph width<=4 before release,
+standard QoS only; at most one retry forTIMEOUT/NODE_FAIL/PREEMPTED/BOOT_FAIL,
+never scientific or implementation failure. Register24 serial bounded CPU
+observer windows, six600-second saved-artifact observations each,48h expiry.
+Contract: experiment-manifests/collapse_day_v1.contract.json. Sources, audits,
+held/released graph, cleanup and observations: campaign-status/collapse_day_20261107/.
+
+
+2026-11-07 prelaunch resource correction: an ARC SSH interruption outlasted
+205's terminal9288737, now accountingCOMPLETED0:0 with completed84900/60-epoch
+result. Preserve the stopped original zero-job preflight operator and its log.
+Register submit_collapse_day_serial.py as an execution-only source-preserving
+amendment: all new stages are serial on the freed205 lane, retaining every
+scientific gate/budget/manifest/source and the verified four-GPU graph. A purged
+completed resource wait is fulfilled through accounting; no old200 job is held,
+rewired or released. No active model writer changes. See serial_resource_amendment
+and prelaunch_resource_correction receipts in collapse_day_20261107.
+
+Also preregister224/225 as identical206 frozen coarse decoders on completed
+clean balanced-word196 and full-code-margin20060000 parents. This supplies
+the same decoder for existing comparators and new212/216/220; zero optimizer
+updates, all-condition training32 replay/native400 equality, complete ancestry
+audit and parent byte seal remain mandatory. Parent full/gate prerequisites
+remain binding, with all controls and pairedF1/collapse preserved. No lexical
+ranking, contaminated pools or protected-test access. Separate source/manifest
+registration: balanced_coarse_registration.json and balanced_loss_coarse.py.
+
+
+## 2026-11-07 requested clean direct continuation to80 epochs
+
+The user explicitly requests continuing beyond60 epochs, perhaps80 or more,
+to inspect collapse. Register NCM226 as a fixed80-complete-epoch continuation:
+NCM205 update84900/epoch60/cursor0 -> update113200/epoch80,28300 extra updates.
+Preserve20460000 and20584900 endpoints and all optimizer/model/scheduler/RNG/
+order/cursor state. Hard-link and seal exact parent bytes; atomic child writes
+preserve parents. No restart, additional fitted initializer, data/normalization
+change, loss change, dropout change, LR restart or stretching of original60000
+cosine horizon. Retain original minimum ratio.1 beyond60000. All205 ->204 ->
+released XSum ancestry, canonical recordings, normalization and source hashes
+are revalidated before submission and on workers. Public pretraining text
+exposure remains UNKNOWN; inherited203 capacity32-incomplete status remains
+explicit. No protected or final test is opened.
+
+One same actual W&B arm ncm204-clean-direct-s82 continues its full400 native
+trajectory through epochs61--80, with both F1s, every control/uplift including
+duration matching and all collapse operands. Report joint deltas from preserved
+epoch60, including when greater diversity accompanies lower F1. Strict content
+relative to strongest control remains primary. Fixed80 endpoint; beyond80
+requires a later defined extension, not an unbounded automatic loop.
+
+Use six6h one-GPU primary/infrastructure-retry pairs ending at90000/95000/
+100000/105000/110000/113200, standard QoS and the unchanged compatible GPU pool.
+Add their terminal as an afterany resource barrier on unstarted200 root9291418,
+retaining its original prerequisites and own199 scientific pass. Preserve all
+active writers and all new collapse-loss jobs; prove global GPU graph width<=4
+while held before release.24 bounded serial CPU observation windows, six
+600-second observations each,48h expiry, no scientific mutation. Source/gate/
+optimizer-cursor/LR tests pass17 checks before launch. Registration and receipts:
+experiment-manifests/NCM-226.json; campaign-status/clean_direct80_20261107/.
+
+The19GiB observed shared headroom is tight for all queued state growth. Apply
+the standing2026-10-30 user cleanup policy only to inventoried obsolete completed
+nonbaseline116/120/145/149/154 model files. Exclude active/queued experiments,
+every explicit immutable weight path and its inode, all multi-link files, all
+current clean runs, every baseline, all datasets and all nonweight results.
+Recheck file identities and retained baseline hashes and preserve tombstones.
+Cleanup source and plan/receipt live in this continuation's storage_cleanup/.
+
+
+## 2026-11-07 default epoch metric card requested by the user
+
+For every epoch metric request, lead with matched and shuffled generated strict
+content-word F1 and all-word F1, plus matched-minus-shuffled uplift for each.
+Do not silently substitute uplift against the better circular/shuffle control.
+State model/decoder, exact update, completed epoch or partial-epoch snapshot,
+scored population/row count and exposure label. All metrics use the same rows
+and one checkpoint. No mixing best-content and best-all-word checkpoints.
+
+Always include both aspects of collapse: unique generated sentences, effective
+mode count, most-common-sentence share, adjacent-repeat row fraction and empty
+outputs. Include distinct generated all-word types and generated strict-content
+word types, then correctly recovered vocabulary separately: row-aligned multiset
+content-overlap tokens, distinct correctly overlapping content-word types, and
+rows with at least one content hit. Also retain row-aligned all-word overlap
+tokens and distinct overlapping all-word types when showing vocabulary detail.
+Report matched and shuffled overlap counts/types together. The union of words
+elsewhere in the panel is not a correct row-aligned hit. Use the frozen existing
+all-word tokenizer and core_lexical_v1 content definition; no new stoplist or
+scoring definition. List credited content words/counts when useful.
+
+The user's repeated request for distinct words is covered by separating
+generated diversity from correctly recovered word types, rather than using one
+ambiguous distinct-word number. Shuffle preserves the output histogram, so
+generated vocabulary and global collapse measures can be identical by design.
+Every other registered control, including duration and frequency prior, remains
+in full saved reports. This changes reporting priority only, not any objective,
+gate, primary endpoint, training source, running job or final-test boundary.
+The first metric card recomputes only saved206 development outputs:
+campaign-status/candidate_epoch_review_20261107/ncm206_requested_metric_card.json.
+
+## 2026-11-07 authorized overnight sentence-collapse comparisons
+
+The user grants the night for experiments following the CFG and whole-sentence
+collapse discussion. Register NCM227/228 as frozen comparisons against NCM206
+on the retained clean NCM204 update60000 checkpoint, SHA256
+349276080be6640cb761746a41ee836b5c7bec46a2e820bd1fd23267477c5a72.
+NCM227 changes only code ranking to conditional minus training-mean-condition
+likelihood on the original twelve self-generated candidates. NCM228 retains
+the original selector and adds two proposals with first-level CFG0.5/1.0,
+unchanged later CFG1. No auxiliary lexical head, new fitting, checkpoint
+selection, target-derived generation input or protected-test access is allowed.
+
+Audit full clean ancestry, canonical MEG recordings, cached derivatives and
+training-only normalization before submission and on the worker. Preserve the
+inherited explicit203 incomplete-capacity protocol status. Freeze all source,
+parent, baseline-pool and control-map hashes. Require complete training32
+all-condition reload replay before development, native400 identity, and all
+original12 generations/choices identical to206 with conditional score tolerance
+1e-4. Baseline pools are replay operands only; new candidates are generated from
+the frozen MEG conditions. Means use all11315 training predictions only.
+
+Report all400 exposed development rows, all conditions, matched/shuffled content
+and all-word F1 and both uplifts, recovered tokens/types/rows, generated vocabulary,
+unique sentences, effective modes and top1/top5/top10 sentence shares. Adjacent
+repeats remain secondary. Retain the frequency-prior lexical reference and legacy
+margin but distinguish it from generative controls, as requested by the user.
+The descriptive candidate rule requires both matched F1s and both shuffled
+uplifts at least206, increased effective modes, and no increased top1/top5/top10
+concentration. Preserve every tradeoff and negative result; no formal promotion.
+Candidate-pool oracle availability is scorer-only and never model performance
+or a generation/selection method. Report both added CFG proposals standalone.
+
+Use one six-hour GPU attempt and at most one serial six-hour infrastructure-only
+retry, after226 terminal9294532 and before unstarted200 root9291418, preserving
+every predecessor and scientific gate. Hold/audit global GPU graph width<=4
+before release; active writers stay intact. Standard QoS, exclude htc-g010,
+minimum5GiB output headroom, no new training checkpoints or dataset copies.
+Twelve bounded CPU observation windows, six ten-minute observations each,
+24-hour expiry, no automatic scientific mutation. One stable W&B identity per
+frozen arm using checkpoint_update; zero optimizer updates. Registration,
+execution proofs and complete comparison live in
+campaign-status/clean_sentence_night_20261107/.
+
+## 2026-11-08 requested semantic comparison and implementation repair
+
+The user requests epoch80 generations, BERTScore uplift for the main candidates,
+and correction/relaunch of the overnight comparisons. NCM229 is scorer-only:
+the six frozen registered candidate panels plus226epoch80 and192update60000,
+all400 development-exposed rows and all original conditions plus duration-near
+shuffle. Pin each panel and generation manifest hash. Use the unchanged offline
+RoBERTa-large revision722cf37b1afa9454edce342e7895e588b6ff1d59, layer17, noIDF,
+raw and baseline-rescaled row-macro F1. No model generation, fitting, new W&B run,
+or scientific promotion; strict content remains primary. Register before CPU
+scoring; preserve complete controls and per-row operands.
+
+Preserve227/228's original failed attempt9296471 and skipped retry9296472,
+immutable manifests, sources, failed seal and logs. The failure was the
+same-condition code-evidence assertion during the first training32 replay;
+no development outputs or complete new scientific results were produced.
+The explicitly requested repair is a separate hash-bound execution amendment
+in clean_sentence_night_20261107/repair_20261108. For exactly identical non-null
+MEG vectors, reuse the already computed condition prefix and score. Do not use
+approximate equality, relax zero-evidence/replay tolerances, or conflate null
+conditioning with the mean. Log training-only original recomputation differences.
+Keep the same227/228 W&B identities, parent, proposals, formulas, weights and
+all replay gates. Write new pools/seals under clean_sentence_night_v2, leaving
+failedv1 untouched. Require numerical boundary tests and full clean provenance
+audit before submission and on workers. No additional optimizer updates.
+
+One new six-hour implementation-corrected attempt plus one infrastructure-only
+six-hour retry is authorized by this request; preserve the prior failure rather
+than treating it as an infrastructure retry. Use the terminal207 lane9291446
+without changing active writers. Prove global GPU width<=4 while held before
+release; standard QoS, excludedhtc-g010, minimum5GiB output headroom. Twelve
+bounded CPU observer windows with24-hour expiry. Final/protected tests stay
+closed; all negative outcomes and original scientific prerequisites remain.
+
+## 2026-11-08 clean ordered temporal bypass and dimension study
+
+The user authorizes overnight alternatives to the previous temporal resampler,
+changed dimensionality, and MEG2SEM-derived prefix tokens concatenated with the
+normal path, explicitly without leakage. Register `ordered_prefix_v1`,
+NCM-230--241, before any scientific update. All three arms independently start
+from the pinned released XSum NCM/VQ and fresh original MEG encoder/bridges at
+every gate. No legacy MEG2SEM, NCM-055 or NCM-034 descendant weights enter.
+The existing NCM-192 strict-word objective, training split, normalization,
+optimizer, controls and seed82 are retained. Exact ADA is a supervised label,
+never a prefix input. The semantic path and strict-word head remain unchanged.
+
+- NCM-230/231/232/233: smoke/capacity4/capacity32/full for pooled768. Keep the
+  ordinary16 predicted-semantic prefix tokens and append8 tokens generated
+  from8 copies of the encoder's pooled192-dimensional MEG output, through a
+  fresh768-wide side bridge.
+- NCM-234/235/236/237: ordered768. Change only the side-bridge input to8
+  ordered means of the pre-pooling MEG sequence, using the true-length mask.
+  Same24 active prefix positions, parameter shapes and initialization as233.
+- NCM-238/239/240/241: ordered3072. Change only the side bridge hidden width
+  from768 to3072. ADA supervision remains1536-dimensional; wider hidden state
+  is a capacity hypothesis, not evidence of additional measured information.
+
+The ordered summaries use within-window positions only; no word onsets,
+reference lengths, external context, neighboring recordings or timestamps.
+Mask validation rejects empty/noncontiguous windows. Both branches travel
+inside the same packed row in circular/shuffled controls. Train-mean uses
+training predictions only; shared row dropout/absent masks both branches.
+The mandatory worker audit covers all fitted ancestors, canonical raw file
+identity/group/window exclusions and training-only normalization via the
+immutable clean192 provenance receipts. Public pretraining exposure stays
+UNKNOWN; all400 are development-exposed and protected tests remain closed.
+
+Gates remain independent2/5000/10000/60000-update restarts with .80/+.50 and
+.50/+.25 fitted thresholds; no capacity weights are promoted. All controls
+and failures are retained. Synthetic CPU checks cover mask/order, branch
+influence and gradients, complete state replay, null/shuffle/dropout, and
+unchanged semantic tokens/RNG. Full runs retain one stable W&B identity and
+complete epoch validation400 trajectories. Content/all-word matched-minus-
+shuffled uplift and whole-sentence unique/effective/top-sentence concentration
+are interpreted together, with vocabulary/overlap counts and all controls.
+
+Because shared storage is limited, this overnight launch is bounded to the
+three smokes and three capacity4 gates, with one retry only for infrastructure
+termination. Capacity32/full are preregistered but await passed gates and
+storage review. On the fourth serial GPU lane, short smokes may precede the
+still-unstarted repaired227/228 allocation by a recorded resource dependency;
+otherwise they follow its retry. Capacity4 follows both. Existing scientific
+settings and active writers stay intact; standardQoS and global<=4GPU proof
+are mandatory. Retain resumable state, omit redundant last.pt prospectively,
+and require5GiB worker atomic-write headroom. No historical files are deleted.
+
+## 2026-11-08 varsity benchmarks and requested acceleration
+
+The user names NCM-206 at60000, NCM-205 epoch43/update60845 and NCM-192
+epoch23/update32545 the "varsity": fixed clean-lineage development comparison
+points to beat in lexical uplift and whole-sentence collapse. Their complete
+profiles and source hashes are registered separately in
+`experiment-manifests/varsity_development_benchmarks_v1.json`. Compare each
+profile without mixing peaks; generated vocabulary is distinct from recovered
+vocabulary. This does not change the primary endpoint or any scientific gate.
+
+The user also explicitly requests expediting the new ideas. Register a
+resource-only amendment under `ordered_prefix_20261108/expedite_20261108`
+before changing pending dependencies. Move ordered768 capacity4 job9297547
+onto the completedNCM19625k resource lane, before its unstarted retry9291403;
+that retry and later196 continuation wait for ordered768 retry9297548.
+Move ordered3072 capacity4 job9297549 onto theNCM200 lane after its20k
+primary/retry9291427/9291428; pending20025k primary9291429 keeps its original
+edge and additionally waits for wide retry9297550. Pooled768 capacity4
+9297545 remains after decoder-repair retry9297396. NCM215 remains running.
+
+Only zero-runtime pending jobs can be held/rewired. Existing sources,
+initialization, budgets, checkpoints, own-arm smoke prerequisites, full-stage
+identities and tests remain unchanged; no new allocations, priorityQoS or gate
+waivers. Audit complete lineage and unchanged manifests before mutation,
+register before/after resource edges, hold affected roots, prove the global
+GPU antichain<=4, then release. Roll back original edges on pre-release failure.
+Require10GiB initial storage headroom for the three already-authorized capacity
+resumes and concurrent atomic writes; worker5GiB floor remains. Capacity32/full
+are not added by this resource-only amendment. No active writer is interrupted.
+
+## 2026-11-08 repeated whole sentences are the primary collapse concern
+
+The user explicitly prioritizes identical full sentences generated for different
+MEG inputs as the worst collapse failure. In the collapse portion of reports,
+lead with the repeated sentences themselves, their counts/400, top1/top5/top10
+shares, and rows in repeated-sentence groups (including every member of a group
+of size>=2). Keep duplicate outputs beyond the first occurrence separately
+labelled. Include a case/whitespace-normalized diagnostic while retaining all
+registered raw-string metrics; this is not a retroactive gate change. Do not
+merge punctuation or paraphrases under that normalization. Unique sentences
+and effective modes follow; adjacent-word repetition is secondary. Any gain
+must retain lexical specificity/uplift against registered generative controls.
+Saved-output diagnostic: morning_monitor_20261108/sentence_collapse.json.
+
+## 2026-11-08 NCM-242 frozen206 permutation diagnostic
+
+User requests statistical significance for WER/BERTScore/ROUGE on the most
+promising result. Freeze varsityNCM206 parent60000 (42complete epochs,
+partway43), its existing400 generated rows and all archived controls before
+computing any new significance result. NCM242 is scorer-only: no optimizer,
+new generation, decoder selection, model tuning or protected-panel access.
+Recheck complete206/204 lineage and pinned panel/manifest hashes before
+registration and at worker start. Keep strict content as the scientific primary
+endpoint; no metric significance promotes this candidate.
+
+Use pooled frozen-regex word-edit WER (lower better), row-mean raw BERTScoreF1
+with the pinned229 RoBERTa-large/L17/no-IDF/revision722cf37 recipe, and existing
+row-mean ROUGE1 unigramF1 (lowercased alphanumeric, no stemmer). Pin all scorer
+sources, cached model/tokenizer files and existing per-row BERT scores. Replay
+matched/shuffled/circular scores within2e-6 absolute per-row BERT tolerance and
+1e-12 lexical aggregate tolerance before inference; no tolerance tuning.
+
+Primary: enumerate every55*39*306=656370 independent within-recording circular
+shift, including zero offsets/identity. Order each group by canonical raw
+start_sample/end_sample/index, not the archive's selection-tier ordering.
+This null assumes circular-shift invariance/stationarity; it preserves order
+but is not an assumption-free cure for temporal dependence. Sensitivity1:
+100000 unrestricted within-recording permutations, seed82, fixed points allowed.
+Sensitivity2:100000 permutations within five equal-count measured-MEG-window-
+duration strata per recording, seed83; strata use no reference-word counts.
+The shuffle nulls assume exchangeability inside their blocks. Preserve all
+three methods regardless of outcome and never permute across recordings.
+
+One-sided alternatives are lowerWER/higherBERTScore/higherROUGE1. Exactp uses
+inclusive extreme-count/all transformations; MonteCarlo uses(b+1)/(B+1),
+never zero. Apply Holm across all9 metric-by-null tests, also label within-method
+three-metric adjustments. Save observed scores, beneficial effects versus null
+means, null95% ranges explicitly NOT confidence intervals, per-recording
+effects, all controls, fixed permutation seeds and complete null arrays.
+
+This is EXPLORATORY_POST_SELECTION_DEVELOPMENT: these400 rows informed candidate
+selection. Multiplicity correction here does not correct the historical search,
+and3 recordings do not satisfy independent recording-replication requirements.
+The same generated outputs/repetition distribution are kept under permutation;
+this tests alignment, not a reduction in sentence collapse. CPU-only standardQoS,
+4CPU/12GiB/4h, offline cached scorer, zero GPU allocations; small score artifacts
+only. Register NCM242 before submitting scoring; synthetic enumeration, tie,
+orientation, Holm and block-membership tests must pass before real analysis.
+
+## 2026-11-08 NCM-243 unrestricted all400 corpus permutation
+
+The user clarifies that the intended question is corpus-level pairing uplift
+when outputs may be permuted across all400 rows. Freeze NCM242/NCM206 inputs and
+scorer. Complete the missing cross-recording pair scores so all400x400 WER,
+raw-BERTScoreF1 and ROUGE1F1 entries are available. Run100000 uniform complete-
+corpus permutations with seed84; every draw scores all400 rows, fixed points are
+allowed, and the same map is used for all metrics. Use one-sided beneficial
+tails, MonteCarlo plus-one p-values and Holm correction across the three metrics.
+Verify each simulated null mean against its exact uniform-permutation expectation
+from the complete pair matrix. Save the full null, pair matrix and replay seals.
+
+This test deliberately does not preserve recording/story identity, temporal
+order or duration. Record the expected within- versus cross-recording assignment
+fractions and report NCM242 restricted/duration results alongside it so corpus
+uplift is not mistaken for within-recording evidence. It remains post-selection,
+development-exposed and secondary to strict content. It changes no generated
+sentence or collapse statistic, opens no protected test and cannot promote a
+model. NCM243 is CPU-only, offline,4CPU/12GiB/2h, no fitting/W&B/GPU.
+
+## 2026-11-08 NCM-244 all-MiniLM sentence-cosine recreation
+
+The user requests recreating the earlier Sentence-BERT table illustrated with
+all-MiniLM-L6-v2,10000 permutations, observed cosine, null mean/SD/range and
+absolute/relative uplift. Apply it to frozen varsityNCM206/u60000 on all400
+rows. Use the locally cached public sentence-transformers/all-MiniLM-L6-v2
+revision1110a243, checkpoint pooling, L2-normalized float32 embeddings and
+float64 cosine. Pin every scorer asset. Reject truncation or non-eval scoring.
+
+The foreground null is10000 seed82 unrestricted all400 output permutations,
+fixed points allowed, same complete400 rows per draw. Report population nullSD,
+2.5/97.5 null percentiles explicitly notCI, observed-null absolute uplift,
+relative uplift as100*uplift/nullmean, and plus-one one-sided p. Build the full
+400x400 cosine matrix and verify the simulated null mean against its exact
+uniform-permutation expectation. Preserve all six original controls plus the
+registered duration-matched control, per-recording and per-row operands.
+
+NCM244 is frozen scorer-only: no generation/fitting/model selection/W&B or test
+access. Recheck206 complete clean lineage remotely immediately before local
+registration and pin that audit. Strict content remains primary; this posthoc
+development statistic does not fix collapse or promote the candidate. Local
+offline CPU execution is permitted because the exact MiniLM cache is already
+present; reference embeddings exist only as scorer intermediates.
+
+## 2026-11-08 ordered-prefix larger-stage activation
+
+The user reiterates the need for training-age-aware sentence-collapse comparisons
+and progress on semantic/temporal concatenation, pooled/nonpooled token paths and
+bottleneck width by tomorrow. All three registered capacity4 endpoints231/235/239
+have completed5000 updates, passed their unchanged fitted gates and exact reload.
+The checkpoint cleanup has resolved the previous storage restriction. Advance
+the existing registered capacity32 stages232/236/240 and independent full60k
+stages233/237/241. Preserve immutable scientific manifests, all stage budgets,
+own-arm gates, fresh released-XSum initialization and original full W&B identities.
+Fitted capacity weights never initialize full training; final tests stay closed.
+
+Run ordered768 on the free fourth lane. Ordered3072 follows the current196
+terminal retry9291417; add its terminal as an optional resource wait to pending
+coarse224 root9294417. Pooled768 follows the current20035k retry9291434; pending
+20040k primary9291435 keeps its own dependency and additionally waits for the
+pooled study tail. Hold only zero-runtime future resource successors during this
+handoff. Preserve running writers, standardQoS, one infrastructure-only retry per
+allocation,12h capacity32 and6h full5000-update segments, global graph width<=4,
+30GiB submission and5GiB worker free-space floors. Register before mutation,
+verify the held graph before release, and repeat the original full ancestry,
+canonical recording/window and normalization audits at submission and on workers.
+
+Compare saved clean192 and204->205->226 collapse trajectories at identical
+epochs before interpreting incomplete196/200 results. Include exact and
+case/whitespace-normalized whole-sentence concentration, repeated-group rows,
+uniques/modes and strict/all-word uplift. Longer optimization can improve
+diversity without improving content; preserve every later negative endpoint.
+The ordered study changes side-bridge width768/3072, while semantic ADA targets
+remain1536D and the MEG sequence remains192D. No separately trained narrower
+semantic ADA bottleneck is implied by these arms.
+
+Operational records and saved-output-only age analysis live under
+campaign-status/ordered_prefix_20261108/full_activation_20261108/.
+
+## 2026-11-08 NCM-247--250 clean T5 decoder control
+
+The user authorizes the proposed T5 control: fresh raw-MEG conformer predicts
+the same supervised1536D semantic vector, a fresh bridge maps that MEG-derived
+vector to16 continuous512D T5 encoder tokens, and fully trainable released
+T5-small autoregressively decodes text. Relative to clean strict-word NCM192,
+the single scientific system change is replacing the released-XSum NCM/VQ
+generator and code objective with T5-small and teacher-forced token CE. Preserve
+semantic cosine weight3, semantic contrastive weight2, strict-word presence
+weight.20, seed82, NCM188 rows/normalization/vocabulary and every registered
+negative control. The strict-word head remains training-only.
+
+Free generation may receive only conformer-predicted vectors or registered
+negative controls. Target sentences are teacher-forced labels and scorer
+references only; they, exact ADA, target codes, retrieved text and target length
+never enter generation. Use greedy one-beam decoding, at most128 new tokens, no
+sampling/reranking. Reload released T5-small revision
+df1b051c49625cf57a3d0d8d3863ed4d13564fe4 independently at every gate; fresh
+conformer, bridge and strict head likewise restart. No locally fitted ancestor
+is permitted. Public T5 pretraining Sherlock exposure remains unknown, so full
+historical400 results are adaptation-disjoint development diagnostics, not an
+all-pretraining exclusion claim.
+
+Run NCM247 smoke2, NCM248 capacity4/5000 and NCM249 capacity32/10000 in order,
+then NCM250 fixed60000 only after both unchanged fitted gates pass. Capacity32
+uses all32 rows per optimizer update with T5 microbatches no larger than8.
+NCM250 uses exact-state5000-update segments and one stable W&B identity; record
+every complete historical400 epoch. No early stopping or outcome-dependent
+budget changes. Pace the lineage behind an existing terminal GPU path so global
+graph width remains<=4; do not interrupt active writers.
+
+Whole-sentence collapse is a foreground endpoint. For raw and case/whitespace-
+normalized outputs lead with the most repeated sentences and counts/400,
+top1/top5/top10 shares and fraction of rows whose output is shared by multiple
+MEG inputs, followed by unique sentences/effective modes. Report adjacent word
+repetition secondarily. Interpret repetition jointly with matched-minus-control
+strict/all-word uplift and recovered vocabulary, comparing the same completed
+epoch/update with varsity206/u60000,205/e43/u60845 and192/e23/u32545. Diversity
+alone cannot promote the T5 control. Final tests remain closed.
+
+### 2026-11-09 T5 control resource-priority amendment
+
+The user asks to expedite the F1 autoregressive control to compare NCM and T5
+on exactly the same lexical metrics, and reiterates that ordered768 should reach
+epoch60. NCM258 already fixes ordered768 at epoch60/update84900, so make no
+additional budget change. The NCM247--250 T5 chain is entirely unstarted and
+scientifically independent of its current pacing parents. Move only its first
+resource dependency onto the less-promising pooled768 lane immediately after
+pooled768's completed update45000 retry. Make pooled768's unstarted update50000
+successor wait for the T5 terminal; delay but do not cancel pooled768. Do not
+interrupt a writer or create a new job. Hold both zero-runtime affected jobs,
+prove the dependency graph remains width<=4, update dependencies, prove it
+again, then release them. Preserve the old and new scheduler states in an
+execution receipt.
+
+This operational reprioritization changes no data, model, initialization,
+objective, control, seed, gate, budget, W&B identity or final-test state. T5 and
+ordered768 both use11315 training rows, batch8 and1415 updates per complete
+epoch. Compare the same complete epochs/updates under
+`validation400_simple_v1`, leading with matched and shuffled strict-content and
+all-word F1/uplift, followed by the mandatory raw/normalized whole-sentence
+collapse and recovered-vocabulary report. T5 remains autoregressive token-CE
+training with the shared strict-word auxiliary; generated strict-content F1
+relative to the strongest registered control remains the endpoint. The final
+test stays closed.
+
+The first held post-update graph proof reports width5 because the already-queued
+NCM251--256 prefix2 chain and the pooled768 remainder both branch from the T5
+terminal. Leave T5 first job9304440 and pooled successor9303912 held with zero
+runtime. Before recovery, register a second operational receipt. Serialize the
+priorities as T5 terminal9304472, then prefix2 terminal9308227, then pooled768
+successor9303912. Recompute the complete held graph and release both affected
+jobs only if width<=4. This preserves all three scientific lineages and changes
+only resource pacing; zero jobs or optimizer updates are added or cancelled.
+
+After serialization succeeds, pooled768 update45000 primary9303910 is already a
+clean completed job with its exact segment marker, while infrastructure-only
+retry9303911 remains pending at zero runtime solely to discover that success and
+skip. To avoid spending a scarce GPU allocation on that no-op, register its
+cancellation, hold T5 first job9304440, recheck the completed primary and marker,
+cancel only retry9303911, prove the resulting graph remains width<=4, and release
+T5. This removes no scientific work and leaves pooled768's later registered
+jobs intact behind the serialized priority chain.
+
+Activation receipt: pooled primary9303910 is `COMPLETED/0:0`; unused retry
+9303911 is cancelled at zero runtime. T5 smoke9304440 is released, has no
+remaining dependency and is eligible pending resources. The proven maximum GPU
+antichain is4. The resulting resource order is T5 NCM247--250 through terminal
+9304472, prefix2 NCM251--256 through terminal9308227, then the preserved
+pooled768 update50000 successor9303912. Ordered768 NCM258 remains independently
+queued through epoch60/update84900. Final tests remain closed.
+
+## 2026-11-09 NCM-251--256 exact two-second causal-prefix best-recipe arm
+
+The user authorizes queueing the proposed duration experiment and adding it to
+the register. Test the clean NCM204-to-NCM206 recipe with exactly one MEG-window
+change: preserve the complete canonical sentence crop and its existing end, and
+move only the start two seconds earlier. Do not reuse the historical
+`pbd007_prefix2s_20261019` cache because that asset also adds an extra one-second
+tail and would silently make the intervention bilateral. NCM251 must create a
+new manifest-only raw-window asset with prefix2.0s, extra tail0.0s, fixed12s
+padding, zero boundary clipping, unchanged row order/targets and unchanged
+normalization from the105 original training recordings. It may read recording
+paths and file identities for provenance but no raw signal values for audit.
+
+NCM252 is the two-update smoke, NCM253 is the fixed5000-update capacity4 gate,
+NCM254 is the fixed10000-update capacity32 gate and NCM255 is the independent
+fixed60000-update full-development arm. Every fitted stage restarts from the
+pinned released XSum generator/VQ pair plus fresh conformer/bridge seed82; no
+capacity state, NCM034 descendant or other local fitted ancestor initializes a
+later stage. Preserve NCM204's direct code/semantic objective, optimizer,
+controls and fixed thresholds. NCM255 runs in exact-state5000-update segments,
+uses one stable W&B identity and publishes every complete historical400 epoch.
+No early stopping or outcome-dependent checkpoint selection is permitted.
+
+After NCM255/u60000, NCM256 freezes that checkpoint and applies the exact
+NCM206 twelve-candidate coarse-code proposal and code/repetition ranking policy.
+No reference, exact ADA, target code/length, retrieved text or scorer value may
+enter free generation or candidate choice. Report the full400 primary result
+against every registered control and compare at the same point with varsity
+206/u60000,205/e43/u60845 and192/e23/u32545.
+
+The post-hoc NCM138 persistent71 membership is a scorer-only descriptive
+subgroup. Its row IDs and references must never enter training, normalization,
+sampling weights, calibration, prompting, retrieval, decoding or selection.
+For full400, persistent71 and other329, lead collapse reporting with the most
+repeated raw and case/whitespace-normalized sentences and counts, top1/top5/top10
+shares and shared-output row fraction, then uniques/effective modes. Report
+strict/all-word matched and shuffled F1/uplift, content-hit rows/tokens/types and
+recovered vocabulary separately. More unique outputs without lexical recovery
+do not count as rescue.
+
+Queue the CPU-only NCM251 asset audit immediately and place NCM252--256 behind
+one existing terminal GPU resource path, without interrupting active writers or
+increasing the global GPU antichain above four. Revalidate every source, fitted
+ancestor, canonical recording/window identity, cache and normalization source
+on workers. Final tests remain closed. A prelaunch registration correction
+changes only NCM256's W&B phase label from the historical unsupported
+`frozen_decoding_snapshots` string to the current valid `audit` value; preserve
+both manifest hashes and launch no job under the initial label.
+
+## 2026-11-09 NCM-257 ordered3072 continuation by 50 complete epochs
+
+The user explicitly states that `Sherlock | hybrid ordered3072 | clean released
+XSum | seed82` needs50 more epochs to be evaluated properly and requests that it
+continue. Preserve NCM241's registered fixed60000 endpoint. Register NCM257 as
+its exact-state continuation rather than changing NCM241's budget or history.
+With11315 training rows and batch8, one complete epoch is1415 updates. The
+fixed60000 parent contains42 complete epochs and part of epoch43; therefore50
+additional completed epoch boundaries end at epoch92/update130180, adding70180
+updates. This complete-epoch interpretation avoids stopping partway through the
+last requested epoch.
+
+NCM257 must hard-link and hash-seal the completed NCM241 update60000 checkpoint
+before any continuation update. Preserve every model weight, optimizer and
+scheduler state, RNG state, order/cursor, ordered eight-bin MEG path, side width
+3072, losses, seed, data, NCM188 split/normalization, controls, decoding and
+reporting. Do not load any foreign fitted state. Keep the original60000-update
+cosine horizon and hold its minimum learning-rate ratio.1 afterward; never
+restart or retrospectively stretch the schedule. Continue the same W&B identity
+`ncm241-ordered3072-s82` and publish every complete historical400 epoch. No early
+stopping or outcome-dependent checkpoint selection is allowed. Beyond epoch92
+requires a later explicit registration.
+
+Use serial one-GPU primary/infrastructure-retry pairs at65000/70000/.../130000
+and130180, standard QoS, with retry only for TIMEOUT/NODE_FAIL/PREEMPTED/
+BOOT_FAIL. Attach them after the existing NCM241 terminal retry and preserve its
+downstream resource successor by adding the NCM257 terminal as an additional
+wait. Do not interrupt the active NCM241 writer; prove the held global GPU graph
+remains width<=4 before release. Revalidate the complete clean ancestry,
+canonical recordings/windows, caches and training-only normalization at the
+worker. Final tests remain closed.
+
+At each complete epoch, lead with matched and shuffled strict-content/all-word
+F1 and uplift; raw and case/whitespace-normalized most-repeated sentences,
+top1/top5/top10 shares and shared-output rows; uniques/effective modes; then
+adjacent repetition, recovered vocabulary and correct content hit rows/tokens/
+types. Compare identical epochs/updates and the fixed varsity points separately;
+greater diversity without lexical uplift is not a promotion.
+
+## 2026-11-09 NCM-258 ordered768 continuation to 60 complete epochs
+
+The user asks to keep the promising ordered768 and ordered3072 runs continuing,
+and says `Sherlock | hybrid ordered768 | clean released XSum | seed82` should
+probably go to epoch60. Ordered3072 already has the registered NCM257 extension
+through epoch92. Preserve NCM237's registered fixed60000 endpoint and register
+NCM258 as an exact-state continuation rather than changing NCM237's budget or
+history. With11315 training rows and batch8, one complete epoch is1415 updates.
+The fixed60000 parent contains42 complete epochs and part of epoch43; epoch60 is
+update84900, adding24900 updates and18 additional completed epoch boundaries.
+
+The development evidence justifies continuing both as promising trajectories,
+not calling either a gate pass. At their latest common complete epoch24,
+ordered3072 had strict-content matched/shuffled F1 .01311753/.00472817 (uplift
++.00838936) and all-word .08797393/.06556258 (uplift+.02241135), versus
+ordered768 .00599919/.00581151 (uplift+.00018768) and
+.08392784/.06650741 (uplift+.01742043). Ordered3072 also had lower raw top1
+sentence share .2475 versus .2825. Ordered768 subsequently improved at epoch28
+to strict-content .01555061/.00457937 (uplift+.01097125) and all-word
+.08546929/.06820760 (uplift+.01726169), although its raw top1 share was .325.
+Neither trajectory exceeded the registered frequency-prior strict-content F1
+.04134955 at those observations. Saved panels do not yet contain the new
+case/whitespace-normalized whole-sentence concentration metric, so no normalized
+collapse comparison is claimed from those historical artifacts.
+
+NCM258 must hard-link and hash-seal the completed NCM237 update60000 checkpoint
+before any continuation update. Preserve every model weight, optimizer and
+scheduler state, RNG state, order/cursor, ordered eight-bin MEG path, side width
+768, losses, seed, data, NCM188 split/normalization, controls, decoding and
+reporting. Do not load any foreign fitted state. Keep the original60000-update
+cosine horizon and hold its minimum learning-rate ratio.1 afterward; never
+restart or retrospectively stretch the schedule. Continue the same W&B identity
+`ncm237-ordered768-s82` and publish every complete historical400 epoch. No early
+stopping or outcome-dependent checkpoint selection is allowed. Beyond epoch60
+requires a later explicit registration.
+
+Use serial one-GPU primary/infrastructure-retry pairs at65000,70000,75000,
+80000 and84900, standard QoS, with retry only for TIMEOUT/NODE_FAIL/PREEMPTED/
+BOOT_FAIL. Attach them after the existing NCM237 terminal retry and do not
+interrupt its active writer. Prove the held global GPU graph remains width<=4
+before release. Revalidate the complete clean ancestry, canonical recordings/
+windows, caches and training-only normalization at the worker. Final tests
+remain closed.
+
+A prelaunch submission attempt created zero jobs because NCM258's copied sbatch
+misspelled the final feature delimiter as `os_flavour=AlmaLinux`. Before any
+scientific update, correct it to the ARC-accepted `os_flavour:AlmaLinux`, update
+the pinned source and manifest hashes, and preserve the original manifest,
+registration and sbatch hashes in the correction receipt. This is an
+infrastructure-only correction; no scientific field or budget changes.
+
+After the corrected worker audit passed, queue five serial primary/retry pairs
+as jobs9313073--9313082. Job9313073 depends on NCM237's existing terminal retry
+9303863; terminal job9313082 reaches epoch60/update84900. The held post-submit
+graph proof has maximum GPU antichain4. All jobs were released from administrative
+hold with zero runtime, and the final test remained closed.
+
+At each complete epoch, lead with matched and shuffled strict-content/all-word
+F1 and uplift; raw and case/whitespace-normalized most-repeated sentences,
+top1/top5/top10 shares and shared-output rows; uniques/effective modes; then
+adjacent repetition, recovered vocabulary and correct content hit rows/tokens/
+types. Compare identical epochs/updates and the fixed varsity points separately;
+greater diversity without lexical uplift is not a promotion.
+
+### 2026-11-09 ordered768 epoch60 retry-relay acceleration
+
+The user reiterates getting ordered768 to epoch60. NCM237 is actively running
+its update55000 primary after completing update50000, and NCM258 is already
+queued from the exact60000 parent through epoch60/update84900. Preserve every
+scientific budget, segment, retry fallback, W&B identity and metric panel. To
+avoid each successful primary waiting for a scarce GPU merely so its
+infrastructure-only retry can start and skip, register seven CPU-only relays for
+the remaining55000,60000,65000,70000,75000,80000 and84900 segment pairs.
+
+Each relay runs only after its primary terminates. It may cancel the paired
+retry only if scheduler accounting is `COMPLETED/0:0`, the exact registered
+`SEGMENT_*` marker exists with the expected update and manifest hash, and the
+retry remains pending at zero runtime with its registered identity. On any
+failure, missing/mismatched marker, or started retry, take no action and preserve
+the retry. Add no GPU job, alter no dependency or scientific source, and keep
+the final test closed. Preserve a separate immutable receipt for every relay.
+
+Release CPU-only relay jobs9317291,9317292,9317294,9317296,9317297,9317298 and
+9317299 for endpoints55000,60000,65000,70000,75000,80000 and84900 respectively.
+They add zero GPU jobs. At submission, NCM237 update55000 primary9303860 remains
+running and every paired retry remains pending at zero runtime.
+## 2026-11-09 NCM-259 ordered768 semantic-uplift diagnostic
+
+At the user's request, NCM-259 freezes NCM-237 ordered768 epochs16/update22640,
+32/update45280 and37/update52355 before semantic inspection and scores their
+already-saved historical400 generations. The frozen secondary metrics are raw
+RoBERTa-large layer17/no-IDF BERTScore F1 and normalized all-MiniLM-L6-v2
+sentence cosine. All six existing conditions are retained; the requested result
+is matched minus shuffled with seed82 paired-row descriptive intervals. Both
+scorers must replay prior fixed rows within2e-6 before scoring. This is offline,
+scorer-only development analysis: no fitting, generation, W&B run or final-test
+access, and strict generated content-word F1 remains primary.
+
+NCM-259 completed all400/all six controls with frozen-scorer replay errors
+1.79e-7 BERTScore and2.85e-8 MiniLM. Matched/shuffled/uplift are respectively:
+epoch16 raw BERTScore .83192071/.82800477/+.00391594 and MiniLM cosine
+.14766650/.11979949/+.02786702; epoch32 .83001668/.82637506/+.00364162 and
+.13585435/.12998771/+.00586664; epoch37 .83107125/.82718730/+.00388395 and
+.12615521/.11804468/+.00811053. BERTScore paired-row95 intervals exclude zero
+at all three points; MiniLM excludes zero only at epoch16. These are descriptive
+intervals on the development-exposed rows and do not correct checkpoint selection.
+
+At the user's request, the fixed NCM-237 ordered768 epoch16/update22640 point is
+added to varsity v2 as the lexical-uplift specialist. It exceeds every v1 point
+in absolute matched content and all-word F1 and in both matched-minus-shuffled
+uplifts. NCM-206 remains the balanced reference: ordered768 epoch16 has only124
+unique outputs/42.88 effective modes, top sentence91/400, top10 share.55 and
+79.75% of rows in output modes shared across inputs. The original v1 manifest
+is preserved; v2 does not alter gates or hide this collapse tradeoff.
+
+## 2026-11-09 varsity-holdout name and next-day retraining proposal
+
+The user now names the fixed varsity comparison set "varsity-holdout" and asks
+for the best clean architecture/training-duration recipe for tomorrow. Record
+the alias in `experiment-manifests/varsity_holdout_v1.json`; preserve original
+benchmark manifests and actual W&B validation400 histories. All400 remain
+development-exposed. Book/task, session, run and canonical raw identity jointly
+identify a recording; equal session numbers across different books alone do not
+establish shared acquisition or leakage.
+
+The proposed fresh split has validation Sherlock1/session11/run2 (55) plus
+Sherlock9/session3/run1 (223), and locked retrospective confirmation Sherlock1/
+session12/run2 (39) plus Sherlock8/session6/run1 (306). The added validation
+recording must be removed from all training/normalization/derivative/ancestor
+sources; rebuild training-only vocabularies/means/priors and repeat text purge.
+Expected training count11092 is before that new audit/purge. Former400 outcomes
+remain historical evidence; the newly locked345 are not untouched final data.
+
+Prepare `experiment-plans/session_validation_retrain_recipe_v1.json` as a
+proposal, not a scientific launch registration. Retain both ordered768 and3072,
+native and unchanged206 coarse decoding, a same-split direct reference and a
+T5 control with the same ordered-feature access. The hybrid/coarse and ordered-
+T5 combinations need independent interface checks and fitted prerequisites.
+Use fresh permitted released weights, complete ancestry checks and seeds82/83.
+Recommend a fixed60-epoch budget, retaining early checkpoints and selecting only
+with the278-row validation set. No automatic80-epoch extension. A proposed
+three-validation-window primary selection and practical lexical-retention/
+sentence-concentration screen must be finalized in the scientific registration
+before updates; they do not replace original gates. Score the actual proposed
+decoder when selecting its checkpoint; diversity alone cannot select a winner.
+
+Saved-panel review finds ordered3072's epochs31--36 have lower mean top1/top10
+shares (.13458/.33667) than768 (.2675/.41), with mean content matched/shuffled
+.014339/.005948 (uplift+.008391) versus .011494/.003717 (+.007777). All-word
+matched/shuffled are .079331/.062712 (+.016619) versus .079087/.060971
+(+.018116). Width selection remains unresolved. Clean direct epoch80 has
+all-word matched/shuffled .069610/.066157 (uplift+.003453), below epoch43
+.071095/.056981 (+.014114), despite better mode diversity. These results do
+not establish an epoch count that eliminates sentence collapse. No current
+model job, budget or scientific manifest is changed and no new job is launched.
+
+## 2026-11-10 NCM-260 per-level MEG loss diagnostic and epoch rule
+
+The user explicitly requests per-refinement-level matched-versus-shuffled code
+loss on varsity lineages and a held-validation epoch criterion for the next
+clean runs. Register NCM-260 before inference. All weights are frozen; target
+codes are teacher-forced diagnostic labels, never free-generation inputs. No
+text generation, fitting, new training W&B entry or final-test access occurs.
+Score all400 existing development rows, all9 levels and matched/shuffled/
+circular/duration-near/absent prefixes with identical teacher labels. Positive
+control-NLL minus matched-NLL measures MEG alignment benefit conditional on
+correct earlier codes. Preserve absolute values, all original generated
+controls, recording slices and zero/negative effects. This cannot establish
+free-generation attribution or replace the strict generated-content endpoint.
+
+Only NCM206's exact varsity weights (NCM204/u60000) remain. NCM192/e23,
+NCM205/e43 and ordered768/e16 have saved outputs but no exact retained weights.
+Include retained192/u60000 and205/e60/u84900 as explicitly later-lineage
+diagnostics. Ordered768's already-registered u60000 endpoint is a prospective
+fixed later-lineage diagnostic, sealed only after completion; never substitute
+its live resume. Complete source/ancestry/canonical recording/normalization
+audit passed before registration and repeats on workers. Require training-only
+32-row prediction/loss reload replay, archived matched total-CE replay within
+1e-4, all200 labels, finite complete loss rows and unchanged parent hashes.
+Use at most4 CPU-only jobs,8CPU/24GiB/2h each, standardQoS, zero GPUs. Existing
+scientific writers/budgets remain intact. Missing original checkpoints remain
+unavailable; later snapshots do not recreate the original points.
+
+The detailed next-run selection proposal is
+`experiment-plans/epoch_selection_validation278_v1.json`: only the278 validation
+rows, common epoch across seeds82/83,3 scheduled even-epoch evaluations, fixed
+60-epoch budget and separate formal-primary/joint-candidate reports. The joint
+screen retains90percent of each positive best smoothed lexical value, requires
+positive content/all-word shuffle uplift in each validation recording, and
+normalized top1<=.15/top10<=.40/empty0 in each seed's window and actual endpoint.
+If nothing qualifies, report NO_JOINT_CANDIDATE rather than weaken the screen.
+Code-loss/control-gap trajectories explain the outcome but do not replace
+generated lexical/collapse selection. New run manifests must bind this rule
+before fitting; it does not alter existing gates or authorize confirmation.
+
+## 2026-11-10 PrincipledNCM Trials preparation
+
+The user requests a clean next-day plan named principledNCMtests or similar.
+Prepare `experiment-plans/principledNCMtests_v1.md` and its versioned JSON
+specification as PrincipledNCM Trials, campaign `principledNCMtests_v1`, status
+PREPARED_NOT_REGISTERED_NOT_LAUNCHED. Intended start is11 November2026 using
+the client's Europe/London date; no automatic launch is scheduled.
+
+The plan consolidates the new278-row validation and345-row retrospective
+confirmation split,104 expected training recordings/11092 rows before new
+purge, fresh released-only initialization, complete-ancestor and canonical
+recording/window/cache/normalization audits, training-only vocabulary/means/
+priors and isolated confirmation routes. Audit upstream eligibility/frequency
+filters too; expected counts are not a substitute for new fingerprints.
+Original400 exposure and public-pretraining UNKNOWN labels remain explicit.
+
+Four families at seeds82/83 give8 independent full trainings: ordered768,
+ordered3072, clean direct and ordered-feature T5. Three NCM families have native
+and unchanged206 coarse12 profiles; T5 has native greedy, giving14 evaluated
+profiles across seeds. Native-to-native is the primary decoder comparison;
+coarse candidate inference uses additional computation. DIRECT differs in
+auxiliary loss as well as conditioning; do not call it a single-factor temporal
+ablation. The T5/hybrid interfaces need their own verified independent stages.
+
+Retain required smoke/capacity gates, the fixed60-epoch budget, original60000
+cosine horizon/.1 floor and the detailed validation-only epoch policy. Preserve
+all still-eligible endpoint snapshots, not just the current winner, and budget
+storage before launch. Add a new validated validation278 logging contract;
+preserve all legacy400 histories. Stage manifests, new data fingerprints,
+worker guards, interface tests, storage and width<=4 resource proofs are launch
+requirements. This preparation submits no job, transfers no remote asset,
+changes no active experiment and opens no confirmation or final-test panel.
+
+## 2026-11-10 mandatory loss monitoring
+
+The user requires loss monitoring from now on and a retrospective review of
+recent runs. New training registrations must bind total and raw/weighted
+objective components, complete-epoch means, all nine NCM level losses and
+development matched/control CE gaps, or T5 nonpadding token CE. Save sampled
+minibatch telemetry every50 updates without calling it an epoch mean. At each
+complete epoch use the full registered development population, applicable MEG
+controls and recording slices, with fixed labels, masks, denominators and eval
+mode. Score a fixed training-only32-row eval probe for a comparable train/dev
+gap; distinguish it from full training loss. Reconstruct total NCM CE with the
+original position weights, preserving all200 labels. Frequency-prior output
+strings have no CE-conditioning route; retain their generated lexical score.
+
+Report absolute losses and control-minus-matched gaps with epoch/update/model
+identity beside generated strict/all-word F1 and sentence concentration. Loss
+plateaus/divergence are diagnostics, not automatic budget changes or selection
+substitutes. Implement telemetry before the new PrincipledNCM campaign; do not
+modify live hash-bound scientific sources or pretend absent historical per-level
+trajectories exist. Read-only saved-artifact/W&B review is authorized; no new
+training, generation, protected-panel access or diagnostic submission is implied.
+
+## 2026-11-10 PrincipledNCM Trials START NOW
+
+The user's morning instruction explicitly stops the old BrainNCM workload and
+authorizes starting the prepared PrincipledNCM Trials now, aiming for end-of-
+week results. This supersedes the proposal's11November start and preservation
+of running legacy jobs; all scientific gates and protected-data rules remain.
+The scoped shutdown cancelled147 pending jobs and one still-active job, leaving
+zero BrainNCM jobs in the queue and preserving checkpoint/result files. The
+other previously running job completed before cancellation. Keep the immutable
+stop receipt under `campaign-status/principled_start_20261110/`.
+
+Register NCM261 for fresh corpus eligibility and training-only normalization.
+Reconstruct eligibility from the unfiltered inventory, remove all book-specific
+held recordings before fitting word-frequency criteria, repeat overlap checks,
+and ignore all cached H5 channel statistics. Keep all278 validation and345
+opaque confirmation members. Materialize separate training/validation roots;
+no confirmation signal/target route is passed to the models. Released-only
+initializers, fresh encoders/bridges/heads and public-pretraining UNKNOWN remain.
+
+CPU job9328741 runs the audit; its zero-runtime placement was broadened from
+short to short,interactive in a separate receipt, preserving4CPU/16GiB/4h/0GPU
+and every scientific input. It began09:05:54 London time. Bootstrap9329069 is
+released with afterok:9328741. It runs synthetic/runtime checks, binds actual
+audit counts and hashes into new immutable manifests before any model fitting,
+then releases four family lanes under a global four-GPU proof.
+
+`experiment-manifests/principled_execution_v1.json` freezes implementation and
+routing; reserve NCM262--293 for four stages per family/seed. Families O768,
+O3072,DIRECT,T5O768 use seeds82/83, independently restarted smoke, capacity4,
+capacity32 and fresh full60 stages. Native and coarse12 NCM decoding profiles
+must each satisfy the fitted endpoints; T5 has native only. Preserve both seeds
+even if one completes a negative gate. Do not waive gates for a deadline.
+
+CPU afterany controllers inspect final scheduler accounting and exact endpoint
+receipts before advancing; at most one infrastructure retry is permitted per
+segment for TIMEOUT/NODE_FAIL/PREEMPTED/BOOT_FAIL. Implementation failures and
+completed failed gates get no generic retry or downstream promotion. Keep all
+epoch-indexed validation278 lexical, sentence-collapse and raw/weighted loss
+telemetry, with nine NCM levels or nonpadding T5 token CE and matched/control
+gaps. Retain the complete selection grid and apply the frozen two-seed rule.
+Confirmation is never opened automatically. Friday13November is a target;
+publish measured timing and queue uncertainty instead of guaranteeing it.
+
+The asset audit completed PASSED with11092 training rows,278 validation rows,
+104 training recordings and83220 full60 updates. Before model registration,
+archive the original implementation/protocol revisions and correct portable
+NFS identity checks plus canonical acquisition-order control maps; populations,
+normalization and all scientific thresholds remain unchanged. The final
+bootstrap9329288 replaces zero-runtime9329069/9329208 so Slurm-spooled source
+matches implementation revision3. CPU runtime/selection/identity/control tests
+passed before all32 model-stage manifests were registered. First-wave seed82
+smokes run as9329368/O768,9329370/O3072,9329374/DIRECT,9329376/T5O768; their
+CPU afterany controllers preserve the bounded four-lane schedule. These are
+technical smokes, not full-training or held-validation results.
+

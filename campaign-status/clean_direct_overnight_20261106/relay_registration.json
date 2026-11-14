@@ -1,0 +1,50 @@
+{
+  "authorization": "User requested at least a few clean NCM-204 epochs overnight and active GPU navigation.",
+  "classification": "Allocation reuse across separately initialized, scientifically unchanged stages.",
+  "sources": {
+    "scripts/run_clean_direct_relay.py": "3df2e1fe1cbabd5eb01d80e4c74f7115dec2d9bf7016f36cd12a4b788574ca56",
+    "submit-jobs/clean_direct_relay.sbatch": "35df13513244027b1ee24b9afa36d7ad117d62e5a8790c4cc9f4447419f21d4a",
+    "brainncm/capacity_cache.py": "028b38440e9ba4a93db6c6955d7d66bdf076ef89a5391db264e0b919b4c43624",
+    "scripts/run_clean_direct_cached.py": "d7cabee85bb7b576b17dfcf714c9c1040cd647412f77f2da3f7adb87e7bb5850"
+  },
+  "resource_predecessor": 9274874,
+  "replace_pending_jobs": [
+    9274875,
+    9274876,
+    9274877,
+    9274878
+  ],
+  "successors_to_rewire": [
+    9274879,
+    9224146
+  ],
+  "old_successor_barrier": 9274878,
+  "allocation": "One primary12h standard-QoS compatible GPU allocation plus one serial infrastructure-only retry/skip.",
+  "stage_order": [
+    {
+      "experiment": "NCM-203",
+      "endpoint": 10000
+    },
+    {
+      "experiment": "NCM-204",
+      "segment_endpoint": 5000
+    }
+  ],
+  "transition_gate": "NCM203 PASSED_FITTED marker must have the original manifest hash, all10000 updates, and identical checkpoint reload.",
+  "initialization": "Separate child processes; NCM204 starts from released XSum and fresh conformer/bridge. No capacity weight is promoted.",
+  "retry_rule": "Retry only TIMEOUT/NODE_FAIL/PREEMPTED/BOOT_FAIL; at most one exact continuation. A completed negative capacity result stops the relay.",
+  "scientific_change": false,
+  "gate_waiver": false,
+  "final_test_opened": false,
+  "tests_passed": 25,
+  "execution_amendment": {
+    "kind": "Training-only cache warmup",
+    "training_population": "Exactly the registered NCM203 capacity32 indices after original no-leak preflight",
+    "workers": 4,
+    "required_runtime_proof": "All row tensors bitwise identical before/after warming; all RNG unchanged; no open HDF5 handles; every row retained in original bounded cache",
+    "scientific_sources_changed": false,
+    "original_manifest_sha256": "5684a860a8cb6159b6fdf367f98a6c93d65c203030258812bfedba772c88b5b1",
+    "previous_registration": "relay_registration.v1.json",
+    "previous_relay_source": "source_versions/run_clean_direct_relay.v1.py"
+  }
+}

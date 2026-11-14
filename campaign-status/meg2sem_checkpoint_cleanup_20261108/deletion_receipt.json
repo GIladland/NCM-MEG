@@ -1,0 +1,22 @@
+{
+  "status": "COMPLETED_EXACT_LEDGER_CLEANUP",
+  "completed_at_utc": "2026-11-08T20:05:50.938644+00:00",
+  "authorization": "User2026-11-08 explicitly says delete the7587 marked checkpoints.",
+  "inventory_sha256": "d2c8ac1192a00f3e07d6df5f5079fd78fd00378ccfd7f45457b418452c433fcb",
+  "deleted_files": 7587,
+  "deleted_logical_bytes": 1504046543075,
+  "deleted_GiB": 1400.7524988381192,
+  "protected_files_verified": 684,
+  "protected_missing": 0,
+  "protected_drifted": 0,
+  "candidate_survivors": 0,
+  "free_bytes_before": 84847493120,
+  "free_bytes_after": 388913561600,
+  "physical_free_bytes_change": 304066068480,
+  "journal": "/data/engs-pnpl/glandau/BrainNCM/campaign-status/meg2sem_checkpoint_cleanup_20261108/deletion_journal.jsonl",
+  "journal_sha256": "e2bbba13b02d76576964f433c8b74e9525119f10191ecc308f592a708556d681",
+  "no_globs": true,
+  "newly_discovered_files_deleted": 0,
+  "scientific_records_deleted": 0,
+  "final_test_opened": false
+}

@@ -1,0 +1,17 @@
+{
+  "registered_at_utc": "2026-11-07T11:52:42.943972+00:00",
+  "reason": "ARC connection interruption outlasted205 terminal; it is completed and purged from live scheduler. Original operator stopped in preflight with zero newjobs. Reuse freed205 lane serially; do not touch200.",
+  "old_operator": {
+    "registered_at_utc": "2026-11-07T11:51:25.619382+00:00",
+    "authorization": "Current user asks carrying out registered collapse experiments; authenticated ARC access restored",
+    "operator": "scripts/submit_collapse_day.py",
+    "detached_for_connection_resilience": true,
+    "scientific_changes": 0,
+    "final_test_opened": false,
+    "pid": 1650857
+  },
+  "old205_accounting": "9288737|COMPLETED|0:0\n",
+  "old_operator_log_preserved": "operator.log",
+  "scientific_changes": 0,
+  "new_jobs_before_correction": 0
+}

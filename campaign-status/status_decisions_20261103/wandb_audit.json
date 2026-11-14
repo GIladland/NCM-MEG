@@ -1,0 +1,55 @@
+{
+  "observed_at_utc": "2026-11-03T06:34:53.724519+00:00",
+  "mutations": false,
+  "runs": {
+    "137": {
+      "url": "https://wandb.ai/giladland-university-of-oxford/Principled_BrainNCM/runs/ncm137-meg-lexical-rank-s82",
+      "state": "finished",
+      "axis": "checkpoint_update",
+      "history_rows": 2,
+      "latest": {
+        "checkpoint_update": 60000,
+        "validation400/f1_content": 0.018283355533355538,
+        "validation400/rows_hit": 23,
+        "validation400/words_hit": 27,
+        "validation400/different_words_hit": 15,
+        "validation400/collapse_unique_outputs": 247
+      }
+    },
+    "135": {
+      "url": "https://wandb.ai/giladland-university-of-oxford/Principled_BrainNCM/runs/ncm135-soft-prefix-margin-content-s82",
+      "state": "running",
+      "axis": "epoch",
+      "history_rows": 13,
+      "latest": {
+        "epoch": 13,
+        "validation400/f1_content": 0.009683226495726494,
+        "validation400/rows_hit": 12,
+        "validation400/words_hit": 13,
+        "validation400/different_words_hit": 7,
+        "validation400/collapse_unique_outputs": 123
+      }
+    },
+    "124": {
+      "url": "https://wandb.ai/giladland-university-of-oxford/Principled_BrainNCM/runs/ncm124-content-word-auxiliary-s82",
+      "state": "finished",
+      "axis": "epoch",
+      "history_rows": 42,
+      "latest": {
+        "epoch": 42,
+        "validation400/f1_content": 0.012153825341325341,
+        "validation400/rows_hit": 13,
+        "validation400/words_hit": 16,
+        "validation400/different_words_hit": 10,
+        "validation400/collapse_unique_outputs": 186
+      }
+    },
+    "149": {
+      "url": "https://wandb.ai/giladland-university-of-oxford/Principled_BrainNCM/runs/ncm149-frozen-decoder-word-supervision-s82",
+      "state": "finished",
+      "axis": "epoch",
+      "history_rows": 0,
+      "latest": null
+    }
+  }
+}

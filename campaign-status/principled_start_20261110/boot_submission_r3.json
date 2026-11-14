@@ -1,0 +1,19 @@
+{
+  "job_id": 9329288,
+  "asset_predecessor": 9328741,
+  "superseded_bootstrap": 9329208,
+  "implementation_revision": 3,
+  "execution_protocol_sha256": "2b15f7476895827194f7e845c1e02c9c63ce2fdfca5190528eb3172d256bba49",
+  "command": [
+    "sbatch",
+    "--clusters=htc",
+    "--hold",
+    "--parsable",
+    "--dependency=afterok:9328741",
+    "submit-jobs/principled_boot.sbatch"
+  ],
+  "released": true,
+  "registered_at_utc": "2026-11-10T09:20:22.204183+00:00",
+  "scientific_updates": 0,
+  "confirmation_opened": false
+}

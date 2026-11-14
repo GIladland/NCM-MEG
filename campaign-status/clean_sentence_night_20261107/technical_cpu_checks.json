@@ -1,0 +1,11 @@
+{
+  "status": "PASSED",
+  "tests_run": 5,
+  "failures": 0,
+  "errors": 0,
+  "slurm_job_id": "9296463",
+  "synthetic_only": true,
+  "scientific_optimizer_updates": 0,
+  "real_data_generations": 0,
+  "final_test_opened": false
+}

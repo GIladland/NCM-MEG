@@ -1,0 +1,42 @@
+{
+  "status": "REGISTERED_VALIDATED_RELEASED",
+  "scientific_registrations": [
+    "NCM-159",
+    "NCM-160",
+    "NCM-161",
+    "NCM-162",
+    "NCM-163",
+    "NCM-164",
+    "NCM-165",
+    "NCM-166",
+    "NCM-167",
+    "NCM-168"
+  ],
+  "training_segments": 19,
+  "paired_frozen_ranking_gpu_jobs": 4,
+  "snapshot_cpu_jobs": 4,
+  "additional_bounded_supervisor_windows": 8,
+  "additional_bounded_metric_windows": 8,
+  "max_campaign_gpus": 4,
+  "active_scientific_writers_interrupted": false,
+  "first_extension_job_id": 9243374,
+  "full_data_source_preflights": "ALL_NINE_PASSED",
+  "actual_encoder_integration": "PASSED_ALLOCATED_CPU_AND_LOCAL",
+  "focused_tests_passed": 14,
+  "exact_parent_state_cursor": {
+    "cursor": 4560,
+    "epoch": 43,
+    "manifest_sha256": "7851c6689a1d0e3c67a1089a57245b401c556231f544f8f8cb8c3af43b9624de",
+    "update": 60000
+  },
+  "jobs_receipt_sha256": "8b0d55b8aadc93835d2bf05e7c63d3aea95ddb7efd8c213fc5ca658587548948",
+  "semantic_result_sha256": "6bcd2cf79e507cb7bf609fbe1725338c731f69da30ff827f829bf7741e5adac3",
+  "semantic_summaries_verified_existing_entries": true,
+  "new_smoke_only_wandb_runs": 0,
+  "current_first_extension_state": "PENDING Priority at last live query",
+  "known_pending_moth_content_capacity": true,
+  "known_running_decoder_capacity": true,
+  "fixed80000_endpoint_not_yet_completed": true,
+  "masked_bn_gates_not_yet_completed": true,
+  "final_test_opened": false
+}

@@ -1,0 +1,23 @@
+{
+  "executed_at_utc": "2026-11-05T13:51:14Z",
+  "registration": "campaign-status/clean_direct_retrain_20261105/expedite_registration.json",
+  "job_id": 9269562,
+  "scheduler_change": {
+    "old_dependency": "afterany:9265421",
+    "new_dependency": null,
+    "eligible_time": "2026-11-05T13:51:14Z",
+    "state_at_2026-11-05T13:51:30Z": "PENDING",
+    "reason_at_2026-11-05T13:51:30Z": "None"
+  },
+  "verified_downstream_dependencies_preserved": [
+    9269563,
+    9269564,
+    9269566,
+    9269568
+  ],
+  "pre_change_running_gpu_count": 3,
+  "maximum_after_scheduler_pickup": 4,
+  "scientific_sources_or_budgets_changed": false,
+  "test_accessed": false,
+  "status": "ELIGIBLE_IMMEDIATELY_AWAITING_SCHEDULER_PICKUP"
+}

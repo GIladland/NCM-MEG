@@ -1,0 +1,21 @@
+{
+  "browser_url": "https://forge.coreweave.com/wandb/giladland-university-of-oxford/Principled_BrainNCM/reports/MOTH-and-content-word-loss-vs-direct-epoch44-Sherlock400--VmlldzoxODIxMDQyNg",
+  "published_utc": "2026-10-30T17:31:56.865127+00:00",
+  "reference_published": true,
+  "registered_manifest_sha256": "2edaddef2e94e09fe9a599af5203b78db7f924ec8976449c891f453236b60238",
+  "report_url": "https://forge.coreweave.com/giladland-university-of-oxford/Principled_BrainNCM/reports/MOTH-and-content-word-loss-vs-direct-epoch44-\u2014-Sherlock400--VmlldzoxODIxMDQyNg==",
+  "ui_verified": true,
+  "verified": {
+    "constant_reference_points": 50,
+    "no_new_experiment_run": true,
+    "no_training_or_generation": true,
+    "panels": 10,
+    "reference_metrics_checked": 35,
+    "run_ids": [
+      "ncm095-direct60k-corrected-eval",
+      "ncm116-sherlock-moth-interleaved-s82",
+      "ncm120-sherlock-moth-indicator-s82",
+      "ncm124-content-word-auxiliary-s82"
+    ]
+  }
+}

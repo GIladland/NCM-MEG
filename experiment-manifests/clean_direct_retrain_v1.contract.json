@@ -1,0 +1,80 @@
+{
+  "registered_at_utc": "2026-11-05T07:24:33.843775+00:00",
+  "authorization": "User: yes, retrain the best models from scratch without the inherited leak and see where we are.",
+  "experiments": [
+    "NCM-201",
+    "NCM-202",
+    "NCM-203",
+    "NCM-204"
+  ],
+  "baseline": "Historical NCM-069 direct recipe; its inherited NCM-034 results are descriptive only.",
+  "principal_change": "Restart the direct raw-MEG recipe from released XSum plus fresh conformer/bridge, with no locally fitted ancestor.",
+  "initialization": {
+    "ncm_vq": "Released XSum matching generator/tokenizer pair only; pinned original release bytes.",
+    "conformer_bridge": "Fresh parameter seed82 every stage; no fitted local checkpoint.",
+    "public_pretraining_sherlock_exposure": "UNKNOWN; local adaptation exclusions do not establish absence from public pretraining."
+  },
+  "objective": {
+    "kind": "raw_meg_code_semantic_direct",
+    "teacher_forced_code_weight": 1.0,
+    "semantic_cosine_weight": 3.0,
+    "semantic_contrastive_weight": 2.0,
+    "lexical_auxiliary_weight": 0.0,
+    "meg_margin_weight": 0.0
+  },
+  "optimizer": {
+    "batch_size": 8,
+    "bridge_learning_rate": 0.0003,
+    "condition_dropout": 0.1,
+    "conformer_learning_rate": 0.0001,
+    "contrastive_temperature": 0.07,
+    "eval_batch_size": 16,
+    "gradient_clip_norm": 1.0,
+    "minimum_lr_ratio": 0.1,
+    "name": "AdamW",
+    "ncm_learning_rate": 1e-05,
+    "num_workers": 4,
+    "schedule": "cosine",
+    "semantic_contrastive_weight": 2.0,
+    "semantic_cosine_weight": 3.0,
+    "weight_decay": 0.01
+  },
+  "data_audit": "NCM-188 PASSED",
+  "data_audit_ready_sha256": "4cc0d1af6b51a635cfd5ac2c564bb9bef0367a826ae666577e395feb019fdd21",
+  "gates": {
+    "smoke_updates": 2,
+    "capacity4_updates": 5000,
+    "capacity4_f1_min": 0.8,
+    "capacity4_margin_min": 0.5,
+    "capacity32_updates": 10000,
+    "capacity32_f1_min": 0.5,
+    "capacity32_margin_min": 0.25,
+    "full_updates": 60000,
+    "independent_restart_each_stage": true,
+    "capacity_entire_panel_per_update": true,
+    "waivers": false
+  },
+  "controls": [
+    "matched",
+    "within_recording_circular",
+    "within_recording_shuffled",
+    "absent",
+    "train_prediction_mean",
+    "frequency_prior",
+    "duration_matched_on_frozen_NCM172_mapping"
+  ],
+  "formal_primary": "Generated strict content F1 relative to the strongest registered control.",
+  "evidence": "Adaptation-disjoint but development-exposed400; public pretraining exposure unknown; no final-test claim.",
+  "execution": {
+    "serial_after_existing_clean_content_lane": true,
+    "max_infrastructure_retries_per_allocation": 1,
+    "retry_states": [
+      "TIMEOUT",
+      "NODE_FAIL",
+      "PREEMPTED",
+      "BOOT_FAIL"
+    ],
+    "fixed_5000_update_segments": true
+  },
+  "final_test_opened": false
+}

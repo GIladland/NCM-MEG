@@ -1,0 +1,101 @@
+{
+  "recorded_at_utc": "2026-11-05T06:58:31.364309+00:00",
+  "status": "SMOKES_PASSED_REFERENCE_CAPACITY_RUNNING_TWO_NEW_LANES_ENABLED",
+  "new_arms": {
+    "reference": {
+      "smoke": "PASSED",
+      "four_row_gate": "RUNNING",
+      "latest_saved_evaluation_update": 500,
+      "required_optimizer_updates": 5000,
+      "fitted_all_word_f1": 1.0,
+      "fitted_content_f1": 1.0,
+      "fitted_strongest_content_control": 0.25,
+      "fitted_content_margin": 0.75,
+      "full400_results_available": false
+    },
+    "balanced_all_content": {
+      "smoke": "PASSED",
+      "four_row_gate_job": 9265343,
+      "status": "PENDING Priority; eligible independently of reference"
+    },
+    "balanced_margin": {
+      "smoke": "PASSED",
+      "four_row_gate_job": 9265345,
+      "status": "PENDING Dependency; shares second new lane with balanced arm"
+    }
+  },
+  "science_boundary": "All new scores in this report are fitted4 training evidence, not held-MEG or400-row results. Existing gates remain unchanged; no fitted model promoted.",
+  "resource_update": {
+    "new_study_lanes": 2,
+    "global_gpu_graph_width": 4,
+    "pending_edges_changed": 27,
+    "active_models_interrupted": 0,
+    "old_jobs_modified": 0,
+    "new_scientific_jobs": 0,
+    "gate_data_seed_initialization_optimizer_or_scientific_budget_changes": false,
+    "source_registration": "campaign-status/joint_lexical_20261105/parallel_lanes/registration.json"
+  },
+  "legacy60000_endpoints": {
+    "NCM-145": {
+      "source": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-145/held_full_400.json",
+      "epoch": 43,
+      "update": 60000,
+      "f1_all_words": 0.07365541942176305,
+      "f1_content": 0.010323430654313008,
+      "WER": 1.0530082162735224,
+      "unique_outputs": 228,
+      "adjacent_repeat_fraction": 0.44,
+      "inherited_training_contaminated": true
+    },
+    "NCM-149": {
+      "source": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-149/held_full_400.json",
+      "epoch": 43,
+      "update": 60000,
+      "f1_all_words": 0.07593050473612294,
+      "f1_content": 0.013303046218487396,
+      "WER": 1.1357010336602174,
+      "unique_outputs": 259,
+      "adjacent_repeat_fraction": 0.5,
+      "inherited_training_contaminated": true
+    },
+    "NCM-135": {
+      "source": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-135/held_full_400_epoch_032.json",
+      "epoch": 32,
+      "update": 45280,
+      "f1_all_words": 0.0759988659735476,
+      "f1_content": 0.011344932844932846,
+      "WER": 1.056718791412669,
+      "unique_outputs": 241,
+      "adjacent_repeat_fraction": 0.405,
+      "inherited_training_contaminated": true
+    }
+  },
+  "monitoring": {
+    "joint_observer": 9269460,
+    "legacy_observers": [
+      9269461,
+      9269462,
+      9269463,
+      9269464,
+      9269465,
+      9269466,
+      9269467,
+      9269468
+    ],
+    "first_window_status": "Both RUNNING; first snapshots have0 alerts",
+    "sources_and_retry_limits_unchanged": true,
+    "new_gpu_jobs": 0,
+    "wandb_writes": 0
+  },
+  "verification": {
+    "all25_original_scientific_source_hashes": "UNCHANGED",
+    "parallel_graph": "PASS width4",
+    "new_operators_compile": "PASS",
+    "git_diff_check": "PASS"
+  },
+  "test_opened": false,
+  "file_sha256": {
+    "PROJECT_NCM_EXPERIMENT_HARNESS.md": "c1679a51c2a7f7df134b04746b3d3b1ebf911ea29a6022f0273bff249390f73d",
+    "EXPERIMENT_REGISTRY.md": "18ebdf1b71dec01952d5ea72f889c029b945804737ae4c187c3191b4726a9a66"
+  }
+}

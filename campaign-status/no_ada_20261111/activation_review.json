@@ -1,0 +1,17 @@
+{
+  "observed_at_utc": "2026-11-11T16:38:00+00:00",
+  "status": "REGISTERED_TESTED_PRIORITY_DISPATCH_ACTIVE",
+  "CPU_preflight_job": 9342915,
+  "CPU_preflight_state": "COMPLETED/0:0",
+  "tests_passed": 14,
+  "replacement_CPU_controllers": [9342944, 9342945, 9342946, 9342947],
+  "cancelled_zero_runtime_original_CPU_controllers": [9341595, 9342402, 9341941, 9342931],
+  "cancelled_unused_duplicate_activation_CPU_job": 9342917,
+  "scientific_jobs_cancelled": 0,
+  "current_model_jobs": [9341594, 9341940, 9342401, 9342930],
+  "no_ADA_optimizer_updates_observed": 0,
+  "priority_waiting_families": ["NAD_COMBINED", "NAD_POOLED", "NAD_TEMPORAL"],
+  "maximum_total_BrainNCM_GPU_jobs": 4,
+  "maximum_no_ADA_GPU_jobs": 1,
+  "confirmation_opened": false
+}

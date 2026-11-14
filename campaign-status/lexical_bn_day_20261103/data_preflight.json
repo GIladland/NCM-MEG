@@ -1,0 +1,19 @@
+{
+  "at_utc": "2026-11-03T07:02:14.133961+00:00",
+  "final_test_opened": false,
+  "integration_pending": true,
+  "login_import_failure": "libcurand.so.10 failed to map on login; no scientific updates or generations occurred.",
+  "manifest_sha256": {
+    "NCM-160": "de6abdc93deda65e3e51bb673f4536502942b8281b1cf0f518f3ce4093138332",
+    "NCM-161": "4d9b0d9a2d9657f289d0e1043394832be4a872a2b3fb313c3684e38561d2de20",
+    "NCM-162": "af7745cd01bfef0b3c697290ecc050b1310a3f5474e95c18c2875e4c0415944e",
+    "NCM-163": "60aa2e3cfbef13230c18e91fa8535a09199b08851ef72a9f902f07733527bedd",
+    "NCM-164": "4a5c3a0d0ddfa28ed4f71f92eada31485384faf0c3ba2be67e7f4d2c069d3cf2",
+    "NCM-165": "4d3d5e1d309b01e324dd898d81d2f731255c891cd8c21213dce543bcc969872d",
+    "NCM-166": "46d1ef2b742b75c2b750b48070ae46b8b3ae7c0a66419fcfff50fd3ee7989936",
+    "NCM-167": "27a3f94447c59f0de47a4bf4bf3a5dca84e0032139f66941db345bbd97b84565",
+    "NCM-168": "635a0b5e48029b0ad390c32dbf5230229c9b4c2b23e6884c46608e94acbf62ae"
+  },
+  "scientific_source": "c8f10bb8456870bc655d9ce6c7d2bf4eb7461cf2318218d522fc0bec0da8bd18",
+  "status": "PASSED_ALL_NINE_FULL_DATA_SOURCE_PREFLIGHTS"
+}

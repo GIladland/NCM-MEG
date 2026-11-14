@@ -1,0 +1,83 @@
+{
+  "schema": "brainncm_user_named_development_benchmarks_v1",
+  "name": "varsity",
+  "registered_at_utc": "2026-11-08T08:39:34.815095+00:00",
+  "authorization": "User: these three are our varsity that new ideas must beat in lexical uplift/collapse.",
+  "primary_balanced_reference": "NCM-206",
+  "points": [
+    {
+      "experiment_id": "NCM-206",
+      "epoch": "42 complete, partway43",
+      "update": 60000,
+      "panel_sha256": "51f2f3b8725545cd75f9481b76fe4f475d55c16d3080ef01c55c76fd4661bda1",
+      "exact_checkpoint_retained": true,
+      "content_f1": 0.016032793595293596,
+      "all_word_f1": 0.0789689468945081,
+      "content_uplift_vs_shuffled": 0.01004352591852592,
+      "all_word_uplift_vs_shuffled": 0.014324988670127159,
+      "collapse": {
+        "unique_outputs": 254,
+        "effective_modes": 137.39218481737603,
+        "top1_fraction": 0.1175,
+        "top10_fraction": 0.32,
+        "adjacent_repeat_row_fraction": 0.0175,
+        "empty_fraction": 0.0
+      },
+      "correct_content_tokens": 23,
+      "distinct_correct_content_words": 11,
+      "content_hit_rows": 23
+    },
+    {
+      "experiment_id": "NCM-205",
+      "epoch": 43,
+      "update": 60845,
+      "panel_sha256": "ba174e262ab6e5a565c335ca698eca9b9c1e1b0a12555b0bd20ca719c5e41745",
+      "exact_checkpoint_retained": false,
+      "content_f1": 0.01610754033548151,
+      "all_word_f1": 0.07109521376199603,
+      "content_uplift_vs_shuffled": 0.011387302240243416,
+      "all_word_uplift_vs_shuffled": 0.014114452357260283,
+      "collapse": {
+        "unique_outputs": 204,
+        "effective_modes": 88.46080565372118,
+        "top1_fraction": 0.185,
+        "top10_fraction": 0.405,
+        "adjacent_repeat_row_fraction": 0.3125,
+        "empty_fraction": 0.0
+      },
+      "correct_content_tokens": 25,
+      "distinct_correct_content_words": 15,
+      "content_hit_rows": 25
+    },
+    {
+      "experiment_id": "NCM-192",
+      "epoch": 23,
+      "update": 32545,
+      "panel_sha256": "b9040e68939f152c217c17a7653b9b4aaee66c26e30484903876c22894109926",
+      "exact_checkpoint_retained": false,
+      "content_f1": 0.015233495670995668,
+      "all_word_f1": 0.08952528435112353,
+      "content_uplift_vs_shuffled": 0.008568632756132753,
+      "all_word_uplift_vs_shuffled": 0.019495295816975733,
+      "collapse": {
+        "unique_outputs": 152,
+        "effective_modes": 45.42859029469787,
+        "top1_fraction": 0.3175,
+        "top10_fraction": 0.5,
+        "adjacent_repeat_row_fraction": 0.2825,
+        "empty_fraction": 0.0
+      },
+      "correct_content_tokens": 20,
+      "distinct_correct_content_words": 7,
+      "content_hit_rows": 18
+    }
+  ],
+  "score_source": "campaign-status/morning_monitor_20261108/main_three.json",
+  "score_source_sha256": "ecd5cd3357a06452c83bcb1a222bbcc9c99ee8a686e288eef5b21028cd438f38",
+  "comparison_policy": "Compare complete same-checkpoint profiles on the same400 rows; lead with content/all-word matched/shuffled uplift and whole-sentence collapse. Report separate wins/tradeoffs against each varsity member. Do not combine their best numbers into a fictional checkpoint or change existing scientific gates. State unequal training budgets explicitly.",
+  "generated_diversity_is_not_recovered_vocabulary": true,
+  "new_formal_gate": false,
+  "development_exposed": true,
+  "public_pretraining_text_exposure": "UNKNOWN",
+  "final_test_opened": false
+}

@@ -1,0 +1,434 @@
+{
+  "observed_at_utc": "2026-11-06T11:40:48.365823+00:00",
+  "panel": "Identical ordered historical400 development references and groups, verified every compared epoch",
+  "latest_epoch": 11,
+  "trajectory": [
+    {
+      "epoch": 1,
+      "update": 1415,
+      "NCM-055": {
+        "strict_f1": 0.005523809523809525,
+        "all_word_f1": 0.05556629916714208,
+        "margin": -0.03582574370074369,
+        "unique_outputs": 310,
+        "effective_modes": 229.72821348582772,
+        "top1_fraction": 0.0725,
+        "repeat_fraction": 0.485
+      },
+      "NCM-204": {
+        "strict_f1": 0,
+        "all_word_f1": 0.06632695774842064,
+        "margin": -0.04134955322455322,
+        "unique_outputs": 14,
+        "effective_modes": 8.106475538604597,
+        "top1_fraction": 0.3,
+        "repeat_fraction": 0.345
+      }
+    },
+    {
+      "epoch": 2,
+      "update": 2830,
+      "NCM-055": {
+        "strict_f1": 0.004826649958228906,
+        "all_word_f1": 0.07138594950703604,
+        "margin": -0.03652290326632431,
+        "unique_outputs": 331,
+        "effective_modes": 280.99232689217246,
+        "top1_fraction": 0.04,
+        "repeat_fraction": 0.4575
+      },
+      "NCM-204": {
+        "strict_f1": 0.003289557664557664,
+        "all_word_f1": 0.08964264994056517,
+        "margin": -0.038059995559995556,
+        "unique_outputs": 10,
+        "effective_modes": 4.918575820989498,
+        "top1_fraction": 0.535,
+        "repeat_fraction": 0.9025
+      }
+    },
+    {
+      "epoch": 3,
+      "update": 4245,
+      "NCM-055": {
+        "strict_f1": 0.0035510366826156303,
+        "all_word_f1": 0.0653823622061239,
+        "margin": -0.03779851654193759,
+        "unique_outputs": 323,
+        "effective_modes": 263.55163862114586,
+        "top1_fraction": 0.0475,
+        "repeat_fraction": 0.4625
+      },
+      "NCM-204": {
+        "strict_f1": 0,
+        "all_word_f1": 0.08785812076148605,
+        "margin": -0.04134955322455322,
+        "unique_outputs": 21,
+        "effective_modes": 9.250278890182189,
+        "top1_fraction": 0.415,
+        "repeat_fraction": 0.295
+      }
+    },
+    {
+      "epoch": 4,
+      "update": 5660,
+      "NCM-055": {
+        "strict_f1": 0.0028808275058275056,
+        "all_word_f1": 0.07136791110167101,
+        "margin": -0.03846872571872571,
+        "unique_outputs": 333,
+        "effective_modes": 281.74894244731826,
+        "top1_fraction": 0.035,
+        "repeat_fraction": 0.49
+      },
+      "NCM-204": {
+        "strict_f1": 0,
+        "all_word_f1": 0.06996857630003302,
+        "margin": -0.04134955322455322,
+        "unique_outputs": 21,
+        "effective_modes": 11.626933947449222,
+        "top1_fraction": 0.235,
+        "repeat_fraction": 0.9225
+      }
+    },
+    {
+      "epoch": 5,
+      "update": 7075,
+      "NCM-055": {
+        "strict_f1": 0.006833028083028083,
+        "all_word_f1": 0.07841902059609415,
+        "margin": -0.03451652514152514,
+        "unique_outputs": 339,
+        "effective_modes": 292.04073894001215,
+        "top1_fraction": 0.025,
+        "repeat_fraction": 0.4775
+      },
+      "NCM-204": {
+        "strict_f1": 0.0014583333333333332,
+        "all_word_f1": 0.09039763956758536,
+        "margin": -0.03989121989121989,
+        "unique_outputs": 15,
+        "effective_modes": 7.326144994076448,
+        "top1_fraction": 0.3275,
+        "repeat_fraction": 0.3125
+      }
+    },
+    {
+      "epoch": 6,
+      "update": 8490,
+      "NCM-055": {
+        "strict_f1": 0.0034748931623931625,
+        "all_word_f1": 0.06428501346787402,
+        "margin": -0.03787466006216006,
+        "unique_outputs": 337,
+        "effective_modes": 289.9242057198215,
+        "top1_fraction": 0.03,
+        "repeat_fraction": 0.4725
+      },
+      "NCM-204": {
+        "strict_f1": 0.0020985958485958485,
+        "all_word_f1": 0.08567429542110817,
+        "margin": -0.03925095737595737,
+        "unique_outputs": 23,
+        "effective_modes": 10.965522257414838,
+        "top1_fraction": 0.2825,
+        "repeat_fraction": 0.4325
+      }
+    },
+    {
+      "epoch": 7,
+      "update": 9905,
+      "NCM-055": {
+        "strict_f1": 0.006928733031674208,
+        "all_word_f1": 0.07137234726769727,
+        "margin": -0.03442082019287901,
+        "unique_outputs": 337,
+        "effective_modes": 282.49175640449477,
+        "top1_fraction": 0.0375,
+        "repeat_fraction": 0.4575
+      },
+      "NCM-204": {
+        "strict_f1": 0.0021031746031746033,
+        "all_word_f1": 0.085042139056977,
+        "margin": -0.039246378621378614,
+        "unique_outputs": 30,
+        "effective_modes": 8.164140862555106,
+        "top1_fraction": 0.4525,
+        "repeat_fraction": 0.195
+      }
+    },
+    {
+      "epoch": 8,
+      "update": 11320,
+      "NCM-055": {
+        "strict_f1": 0.007362544619123565,
+        "all_word_f1": 0.07097169195481168,
+        "margin": -0.03398700860542966,
+        "unique_outputs": 341,
+        "effective_modes": 292.6981458620252,
+        "top1_fraction": 0.0275,
+        "repeat_fraction": 0.525
+      },
+      "NCM-204": {
+        "strict_f1": 0.01459035409035409,
+        "all_word_f1": 0.0857633282837959,
+        "margin": -0.02675919913419913,
+        "unique_outputs": 26,
+        "effective_modes": 17.699311244087657,
+        "top1_fraction": 0.1225,
+        "repeat_fraction": 0.4925
+      }
+    },
+    {
+      "epoch": 9,
+      "update": 12735,
+      "NCM-055": {
+        "strict_f1": 0.009410409035409037,
+        "all_word_f1": 0.07585114213950947,
+        "margin": -0.03193914418914418,
+        "unique_outputs": 343,
+        "effective_modes": 288.95365477741694,
+        "top1_fraction": 0.03,
+        "repeat_fraction": 0.5025
+      },
+      "NCM-204": {
+        "strict_f1": 0.0017878787878787877,
+        "all_word_f1": 0.08358022656545014,
+        "margin": -0.03956167443667443,
+        "unique_outputs": 43,
+        "effective_modes": 14.578224221686785,
+        "top1_fraction": 0.3125,
+        "repeat_fraction": 0.2875
+      }
+    },
+    {
+      "epoch": 10,
+      "update": 14150,
+      "NCM-055": {
+        "strict_f1": 0.003980986333927511,
+        "all_word_f1": 0.07217657522643163,
+        "margin": -0.03736856689062571,
+        "unique_outputs": 349,
+        "effective_modes": 303.7492110884496,
+        "top1_fraction": 0.0275,
+        "repeat_fraction": 0.41
+      },
+      "NCM-204": {
+        "strict_f1": 0.004776785714285714,
+        "all_word_f1": 0.08626962929328157,
+        "margin": -0.03657276751026751,
+        "unique_outputs": 46,
+        "effective_modes": 13.594459030951347,
+        "top1_fraction": 0.3225,
+        "repeat_fraction": 0.335
+      }
+    },
+    {
+      "epoch": 11,
+      "update": 15565,
+      "NCM-055": {
+        "strict_f1": 0.00851010101010101,
+        "all_word_f1": 0.07996270003212341,
+        "margin": -0.03283945221445221,
+        "unique_outputs": 346,
+        "effective_modes": 297.66233648482074,
+        "top1_fraction": 0.04,
+        "repeat_fraction": 0.415
+      },
+      "NCM-204": {
+        "strict_f1": 0.008478354978354977,
+        "all_word_f1": 0.08867004788505273,
+        "margin": -0.03287119824619825,
+        "unique_outputs": 68,
+        "effective_modes": 24.51147823001777,
+        "top1_fraction": 0.2575,
+        "repeat_fraction": 0.2
+      }
+    }
+  ],
+  "latest_comparison": {
+    "NCM-055": {
+      "epoch": 11,
+      "update": 15565,
+      "scores": {
+        "absent": {
+          "content_f1": 0.0060416666666666665,
+          "all_word_f1": 0.07505519303149683,
+          "content_uplift": 0.002468434343434343,
+          "all_word_uplift": 0.0049075070006265875
+        },
+        "circular": {
+          "content_f1": 0.006880827505827505,
+          "all_word_f1": 0.07021838589968897,
+          "content_uplift": 0.0016292735042735046,
+          "all_word_uplift": 0.009744314132434442
+        },
+        "frequency_prior": {
+          "content_f1": 0.04134955322455322,
+          "all_word_f1": 0.028031966786223737,
+          "content_uplift": -0.03283945221445221,
+          "all_word_uplift": 0.051930733245899675
+        },
+        "matched": {
+          "content_f1": 0.00851010101010101,
+          "all_word_f1": 0.07996270003212341,
+          "content_uplift": 0,
+          "all_word_uplift": 0
+        },
+        "mean_prediction": {
+          "content_f1": 0.008103174603174603,
+          "all_word_f1": 0.06762982282245451,
+          "content_uplift": 0.00040692640692640593,
+          "all_word_uplift": 0.0123328772096689
+        },
+        "shuffled": {
+          "content_f1": 0.005523504273504274,
+          "all_word_f1": 0.06340318523987266,
+          "content_uplift": 0.002986596736596735,
+          "all_word_uplift": 0.01655951479225075
+        },
+        "duration_matched": {
+          "content_f1": 0.010218309468309468,
+          "all_word_f1": 0.08263154450855997,
+          "content_uplift": -0.0017082084582084583,
+          "all_word_uplift": -0.0026688444764365604
+        }
+      },
+      "collapse": {
+        "adjacent_repeat_row_fraction": 0.415,
+        "effective_modes": 297.66233648482074,
+        "empty_fraction": 0,
+        "rows": 400,
+        "top100_fraction": 0.385,
+        "top10_fraction": 0.135,
+        "top1_fraction": 0.04,
+        "top5_fraction": 0.1025,
+        "unique_output_fraction": 0.865,
+        "unique_outputs": 346
+      },
+      "artifact_sha256": "b3c38be882c2aea90cc2ffd7b06dd2bab12bdaa16ebe9720830f8c291fea90d3",
+      "generation_manifest_sha256": "f95208ba1f6991f5b8d85adb18881308ea36b65205bdd3cce0433bd0f2fbc06d"
+    },
+    "NCM-204": {
+      "epoch": 11,
+      "update": 15565,
+      "scores": {
+        "absent": {
+          "content_f1": 0.0025378787878787877,
+          "all_word_f1": 0.05324950656258874,
+          "content_uplift": 0.00594047619047619,
+          "all_word_uplift": 0.035420541322463986
+        },
+        "circular": {
+          "content_f1": 0.005473901098901098,
+          "all_word_f1": 0.07625647092013071,
+          "content_uplift": 0.0030044538794538793,
+          "all_word_uplift": 0.012413576964922013
+        },
+        "frequency_prior": {
+          "content_f1": 0.04134955322455322,
+          "all_word_f1": 0.028031966786223737,
+          "content_uplift": -0.03287119824619825,
+          "all_word_uplift": 0.06063808109882899
+        },
+        "matched": {
+          "content_f1": 0.008478354978354977,
+          "all_word_f1": 0.08867004788505273,
+          "content_uplift": 0,
+          "all_word_uplift": 0
+        },
+        "mean_prediction": {
+          "content_f1": 0.0007142857142857144,
+          "all_word_f1": 0.07007425629907713,
+          "content_uplift": 0.007764069264069263,
+          "all_word_uplift": 0.018595791585975602
+        },
+        "shuffled": {
+          "content_f1": 0.0022045454545454547,
+          "all_word_f1": 0.0698881467794901,
+          "content_uplift": 0.006273809523809523,
+          "all_word_uplift": 0.01878190110556263
+        },
+        "duration_matched": {
+          "content_f1": 0.00619047619047619,
+          "all_word_f1": 0.08487052180901937,
+          "content_uplift": 0.0022878787878787875,
+          "all_word_uplift": 0.0037995260760333577
+        }
+      },
+      "collapse": {
+        "adjacent_repeat_row_fraction": 0.2,
+        "effective_modes": 24.51147823001777,
+        "empty_fraction": 0,
+        "rows": 400,
+        "top100_fraction": 1,
+        "top10_fraction": 0.67,
+        "top1_fraction": 0.2575,
+        "top5_fraction": 0.52,
+        "unique_output_fraction": 0.17,
+        "unique_outputs": 68
+      },
+      "artifact_sha256": "f3d380cd653ce74adb04055d93f024d1b2df6b69fcbd7ac37d1dc78da6b84bd6",
+      "generation_manifest_sha256": "31804f0b2c7f106d3d7dfd67aaf106e4751ddb751eba6822967e6fa3d5543752"
+    }
+  },
+  "manifests": {
+    "NCM-055": {
+      "manifest_sha256": "f95208ba1f6991f5b8d85adb18881308ea36b65205bdd3cce0433bd0f2fbc06d",
+      "optimizer": {
+        "batch_size": 8,
+        "bridge_learning_rate": 0.00003,
+        "condition_dropout": 0.1,
+        "conformer_learning_rate": 0.0001,
+        "contrastive_temperature": 0.07,
+        "eval_batch_size": 16,
+        "gradient_clip_norm": 1,
+        "minimum_lr_ratio": 0.1,
+        "name": "AdamW",
+        "ncm_learning_rate": 0.000001,
+        "num_workers": 4,
+        "schedule": "cosine",
+        "semantic_contrastive_weight": 2,
+        "semantic_cosine_weight": 3,
+        "weight_decay": 0.01
+      },
+      "baseline": "Fixed NCM-034 epoch-20 bridge/NCM state; fresh PBD-038 conformer architecture; frozen XSum VQ-VAE.",
+      "initialization": null
+    },
+    "NCM-204": {
+      "manifest_sha256": "31804f0b2c7f106d3d7dfd67aaf106e4751ddb751eba6822967e6fa3d5543752",
+      "optimizer": {
+        "batch_size": 8,
+        "bridge_learning_rate": 0.0003,
+        "condition_dropout": 0.1,
+        "conformer_learning_rate": 0.0001,
+        "contrastive_temperature": 0.07,
+        "eval_batch_size": 16,
+        "gradient_clip_norm": 1,
+        "minimum_lr_ratio": 0.1,
+        "name": "AdamW",
+        "ncm_learning_rate": 0.00001,
+        "num_workers": 4,
+        "schedule": "cosine",
+        "semantic_contrastive_weight": 2,
+        "semantic_cosine_weight": 3,
+        "weight_decay": 0.01
+      },
+      "baseline": "Historical NCM-069 direct recipe; its inherited NCM-034 results are descriptive only.",
+      "initialization": {
+        "ncm_vq": "Released XSum matching generator/tokenizer pair only; pinned original release bytes.",
+        "conformer_bridge": "Fresh parameter seed82 every stage; no fitted local checkpoint.",
+        "public_pretraining_sherlock_exposure": "UNKNOWN; local adaptation exclusions do not establish absence from public pretraining."
+      }
+    }
+  },
+  "caveats": [
+    "NCM055 inherits contaminated NCM034 adaptation",
+    "NCM055 epochs1-42 used active generation-time NCM dropout; invalid as deterministic-greedy evidence",
+    "NCM204 uses10x bridge/NCM learning rates versus original",
+    "Equal updates count full-training adaptation only; original also inherited earlier training"
+  ],
+  "new_generations": 0,
+  "final_test_opened": false,
+  "interpretation": "Descriptive matched-budget comparison only. Original early generations had active inference dropout, inherited NCM034 exposure, and lower bridge/NCM learning rates; this is not a controlled estimate of the effect of removing leakage."
+}

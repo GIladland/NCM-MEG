@@ -1,0 +1,61 @@
+{
+  "artifact_root": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-139",
+  "completion_gate": "At each registered checkpoint require complete paired400/94 source generation receipts; report native canonical whole400 metrics, fixed71 rescue, other329 failures and deterministic full400 examples. Both30000 and60000 reports required.",
+  "controls": [
+    "matched",
+    "circular",
+    "shuffled",
+    "absent",
+    "mean_prediction",
+    "frequency_prior"
+  ],
+  "data": {
+    "checkpoint_updates": [
+      30000,
+      60000
+    ],
+    "complement_rows": 329,
+    "fixed_slice_rows": 71,
+    "full_development_rows": 400,
+    "references": "scorer only"
+  },
+  "experiment_id": "NCM-139",
+  "final_test_opened": false,
+  "fixed_error_slice": {
+    "all_eight_epochs_hit_count": 0,
+    "audit_experiment": "NCM-138",
+    "audit_sha256": "fed62e6d2e13a75dfaf05e897c8e9fdc6840646f5f7c54bde5269bddc3d1634f",
+    "definition": "Exact output shared by>=5 rows in>=6/8 NCM-069 deterministic epochs43-50",
+    "rows": 71,
+    "selection_role": "post-hoc exposed-development descriptive diagnostic only; never training weights or generation inputs"
+  },
+  "generation_manifests": {
+    "NCM-136": "8b529895e69af0033f9c7b4eb3946e73d2c3334428b192b1fdb055f6bfed5092",
+    "NCM-137": "1e2d0caf0fe29b961770f3ce73c43dbe2ad5b07832756487f7d46a9760f7048b"
+  },
+  "no_exact_generation": true,
+  "optimizer": {
+    "optimizer_updates": 0
+  },
+  "primary_metric": "Original full400 strict F1 minus strongest control unchanged; error-slice rescue is descriptive only.",
+  "principal_change": "Scorer-only error-slice report after existing registered generation jobs; no generation, fitting, reranking, calibration or model selection.",
+  "question": "Do the frozen candidate-ranking arms recover literal content on the fixed71 persistently collapsed direct rows without creating collapse elsewhere?",
+  "registration_date": "2026-11-02",
+  "schema": "brainncm_experiment_v1",
+  "selection_rule": "No tuning, stopping, row filtering or scientific promotion; unique but wrong outputs are not content rescues.",
+  "sources": {
+    "brainncm/strict_content_words.py": "576e7f52b475b7dbca1267616103ce8dbae5c74db35438628db291775ba3624c",
+    "brainncm/wandb_validation_contract.py": "32338e7b6b7305a45c101abac580d78dabf66fabb6e624ee66ee4a6c15a4f352",
+    "experiment-manifests/NCM-138.json": "6be440b2dd1e10270803d2ab3db96f6dd799c1581bd6f7c662e136b06efb8416",
+    "scripts/report_persistent_row_rescue.py": "d4dee83c6c22dbde59cf24f42bd0cffb92042ac6a0733a728cdcd2cca46813db"
+  },
+  "stage": "scorer-only-persistent-row-rescue",
+  "status": "REGISTERED",
+  "test_lock_state": "LOCKED_UNAVAILABLE",
+  "trainable_parameters": [],
+  "user_authorization": "User asks whether the same direct sentences always collapse and how to improve the main arm.",
+  "wandb": {
+    "entry_role": "disabled",
+    "reason": "Offline report only; preserve one native entry per generation arm."
+  }
+}

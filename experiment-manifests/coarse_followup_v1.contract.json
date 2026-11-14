@@ -1,0 +1,52 @@
+{
+  "registered_at_utc": "2026-11-04T07:25:51.687229+00:00",
+  "user_authorization": "User authorizes pursuing coarse-code experiments and preventing collapse, continuing the proposed experiment line.",
+  "arms": {
+    "NCM-178": {
+      "run_suffix": "conditional-code12",
+      "principal_change": "Code score becomes conditional minus training-mean likelihood for the same self-generated codes. Exactly the original12 candidates; lexical/repetition terms and all weights unchanged.",
+      "candidate_count": 12,
+      "code_weight": 0.25,
+      "lexical_weight": 1.0,
+      "repetition_weight": 1.0,
+      "code_score": "cached_conditional_mean_logp minus current_training_mean_condition_mean_logp",
+      "lexical_score": "unchanged predicted-word logit minus training-mean predicted-word logit",
+      "proposal_policy": "unchanged NCM17512",
+      "coarse_guidance_strengths": [],
+      "conditional_cache_agreement_tolerance": 0.0001,
+      "same_condition_score": "exact zero if prefix and mask equal the training-mean condition"
+    },
+    "NCM-179": {
+      "run_suffix": "coarse-guidance14",
+      "principal_change": "Retain original12 candidates and add two with first-level CFG strengths0.5/1.0; later-level guidance1.0 annealed as before. Original lexical selector and weights unchanged.",
+      "candidate_count": 14,
+      "code_weight": 0.25,
+      "lexical_weight": 1.0,
+      "repetition_weight": 1.0,
+      "code_score": "unchanged cached conditional mean log probability for original12; same formula for two additions",
+      "lexical_score": "unchanged predicted-word logit minus training-mean predicted-word logit",
+      "proposal_policy": "original NCM17512 plus two coarse-guided candidates",
+      "coarse_guidance_strengths": [
+        0.5,
+        1.0
+      ],
+      "conditional_cache_agreement_tolerance": 0.0001,
+      "later_guidance": "original NCM annealing with scale1; only first-level logits use conditional+s*(conditional-null)"
+    }
+  },
+  "common": {
+    "parent": "exact content60k bfe91484ec135b783e2b9fa91a116f6cb101e225d78305174d5d219a29a61786",
+    "trainable_parameters": [],
+    "optimizer_updates": 0,
+    "replay": "32 original training rows, all model conditions, exact candidate/decision/MEG-prediction replay before constructing development loader",
+    "anchors": "All original12 held choices must reproduce NCM175 for all conditions; first-level strength0 must equal originalCFG1 on training rows.",
+    "source_of_codes": "Model-generated MEG-conditioned or registered-negative codes only. No target-code/ADA/text input; no retrieval.",
+    "population": "All400 development-exposed rows. Frozen71/329 are diagnostic, never fitting/sampling/prompt/calibration inputs.",
+    "controls": "All six original conditions and immutable172 duration-near mapping; preserve original native margin and also report strongest across all7.",
+    "decoding_ties": "Original order; first-max ties; two additions follow original12.",
+    "completion": "Both arms/all rows/controls, original12 anchors, all parent-weight checksums; no partial comparison.",
+    "execution": "Single terminal margin lane, max4 campaignGPUs;3h attempt plus at most one serial3h infrastructure-only retry/skip. Never retry a scientific or implementation failure.",
+    "reporting": "Fixed22-panel comparison and12/14 availability audit; strict counts/types, sentence-mode concentration and adjacent repetition separately, BERT uplift/BLEU/ROUGE/wordF1/WER, fixed examples and all zeros.",
+    "protected_tests": "CLOSED"
+  }
+}

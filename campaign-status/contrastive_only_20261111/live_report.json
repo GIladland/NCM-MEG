@@ -1,0 +1,48 @@
+{
+  "campaign": "principledNCMtests_v1",
+  "confirmation_opened": false,
+  "families": {
+    "NAD_CONTRASTIVE": {
+      "seeds": {
+        "82": [
+          {
+            "experiment": "NCM-319",
+            "result": null
+          },
+          {
+            "experiment": "NCM-320",
+            "result": null
+          },
+          {
+            "experiment": "NCM-321",
+            "result": null
+          },
+          {
+            "experiment": "NCM-322",
+            "result": null
+          }
+        ],
+        "83": [
+          {
+            "experiment": "NCM-323",
+            "result": null
+          },
+          {
+            "experiment": "NCM-324",
+            "result": null
+          },
+          {
+            "experiment": "NCM-325",
+            "result": null
+          },
+          {
+            "experiment": "NCM-326",
+            "result": null
+          }
+        ]
+      },
+      "profiles": {},
+      "status": "NOT_ALL_FULL_RUNS_COMPLETE"
+    }
+  }
+}

@@ -1,0 +1,443 @@
+{
+  "confirmation_opened": false,
+  "legacy_reference": {
+    "path": "/data/engs-pnpl/glandau/MEG2SEM/MEG2SEM/evaluation.py",
+    "sha256": "2921cdd36733348a3738ce18cd3152c51fb44e02b7b9c19f08c651567844b92a"
+  },
+  "models": {
+    "NCM206_exact_parent60000": {
+      "checkpoint": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-204/resume.pt",
+      "checkpoint_sha256": "349276080be6640cb761746a41ee836b5c7bec46a2e820bd1fd23267477c5a72",
+      "cursor": {
+        "cursor": 4560,
+        "epoch": 43,
+        "manifest_sha256": "31804f0b2c7f106d3d7dfd67aaf106e4751ddb751eba6822967e6fa3d5543752",
+        "update": 60000
+      },
+      "diagnostic_manifest_sha256": "74217db988c3bb69b19ce7b77c59147ad3716969e9519d3b34448a6d118945c7",
+      "epoch_cursor": 43,
+      "exact_varsity_point": true,
+      "fresh_lineage_audit": {
+        "development_rows": 400,
+        "distinct_development_raw_paths": 3,
+        "distinct_training_raw_paths": 105,
+        "experiment_id": "NCM-204",
+        "final_test_opened": false,
+        "foreign_fitted_initializers": [],
+        "manifest_sha256": "31804f0b2c7f106d3d7dfd67aaf106e4751ddb751eba6822967e6fa3d5543752",
+        "normalization_training_recordings": 105,
+        "public_pretraining_text_exposure": "UNKNOWN",
+        "row_group_and_canonical_recording_overlap": 0,
+        "status": "PASSED",
+        "train_rows": 11315
+      },
+      "lineage_audit": {
+        "development_rows": 400,
+        "distinct_development_raw_paths": 3,
+        "distinct_training_raw_paths": 105,
+        "experiment_id": "NCM-204",
+        "final_test_opened": false,
+        "foreign_fitted_initializers": [],
+        "manifest_sha256": "31804f0b2c7f106d3d7dfd67aaf106e4751ddb751eba6822967e6fa3d5543752",
+        "normalization_training_recordings": 105,
+        "public_pretraining_text_exposure": "UNKNOWN",
+        "row_group_and_canonical_recording_overlap": 0,
+        "status": "PASSED",
+        "train_rows": 11315
+      },
+      "manifest": "/data/engs-pnpl/glandau/BrainNCM/experiment-manifests/NCM-204.json",
+      "manifest_sha256": "31804f0b2c7f106d3d7dfd67aaf106e4751ddb751eba6822967e6fa3d5543752",
+      "name": "NCM206_exact_parent60000",
+      "native_panel": "artifacts/NCM-204/held_full_400.json",
+      "native_panel_sha256": "1d5ae03d7cc3a255b4d6ed3e02ff8d0a3a1cfb126779576d230aba15a132d301",
+      "parent_id": 204,
+      "ready": true,
+      "slurm_job_id": "9320956",
+      "update": 60000
+    },
+    "ordered768_retained60000": {
+      "checkpoint": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-237/resume.pt",
+      "checkpoint_sha256": "4649a3acfa5c15fbfc164cc0032ef04a6d7466523507d89c76c1685da78bd991",
+      "cursor": {
+        "cursor": 4560,
+        "epoch": 43,
+        "manifest_sha256": "113916e537ecaaf1754dc0d5b53b5dc874196e0001d2705ad29d3b83216a82eb",
+        "update": 60000
+      },
+      "diagnostic_manifest_sha256": "74217db988c3bb69b19ce7b77c59147ad3716969e9519d3b34448a6d118945c7",
+      "epoch_cursor": 43,
+      "exact_varsity_point": false,
+      "fresh_lineage_audit": {
+        "architecture": {
+          "mode": "ordered",
+          "side_width": 768
+        },
+        "both_generation_branches_MEG_only": true,
+        "cached_MEG_derivatives_loaded": [],
+        "development_rows": 400,
+        "distinct_development_raw_paths": 3,
+        "distinct_training_raw_paths": 105,
+        "experiment_id": "NCM-237",
+        "final_test_opened": false,
+        "foreign_fitted_initializers": [],
+        "fresh_semantic_branch": true,
+        "manifest_sha256": "113916e537ecaaf1754dc0d5b53b5dc874196e0001d2705ad29d3b83216a82eb",
+        "normalization_training_recordings": 105,
+        "public_pretraining_text_exposure": "UNKNOWN",
+        "row_group_and_canonical_recording_overlap": 0,
+        "status": "PASSED",
+        "train_rows": 11315
+      },
+      "lineage_audit": {
+        "architecture": {
+          "mode": "ordered",
+          "side_width": 768
+        },
+        "both_generation_branches_MEG_only": true,
+        "cached_MEG_derivatives_loaded": [],
+        "development_rows": 400,
+        "distinct_development_raw_paths": 3,
+        "distinct_training_raw_paths": 105,
+        "experiment_id": "NCM-237",
+        "final_test_opened": false,
+        "foreign_fitted_initializers": [],
+        "fresh_semantic_branch": true,
+        "manifest_sha256": "113916e537ecaaf1754dc0d5b53b5dc874196e0001d2705ad29d3b83216a82eb",
+        "normalization_training_recordings": 105,
+        "public_pretraining_text_exposure": "UNKNOWN",
+        "row_group_and_canonical_recording_overlap": 0,
+        "status": "PASSED",
+        "train_rows": 11315
+      },
+      "manifest": "/data/engs-pnpl/glandau/BrainNCM/experiment-manifests/NCM-237.json",
+      "manifest_sha256": "113916e537ecaaf1754dc0d5b53b5dc874196e0001d2705ad29d3b83216a82eb",
+      "name": "ordered768_retained60000",
+      "native_panel": "artifacts/NCM-237/held_full_400.json",
+      "native_panel_sha256": "1831a1daf03a24882689624db0056c09da81a64aaedc3ca5a8ad645e948705ad",
+      "parent_id": 237,
+      "ready": true,
+      "slurm_job_id": "9320959",
+      "update": 60000
+    }
+  },
+  "new_generations": 0,
+  "normalization": "Original frozen-varsity training-only105-recording normalizer, unchanged; not the new trials normalizer",
+  "optimizer_updates": 0,
+  "original_source_fingerprints": {
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-172/result.json": "2fea8d6b1a1cd5517d2ce811d9b1830a62025ad5afecf9c048a7aafd5f290dab",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-260/NCM206_exact_parent60000/result.json": "f636a950fd4da461462213fbe556eb075d93a0e02646a894dc5beb1c743f99ac",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-260/NCM206_exact_parent60000/row_scores.json": "b9f19023a0a8bf90be490dfe715551cb99e8808a5877e149b1a9ec8f9c75a38b",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-260/NCM206_exact_parent60000/seal.json": "554650a41e0bc170ff96430f4ee5a2eecb9a6ac1dd4bbfe16380e3b21953ae09",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-260/ordered768_retained60000/result.json": "27bfcb24cfd6f8acad826d5a0d9a9bfdaa2d1fbbf914b2c3fa8bf03e0c3ed902",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-260/ordered768_retained60000/row_scores.json": "23ea57520619ebef213af556001274cebd45e8b942f9c8f583d07f6949499562",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-260/ordered768_retained60000/seal.json": "c9db3c7d9cae712880c5d24e8a3c0a67dede0d6df91ff7b5ac1f193e9c3c9be1",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-261/READY.json": "128222859e1f42d0282b8327db75b2569c66b405c6caeb0f36ea467bfe5326ee",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-261/validation/metadata.npz": "1d5f82beeacc3495d263b7f8c51d612f457313e353648bbb58a190257ac66b1b",
+    "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-261/validation/signals.json": "3c24310f47e4374552c656815a1b5bf6d7cd12446b6dcc11c20a68d106d0a80b",
+    "/data/engs-pnpl/glandau/BrainNCM/experiment-manifests/NCM-260.json": "74217db988c3bb69b19ce7b77c59147ad3716969e9519d3b34448a6d118945c7",
+    "/data/engs-pnpl/glandau/elf-cache/pbd001_simple_sentence_meg2sem_20261018/signals.json": "f468cf391250d9b797505d0357c55b9c8f5d06423e87b2ea39fce2b4b7c9f8be"
+  },
+  "protected_signal_rows_read": 0,
+  "raw_recording_metadata": [
+    {
+      "highpass_cutoff": 0.10000000149011612,
+      "inode": 9229363954398720947,
+      "lowpass_cutoff": 125.0,
+      "mtime_ns": 1778839785708812000,
+      "path": "/data/engs-pnpl/datasets/LibriBrain2/Sherlock8/derivatives/serialised/sub-0_ses-10_task-Sherlock8_run-1_proc-bads+headpos+sss+notch+bp+ds_meg.h5",
+      "sample_frequency": 250.0,
+      "size": 739671704
+    },
+    {
+      "highpass_cutoff": 0.10000000149011612,
+      "inode": 9229363954398720955,
+      "lowpass_cutoff": 125.0,
+      "mtime_ns": 1778839779874597000,
+      "path": "/data/engs-pnpl/datasets/LibriBrain2/Sherlock8/derivatives/serialised/sub-0_ses-4_task-Sherlock8_run-1_proc-bads+headpos+sss+notch+bp+ds_meg.h5",
+      "sample_frequency": 250.0,
+      "size": 490048440
+    },
+    {
+      "highpass_cutoff": 0.10000000149011612,
+      "inode": 9229363954398720967,
+      "lowpass_cutoff": 125.0,
+      "mtime_ns": 1778839797589576000,
+      "path": "/data/engs-pnpl/datasets/LibriBrain2/Sherlock8/derivatives/serialised/sub-0_ses-9_task-Sherlock8_run-1_proc-bads+headpos+sss+notch+bp+ds_meg.h5",
+      "sample_frequency": 250.0,
+      "size": 1153772104
+    },
+    {
+      "highpass_cutoff": 0.10000000149011612,
+      "inode": 9229363941518922975,
+      "lowpass_cutoff": 125.0,
+      "mtime_ns": 1778839969901527000,
+      "path": "/data/engs-pnpl/datasets/LibriBrain2/Sherlock9/derivatives/serialised/sub-0_ses-5_task-Sherlock9_run-1_proc-bads+headpos+sss+notch+bp+ds_meg.h5",
+      "sample_frequency": 250.0,
+      "size": 688643736
+    },
+    {
+      "highpass_cutoff": 0.10000000149011612,
+      "inode": 9229363941518922687,
+      "lowpass_cutoff": 125.0,
+      "mtime_ns": 1778839973302527000,
+      "path": "/data/engs-pnpl/datasets/LibriBrain2/Sherlock9/derivatives/serialised/sub-0_ses-6_task-Sherlock9_run-1_proc-bads+headpos+sss+notch+bp+ds_meg.h5",
+      "sample_frequency": 250.0,
+      "size": 716618432
+    },
+    {
+      "highpass_cutoff": 0.10000000149011612,
+      "inode": 9229363924342805124,
+      "lowpass_cutoff": 125.0,
+      "mtime_ns": 1785065820094309604,
+      "path": "/data/engs-pnpl/glandau/MEG2SEM/LibriBrain100/Sherlock1/derivatives/serialised/sub-0_ses-11_task-Sherlock1_run-2_proc-bads+headpos+sss+notch+bp+ds_meg.h5",
+      "sample_frequency": 250.0,
+      "size": 415036776
+    },
+    {
+      "highpass_cutoff": 0.10000000149011612,
+      "inode": 9229363924342802789,
+      "lowpass_cutoff": 125.0,
+      "mtime_ns": 1785072127645883578,
+      "path": "/data/engs-pnpl/glandau/MEG2SEM/LibriBrain100/Sherlock1/derivatives/serialised/sub-0_ses-1_task-Sherlock1_run-1_proc-bads+headpos+sss+notch+bp+ds_meg.h5",
+      "sample_frequency": 250.0,
+      "size": 341874432
+    },
+    {
+      "highpass_cutoff": 0.10000000149011612,
+      "inode": 9229363924342802751,
+      "lowpass_cutoff": 125.0,
+      "mtime_ns": 1785072127652882804,
+      "path": "/data/engs-pnpl/glandau/MEG2SEM/LibriBrain100/Sherlock1/derivatives/serialised/sub-0_ses-3_task-Sherlock1_run-1_proc-bads+headpos+sss+notch+bp+ds_meg.h5",
+      "sample_frequency": 250.0,
+      "size": 460541352
+    },
+    {
+      "highpass_cutoff": 0.10000000149011612,
+      "inode": 9229363924342803008,
+      "lowpass_cutoff": 125.0,
+      "mtime_ns": 1785072127656882194,
+      "path": "/data/engs-pnpl/glandau/MEG2SEM/LibriBrain100/Sherlock1/derivatives/serialised/sub-0_ses-4_task-Sherlock1_run-1_proc-bads+headpos+sss+notch+bp+ds_meg.h5",
+      "sample_frequency": 250.0,
+      "size": 300372888
+    },
+    {
+      "highpass_cutoff": 0.10000000149011612,
+      "inode": 9229363924342804299,
+      "lowpass_cutoff": 125.0,
+      "mtime_ns": 1785072127663908371,
+      "path": "/data/engs-pnpl/glandau/MEG2SEM/LibriBrain100/Sherlock1/derivatives/serialised/sub-0_ses-6_task-Sherlock1_run-1_proc-bads+headpos+sss+notch+bp+ds_meg.h5",
+      "sample_frequency": 250.0,
+      "size": 400285784
+    },
+    {
+      "highpass_cutoff": 0.10000000149011612,
+      "inode": 9229363924342803049,
+      "lowpass_cutoff": 125.0,
+      "mtime_ns": 1785072127666880773,
+      "path": "/data/engs-pnpl/glandau/MEG2SEM/LibriBrain100/Sherlock1/derivatives/serialised/sub-0_ses-7_task-Sherlock1_run-1_proc-bads+headpos+sss+notch+bp+ds_meg.h5",
+      "sample_frequency": 250.0,
+      "size": 399051824
+    },
+    {
+      "highpass_cutoff": 0.10000000149011612,
+      "inode": 9229363924342803159,
+      "lowpass_cutoff": 125.0,
+      "mtime_ns": 1785072127669880286,
+      "path": "/data/engs-pnpl/glandau/MEG2SEM/LibriBrain100/Sherlock1/derivatives/serialised/sub-0_ses-8_task-Sherlock1_run-1_proc-bads+headpos+sss+notch+bp+ds_meg.h5",
+      "sample_frequency": 250.0,
+      "size": 467611776
+    },
+    {
+      "highpass_cutoff": 0.10000000149011612,
+      "inode": 9229363907126592067,
+      "lowpass_cutoff": 125.0,
+      "mtime_ns": 1785072127703683503,
+      "path": "/data/engs-pnpl/glandau/MEG2SEM/LibriBrain100/Sherlock2/derivatives/serialised/sub-0_ses-10_task-Sherlock2_run-1_proc-bads+headpos+sss+notch+bp+ds_meg.h5",
+      "sample_frequency": 250.0,
+      "size": 393828112
+    },
+    {
+      "highpass_cutoff": 0.10000000149011612,
+      "inode": 9229363907155067341,
+      "lowpass_cutoff": 125.0,
+      "mtime_ns": 1785072127706682885,
+      "path": "/data/engs-pnpl/glandau/MEG2SEM/LibriBrain100/Sherlock2/derivatives/serialised/sub-0_ses-11_task-Sherlock2_run-1_proc-bads+headpos+sss+notch+bp+ds_meg.h5",
+      "sample_frequency": 250.0,
+      "size": 280389616
+    },
+    {
+      "highpass_cutoff": 0.10000000149011612,
+      "inode": 9229363907155063822,
+      "lowpass_cutoff": 125.0,
+      "mtime_ns": 1785072127688685331,
+      "path": "/data/engs-pnpl/glandau/MEG2SEM/LibriBrain100/Sherlock2/derivatives/serialised/sub-0_ses-4_task-Sherlock2_run-1_proc-bads+headpos+sss+notch+bp+ds_meg.h5",
+      "sample_frequency": 250.0,
+      "size": 465765064
+    },
+    {
+      "highpass_cutoff": 0.10000000149011612,
+      "inode": 9229363907155070968,
+      "lowpass_cutoff": 125.0,
+      "mtime_ns": 1785072127690685032,
+      "path": "/data/engs-pnpl/glandau/MEG2SEM/LibriBrain100/Sherlock2/derivatives/serialised/sub-0_ses-5_task-Sherlock2_run-1_proc-bads+headpos+sss+notch+bp+ds_meg.h5",
+      "sample_frequency": 250.0,
+      "size": 316361096
+    },
+    {
+      "highpass_cutoff": 0.10000000149011612,
+      "inode": 9229363907126592195,
+      "lowpass_cutoff": 125.0,
+      "mtime_ns": 1785072127693684649,
+      "path": "/data/engs-pnpl/glandau/MEG2SEM/LibriBrain100/Sherlock2/derivatives/serialised/sub-0_ses-6_task-Sherlock2_run-1_proc-bads+headpos+sss+notch+bp+ds_meg.h5",
+      "sample_frequency": 250.0,
+      "size": 391367400
+    },
+    {
+      "highpass_cutoff": 0.10000000149011612,
+      "inode": 9229363907155070889,
+      "lowpass_cutoff": 125.0,
+      "mtime_ns": 1785072127698683914,
+      "path": "/data/engs-pnpl/glandau/MEG2SEM/LibriBrain100/Sherlock2/derivatives/serialised/sub-0_ses-8_task-Sherlock2_run-1_proc-bads+headpos+sss+notch+bp+ds_meg.h5",
+      "sample_frequency": 250.0,
+      "size": 410738120
+    },
+    {
+      "highpass_cutoff": 0.10000000149011612,
+      "inode": 9229363937246317999,
+      "lowpass_cutoff": 125.0,
+      "mtime_ns": 1785072127746106650,
+      "path": "/data/engs-pnpl/glandau/MEG2SEM/LibriBrain100/Sherlock3/derivatives/serialised/sub-0_ses-11_task-Sherlock3_run-1_proc-bads+headpos+sss+notch+bp+ds_meg.h5",
+      "sample_frequency": 250.0,
+      "size": 1138399904
+    },
+    {
+      "highpass_cutoff": 0.10000000149011612,
+      "inode": 9229363937246318201,
+      "lowpass_cutoff": 125.0,
+      "mtime_ns": 1785072127712111526,
+      "path": "/data/engs-pnpl/glandau/MEG2SEM/LibriBrain100/Sherlock3/derivatives/serialised/sub-0_ses-1_task-Sherlock3_run-1_proc-bads+headpos+sss+notch+bp+ds_meg.h5",
+      "sample_frequency": 250.0,
+      "size": 1051401104
+    },
+    {
+      "highpass_cutoff": 0.10000000149011612,
+      "inode": 9229363937246317319,
+      "lowpass_cutoff": 125.0,
+      "mtime_ns": 1785072127723109890,
+      "path": "/data/engs-pnpl/glandau/MEG2SEM/LibriBrain100/Sherlock3/derivatives/serialised/sub-0_ses-4_task-Sherlock3_run-1_proc-bads+headpos+sss+notch+bp+ds_meg.h5",
+      "sample_frequency": 250.0,
+      "size": 1150392600
+    },
+    {
+      "highpass_cutoff": 0.10000000149011612,
+      "inode": 9229363937246317145,
+      "lowpass_cutoff": 125.0,
+      "mtime_ns": 1785072127733108632,
+      "path": "/data/engs-pnpl/glandau/MEG2SEM/LibriBrain100/Sherlock3/derivatives/serialised/sub-0_ses-7_task-Sherlock3_run-1_proc-bads+headpos+sss+notch+bp+ds_meg.h5",
+      "sample_frequency": 250.0,
+      "size": 928431472
+    },
+    {
+      "highpass_cutoff": 0.10000000149011612,
+      "inode": 9229363971552460843,
+      "lowpass_cutoff": 125.0,
+      "mtime_ns": 1785072127773673373,
+      "path": "/data/engs-pnpl/glandau/MEG2SEM/LibriBrain100/Sherlock4/derivatives/serialised/sub-0_ses-10_task-Sherlock4_run-1_proc-bads+headpos+sss+notch+bp+ds_meg.h5",
+      "sample_frequency": 250.0,
+      "size": 758122632
+    },
+    {
+      "highpass_cutoff": 0.10000000149011612,
+      "inode": 9229363971552461062,
+      "lowpass_cutoff": 125.0,
+      "mtime_ns": 1785072127778672850,
+      "path": "/data/engs-pnpl/glandau/MEG2SEM/LibriBrain100/Sherlock4/derivatives/serialised/sub-0_ses-12_task-Sherlock4_run-1_proc-bads+headpos+sss+notch+bp+ds_meg.h5",
+      "sample_frequency": 250.0,
+      "size": 859268592
+    },
+    {
+      "highpass_cutoff": 0.10000000149011612,
+      "inode": 9229363971552460981,
+      "lowpass_cutoff": 125.0,
+      "mtime_ns": 1785072127756676143,
+      "path": "/data/engs-pnpl/glandau/MEG2SEM/LibriBrain100/Sherlock4/derivatives/serialised/sub-0_ses-3_task-Sherlock4_run-1_proc-bads+headpos+sss+notch+bp+ds_meg.h5",
+      "sample_frequency": 250.0,
+      "size": 779640856
+    },
+    {
+      "highpass_cutoff": 0.10000000149011612,
+      "inode": 9229363898558085566,
+      "lowpass_cutoff": 125.0,
+      "mtime_ns": 1785072127813097366,
+      "path": "/data/engs-pnpl/glandau/MEG2SEM/LibriBrain100/Sherlock5/derivatives/serialised/sub-0_ses-10_task-Sherlock5_run-1_proc-bads+headpos+sss+notch+bp+ds_meg.h5",
+      "sample_frequency": 250.0,
+      "size": 426417232
+    },
+    {
+      "highpass_cutoff": 0.10000000149011612,
+      "inode": 9229363898558085354,
+      "lowpass_cutoff": 125.0,
+      "mtime_ns": 1785072127825095645,
+      "path": "/data/engs-pnpl/glandau/MEG2SEM/LibriBrain100/Sherlock5/derivatives/serialised/sub-0_ses-13_task-Sherlock5_run-1_proc-bads+headpos+sss+notch+bp+ds_meg.h5",
+      "sample_frequency": 250.0,
+      "size": 478063912
+    },
+    {
+      "highpass_cutoff": 0.10000000149011612,
+      "inode": 9229363898558085194,
+      "lowpass_cutoff": 125.0,
+      "mtime_ns": 1785072127806098284,
+      "path": "/data/engs-pnpl/glandau/MEG2SEM/LibriBrain100/Sherlock5/derivatives/serialised/sub-0_ses-8_task-Sherlock5_run-1_proc-bads+headpos+sss+notch+bp+ds_meg.h5",
+      "sample_frequency": 250.0,
+      "size": 330501544
+    },
+    {
+      "highpass_cutoff": 0.10000000149011612,
+      "inode": 9229363975798868248,
+      "lowpass_cutoff": 125.0,
+      "mtime_ns": 1785072127864310576,
+      "path": "/data/engs-pnpl/glandau/MEG2SEM/LibriBrain100/Sherlock6/derivatives/serialised/sub-0_ses-11_task-Sherlock6_run-1_proc-bads+headpos+sss+notch+bp+ds_meg.h5",
+      "sample_frequency": 250.0,
+      "size": 1033878544
+    },
+    {
+      "highpass_cutoff": 0.10000000149011612,
+      "inode": 9229363975798871862,
+      "lowpass_cutoff": 125.0,
+      "mtime_ns": 1785072127854312046,
+      "path": "/data/engs-pnpl/glandau/MEG2SEM/LibriBrain100/Sherlock6/derivatives/serialised/sub-0_ses-7_task-Sherlock6_run-1_proc-bads+headpos+sss+notch+bp+ds_meg.h5",
+      "sample_frequency": 250.0,
+      "size": 977003440
+    },
+    {
+      "highpass_cutoff": 0.10000000149011612,
+      "inode": 9229363975798868493,
+      "lowpass_cutoff": 125.0,
+      "mtime_ns": 1785072127861311154,
+      "path": "/data/engs-pnpl/glandau/MEG2SEM/LibriBrain100/Sherlock6/derivatives/serialised/sub-0_ses-9_task-Sherlock6_run-1_proc-bads+headpos+sss+notch+bp+ds_meg.h5",
+      "sample_frequency": 250.0,
+      "size": 982232512
+    },
+    {
+      "highpass_cutoff": 0.10000000149011612,
+      "inode": 9229363911408103659,
+      "lowpass_cutoff": 125.0,
+      "mtime_ns": 1785072127893848750,
+      "path": "/data/engs-pnpl/glandau/MEG2SEM/LibriBrain100/Sherlock7/derivatives/serialised/sub-0_ses-7_task-Sherlock7_run-1_proc-bads+headpos+sss+notch+bp+ds_meg.h5",
+      "sample_frequency": 250.0,
+      "size": 669277072
+    },
+    {
+      "highpass_cutoff": 0.10000000149011612,
+      "inode": 9229363911417028018,
+      "lowpass_cutoff": 125.0,
+      "mtime_ns": 1785072127896848407,
+      "path": "/data/engs-pnpl/glandau/MEG2SEM/LibriBrain100/Sherlock7/derivatives/serialised/sub-0_ses-8_task-Sherlock7_run-1_proc-bads+headpos+sss+notch+bp+ds_meg.h5",
+      "sample_frequency": 250.0,
+      "size": 371384128
+    }
+  ],
+  "rows": 55,
+  "status": "PASSED",
+  "training_replay_rows": 32
+}

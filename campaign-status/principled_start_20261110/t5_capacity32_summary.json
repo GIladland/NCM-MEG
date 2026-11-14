@@ -1,0 +1,3183 @@
+{
+  "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-288/fitted_native.json",
+  "sha256": "2f20a1555aaa484be58a13233675471d145aec032e3f1d77d2f9aeb0a68b36a9",
+  "rows": 32,
+  "epoch": 10000,
+  "update": 10000,
+  "manifest_sha256": "a7e58bec016f750b6ee55b0a51216a5fc00123bfd7b6fc5044fa2cf66dc8d9b9",
+  "model_state_sha256": "9669364670aef16795b54da7a350c556539b37144c21f8607c7ed05a59c53cee",
+  "strict_f1": {
+    "absent": 0.03125,
+    "circular": 0.0,
+    "duration_matched": 0.0,
+    "frequency_prior": 0.06535218253968253,
+    "matched": 1.0,
+    "mean_prediction": 0.025,
+    "shuffled": 0.00892857142857143
+  },
+  "secondary_metrics": {
+    "absent": {
+      "all_word_macro_f1": 0.09272954374057314,
+      "deletions": 102,
+      "insertions": 2,
+      "reference_words": 292,
+      "substitutions": 174,
+      "wer": 0.952054794520548
+    },
+    "circular": {
+      "all_word_macro_f1": 0.07532557582243675,
+      "deletions": 48,
+      "insertions": 48,
+      "reference_words": 292,
+      "substitutions": 235,
+      "wer": 1.1335616438356164
+    },
+    "duration_matched": {
+      "all_word_macro_f1": 0.075638497907751,
+      "deletions": 28,
+      "insertions": 28,
+      "reference_words": 292,
+      "substitutions": 257,
+      "wer": 1.071917808219178
+    },
+    "frequency_prior": {
+      "all_word_macro_f1": 0.03996212121212121,
+      "deletions": 196,
+      "insertions": 0,
+      "reference_words": 292,
+      "substitutions": 91,
+      "wer": 0.9828767123287672
+    },
+    "matched": {
+      "all_word_macro_f1": 1.0,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 292,
+      "substitutions": 0,
+      "wer": 0.0
+    },
+    "mean_prediction": {
+      "all_word_macro_f1": 0.06889976343101342,
+      "deletions": 102,
+      "insertions": 2,
+      "reference_words": 292,
+      "substitutions": 177,
+      "wer": 0.9623287671232876
+    },
+    "shuffled": {
+      "all_word_macro_f1": 0.06263159641876075,
+      "deletions": 60,
+      "insertions": 60,
+      "reference_words": 292,
+      "substitutions": 219,
+      "wer": 1.1609589041095891
+    }
+  },
+  "collapse_diagnostics": {
+    "absent": {
+      "adjacent_repeat_row_fraction": 0.0,
+      "effective_modes": 1.0,
+      "empty_fraction": 0.0,
+      "most_common": [
+        [
+          "I nodded to show my agreement",
+          32
+        ]
+      ],
+      "rows": 32,
+      "top100_fraction": 1.0,
+      "top10_fraction": 1.0,
+      "top1_fraction": 1.0,
+      "top5_fraction": 1.0,
+      "unique_output_fraction": 0.03125,
+      "unique_outputs": 1
+    },
+    "circular": {
+      "adjacent_repeat_row_fraction": 0.0,
+      "effective_modes": 31.999999999999943,
+      "empty_fraction": 0.0,
+      "most_common": [
+        [
+          "By the way I have had a letter from Lord Holdhurst",
+          1
+        ],
+        [
+          "Yes he came straight back to me",
+          1
+        ],
+        [
+          "I've found it he shouted to my companion running towards us with a test tube in his hand",
+          1
+        ],
+        [
+          "I could hear the wooden leg clackin on the stones",
+          1
+        ],
+        [
+          "That is shown by the increased length of his strides",
+          1
+        ],
+        [
+          "You are making fools of us Mr Holmes",
+          1
+        ],
+        [
+          "He struck a match on his boot and held it up against the wall",
+          1
+        ],
+        [
+          "That done we rose to our feet breathless and panting",
+          1
+        ],
+        [
+          "Ahhe is a little before his time",
+          1
+        ],
+        [
+          "It was a very remarkable performance very remarkable",
+          1
+        ]
+      ],
+      "rows": 32,
+      "top100_fraction": 1.0,
+      "top10_fraction": 0.3125,
+      "top1_fraction": 0.03125,
+      "top5_fraction": 0.15625,
+      "unique_output_fraction": 1.0,
+      "unique_outputs": 32
+    },
+    "duration_matched": {
+      "adjacent_repeat_row_fraction": 0.0,
+      "effective_modes": 31.999999999999943,
+      "empty_fraction": 0.0,
+      "most_common": [
+        [
+          "You are afraid of something I asked",
+          1
+        ],
+        [
+          "Mrs Warren's whimsical problem enlarges somewhat and assumes a more sinister aspect as we proceed",
+          1
+        ],
+        [
+          "Send three men on to arrive ten tomorrow morning",
+          1
+        ],
+        [
+          "Ahhe is a little before his time",
+          1
+        ],
+        [
+          "That is shown by the increased length of his strides",
+          1
+        ],
+        [
+          "It was a very remarkable performance very remarkable",
+          1
+        ],
+        [
+          "He struck a match on his boot and held it up against the wall",
+          1
+        ],
+        [
+          "You are making fools of us Mr Holmes",
+          1
+        ],
+        [
+          "That done we rose to our feet breathless and panting",
+          1
+        ],
+        [
+          "There is a comfortable sofa",
+          1
+        ]
+      ],
+      "rows": 32,
+      "top100_fraction": 1.0,
+      "top10_fraction": 0.3125,
+      "top1_fraction": 0.03125,
+      "top5_fraction": 0.15625,
+      "unique_output_fraction": 1.0,
+      "unique_outputs": 32
+    },
+    "frequency_prior": {
+      "adjacent_repeat_row_fraction": 0.0,
+      "effective_modes": 1.0,
+      "empty_fraction": 0.0,
+      "most_common": [
+        [
+          "holmes back remarkable",
+          32
+        ]
+      ],
+      "rows": 32,
+      "top100_fraction": 1.0,
+      "top10_fraction": 1.0,
+      "top1_fraction": 1.0,
+      "top5_fraction": 1.0,
+      "unique_output_fraction": 0.03125,
+      "unique_outputs": 1
+    },
+    "matched": {
+      "adjacent_repeat_row_fraction": 0.0,
+      "effective_modes": 31.999999999999943,
+      "empty_fraction": 0.0,
+      "most_common": [
+        [
+          "Yes he came straight back to me",
+          1
+        ],
+        [
+          "I've found it he shouted to my companion running towards us with a test tube in his hand",
+          1
+        ],
+        [
+          "I could hear the wooden leg clackin on the stones",
+          1
+        ],
+        [
+          "That is shown by the increased length of his strides",
+          1
+        ],
+        [
+          "You are making fools of us Mr Holmes",
+          1
+        ],
+        [
+          "He struck a match on his boot and held it up against the wall",
+          1
+        ],
+        [
+          "That done we rose to our feet breathless and panting",
+          1
+        ],
+        [
+          "Ahhe is a little before his time",
+          1
+        ],
+        [
+          "It was a very remarkable performance very remarkable",
+          1
+        ],
+        [
+          "I shall be back in a moment",
+          1
+        ]
+      ],
+      "rows": 32,
+      "top100_fraction": 1.0,
+      "top10_fraction": 0.3125,
+      "top1_fraction": 0.03125,
+      "top5_fraction": 0.15625,
+      "unique_output_fraction": 1.0,
+      "unique_outputs": 32
+    },
+    "mean_prediction": {
+      "adjacent_repeat_row_fraction": 0.0,
+      "effective_modes": 1.0,
+      "empty_fraction": 0.0,
+      "most_common": [
+        [
+          "You are making fools of us",
+          32
+        ]
+      ],
+      "rows": 32,
+      "top100_fraction": 1.0,
+      "top10_fraction": 1.0,
+      "top1_fraction": 1.0,
+      "top5_fraction": 1.0,
+      "unique_output_fraction": 0.03125,
+      "unique_outputs": 1
+    },
+    "shuffled": {
+      "adjacent_repeat_row_fraction": 0.0,
+      "effective_modes": 31.999999999999943,
+      "empty_fraction": 0.0,
+      "most_common": [
+        [
+          "On its chubby neck there was this small puckered mark",
+          1
+        ],
+        [
+          "A long black shadow was trailing down the corridor",
+          1
+        ],
+        [
+          "I shall be back in a moment",
+          1
+        ],
+        [
+          "Ahhe is a little before his time",
+          1
+        ],
+        [
+          "There is a comfortable sofa",
+          1
+        ],
+        [
+          "It's quite exciting said Sherlock Holmes with a yawn",
+          1
+        ],
+        [
+          "But I know nothing about hardware",
+          1
+        ],
+        [
+          "You are making fools of us Mr Holmes",
+          1
+        ],
+        [
+          "That done we rose to our feet breathless and panting",
+          1
+        ],
+        [
+          "The net begins to close upon him",
+          1
+        ]
+      ],
+      "rows": 32,
+      "top100_fraction": 1.0,
+      "top10_fraction": 0.3125,
+      "top1_fraction": 0.03125,
+      "top5_fraction": 0.15625,
+      "unique_output_fraction": 1.0,
+      "unique_outputs": 32
+    }
+  },
+  "whole_sentence_concentration": {
+    "absent": {
+      "case_whitespace_normalized": {
+        "effective_modes": 1.0,
+        "most_repeated": [
+          [
+            "i nodded to show my agreement",
+            32
+          ]
+        ],
+        "multi_input_output_fraction": 1.0,
+        "multi_input_output_rows": 32,
+        "rows": 32,
+        "top10_fraction": 1.0,
+        "top1_fraction": 1.0,
+        "top5_fraction": 1.0,
+        "unique_output_fraction": 0.03125,
+        "unique_outputs": 1
+      },
+      "raw": {
+        "effective_modes": 1.0,
+        "most_repeated": [
+          [
+            "I nodded to show my agreement",
+            32
+          ]
+        ],
+        "multi_input_output_fraction": 1.0,
+        "multi_input_output_rows": 32,
+        "rows": 32,
+        "top10_fraction": 1.0,
+        "top1_fraction": 1.0,
+        "top5_fraction": 1.0,
+        "unique_output_fraction": 0.03125,
+        "unique_outputs": 1
+      }
+    },
+    "circular": {
+      "case_whitespace_normalized": {
+        "effective_modes": 31.999999999999943,
+        "most_repeated": [
+          [
+            "by the way i have had a letter from lord holdhurst",
+            1
+          ],
+          [
+            "yes he came straight back to me",
+            1
+          ],
+          [
+            "i've found it he shouted to my companion running towards us with a test tube in his hand",
+            1
+          ],
+          [
+            "i could hear the wooden leg clackin on the stones",
+            1
+          ],
+          [
+            "that is shown by the increased length of his strides",
+            1
+          ],
+          [
+            "you are making fools of us mr holmes",
+            1
+          ],
+          [
+            "he struck a match on his boot and held it up against the wall",
+            1
+          ],
+          [
+            "that done we rose to our feet breathless and panting",
+            1
+          ],
+          [
+            "ahhe is a little before his time",
+            1
+          ],
+          [
+            "it was a very remarkable performance very remarkable",
+            1
+          ]
+        ],
+        "multi_input_output_fraction": 0.0,
+        "multi_input_output_rows": 0,
+        "rows": 32,
+        "top10_fraction": 0.3125,
+        "top1_fraction": 0.03125,
+        "top5_fraction": 0.15625,
+        "unique_output_fraction": 1.0,
+        "unique_outputs": 32
+      },
+      "raw": {
+        "effective_modes": 31.999999999999943,
+        "most_repeated": [
+          [
+            "By the way I have had a letter from Lord Holdhurst",
+            1
+          ],
+          [
+            "Yes he came straight back to me",
+            1
+          ],
+          [
+            "I've found it he shouted to my companion running towards us with a test tube in his hand",
+            1
+          ],
+          [
+            "I could hear the wooden leg clackin on the stones",
+            1
+          ],
+          [
+            "That is shown by the increased length of his strides",
+            1
+          ],
+          [
+            "You are making fools of us Mr Holmes",
+            1
+          ],
+          [
+            "He struck a match on his boot and held it up against the wall",
+            1
+          ],
+          [
+            "That done we rose to our feet breathless and panting",
+            1
+          ],
+          [
+            "Ahhe is a little before his time",
+            1
+          ],
+          [
+            "It was a very remarkable performance very remarkable",
+            1
+          ]
+        ],
+        "multi_input_output_fraction": 0.0,
+        "multi_input_output_rows": 0,
+        "rows": 32,
+        "top10_fraction": 0.3125,
+        "top1_fraction": 0.03125,
+        "top5_fraction": 0.15625,
+        "unique_output_fraction": 1.0,
+        "unique_outputs": 32
+      }
+    },
+    "duration_matched": {
+      "case_whitespace_normalized": {
+        "effective_modes": 31.999999999999943,
+        "most_repeated": [
+          [
+            "you are afraid of something i asked",
+            1
+          ],
+          [
+            "mrs warren's whimsical problem enlarges somewhat and assumes a more sinister aspect as we proceed",
+            1
+          ],
+          [
+            "send three men on to arrive ten tomorrow morning",
+            1
+          ],
+          [
+            "ahhe is a little before his time",
+            1
+          ],
+          [
+            "that is shown by the increased length of his strides",
+            1
+          ],
+          [
+            "it was a very remarkable performance very remarkable",
+            1
+          ],
+          [
+            "he struck a match on his boot and held it up against the wall",
+            1
+          ],
+          [
+            "you are making fools of us mr holmes",
+            1
+          ],
+          [
+            "that done we rose to our feet breathless and panting",
+            1
+          ],
+          [
+            "there is a comfortable sofa",
+            1
+          ]
+        ],
+        "multi_input_output_fraction": 0.0,
+        "multi_input_output_rows": 0,
+        "rows": 32,
+        "top10_fraction": 0.3125,
+        "top1_fraction": 0.03125,
+        "top5_fraction": 0.15625,
+        "unique_output_fraction": 1.0,
+        "unique_outputs": 32
+      },
+      "raw": {
+        "effective_modes": 31.999999999999943,
+        "most_repeated": [
+          [
+            "You are afraid of something I asked",
+            1
+          ],
+          [
+            "Mrs Warren's whimsical problem enlarges somewhat and assumes a more sinister aspect as we proceed",
+            1
+          ],
+          [
+            "Send three men on to arrive ten tomorrow morning",
+            1
+          ],
+          [
+            "Ahhe is a little before his time",
+            1
+          ],
+          [
+            "That is shown by the increased length of his strides",
+            1
+          ],
+          [
+            "It was a very remarkable performance very remarkable",
+            1
+          ],
+          [
+            "He struck a match on his boot and held it up against the wall",
+            1
+          ],
+          [
+            "You are making fools of us Mr Holmes",
+            1
+          ],
+          [
+            "That done we rose to our feet breathless and panting",
+            1
+          ],
+          [
+            "There is a comfortable sofa",
+            1
+          ]
+        ],
+        "multi_input_output_fraction": 0.0,
+        "multi_input_output_rows": 0,
+        "rows": 32,
+        "top10_fraction": 0.3125,
+        "top1_fraction": 0.03125,
+        "top5_fraction": 0.15625,
+        "unique_output_fraction": 1.0,
+        "unique_outputs": 32
+      }
+    },
+    "frequency_prior": {
+      "case_whitespace_normalized": {
+        "effective_modes": 1.0,
+        "most_repeated": [
+          [
+            "holmes back remarkable",
+            32
+          ]
+        ],
+        "multi_input_output_fraction": 1.0,
+        "multi_input_output_rows": 32,
+        "rows": 32,
+        "top10_fraction": 1.0,
+        "top1_fraction": 1.0,
+        "top5_fraction": 1.0,
+        "unique_output_fraction": 0.03125,
+        "unique_outputs": 1
+      },
+      "raw": {
+        "effective_modes": 1.0,
+        "most_repeated": [
+          [
+            "holmes back remarkable",
+            32
+          ]
+        ],
+        "multi_input_output_fraction": 1.0,
+        "multi_input_output_rows": 32,
+        "rows": 32,
+        "top10_fraction": 1.0,
+        "top1_fraction": 1.0,
+        "top5_fraction": 1.0,
+        "unique_output_fraction": 0.03125,
+        "unique_outputs": 1
+      }
+    },
+    "matched": {
+      "case_whitespace_normalized": {
+        "effective_modes": 31.999999999999943,
+        "most_repeated": [
+          [
+            "yes he came straight back to me",
+            1
+          ],
+          [
+            "i've found it he shouted to my companion running towards us with a test tube in his hand",
+            1
+          ],
+          [
+            "i could hear the wooden leg clackin on the stones",
+            1
+          ],
+          [
+            "that is shown by the increased length of his strides",
+            1
+          ],
+          [
+            "you are making fools of us mr holmes",
+            1
+          ],
+          [
+            "he struck a match on his boot and held it up against the wall",
+            1
+          ],
+          [
+            "that done we rose to our feet breathless and panting",
+            1
+          ],
+          [
+            "ahhe is a little before his time",
+            1
+          ],
+          [
+            "it was a very remarkable performance very remarkable",
+            1
+          ],
+          [
+            "i shall be back in a moment",
+            1
+          ]
+        ],
+        "multi_input_output_fraction": 0.0,
+        "multi_input_output_rows": 0,
+        "rows": 32,
+        "top10_fraction": 0.3125,
+        "top1_fraction": 0.03125,
+        "top5_fraction": 0.15625,
+        "unique_output_fraction": 1.0,
+        "unique_outputs": 32
+      },
+      "raw": {
+        "effective_modes": 31.999999999999943,
+        "most_repeated": [
+          [
+            "Yes he came straight back to me",
+            1
+          ],
+          [
+            "I've found it he shouted to my companion running towards us with a test tube in his hand",
+            1
+          ],
+          [
+            "I could hear the wooden leg clackin on the stones",
+            1
+          ],
+          [
+            "That is shown by the increased length of his strides",
+            1
+          ],
+          [
+            "You are making fools of us Mr Holmes",
+            1
+          ],
+          [
+            "He struck a match on his boot and held it up against the wall",
+            1
+          ],
+          [
+            "That done we rose to our feet breathless and panting",
+            1
+          ],
+          [
+            "Ahhe is a little before his time",
+            1
+          ],
+          [
+            "It was a very remarkable performance very remarkable",
+            1
+          ],
+          [
+            "I shall be back in a moment",
+            1
+          ]
+        ],
+        "multi_input_output_fraction": 0.0,
+        "multi_input_output_rows": 0,
+        "rows": 32,
+        "top10_fraction": 0.3125,
+        "top1_fraction": 0.03125,
+        "top5_fraction": 0.15625,
+        "unique_output_fraction": 1.0,
+        "unique_outputs": 32
+      }
+    },
+    "mean_prediction": {
+      "case_whitespace_normalized": {
+        "effective_modes": 1.0,
+        "most_repeated": [
+          [
+            "you are making fools of us",
+            32
+          ]
+        ],
+        "multi_input_output_fraction": 1.0,
+        "multi_input_output_rows": 32,
+        "rows": 32,
+        "top10_fraction": 1.0,
+        "top1_fraction": 1.0,
+        "top5_fraction": 1.0,
+        "unique_output_fraction": 0.03125,
+        "unique_outputs": 1
+      },
+      "raw": {
+        "effective_modes": 1.0,
+        "most_repeated": [
+          [
+            "You are making fools of us",
+            32
+          ]
+        ],
+        "multi_input_output_fraction": 1.0,
+        "multi_input_output_rows": 32,
+        "rows": 32,
+        "top10_fraction": 1.0,
+        "top1_fraction": 1.0,
+        "top5_fraction": 1.0,
+        "unique_output_fraction": 0.03125,
+        "unique_outputs": 1
+      }
+    },
+    "shuffled": {
+      "case_whitespace_normalized": {
+        "effective_modes": 31.999999999999943,
+        "most_repeated": [
+          [
+            "on its chubby neck there was this small puckered mark",
+            1
+          ],
+          [
+            "a long black shadow was trailing down the corridor",
+            1
+          ],
+          [
+            "i shall be back in a moment",
+            1
+          ],
+          [
+            "ahhe is a little before his time",
+            1
+          ],
+          [
+            "there is a comfortable sofa",
+            1
+          ],
+          [
+            "it's quite exciting said sherlock holmes with a yawn",
+            1
+          ],
+          [
+            "but i know nothing about hardware",
+            1
+          ],
+          [
+            "you are making fools of us mr holmes",
+            1
+          ],
+          [
+            "that done we rose to our feet breathless and panting",
+            1
+          ],
+          [
+            "the net begins to close upon him",
+            1
+          ]
+        ],
+        "multi_input_output_fraction": 0.0,
+        "multi_input_output_rows": 0,
+        "rows": 32,
+        "top10_fraction": 0.3125,
+        "top1_fraction": 0.03125,
+        "top5_fraction": 0.15625,
+        "unique_output_fraction": 1.0,
+        "unique_outputs": 32
+      },
+      "raw": {
+        "effective_modes": 31.999999999999943,
+        "most_repeated": [
+          [
+            "On its chubby neck there was this small puckered mark",
+            1
+          ],
+          [
+            "A long black shadow was trailing down the corridor",
+            1
+          ],
+          [
+            "I shall be back in a moment",
+            1
+          ],
+          [
+            "Ahhe is a little before his time",
+            1
+          ],
+          [
+            "There is a comfortable sofa",
+            1
+          ],
+          [
+            "It's quite exciting said Sherlock Holmes with a yawn",
+            1
+          ],
+          [
+            "But I know nothing about hardware",
+            1
+          ],
+          [
+            "You are making fools of us Mr Holmes",
+            1
+          ],
+          [
+            "That done we rose to our feet breathless and panting",
+            1
+          ],
+          [
+            "The net begins to close upon him",
+            1
+          ]
+        ],
+        "multi_input_output_fraction": 0.0,
+        "multi_input_output_rows": 0,
+        "rows": 32,
+        "top10_fraction": 0.3125,
+        "top1_fraction": 0.03125,
+        "top5_fraction": 0.15625,
+        "unique_output_fraction": 1.0,
+        "unique_outputs": 32
+      }
+    }
+  },
+  "vocabulary": {
+    "absent": {
+      "content_hit_rows": 1,
+      "correct_content_tokens": 3,
+      "correct_content_types": 3,
+      "generated_content_words": 3,
+      "generated_words": 6
+    },
+    "circular": {
+      "content_hit_rows": 0,
+      "correct_content_tokens": 0,
+      "correct_content_types": 0,
+      "generated_content_words": 124,
+      "generated_words": 188
+    },
+    "duration_matched": {
+      "content_hit_rows": 0,
+      "correct_content_tokens": 0,
+      "correct_content_types": 0,
+      "generated_content_words": 124,
+      "generated_words": 188
+    },
+    "frequency_prior": {
+      "content_hit_rows": 7,
+      "correct_content_tokens": 7,
+      "correct_content_types": 3,
+      "generated_content_words": 3,
+      "generated_words": 3
+    },
+    "matched": {
+      "content_hit_rows": 32,
+      "correct_content_tokens": 133,
+      "correct_content_types": 124,
+      "generated_content_words": 124,
+      "generated_words": 188
+    },
+    "mean_prediction": {
+      "content_hit_rows": 1,
+      "correct_content_tokens": 2,
+      "correct_content_types": 2,
+      "generated_content_words": 2,
+      "generated_words": 6
+    },
+    "shuffled": {
+      "content_hit_rows": 1,
+      "correct_content_tokens": 1,
+      "correct_content_types": 1,
+      "generated_content_words": 124,
+      "generated_words": 188
+    }
+  },
+  "per_group": {
+    "0:10:Sherlock2:1": {
+      "rows": 1,
+      "secondary_metrics": {
+        "absent": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 3,
+          "insertions": 0,
+          "reference_words": 9,
+          "substitutions": 6,
+          "wer": 1.0
+        },
+        "circular": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 0,
+          "insertions": 0,
+          "reference_words": 9,
+          "substitutions": 9,
+          "wer": 1.0
+        },
+        "duration_matched": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 0,
+          "insertions": 1,
+          "reference_words": 9,
+          "substitutions": 9,
+          "wer": 1.1111111111111112
+        },
+        "frequency_prior": {
+          "all_word_macro_f1": 0.16666666666666666,
+          "deletions": 6,
+          "insertions": 0,
+          "reference_words": 9,
+          "substitutions": 3,
+          "wer": 1.0
+        },
+        "matched": {
+          "all_word_macro_f1": 1.0,
+          "deletions": 0,
+          "insertions": 0,
+          "reference_words": 9,
+          "substitutions": 0,
+          "wer": 0.0
+        },
+        "mean_prediction": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 3,
+          "insertions": 0,
+          "reference_words": 9,
+          "substitutions": 6,
+          "wer": 1.0
+        },
+        "shuffled": {
+          "all_word_macro_f1": 0.1,
+          "deletions": 0,
+          "insertions": 2,
+          "reference_words": 9,
+          "substitutions": 9,
+          "wer": 1.2222222222222223
+        }
+      },
+      "strict_f1": {
+        "absent": 0.0,
+        "circular": 0.0,
+        "duration_matched": 0.0,
+        "frequency_prior": 0.2222222222222222,
+        "matched": 1.0,
+        "mean_prediction": 0.0,
+        "shuffled": 0.0
+      }
+    },
+    "0:10:Sherlock4:1": {
+      "rows": 1,
+      "secondary_metrics": {
+        "absent": {
+          "all_word_macro_f1": 0.11764705882352941,
+          "deletions": 5,
+          "insertions": 0,
+          "reference_words": 11,
+          "substitutions": 5,
+          "wer": 0.9090909090909091
+        },
+        "circular": {
+          "all_word_macro_f1": 0.125,
+          "deletions": 6,
+          "insertions": 0,
+          "reference_words": 11,
+          "substitutions": 4,
+          "wer": 0.9090909090909091
+        },
+        "duration_matched": {
+          "all_word_macro_f1": 0.2,
+          "deletions": 2,
+          "insertions": 0,
+          "reference_words": 11,
+          "substitutions": 8,
+          "wer": 0.9090909090909091
+        },
+        "frequency_prior": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 8,
+          "insertions": 0,
+          "reference_words": 11,
+          "substitutions": 3,
+          "wer": 1.0
+        },
+        "matched": {
+          "all_word_macro_f1": 1.0,
+          "deletions": 0,
+          "insertions": 0,
+          "reference_words": 11,
+          "substitutions": 0,
+          "wer": 0.0
+        },
+        "mean_prediction": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 5,
+          "insertions": 0,
+          "reference_words": 11,
+          "substitutions": 6,
+          "wer": 1.0
+        },
+        "shuffled": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 4,
+          "insertions": 0,
+          "reference_words": 11,
+          "substitutions": 7,
+          "wer": 1.0
+        }
+      },
+      "strict_f1": {
+        "absent": 0.0,
+        "circular": 0.0,
+        "duration_matched": 0.0,
+        "frequency_prior": 0.0,
+        "matched": 1.0,
+        "mean_prediction": 0.0,
+        "shuffled": 0.0
+      }
+    },
+    "0:10:Sherlock5:1": {
+      "rows": 1,
+      "secondary_metrics": {
+        "absent": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 2,
+          "insertions": 0,
+          "reference_words": 8,
+          "substitutions": 6,
+          "wer": 1.0
+        },
+        "circular": {
+          "all_word_macro_f1": 0.14285714285714285,
+          "deletions": 2,
+          "insertions": 0,
+          "reference_words": 8,
+          "substitutions": 6,
+          "wer": 1.0
+        },
+        "duration_matched": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 0,
+          "insertions": 1,
+          "reference_words": 8,
+          "substitutions": 8,
+          "wer": 1.125
+        },
+        "frequency_prior": {
+          "all_word_macro_f1": 0.18181818181818182,
+          "deletions": 5,
+          "insertions": 0,
+          "reference_words": 8,
+          "substitutions": 2,
+          "wer": 0.875
+        },
+        "matched": {
+          "all_word_macro_f1": 1.0,
+          "deletions": 0,
+          "insertions": 0,
+          "reference_words": 8,
+          "substitutions": 0,
+          "wer": 0.0
+        },
+        "mean_prediction": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 2,
+          "insertions": 0,
+          "reference_words": 8,
+          "substitutions": 6,
+          "wer": 1.0
+        },
+        "shuffled": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 1,
+          "insertions": 0,
+          "reference_words": 8,
+          "substitutions": 7,
+          "wer": 1.0
+        }
+      },
+      "strict_f1": {
+        "absent": 0.0,
+        "circular": 0.0,
+        "duration_matched": 0.0,
+        "frequency_prior": 0.3333333333333333,
+        "matched": 1.0,
+        "mean_prediction": 0.0,
+        "shuffled": 0.0
+      }
+    },
+    "0:10:Sherlock8:1": {
+      "rows": 1,
+      "secondary_metrics": {
+        "absent": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 6,
+          "insertions": 0,
+          "reference_words": 12,
+          "substitutions": 6,
+          "wer": 1.0
+        },
+        "circular": {
+          "all_word_macro_f1": 0.17391304347826086,
+          "deletions": 1,
+          "insertions": 0,
+          "reference_words": 12,
+          "substitutions": 10,
+          "wer": 0.9166666666666666
+        },
+        "duration_matched": {
+          "all_word_macro_f1": 0.15384615384615385,
+          "deletions": 0,
+          "insertions": 2,
+          "reference_words": 12,
+          "substitutions": 12,
+          "wer": 1.1666666666666667
+        },
+        "frequency_prior": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 9,
+          "insertions": 0,
+          "reference_words": 12,
+          "substitutions": 3,
+          "wer": 1.0
+        },
+        "matched": {
+          "all_word_macro_f1": 1.0,
+          "deletions": 0,
+          "insertions": 0,
+          "reference_words": 12,
+          "substitutions": 0,
+          "wer": 0.0
+        },
+        "mean_prediction": {
+          "all_word_macro_f1": 0.1111111111111111,
+          "deletions": 6,
+          "insertions": 0,
+          "reference_words": 12,
+          "substitutions": 6,
+          "wer": 1.0
+        },
+        "shuffled": {
+          "all_word_macro_f1": 0.09523809523809523,
+          "deletions": 3,
+          "insertions": 0,
+          "reference_words": 12,
+          "substitutions": 9,
+          "wer": 1.0
+        }
+      },
+      "strict_f1": {
+        "absent": 0.0,
+        "circular": 0.0,
+        "duration_matched": 0.0,
+        "frequency_prior": 0.0,
+        "matched": 1.0,
+        "mean_prediction": 0.0,
+        "shuffled": 0.0
+      }
+    },
+    "0:11:Sherlock2:1": {
+      "rows": 1,
+      "secondary_metrics": {
+        "absent": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 3,
+          "insertions": 0,
+          "reference_words": 9,
+          "substitutions": 6,
+          "wer": 1.0
+        },
+        "circular": {
+          "all_word_macro_f1": 0.1111111111111111,
+          "deletions": 0,
+          "insertions": 0,
+          "reference_words": 9,
+          "substitutions": 9,
+          "wer": 1.0
+        },
+        "duration_matched": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 1,
+          "insertions": 0,
+          "reference_words": 9,
+          "substitutions": 8,
+          "wer": 1.0
+        },
+        "frequency_prior": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 6,
+          "insertions": 0,
+          "reference_words": 9,
+          "substitutions": 3,
+          "wer": 1.0
+        },
+        "matched": {
+          "all_word_macro_f1": 1.0,
+          "deletions": 0,
+          "insertions": 0,
+          "reference_words": 9,
+          "substitutions": 0,
+          "wer": 0.0
+        },
+        "mean_prediction": {
+          "all_word_macro_f1": 0.26666666666666666,
+          "deletions": 3,
+          "insertions": 0,
+          "reference_words": 9,
+          "substitutions": 4,
+          "wer": 0.7777777777777778
+        },
+        "shuffled": {
+          "all_word_macro_f1": 0.25,
+          "deletions": 2,
+          "insertions": 0,
+          "reference_words": 9,
+          "substitutions": 5,
+          "wer": 0.7777777777777778
+        }
+      },
+      "strict_f1": {
+        "absent": 0.0,
+        "circular": 0.0,
+        "duration_matched": 0.0,
+        "frequency_prior": 0.0,
+        "matched": 1.0,
+        "mean_prediction": 0.0,
+        "shuffled": 0.0
+      }
+    },
+    "0:11:Sherlock3:1": {
+      "rows": 1,
+      "secondary_metrics": {
+        "absent": {
+          "all_word_macro_f1": 0.13333333333333333,
+          "deletions": 3,
+          "insertions": 0,
+          "reference_words": 9,
+          "substitutions": 5,
+          "wer": 0.8888888888888888
+        },
+        "circular": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 0,
+          "insertions": 1,
+          "reference_words": 9,
+          "substitutions": 9,
+          "wer": 1.1111111111111112
+        },
+        "duration_matched": {
+          "all_word_macro_f1": 0.2,
+          "deletions": 0,
+          "insertions": 2,
+          "reference_words": 9,
+          "substitutions": 8,
+          "wer": 1.1111111111111112
+        },
+        "frequency_prior": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 6,
+          "insertions": 0,
+          "reference_words": 9,
+          "substitutions": 3,
+          "wer": 1.0
+        },
+        "matched": {
+          "all_word_macro_f1": 1.0,
+          "deletions": 0,
+          "insertions": 0,
+          "reference_words": 9,
+          "substitutions": 0,
+          "wer": 0.0
+        },
+        "mean_prediction": {
+          "all_word_macro_f1": 0.13333333333333333,
+          "deletions": 3,
+          "insertions": 0,
+          "reference_words": 9,
+          "substitutions": 5,
+          "wer": 0.8888888888888888
+        },
+        "shuffled": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 1,
+          "insertions": 0,
+          "reference_words": 9,
+          "substitutions": 8,
+          "wer": 1.0
+        }
+      },
+      "strict_f1": {
+        "absent": 0.0,
+        "circular": 0.0,
+        "duration_matched": 0.0,
+        "frequency_prior": 0.0,
+        "matched": 1.0,
+        "mean_prediction": 0.0,
+        "shuffled": 0.0
+      }
+    },
+    "0:11:Sherlock6:1": {
+      "rows": 1,
+      "secondary_metrics": {
+        "absent": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 2,
+          "insertions": 0,
+          "reference_words": 8,
+          "substitutions": 6,
+          "wer": 1.0
+        },
+        "circular": {
+          "all_word_macro_f1": 0.13333333333333333,
+          "deletions": 1,
+          "insertions": 0,
+          "reference_words": 8,
+          "substitutions": 6,
+          "wer": 0.875
+        },
+        "duration_matched": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 0,
+          "insertions": 2,
+          "reference_words": 8,
+          "substitutions": 8,
+          "wer": 1.25
+        },
+        "frequency_prior": {
+          "all_word_macro_f1": 0.18181818181818182,
+          "deletions": 5,
+          "insertions": 0,
+          "reference_words": 8,
+          "substitutions": 2,
+          "wer": 0.875
+        },
+        "matched": {
+          "all_word_macro_f1": 1.0,
+          "deletions": 0,
+          "insertions": 0,
+          "reference_words": 8,
+          "substitutions": 0,
+          "wer": 0.0
+        },
+        "mean_prediction": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 2,
+          "insertions": 0,
+          "reference_words": 8,
+          "substitutions": 6,
+          "wer": 1.0
+        },
+        "shuffled": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 0,
+          "insertions": 2,
+          "reference_words": 8,
+          "substitutions": 8,
+          "wer": 1.25
+        }
+      },
+      "strict_f1": {
+        "absent": 0.0,
+        "circular": 0.0,
+        "duration_matched": 0.0,
+        "frequency_prior": 0.3333333333333333,
+        "matched": 1.0,
+        "mean_prediction": 0.0,
+        "shuffled": 0.0
+      }
+    },
+    "0:12:Sherlock4:1": {
+      "rows": 1,
+      "secondary_metrics": {
+        "absent": {
+          "all_word_macro_f1": 0.15384615384615385,
+          "deletions": 1,
+          "insertions": 0,
+          "reference_words": 7,
+          "substitutions": 6,
+          "wer": 1.0
+        },
+        "circular": {
+          "all_word_macro_f1": 0.15384615384615385,
+          "deletions": 1,
+          "insertions": 0,
+          "reference_words": 7,
+          "substitutions": 6,
+          "wer": 1.0
+        },
+        "duration_matched": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 0,
+          "insertions": 2,
+          "reference_words": 7,
+          "substitutions": 7,
+          "wer": 1.2857142857142858
+        },
+        "frequency_prior": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 4,
+          "insertions": 0,
+          "reference_words": 7,
+          "substitutions": 3,
+          "wer": 1.0
+        },
+        "matched": {
+          "all_word_macro_f1": 1.0,
+          "deletions": 0,
+          "insertions": 0,
+          "reference_words": 7,
+          "substitutions": 0,
+          "wer": 0.0
+        },
+        "mean_prediction": {
+          "all_word_macro_f1": 0.46153846153846156,
+          "deletions": 1,
+          "insertions": 0,
+          "reference_words": 7,
+          "substitutions": 4,
+          "wer": 0.7142857142857143
+        },
+        "shuffled": {
+          "all_word_macro_f1": 0.11764705882352941,
+          "deletions": 0,
+          "insertions": 3,
+          "reference_words": 7,
+          "substitutions": 7,
+          "wer": 1.4285714285714286
+        }
+      },
+      "strict_f1": {
+        "absent": 0.0,
+        "circular": 0.0,
+        "duration_matched": 0.0,
+        "frequency_prior": 0.0,
+        "matched": 1.0,
+        "mean_prediction": 0.0,
+        "shuffled": 0.0
+      }
+    },
+    "0:13:Sherlock5:1": {
+      "rows": 1,
+      "secondary_metrics": {
+        "absent": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 0,
+          "insertions": 1,
+          "reference_words": 5,
+          "substitutions": 5,
+          "wer": 1.2
+        },
+        "circular": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 0,
+          "insertions": 3,
+          "reference_words": 5,
+          "substitutions": 5,
+          "wer": 1.6
+        },
+        "duration_matched": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 0,
+          "insertions": 1,
+          "reference_words": 5,
+          "substitutions": 5,
+          "wer": 1.2
+        },
+        "frequency_prior": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 2,
+          "insertions": 0,
+          "reference_words": 5,
+          "substitutions": 3,
+          "wer": 1.0
+        },
+        "matched": {
+          "all_word_macro_f1": 1.0,
+          "deletions": 0,
+          "insertions": 0,
+          "reference_words": 5,
+          "substitutions": 0,
+          "wer": 0.0
+        },
+        "mean_prediction": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 0,
+          "insertions": 1,
+          "reference_words": 5,
+          "substitutions": 5,
+          "wer": 1.2
+        },
+        "shuffled": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 0,
+          "insertions": 9,
+          "reference_words": 5,
+          "substitutions": 5,
+          "wer": 2.8
+        }
+      },
+      "strict_f1": {
+        "absent": 0.0,
+        "circular": 0.0,
+        "duration_matched": 0.0,
+        "frequency_prior": 0.0,
+        "matched": 1.0,
+        "mean_prediction": 0.0,
+        "shuffled": 0.0
+      }
+    },
+    "0:1:Sherlock1:1": {
+      "rows": 1,
+      "secondary_metrics": {
+        "absent": {
+          "all_word_macro_f1": 0.16666666666666666,
+          "deletions": 12,
+          "insertions": 0,
+          "reference_words": 18,
+          "substitutions": 5,
+          "wer": 0.9444444444444444
+        },
+        "circular": {
+          "all_word_macro_f1": 0.16,
+          "deletions": 11,
+          "insertions": 0,
+          "reference_words": 18,
+          "substitutions": 6,
+          "wer": 0.9444444444444444
+        },
+        "duration_matched": {
+          "all_word_macro_f1": 0.06060606060606061,
+          "deletions": 3,
+          "insertions": 0,
+          "reference_words": 18,
+          "substitutions": 15,
+          "wer": 1.0
+        },
+        "frequency_prior": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 15,
+          "insertions": 0,
+          "reference_words": 18,
+          "substitutions": 3,
+          "wer": 1.0
+        },
+        "matched": {
+          "all_word_macro_f1": 1.0,
+          "deletions": 0,
+          "insertions": 0,
+          "reference_words": 18,
+          "substitutions": 0,
+          "wer": 0.0
+        },
+        "mean_prediction": {
+          "all_word_macro_f1": 0.08333333333333333,
+          "deletions": 12,
+          "insertions": 0,
+          "reference_words": 18,
+          "substitutions": 5,
+          "wer": 0.9444444444444444
+        },
+        "shuffled": {
+          "all_word_macro_f1": 0.07407407407407407,
+          "deletions": 9,
+          "insertions": 0,
+          "reference_words": 18,
+          "substitutions": 9,
+          "wer": 1.0
+        }
+      },
+      "strict_f1": {
+        "absent": 0.0,
+        "circular": 0.0,
+        "duration_matched": 0.0,
+        "frequency_prior": 0.0,
+        "matched": 1.0,
+        "mean_prediction": 0.0,
+        "shuffled": 0.0
+      }
+    },
+    "0:1:Sherlock3:1": {
+      "rows": 1,
+      "secondary_metrics": {
+        "absent": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 0,
+          "insertions": 1,
+          "reference_words": 5,
+          "substitutions": 5,
+          "wer": 1.2
+        },
+        "circular": {
+          "all_word_macro_f1": 0.1,
+          "deletions": 0,
+          "insertions": 10,
+          "reference_words": 5,
+          "substitutions": 4,
+          "wer": 2.8
+        },
+        "duration_matched": {
+          "all_word_macro_f1": 0.16666666666666666,
+          "deletions": 0,
+          "insertions": 2,
+          "reference_words": 5,
+          "substitutions": 5,
+          "wer": 1.4
+        },
+        "frequency_prior": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 2,
+          "insertions": 0,
+          "reference_words": 5,
+          "substitutions": 3,
+          "wer": 1.0
+        },
+        "matched": {
+          "all_word_macro_f1": 1.0,
+          "deletions": 0,
+          "insertions": 0,
+          "reference_words": 5,
+          "substitutions": 0,
+          "wer": 0.0
+        },
+        "mean_prediction": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 0,
+          "insertions": 1,
+          "reference_words": 5,
+          "substitutions": 5,
+          "wer": 1.2
+        },
+        "shuffled": {
+          "all_word_macro_f1": 0.14285714285714285,
+          "deletions": 0,
+          "insertions": 4,
+          "reference_words": 5,
+          "substitutions": 5,
+          "wer": 1.8
+        }
+      },
+      "strict_f1": {
+        "absent": 0.0,
+        "circular": 0.0,
+        "duration_matched": 0.0,
+        "frequency_prior": 0.0,
+        "matched": 1.0,
+        "mean_prediction": 0.0,
+        "shuffled": 0.0
+      }
+    },
+    "0:3:Sherlock1:1": {
+      "rows": 1,
+      "secondary_metrics": {
+        "absent": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 8,
+          "insertions": 0,
+          "reference_words": 14,
+          "substitutions": 6,
+          "wer": 1.0
+        },
+        "circular": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 6,
+          "insertions": 0,
+          "reference_words": 14,
+          "substitutions": 8,
+          "wer": 1.0
+        },
+        "duration_matched": {
+          "all_word_macro_f1": 0.18181818181818182,
+          "deletions": 6,
+          "insertions": 0,
+          "reference_words": 14,
+          "substitutions": 7,
+          "wer": 0.9285714285714286
+        },
+        "frequency_prior": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 11,
+          "insertions": 0,
+          "reference_words": 14,
+          "substitutions": 3,
+          "wer": 1.0
+        },
+        "matched": {
+          "all_word_macro_f1": 1.0,
+          "deletions": 0,
+          "insertions": 0,
+          "reference_words": 14,
+          "substitutions": 0,
+          "wer": 0.0
+        },
+        "mean_prediction": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 8,
+          "insertions": 0,
+          "reference_words": 14,
+          "substitutions": 6,
+          "wer": 1.0
+        },
+        "shuffled": {
+          "all_word_macro_f1": 0.08695652173913043,
+          "deletions": 5,
+          "insertions": 0,
+          "reference_words": 14,
+          "substitutions": 9,
+          "wer": 1.0
+        }
+      },
+      "strict_f1": {
+        "absent": 0.0,
+        "circular": 0.0,
+        "duration_matched": 0.0,
+        "frequency_prior": 0.0,
+        "matched": 1.0,
+        "mean_prediction": 0.0,
+        "shuffled": 0.0
+      }
+    },
+    "0:3:Sherlock4:1": {
+      "rows": 1,
+      "secondary_metrics": {
+        "absent": {
+          "all_word_macro_f1": 0.16666666666666666,
+          "deletions": 0,
+          "insertions": 0,
+          "reference_words": 6,
+          "substitutions": 6,
+          "wer": 1.0
+        },
+        "circular": {
+          "all_word_macro_f1": 0.15384615384615385,
+          "deletions": 0,
+          "insertions": 1,
+          "reference_words": 6,
+          "substitutions": 6,
+          "wer": 1.1666666666666667
+        },
+        "duration_matched": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 1,
+          "insertions": 0,
+          "reference_words": 6,
+          "substitutions": 5,
+          "wer": 1.0
+        },
+        "frequency_prior": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 3,
+          "insertions": 0,
+          "reference_words": 6,
+          "substitutions": 3,
+          "wer": 1.0
+        },
+        "matched": {
+          "all_word_macro_f1": 1.0,
+          "deletions": 0,
+          "insertions": 0,
+          "reference_words": 6,
+          "substitutions": 0,
+          "wer": 0.0
+        },
+        "mean_prediction": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 0,
+          "insertions": 0,
+          "reference_words": 6,
+          "substitutions": 6,
+          "wer": 1.0
+        },
+        "shuffled": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 0,
+          "insertions": 9,
+          "reference_words": 6,
+          "substitutions": 6,
+          "wer": 2.5
+        }
+      },
+      "strict_f1": {
+        "absent": 0.0,
+        "circular": 0.0,
+        "duration_matched": 0.0,
+        "frequency_prior": 0.0,
+        "matched": 1.0,
+        "mean_prediction": 0.0,
+        "shuffled": 0.0
+      }
+    },
+    "0:4:Sherlock1:1": {
+      "rows": 1,
+      "secondary_metrics": {
+        "absent": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 4,
+          "insertions": 0,
+          "reference_words": 10,
+          "substitutions": 6,
+          "wer": 1.0
+        },
+        "circular": {
+          "all_word_macro_f1": 0.1,
+          "deletions": 0,
+          "insertions": 0,
+          "reference_words": 10,
+          "substitutions": 10,
+          "wer": 1.0
+        },
+        "duration_matched": {
+          "all_word_macro_f1": 0.23529411764705882,
+          "deletions": 3,
+          "insertions": 0,
+          "reference_words": 10,
+          "substitutions": 5,
+          "wer": 0.8
+        },
+        "frequency_prior": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 7,
+          "insertions": 0,
+          "reference_words": 10,
+          "substitutions": 3,
+          "wer": 1.0
+        },
+        "matched": {
+          "all_word_macro_f1": 1.0,
+          "deletions": 0,
+          "insertions": 0,
+          "reference_words": 10,
+          "substitutions": 0,
+          "wer": 0.0
+        },
+        "mean_prediction": {
+          "all_word_macro_f1": 0.125,
+          "deletions": 4,
+          "insertions": 0,
+          "reference_words": 10,
+          "substitutions": 5,
+          "wer": 0.9
+        },
+        "shuffled": {
+          "all_word_macro_f1": 0.23529411764705882,
+          "deletions": 3,
+          "insertions": 0,
+          "reference_words": 10,
+          "substitutions": 5,
+          "wer": 0.8
+        }
+      },
+      "strict_f1": {
+        "absent": 0.0,
+        "circular": 0.0,
+        "duration_matched": 0.0,
+        "frequency_prior": 0.0,
+        "matched": 1.0,
+        "mean_prediction": 0.0,
+        "shuffled": 0.0
+      }
+    },
+    "0:4:Sherlock2:1": {
+      "rows": 1,
+      "secondary_metrics": {
+        "absent": {
+          "all_word_macro_f1": 1.0,
+          "deletions": 0,
+          "insertions": 0,
+          "reference_words": 6,
+          "substitutions": 0,
+          "wer": 0.0
+        },
+        "circular": {
+          "all_word_macro_f1": 0.15384615384615385,
+          "deletions": 0,
+          "insertions": 1,
+          "reference_words": 6,
+          "substitutions": 5,
+          "wer": 1.0
+        },
+        "duration_matched": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 0,
+          "insertions": 1,
+          "reference_words": 6,
+          "substitutions": 6,
+          "wer": 1.1666666666666667
+        },
+        "frequency_prior": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 3,
+          "insertions": 0,
+          "reference_words": 6,
+          "substitutions": 3,
+          "wer": 1.0
+        },
+        "matched": {
+          "all_word_macro_f1": 1.0,
+          "deletions": 0,
+          "insertions": 0,
+          "reference_words": 6,
+          "substitutions": 0,
+          "wer": 0.0
+        },
+        "mean_prediction": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 0,
+          "insertions": 0,
+          "reference_words": 6,
+          "substitutions": 6,
+          "wer": 1.0
+        },
+        "shuffled": {
+          "all_word_macro_f1": 0.125,
+          "deletions": 0,
+          "insertions": 4,
+          "reference_words": 6,
+          "substitutions": 5,
+          "wer": 1.5
+        }
+      },
+      "strict_f1": {
+        "absent": 1.0,
+        "circular": 0.0,
+        "duration_matched": 0.0,
+        "frequency_prior": 0.0,
+        "matched": 1.0,
+        "mean_prediction": 0.0,
+        "shuffled": 0.0
+      }
+    },
+    "0:4:Sherlock3:1": {
+      "rows": 1,
+      "secondary_metrics": {
+        "absent": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 3,
+          "insertions": 0,
+          "reference_words": 9,
+          "substitutions": 6,
+          "wer": 1.0
+        },
+        "circular": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 2,
+          "insertions": 0,
+          "reference_words": 9,
+          "substitutions": 7,
+          "wer": 1.0
+        },
+        "duration_matched": {
+          "all_word_macro_f1": 0.125,
+          "deletions": 2,
+          "insertions": 0,
+          "reference_words": 9,
+          "substitutions": 7,
+          "wer": 1.0
+        },
+        "frequency_prior": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 6,
+          "insertions": 0,
+          "reference_words": 9,
+          "substitutions": 3,
+          "wer": 1.0
+        },
+        "matched": {
+          "all_word_macro_f1": 1.0,
+          "deletions": 0,
+          "insertions": 0,
+          "reference_words": 9,
+          "substitutions": 0,
+          "wer": 0.0
+        },
+        "mean_prediction": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 3,
+          "insertions": 0,
+          "reference_words": 9,
+          "substitutions": 6,
+          "wer": 1.0
+        },
+        "shuffled": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 4,
+          "insertions": 0,
+          "reference_words": 9,
+          "substitutions": 5,
+          "wer": 1.0
+        }
+      },
+      "strict_f1": {
+        "absent": 0.0,
+        "circular": 0.0,
+        "duration_matched": 0.0,
+        "frequency_prior": 0.0,
+        "matched": 1.0,
+        "mean_prediction": 0.0,
+        "shuffled": 0.0
+      }
+    },
+    "0:4:Sherlock8:1": {
+      "rows": 1,
+      "secondary_metrics": {
+        "absent": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 9,
+          "insertions": 0,
+          "reference_words": 15,
+          "substitutions": 6,
+          "wer": 1.0
+        },
+        "circular": {
+          "all_word_macro_f1": 0.13793103448275862,
+          "deletions": 1,
+          "insertions": 0,
+          "reference_words": 15,
+          "substitutions": 13,
+          "wer": 0.9333333333333333
+        },
+        "duration_matched": {
+          "all_word_macro_f1": 0.06060606060606061,
+          "deletions": 0,
+          "insertions": 3,
+          "reference_words": 15,
+          "substitutions": 15,
+          "wer": 1.2
+        },
+        "frequency_prior": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 12,
+          "insertions": 0,
+          "reference_words": 15,
+          "substitutions": 3,
+          "wer": 1.0
+        },
+        "matched": {
+          "all_word_macro_f1": 1.0,
+          "deletions": 0,
+          "insertions": 0,
+          "reference_words": 15,
+          "substitutions": 0,
+          "wer": 0.0
+        },
+        "mean_prediction": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 9,
+          "insertions": 0,
+          "reference_words": 15,
+          "substitutions": 6,
+          "wer": 1.0
+        },
+        "shuffled": {
+          "all_word_macro_f1": 0.08333333333333333,
+          "deletions": 6,
+          "insertions": 0,
+          "reference_words": 15,
+          "substitutions": 8,
+          "wer": 0.9333333333333333
+        }
+      },
+      "strict_f1": {
+        "absent": 0.0,
+        "circular": 0.0,
+        "duration_matched": 0.0,
+        "frequency_prior": 0.0,
+        "matched": 1.0,
+        "mean_prediction": 0.0,
+        "shuffled": 0.0
+      }
+    },
+    "0:5:Sherlock2:1": {
+      "rows": 1,
+      "secondary_metrics": {
+        "absent": {
+          "all_word_macro_f1": 0.15384615384615385,
+          "deletions": 1,
+          "insertions": 0,
+          "reference_words": 7,
+          "substitutions": 5,
+          "wer": 0.8571428571428571
+        },
+        "circular": {
+          "all_word_macro_f1": 0.13333333333333333,
+          "deletions": 0,
+          "insertions": 1,
+          "reference_words": 7,
+          "substitutions": 7,
+          "wer": 1.1428571428571428
+        },
+        "duration_matched": {
+          "all_word_macro_f1": 0.16666666666666666,
+          "deletions": 2,
+          "insertions": 0,
+          "reference_words": 7,
+          "substitutions": 5,
+          "wer": 1.0
+        },
+        "frequency_prior": {
+          "all_word_macro_f1": 0.2,
+          "deletions": 4,
+          "insertions": 0,
+          "reference_words": 7,
+          "substitutions": 2,
+          "wer": 0.8571428571428571
+        },
+        "matched": {
+          "all_word_macro_f1": 1.0,
+          "deletions": 0,
+          "insertions": 0,
+          "reference_words": 7,
+          "substitutions": 0,
+          "wer": 0.0
+        },
+        "mean_prediction": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 1,
+          "insertions": 0,
+          "reference_words": 7,
+          "substitutions": 6,
+          "wer": 1.0
+        },
+        "shuffled": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 0,
+          "insertions": 0,
+          "reference_words": 7,
+          "substitutions": 7,
+          "wer": 1.0
+        }
+      },
+      "strict_f1": {
+        "absent": 0.0,
+        "circular": 0.0,
+        "duration_matched": 0.0,
+        "frequency_prior": 0.3333333333333333,
+        "matched": 1.0,
+        "mean_prediction": 0.0,
+        "shuffled": 0.0
+      }
+    },
+    "0:5:Sherlock9:1": {
+      "rows": 1,
+      "secondary_metrics": {
+        "absent": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 4,
+          "insertions": 0,
+          "reference_words": 10,
+          "substitutions": 6,
+          "wer": 1.0
+        },
+        "circular": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 3,
+          "insertions": 0,
+          "reference_words": 10,
+          "substitutions": 7,
+          "wer": 1.0
+        },
+        "duration_matched": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 1,
+          "insertions": 0,
+          "reference_words": 10,
+          "substitutions": 9,
+          "wer": 1.0
+        },
+        "frequency_prior": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 7,
+          "insertions": 0,
+          "reference_words": 10,
+          "substitutions": 3,
+          "wer": 1.0
+        },
+        "matched": {
+          "all_word_macro_f1": 1.0,
+          "deletions": 0,
+          "insertions": 0,
+          "reference_words": 10,
+          "substitutions": 0,
+          "wer": 0.0
+        },
+        "mean_prediction": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 4,
+          "insertions": 0,
+          "reference_words": 10,
+          "substitutions": 6,
+          "wer": 1.0
+        },
+        "shuffled": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 0,
+          "insertions": 1,
+          "reference_words": 10,
+          "substitutions": 10,
+          "wer": 1.1
+        }
+      },
+      "strict_f1": {
+        "absent": 0.0,
+        "circular": 0.0,
+        "duration_matched": 0.0,
+        "frequency_prior": 0.0,
+        "matched": 1.0,
+        "mean_prediction": 0.0,
+        "shuffled": 0.0
+      }
+    },
+    "0:6:Sherlock1:1": {
+      "rows": 1,
+      "secondary_metrics": {
+        "absent": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 3,
+          "insertions": 0,
+          "reference_words": 9,
+          "substitutions": 6,
+          "wer": 1.0
+        },
+        "circular": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 0,
+          "insertions": 0,
+          "reference_words": 9,
+          "substitutions": 9,
+          "wer": 1.0
+        },
+        "duration_matched": {
+          "all_word_macro_f1": 0.1111111111111111,
+          "deletions": 0,
+          "insertions": 0,
+          "reference_words": 9,
+          "substitutions": 9,
+          "wer": 1.0
+        },
+        "frequency_prior": {
+          "all_word_macro_f1": 0.16666666666666666,
+          "deletions": 6,
+          "insertions": 0,
+          "reference_words": 9,
+          "substitutions": 2,
+          "wer": 0.8888888888888888
+        },
+        "matched": {
+          "all_word_macro_f1": 1.0,
+          "deletions": 0,
+          "insertions": 0,
+          "reference_words": 9,
+          "substitutions": 0,
+          "wer": 0.0
+        },
+        "mean_prediction": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 3,
+          "insertions": 0,
+          "reference_words": 9,
+          "substitutions": 6,
+          "wer": 1.0
+        },
+        "shuffled": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 0,
+          "insertions": 0,
+          "reference_words": 9,
+          "substitutions": 9,
+          "wer": 1.0
+        }
+      },
+      "strict_f1": {
+        "absent": 0.0,
+        "circular": 0.0,
+        "duration_matched": 0.0,
+        "frequency_prior": 0.25,
+        "matched": 1.0,
+        "mean_prediction": 0.0,
+        "shuffled": 0.0
+      }
+    },
+    "0:6:Sherlock2:1": {
+      "rows": 1,
+      "secondary_metrics": {
+        "absent": {
+          "all_word_macro_f1": 0.15384615384615385,
+          "deletions": 1,
+          "insertions": 0,
+          "reference_words": 7,
+          "substitutions": 5,
+          "wer": 0.8571428571428571
+        },
+        "circular": {
+          "all_word_macro_f1": 0.25,
+          "deletions": 0,
+          "insertions": 2,
+          "reference_words": 7,
+          "substitutions": 7,
+          "wer": 1.2857142857142858
+        },
+        "duration_matched": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 1,
+          "insertions": 0,
+          "reference_words": 7,
+          "substitutions": 6,
+          "wer": 1.0
+        },
+        "frequency_prior": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 4,
+          "insertions": 0,
+          "reference_words": 7,
+          "substitutions": 3,
+          "wer": 1.0
+        },
+        "matched": {
+          "all_word_macro_f1": 1.0,
+          "deletions": 0,
+          "insertions": 0,
+          "reference_words": 7,
+          "substitutions": 0,
+          "wer": 0.0
+        },
+        "mean_prediction": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 1,
+          "insertions": 0,
+          "reference_words": 7,
+          "substitutions": 6,
+          "wer": 1.0
+        },
+        "shuffled": {
+          "all_word_macro_f1": 0.08,
+          "deletions": 0,
+          "insertions": 11,
+          "reference_words": 7,
+          "substitutions": 6,
+          "wer": 2.4285714285714284
+        }
+      },
+      "strict_f1": {
+        "absent": 0.0,
+        "circular": 0.0,
+        "duration_matched": 0.0,
+        "frequency_prior": 0.0,
+        "matched": 1.0,
+        "mean_prediction": 0.0,
+        "shuffled": 0.0
+      }
+    },
+    "0:6:Sherlock9:1": {
+      "rows": 1,
+      "secondary_metrics": {
+        "absent": {
+          "all_word_macro_f1": 0.15384615384615385,
+          "deletions": 1,
+          "insertions": 0,
+          "reference_words": 7,
+          "substitutions": 6,
+          "wer": 1.0
+        },
+        "circular": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 0,
+          "insertions": 4,
+          "reference_words": 7,
+          "substitutions": 7,
+          "wer": 1.5714285714285714
+        },
+        "duration_matched": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 0,
+          "insertions": 0,
+          "reference_words": 7,
+          "substitutions": 7,
+          "wer": 1.0
+        },
+        "frequency_prior": {
+          "all_word_macro_f1": 0.2,
+          "deletions": 4,
+          "insertions": 0,
+          "reference_words": 7,
+          "substitutions": 2,
+          "wer": 0.8571428571428571
+        },
+        "matched": {
+          "all_word_macro_f1": 1.0,
+          "deletions": 0,
+          "insertions": 0,
+          "reference_words": 7,
+          "substitutions": 0,
+          "wer": 0.0
+        },
+        "mean_prediction": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 1,
+          "insertions": 0,
+          "reference_words": 7,
+          "substitutions": 6,
+          "wer": 1.0
+        },
+        "shuffled": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 0,
+          "insertions": 3,
+          "reference_words": 7,
+          "substitutions": 7,
+          "wer": 1.4285714285714286
+        }
+      },
+      "strict_f1": {
+        "absent": 0.0,
+        "circular": 0.0,
+        "duration_matched": 0.0,
+        "frequency_prior": 0.28571428571428575,
+        "matched": 1.0,
+        "mean_prediction": 0.0,
+        "shuffled": 0.0
+      }
+    },
+    "0:7:Sherlock1:1": {
+      "rows": 1,
+      "secondary_metrics": {
+        "absent": {
+          "all_word_macro_f1": 0.125,
+          "deletions": 4,
+          "insertions": 0,
+          "reference_words": 10,
+          "substitutions": 5,
+          "wer": 0.9
+        },
+        "circular": {
+          "all_word_macro_f1": 0.08333333333333333,
+          "deletions": 0,
+          "insertions": 4,
+          "reference_words": 10,
+          "substitutions": 10,
+          "wer": 1.4
+        },
+        "duration_matched": {
+          "all_word_macro_f1": 0.08333333333333333,
+          "deletions": 0,
+          "insertions": 4,
+          "reference_words": 10,
+          "substitutions": 10,
+          "wer": 1.4
+        },
+        "frequency_prior": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 7,
+          "insertions": 0,
+          "reference_words": 10,
+          "substitutions": 3,
+          "wer": 1.0
+        },
+        "matched": {
+          "all_word_macro_f1": 1.0,
+          "deletions": 0,
+          "insertions": 0,
+          "reference_words": 10,
+          "substitutions": 0,
+          "wer": 0.0
+        },
+        "mean_prediction": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 4,
+          "insertions": 0,
+          "reference_words": 10,
+          "substitutions": 6,
+          "wer": 1.0
+        },
+        "shuffled": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 4,
+          "insertions": 0,
+          "reference_words": 10,
+          "substitutions": 6,
+          "wer": 1.0
+        }
+      },
+      "strict_f1": {
+        "absent": 0.0,
+        "circular": 0.0,
+        "duration_matched": 0.0,
+        "frequency_prior": 0.0,
+        "matched": 1.0,
+        "mean_prediction": 0.0,
+        "shuffled": 0.0
+      }
+    },
+    "0:7:Sherlock3:1": {
+      "rows": 1,
+      "secondary_metrics": {
+        "absent": {
+          "all_word_macro_f1": 0.1,
+          "deletions": 8,
+          "insertions": 0,
+          "reference_words": 14,
+          "substitutions": 6,
+          "wer": 1.0
+        },
+        "circular": {
+          "all_word_macro_f1": 0.08695652173913043,
+          "deletions": 5,
+          "insertions": 0,
+          "reference_words": 14,
+          "substitutions": 8,
+          "wer": 0.9285714285714286
+        },
+        "duration_matched": {
+          "all_word_macro_f1": 0.15384615384615385,
+          "deletions": 2,
+          "insertions": 0,
+          "reference_words": 14,
+          "substitutions": 12,
+          "wer": 1.0
+        },
+        "frequency_prior": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 11,
+          "insertions": 0,
+          "reference_words": 14,
+          "substitutions": 3,
+          "wer": 1.0
+        },
+        "matched": {
+          "all_word_macro_f1": 1.0,
+          "deletions": 0,
+          "insertions": 0,
+          "reference_words": 14,
+          "substitutions": 0,
+          "wer": 0.0
+        },
+        "mean_prediction": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 8,
+          "insertions": 0,
+          "reference_words": 14,
+          "substitutions": 6,
+          "wer": 1.0
+        },
+        "shuffled": {
+          "all_word_macro_f1": 0.08695652173913043,
+          "deletions": 5,
+          "insertions": 0,
+          "reference_words": 14,
+          "substitutions": 8,
+          "wer": 0.9285714285714286
+        }
+      },
+      "strict_f1": {
+        "absent": 0.0,
+        "circular": 0.0,
+        "duration_matched": 0.0,
+        "frequency_prior": 0.0,
+        "matched": 1.0,
+        "mean_prediction": 0.0,
+        "shuffled": 0.0
+      }
+    },
+    "0:7:Sherlock6:1": {
+      "rows": 1,
+      "secondary_metrics": {
+        "absent": {
+          "all_word_macro_f1": 0.13333333333333333,
+          "deletions": 3,
+          "insertions": 0,
+          "reference_words": 9,
+          "substitutions": 5,
+          "wer": 0.8888888888888888
+        },
+        "circular": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 4,
+          "insertions": 0,
+          "reference_words": 9,
+          "substitutions": 5,
+          "wer": 1.0
+        },
+        "duration_matched": {
+          "all_word_macro_f1": 0.10526315789473684,
+          "deletions": 0,
+          "insertions": 1,
+          "reference_words": 9,
+          "substitutions": 9,
+          "wer": 1.1111111111111112
+        },
+        "frequency_prior": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 6,
+          "insertions": 0,
+          "reference_words": 9,
+          "substitutions": 3,
+          "wer": 1.0
+        },
+        "matched": {
+          "all_word_macro_f1": 1.0,
+          "deletions": 0,
+          "insertions": 0,
+          "reference_words": 9,
+          "substitutions": 0,
+          "wer": 0.0
+        },
+        "mean_prediction": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 3,
+          "insertions": 0,
+          "reference_words": 9,
+          "substitutions": 6,
+          "wer": 1.0
+        },
+        "shuffled": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 1,
+          "insertions": 0,
+          "reference_words": 9,
+          "substitutions": 8,
+          "wer": 1.0
+        }
+      },
+      "strict_f1": {
+        "absent": 0.0,
+        "circular": 0.0,
+        "duration_matched": 0.0,
+        "frequency_prior": 0.0,
+        "matched": 1.0,
+        "mean_prediction": 0.0,
+        "shuffled": 0.0
+      }
+    },
+    "0:7:Sherlock7:1": {
+      "rows": 1,
+      "secondary_metrics": {
+        "absent": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 2,
+          "insertions": 0,
+          "reference_words": 8,
+          "substitutions": 6,
+          "wer": 1.0
+        },
+        "circular": {
+          "all_word_macro_f1": 0.1111111111111111,
+          "deletions": 0,
+          "insertions": 2,
+          "reference_words": 8,
+          "substitutions": 8,
+          "wer": 1.25
+        },
+        "duration_matched": {
+          "all_word_macro_f1": 0.1111111111111111,
+          "deletions": 0,
+          "insertions": 2,
+          "reference_words": 8,
+          "substitutions": 8,
+          "wer": 1.25
+        },
+        "frequency_prior": {
+          "all_word_macro_f1": 0.18181818181818182,
+          "deletions": 5,
+          "insertions": 0,
+          "reference_words": 8,
+          "substitutions": 3,
+          "wer": 1.0
+        },
+        "matched": {
+          "all_word_macro_f1": 1.0,
+          "deletions": 0,
+          "insertions": 0,
+          "reference_words": 8,
+          "substitutions": 0,
+          "wer": 0.0
+        },
+        "mean_prediction": {
+          "all_word_macro_f1": 0.8571428571428571,
+          "deletions": 2,
+          "insertions": 0,
+          "reference_words": 8,
+          "substitutions": 0,
+          "wer": 0.25
+        },
+        "shuffled": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 3,
+          "insertions": 0,
+          "reference_words": 8,
+          "substitutions": 5,
+          "wer": 1.0
+        }
+      },
+      "strict_f1": {
+        "absent": 0.0,
+        "circular": 0.0,
+        "duration_matched": 0.0,
+        "frequency_prior": 0.3333333333333333,
+        "matched": 1.0,
+        "mean_prediction": 0.8,
+        "shuffled": 0.0
+      }
+    },
+    "0:8:Sherlock1:1": {
+      "rows": 1,
+      "secondary_metrics": {
+        "absent": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 1,
+          "insertions": 0,
+          "reference_words": 7,
+          "substitutions": 6,
+          "wer": 1.0
+        },
+        "circular": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 0,
+          "insertions": 5,
+          "reference_words": 7,
+          "substitutions": 7,
+          "wer": 1.7142857142857142
+        },
+        "duration_matched": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 1,
+          "insertions": 0,
+          "reference_words": 7,
+          "substitutions": 6,
+          "wer": 1.0
+        },
+        "frequency_prior": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 4,
+          "insertions": 0,
+          "reference_words": 7,
+          "substitutions": 3,
+          "wer": 1.0
+        },
+        "matched": {
+          "all_word_macro_f1": 1.0,
+          "deletions": 0,
+          "insertions": 0,
+          "reference_words": 7,
+          "substitutions": 0,
+          "wer": 0.0
+        },
+        "mean_prediction": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 1,
+          "insertions": 0,
+          "reference_words": 7,
+          "substitutions": 6,
+          "wer": 1.0
+        },
+        "shuffled": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 1,
+          "insertions": 0,
+          "reference_words": 7,
+          "substitutions": 6,
+          "wer": 1.0
+        }
+      },
+      "strict_f1": {
+        "absent": 0.0,
+        "circular": 0.0,
+        "duration_matched": 0.0,
+        "frequency_prior": 0.0,
+        "matched": 1.0,
+        "mean_prediction": 0.0,
+        "shuffled": 0.0
+      }
+    },
+    "0:8:Sherlock2:1": {
+      "rows": 1,
+      "secondary_metrics": {
+        "absent": {
+          "all_word_macro_f1": 0.125,
+          "deletions": 4,
+          "insertions": 0,
+          "reference_words": 10,
+          "substitutions": 5,
+          "wer": 0.9
+        },
+        "circular": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 0,
+          "insertions": 8,
+          "reference_words": 10,
+          "substitutions": 10,
+          "wer": 1.8
+        },
+        "duration_matched": {
+          "all_word_macro_f1": 0.10526315789473684,
+          "deletions": 1,
+          "insertions": 0,
+          "reference_words": 10,
+          "substitutions": 9,
+          "wer": 1.0
+        },
+        "frequency_prior": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 7,
+          "insertions": 0,
+          "reference_words": 10,
+          "substitutions": 3,
+          "wer": 1.0
+        },
+        "matched": {
+          "all_word_macro_f1": 1.0,
+          "deletions": 0,
+          "insertions": 0,
+          "reference_words": 10,
+          "substitutions": 0,
+          "wer": 0.0
+        },
+        "mean_prediction": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 4,
+          "insertions": 0,
+          "reference_words": 10,
+          "substitutions": 6,
+          "wer": 1.0
+        },
+        "shuffled": {
+          "all_word_macro_f1": 0.11764705882352941,
+          "deletions": 3,
+          "insertions": 0,
+          "reference_words": 10,
+          "substitutions": 6,
+          "wer": 0.9
+        }
+      },
+      "strict_f1": {
+        "absent": 0.0,
+        "circular": 0.0,
+        "duration_matched": 0.0,
+        "frequency_prior": 0.0,
+        "matched": 1.0,
+        "mean_prediction": 0.0,
+        "shuffled": 0.0
+      }
+    },
+    "0:8:Sherlock5:1": {
+      "rows": 1,
+      "secondary_metrics": {
+        "absent": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 3,
+          "insertions": 0,
+          "reference_words": 9,
+          "substitutions": 6,
+          "wer": 1.0
+        },
+        "circular": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 3,
+          "insertions": 0,
+          "reference_words": 9,
+          "substitutions": 6,
+          "wer": 1.0
+        },
+        "duration_matched": {
+          "all_word_macro_f1": 0.2,
+          "deletions": 0,
+          "insertions": 2,
+          "reference_words": 9,
+          "substitutions": 7,
+          "wer": 1.0
+        },
+        "frequency_prior": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 6,
+          "insertions": 0,
+          "reference_words": 9,
+          "substitutions": 3,
+          "wer": 1.0
+        },
+        "matched": {
+          "all_word_macro_f1": 1.0,
+          "deletions": 0,
+          "insertions": 0,
+          "reference_words": 9,
+          "substitutions": 0,
+          "wer": 0.0
+        },
+        "mean_prediction": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 3,
+          "insertions": 0,
+          "reference_words": 9,
+          "substitutions": 6,
+          "wer": 1.0
+        },
+        "shuffled": {
+          "all_word_macro_f1": 0.17391304347826086,
+          "deletions": 0,
+          "insertions": 5,
+          "reference_words": 9,
+          "substitutions": 7,
+          "wer": 1.3333333333333333
+        }
+      },
+      "strict_f1": {
+        "absent": 0.0,
+        "circular": 0.0,
+        "duration_matched": 0.0,
+        "frequency_prior": 0.0,
+        "matched": 1.0,
+        "mean_prediction": 0.0,
+        "shuffled": 0.0
+      }
+    },
+    "0:8:Sherlock7:1": {
+      "rows": 1,
+      "secondary_metrics": {
+        "absent": {
+          "all_word_macro_f1": 0.11764705882352941,
+          "deletions": 5,
+          "insertions": 0,
+          "reference_words": 11,
+          "substitutions": 5,
+          "wer": 0.9090909090909091
+        },
+        "circular": {
+          "all_word_macro_f1": 0.1,
+          "deletions": 2,
+          "insertions": 0,
+          "reference_words": 11,
+          "substitutions": 8,
+          "wer": 0.9090909090909091
+        },
+        "duration_matched": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 2,
+          "insertions": 0,
+          "reference_words": 11,
+          "substitutions": 9,
+          "wer": 1.0
+        },
+        "frequency_prior": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 8,
+          "insertions": 0,
+          "reference_words": 11,
+          "substitutions": 3,
+          "wer": 1.0
+        },
+        "matched": {
+          "all_word_macro_f1": 1.0,
+          "deletions": 0,
+          "insertions": 0,
+          "reference_words": 11,
+          "substitutions": 0,
+          "wer": 0.0
+        },
+        "mean_prediction": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 5,
+          "insertions": 0,
+          "reference_words": 11,
+          "substitutions": 6,
+          "wer": 1.0
+        },
+        "shuffled": {
+          "all_word_macro_f1": 0.23529411764705882,
+          "deletions": 5,
+          "insertions": 0,
+          "reference_words": 11,
+          "substitutions": 4,
+          "wer": 0.8181818181818182
+        }
+      },
+      "strict_f1": {
+        "absent": 0.0,
+        "circular": 0.0,
+        "duration_matched": 0.0,
+        "frequency_prior": 0.0,
+        "matched": 1.0,
+        "mean_prediction": 0.0,
+        "shuffled": 0.28571428571428575
+      }
+    },
+    "0:9:Sherlock6:1": {
+      "rows": 1,
+      "secondary_metrics": {
+        "absent": {
+          "all_word_macro_f1": 0.16666666666666666,
+          "deletions": 0,
+          "insertions": 0,
+          "reference_words": 6,
+          "substitutions": 5,
+          "wer": 0.8333333333333334
+        },
+        "circular": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 0,
+          "insertions": 3,
+          "reference_words": 6,
+          "substitutions": 6,
+          "wer": 1.5
+        },
+        "duration_matched": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 0,
+          "insertions": 1,
+          "reference_words": 6,
+          "substitutions": 6,
+          "wer": 1.1666666666666667
+        },
+        "frequency_prior": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 3,
+          "insertions": 0,
+          "reference_words": 6,
+          "substitutions": 3,
+          "wer": 1.0
+        },
+        "matched": {
+          "all_word_macro_f1": 1.0,
+          "deletions": 0,
+          "insertions": 0,
+          "reference_words": 6,
+          "substitutions": 0,
+          "wer": 0.0
+        },
+        "mean_prediction": {
+          "all_word_macro_f1": 0.16666666666666666,
+          "deletions": 0,
+          "insertions": 0,
+          "reference_words": 6,
+          "substitutions": 6,
+          "wer": 1.0
+        },
+        "shuffled": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 0,
+          "insertions": 6,
+          "reference_words": 6,
+          "substitutions": 6,
+          "wer": 2.0
+        }
+      },
+      "strict_f1": {
+        "absent": 0.0,
+        "circular": 0.0,
+        "duration_matched": 0.0,
+        "frequency_prior": 0.0,
+        "matched": 1.0,
+        "mean_prediction": 0.0,
+        "shuffled": 0.0
+      }
+    },
+    "0:9:Sherlock8:1": {
+      "rows": 1,
+      "secondary_metrics": {
+        "absent": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 1,
+          "insertions": 0,
+          "reference_words": 7,
+          "substitutions": 6,
+          "wer": 1.0
+        },
+        "circular": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 0,
+          "insertions": 3,
+          "reference_words": 7,
+          "substitutions": 7,
+          "wer": 1.4285714285714286
+        },
+        "duration_matched": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 0,
+          "insertions": 1,
+          "reference_words": 7,
+          "substitutions": 7,
+          "wer": 1.1428571428571428
+        },
+        "frequency_prior": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 4,
+          "insertions": 0,
+          "reference_words": 7,
+          "substitutions": 3,
+          "wer": 1.0
+        },
+        "matched": {
+          "all_word_macro_f1": 1.0,
+          "deletions": 0,
+          "insertions": 0,
+          "reference_words": 7,
+          "substitutions": 0,
+          "wer": 0.0
+        },
+        "mean_prediction": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 1,
+          "insertions": 0,
+          "reference_words": 7,
+          "substitutions": 6,
+          "wer": 1.0
+        },
+        "shuffled": {
+          "all_word_macro_f1": 0.0,
+          "deletions": 0,
+          "insertions": 1,
+          "reference_words": 7,
+          "substitutions": 7,
+          "wer": 1.1428571428571428
+        }
+      },
+      "strict_f1": {
+        "absent": 0.0,
+        "circular": 0.0,
+        "duration_matched": 0.0,
+        "frequency_prior": 0.0,
+        "matched": 1.0,
+        "mean_prediction": 0.0,
+        "shuffled": 0.0
+      }
+    }
+  }
+}

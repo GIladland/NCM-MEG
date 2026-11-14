@@ -1,0 +1,19 @@
+#!/usr/bin/env bash
+#SBATCH --clusters=htc
+#SBATCH --partition=short,interactive
+#SBATCH --qos=standard
+#SBATCH --account=engs-pnpl
+#SBATCH --cpus-per-task=1
+#SBATCH --mem=4G
+#SBATCH --time=01:10:00
+#SBATCH --constraint="cpu&os:redhat9&os_version:9.4&os_flavour:AlmaLinux"
+#SBATCH --job-name=NAD_epoch30_CC10_monitor
+#SBATCH --output=submit-jobs/%x-%j.out
+#SBATCH --error=submit-jobs/%x-%j.err
+set -euo pipefail
+project=/data/engs-pnpl/glandau/BrainNCM
+cd "$project"
+export PYTHONNOUSERSITE=1 PYTHONUNBUFFERED=1 OMP_NUM_THREADS=1
+export PYTHONPATH=$project:$project/scripts:$project/vendor/ncm
+py=/data/engs-pnpl/glandau/conda/envs/meg2sem/bin/python
+exec "$py" scripts/monitor_epoch30_code_corruption.py

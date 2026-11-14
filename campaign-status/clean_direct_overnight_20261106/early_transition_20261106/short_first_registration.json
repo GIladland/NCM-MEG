@@ -1,0 +1,14 @@
+{
+  "authorization": "User explicitly requested starting NCM-204 now and authorized GPU navigation.",
+  "scope": "Pending-only partition preference ordering for the new primary/retry pair.",
+  "jobs": [9280307, 9280308],
+  "old_partition_order": "interactive,short",
+  "new_partition_order": "short,interactive",
+  "eligible_partition_set_unchanged": true,
+  "evidence": "Non-submitting6h short-first probe predicted2026-11-07T11:52:58 on htc-g055; interactive-first probe predicted2026-11-21T15:44:22 on htc-g011. Estimates are not guarantees.",
+  "manifest_sha256": "31804f0b2c7f106d3d7dfd67aaf106e4751ddb751eba6822967e6fa3d5543752",
+  "unchanged": ["features", "exclude", "QOS", "dependencies", "TimeLimit", "CPUs", "memory", "command", "all scientific parameters", "update budgets", "retry policy"],
+  "existing_bounded_router_may_restore_canonical_order": true,
+  "scientific_change": false,
+  "final_test_opened": false
+}

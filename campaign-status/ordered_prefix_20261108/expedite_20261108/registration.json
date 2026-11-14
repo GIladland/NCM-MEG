@@ -1,0 +1,108 @@
+{
+  "registered_at_utc": "2026-11-08T08:43:06.445454+00:00",
+  "authorization": "User2026-11-08: name206/205e43/192e23 varsity and expedite the new ideas.",
+  "scope": "Existing pending resource dependencies only; zero new allocations or scientific changes.",
+  "source_sha256": "01a6cea8cc04aad021ac0814368367464e3b29bb5da48ef656527f71c19eafd2",
+  "study_registration_sha256": "ab43172abcc5b54d354c0ae108026afb49db2084c991a01c286481bba3b9daee",
+  "varsity_sha256": "14d83beb8d9d1a2f1221a63aed71b5728d2dc2fc864cc550121fc5cbf3619e26",
+  "manifest_sha256": {
+    "experiment-manifests/NCM-192.json": "279d93894b458708aa4387eccdf9ba52f7db568310e980469119cce7b21fe4ff",
+    "experiment-manifests/NCM-196.json": "47bbb2cffef3672a6a0c707357e84aa10b5b945ad11d9ff35570988f61356427",
+    "experiment-manifests/NCM-200.json": "7caba672d21d4fcad5176695328ff99755cdf784e09d35a3700bdb7cc035c554",
+    "experiment-manifests/NCM-231.json": "1f26a5adf09f463d8737208d1b60b7a5137049a85fd5f0ad55d6659df930b333",
+    "experiment-manifests/NCM-235.json": "6308edf97478737e8a969f951448066a03322f7a5c57cc975b280656617136b4",
+    "experiment-manifests/NCM-239.json": "dbf8348e8192cf378ff0b6baa7494d4a167334404c6f707694181571edaaab8a"
+  },
+  "lineage_audits": {
+    "NCM-231": {
+      "status": "PASSED",
+      "experiment_id": "NCM-231",
+      "manifest_sha256": "1f26a5adf09f463d8737208d1b60b7a5137049a85fd5f0ad55d6659df930b333",
+      "train_rows": 11315,
+      "development_rows": 400,
+      "normalization_training_recordings": 105,
+      "row_group_and_canonical_recording_overlap": 0,
+      "foreign_fitted_initializers": [],
+      "public_pretraining_text_exposure": "UNKNOWN",
+      "final_test_opened": false,
+      "distinct_training_raw_paths": 105,
+      "distinct_development_raw_paths": 3,
+      "architecture": {
+        "mode": "pooled",
+        "side_width": 768
+      },
+      "cached_MEG_derivatives_loaded": [],
+      "fresh_semantic_branch": true,
+      "both_generation_branches_MEG_only": true
+    },
+    "NCM-235": {
+      "status": "PASSED",
+      "experiment_id": "NCM-235",
+      "manifest_sha256": "6308edf97478737e8a969f951448066a03322f7a5c57cc975b280656617136b4",
+      "train_rows": 11315,
+      "development_rows": 400,
+      "normalization_training_recordings": 105,
+      "row_group_and_canonical_recording_overlap": 0,
+      "foreign_fitted_initializers": [],
+      "public_pretraining_text_exposure": "UNKNOWN",
+      "final_test_opened": false,
+      "distinct_training_raw_paths": 105,
+      "distinct_development_raw_paths": 3,
+      "architecture": {
+        "mode": "ordered",
+        "side_width": 768
+      },
+      "cached_MEG_derivatives_loaded": [],
+      "fresh_semantic_branch": true,
+      "both_generation_branches_MEG_only": true
+    },
+    "NCM-239": {
+      "status": "PASSED",
+      "experiment_id": "NCM-239",
+      "manifest_sha256": "dbf8348e8192cf378ff0b6baa7494d4a167334404c6f707694181571edaaab8a",
+      "train_rows": 11315,
+      "development_rows": 400,
+      "normalization_training_recordings": 105,
+      "row_group_and_canonical_recording_overlap": 0,
+      "foreign_fitted_initializers": [],
+      "public_pretraining_text_exposure": "UNKNOWN",
+      "final_test_opened": false,
+      "distinct_training_raw_paths": 105,
+      "distinct_development_raw_paths": 3,
+      "architecture": {
+        "mode": "ordered",
+        "side_width": 3072
+      },
+      "cached_MEG_derivatives_loaded": [],
+      "fresh_semantic_branch": true,
+      "both_generation_branches_MEG_only": true
+    }
+  },
+  "storage_free_bytes": 12368609280,
+  "resource_plan": "Ordered768 takes the completed19625k lane before its pending retry/continuation. Ordered3072 takes200 lane after20k primary/retry and before25k continuation. Pooled768 stays after227/228 repair. Coarse capacity215 stays running.",
+  "changes": {
+    "9291403": {
+      "before": "(null)",
+      "after": "afterany:9297548"
+    },
+    "9291429": {
+      "before": "afterany:9291428(unfulfilled)",
+      "after": "afterany:9291428,afterany:9297550"
+    },
+    "9297547": {
+      "before": "afterany:9297546(unfulfilled)",
+      "after": "0"
+    },
+    "9297549": {
+      "before": "afterany:9297548(unfulfilled)",
+      "after": "afterany:9291428"
+    }
+  },
+  "scientific_gate_waivers": 0,
+  "budgets_changed": false,
+  "active_writers_changed": false,
+  "larger_gates_submitted": false,
+  "max_campaign_gpus": 4,
+  "qos": "standard",
+  "final_test_opened": false
+}

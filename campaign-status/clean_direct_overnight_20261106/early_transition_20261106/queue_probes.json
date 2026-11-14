@@ -1,0 +1,15 @@
+{
+  "mode": "sbatch --test-only; no scientific allocations submitted by probes",
+  "actual_job_id": 9280307,
+  "probes": [
+    {"partition": "interactive,short", "wall": "06:00:00", "predicted_start": "2026-11-21T15:44:22", "node": "htc-g011"},
+    {"partition": "interactive,short", "wall": "02:00:00", "predicted_start": "2026-11-21T15:44:22", "node": "htc-g011"},
+    {"partition": "interactive,short", "wall": "01:00:00", "predicted_start": "2026-11-21T15:44:22", "node": "htc-g011"},
+    {"partition": "short", "wall": "06:00:00", "predicted_start": "2026-11-07T12:04:10", "node": "htc-g053"},
+    {"partition": "short", "wall": "01:00:00", "predicted_start": "2026-11-07T12:04:10", "node": "htc-g053"},
+    {"partition": "short", "wall": "01:00:00", "required_node": "htc-g018", "predicted_start": "2026-11-10T15:01:58", "node": "htc-g018"}
+  ],
+  "decision": "Retain6h and all registered compatible nodes in both partitions; shortening did not improve the prediction within either pool. Predictions are not guaranteed start times.",
+  "scientific_parameters_or_update_budget_changed": false,
+  "final_test_opened": false
+}

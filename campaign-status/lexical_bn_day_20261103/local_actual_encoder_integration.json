@@ -1,0 +1,12 @@
+{
+  "status": "PASSED",
+  "actual_encoder_cpu_integration": "PASSED",
+  "execution_environment": "local compatible Python3.10 CPU; exact pinned original encoder source and unchanged integration check; every allocated scientific worker repeats the check.",
+  "at_utc": "2026-11-03T07:07:04.310936+00:00",
+  "torch_version": "2.2.2",
+  "encoder_source_sha256": "130b5ff689fb0e567eb44ea6b7f68f21c276a2ac27c4e6469e3c49b295baba4d",
+  "source_dependency_sha256": "d819942068c2db4d797cdbf86d4cf48f6d1272978972740bc9d3526bfb9d6d8f",
+  "integration_source_sha256": "9f7f7e535028a9466b06d995169635278194cb263e47b97303ecd48bb66064be",
+  "new_generation_or_updates": false,
+  "final_test_opened": false
+}

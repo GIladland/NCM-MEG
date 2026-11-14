@@ -1,0 +1,42 @@
+{
+  "recorded_at_utc": "2026-11-04T14:09:31.989746+00:00",
+  "status": "IMPLEMENTED_REGISTERED_RELEASED_PRIORITY_PENDING",
+  "word_audit": "artifacts/NCM-182/report.html",
+  "word_audit_tokens": 30,
+  "word_audit_rows": 26,
+  "word_audit_types": 11,
+  "all_generated_uses_of_these_words": 453,
+  "scientific_arms": [
+    "NCM-183 IDF12",
+    "NCM-184 ordinary20",
+    "NCM-185 IDF20"
+  ],
+  "gpu_attempt": 9259504,
+  "infra_only_retry_or_skip": 9259505,
+  "guarded_comparison_coverage_publication": 9259506,
+  "new_optimizer_updates": 0,
+  "campaign_gpu_cap": 4,
+  "new32_training_replay": "Required pending GPU allocation; not yet claimed passed.",
+  "software_checks": {
+    "focused_tests_passed": 5,
+    "python_compile": "PASS",
+    "sbatch_syntax": "PASS",
+    "git_diff_check": "PASS"
+  },
+  "actual_preflight": "VALID NCM183/184/185",
+  "known_prelaunch_operational_correction": "Purged completed scheduler predecessor; accounting/result/manifest verified. No scientific source/gate change.",
+  "every_model_arm_retained": true,
+  "all400_all_controls_retained": true,
+  "reference_audit_never_used_for_training_or_selection": true,
+  "one_wandb_entry_per_real_arm": true,
+  "report_mirror": "report_sync_registration.json",
+  "final_test_opened": false,
+  "source_sha256": {
+    "PROJECT_NCM_EXPERIMENT_HARNESS.md": "1bf0581f44d967ca6db52fded278558ede6420bd47d5f40694f7147ae673e46c",
+    "EXPERIMENT_REGISTRY.md": "eeaab643afec2ed0c3a7186d210d9d548b443a958f24ed09217a0c48e7ab7c73",
+    "brainncm/lexical_variety.py": "e1babb087ea77540aa07e8df8250bdb22538e794a4a54b3717d78e0c1f6707b8",
+    "scripts/run_lexical_variety.py": "c7d8635f4955afcca854ee6ac75ad0aefac2d4dc28490b37c2080b69d5ef4b9a",
+    "scripts/submit_lexical_variety.py": "2a7fc9f1def6d53733ec8b2991971bb2aa2a4e09e9fce4aec916cc4938e9a36e",
+    "scripts/watch_registered_reports.py": "a75fffa5128bae784947441bdf27df3895efc8dfe3ad25da40feff0fe615b926"
+  }
+}
