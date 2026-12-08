@@ -1,0 +1,164 @@
+{
+  "BERTScore:NCM-518_s84_e16": {
+    "matrices": 14,
+    "matrix_sha256": "3eb6bb95826aa55e806fcab2ec62f47f742d9f1e864b8666f2be48a80f4d836c",
+    "max_error": 2.7755575615628914e-17,
+    "result_sha256": "2cb7aaa81991dcc483d24d97def509091d07adcca0adaaba88c7ef99fa0d6ea5"
+  },
+  "BERTScore:NCM-519_s84_e29": {
+    "matrices": 14,
+    "matrix_sha256": "0d04a6b60498c7b75ef4411449ac268e0f36a65c117a706854a80bc05d8712d3",
+    "max_error": 2.7755575615628914e-17,
+    "result_sha256": "03bee8128e2f37532eed7c73eb22509c887b7358717e63685b895081e4de3441"
+  },
+  "BERTScore:NCM-520_s84_e31": {
+    "matrices": 14,
+    "matrix_sha256": "37162f53ae4bb16c2c7aef436e056c1afd2ce5be304683feef873a8a4904d8ae",
+    "max_error": 2.7755575615628914e-17,
+    "result_sha256": "c46a139935cce4c1be7081e6edec11523bbd593a17e0601f1c2e1580e5217314"
+  },
+  "BERTScore:NCM-521_s85_e23": {
+    "matrices": 14,
+    "matrix_sha256": "1f1b0a7eb3138eb8d2d4e3489d1c454491cd9e403c47d0a50aff9c09e47199c8",
+    "max_error": 1.3877787807814457e-17,
+    "result_sha256": "173bbe2946f040f0226615b8228102f50f0f34f65dbf10a459badc616286dfb3"
+  },
+  "BERTScore:NCM-522_s85_e09": {
+    "matrices": 14,
+    "matrix_sha256": "ea4362274787c0d9cf401aea0e72751a98dd4e89ef7a4737b6ebd412b56ed724",
+    "max_error": 2.7755575615628914e-17,
+    "result_sha256": "997531504683345a86dc9fa20b9dfb2aef3a240d6a94f5a292a91543d6e8462b"
+  },
+  "SBERT:NCM-384_e38": {
+    "matrices": 14,
+    "matrix_sha256": "6cdb411ed3c5a4e0f0a851dd0e4f22c20fef8660c343d9618cc885491be150e2",
+    "max_error": 2.7755575615628914e-17,
+    "result_sha256": "38762b7b2ba442012e1e7f08ffcec57105d8a60dd037f14c5f08d0d3892ff33c"
+  },
+  "SBERT:NCM-408_e17": {
+    "matrices": 14,
+    "matrix_sha256": "26b622cf42a579a90c0246fb0e0072f92f918e208caf20bac7a29616ec0a890e",
+    "max_error": 5.551115123125783e-17,
+    "result_sha256": "a2bcc2995ab1db041627f1d8716d2a99237e33c4c28f7976021d926c4b9d303b"
+  },
+  "SBERT:NCM-467_e05": {
+    "matrices": 14,
+    "matrix_sha256": "272fee813b3fe485ac8bc4bedeaef6db8b5c2ea51ba25dcfa1cf7ae1fe3e2f40",
+    "max_error": 1.3877787807814457e-17,
+    "result_sha256": "fd95541044795c248374bd9f1d785a586a4e23f6d5325252d4653874169ac947"
+  },
+  "SBERT:NCM-471_e36": {
+    "matrices": 14,
+    "matrix_sha256": "f84f3556b9b0175dde764f05e8e880046731139761183f84d9aa1d0058d7d7f3",
+    "max_error": 1.3877787807814457e-17,
+    "result_sha256": "8ee7168c1ccff2e5a663e5e8f239e9351eb5ed3d17eefd9f38a20de8d2b45f3a"
+  },
+  "SBERT:NCM-479_e34": {
+    "matrices": 14,
+    "matrix_sha256": "5946eac6d83233c6a615767ff9ed6001ae8f704ab3481bce8b94431688ae4d87",
+    "max_error": 2.7755575615628914e-17,
+    "result_sha256": "0357891a4e953963a5a42dbffb5039a8681b93fd3eab406ab797b1e009f0bee6"
+  },
+  "SBERT:NCM-487_e05": {
+    "matrices": 14,
+    "matrix_sha256": "3779c8c24efdabd7a7a28c4cad5384ca9fab96459cc04ef34de37173174bbcff",
+    "max_error": 2.7755575615628914e-17,
+    "result_sha256": "a107006c663fcb08afaa4ea6b040edace078c6b7bf803a6b7d073e5d6bf73d7e"
+  },
+  "SBERT:NCM-491_e05": {
+    "matrices": 14,
+    "matrix_sha256": "5815399b186dd8ec90f72ac5e25ec734df22d4e9d25d1bd74e77c07cb8320968",
+    "max_error": 2.7755575615628914e-17,
+    "result_sha256": "c20da6a438b3b950d1796b2bfb3c2626aa68939a2062c62070ac1e8506a65a62"
+  },
+  "SBERT:NCM-497_e05": {
+    "matrices": 14,
+    "matrix_sha256": "4fbd4a8dcd5e300966c8578c6f23360834535e0b6d8cc08471e8b93a95b2795c",
+    "max_error": 1.3877787807814457e-17,
+    "result_sha256": "d36ea7881f8c32a220bd2c2f19f077f09ff27f44da979dceb8bcaa91600a8429"
+  },
+  "SBERT:NCM-501_e35": {
+    "matrices": 14,
+    "matrix_sha256": "f681630bf490875643ee08766808f155e17f533339a60a6ae10b49093ec89dba",
+    "max_error": 2.7755575615628914e-17,
+    "result_sha256": "e0082655042441aae39c0ec5a9b87ff97fec1614731ff7b596febaed726e580f"
+  },
+  "SBERT:NCM-509_e28": {
+    "matrices": 14,
+    "matrix_sha256": "af4cb921e7f26ea9b3a5e7fa17e29c8a8b75d4ac4075129bf755c6594b5ee9ae",
+    "max_error": 2.7755575615628914e-17,
+    "result_sha256": "255908eede7b557d2a5f11dd886f2746d991afcab454b3e23659f63ac2621006"
+  },
+  "SBERT:NCM-513_e40": {
+    "matrices": 14,
+    "matrix_sha256": "d44770b07a93ea87cae044d5805d94b712242c81db21d7a90de555f7779c1322",
+    "max_error": 1.3877787807814457e-17,
+    "result_sha256": "0e807190820f9ef0d339b731ea0d04f431f48a86f6b45461c5ee48761f0857a5"
+  },
+  "SBERT:NCM-517_e13": {
+    "matrices": 14,
+    "matrix_sha256": "73d14cda7422d958ce0c4cbe26548690d0039764ae846f5774637d965a7aaa76",
+    "max_error": 1.3877787807814457e-17,
+    "result_sha256": "061bec152efb78d54bd664dc1ce047dc6c0ea73da2c05edc2ff8e869c16e9f4a"
+  },
+  "SBERT:NCM-518_s84_e16": {
+    "matrices": 14,
+    "matrix_sha256": "b891cbd5d8bb2c085763e885edefdd53d77c7aa2ccd515a7ce03da45ce10f620",
+    "max_error": 2.7755575615628914e-17,
+    "result_sha256": "c0d9eee2b60177eace21389fcae0fe070e29461e30b5317792e5f2ec8f948e50"
+  },
+  "SBERT:NCM-519_s84_e29": {
+    "matrices": 14,
+    "matrix_sha256": "5cd8b620a145b88fcbdac4d6c3f2706ab831ee1c6675943584555312af155b83",
+    "max_error": 2.7755575615628914e-17,
+    "result_sha256": "7164a27296e6b65c5875b7d0052adb320ad0a034b6486678f474fdeb2117c075"
+  },
+  "SBERT:NCM-520_s84_e31": {
+    "matrices": 14,
+    "matrix_sha256": "005147445bd920532681693161ac60fae65d0ed2e7b2deb9785ab36020ea31c4",
+    "max_error": 1.3877787807814457e-17,
+    "result_sha256": "14bb97223ed19ee0d1b8d03309d93e14b5884fc370b4d67b960bb1fa0f7af427"
+  },
+  "SBERT:NCM-521_s85_e23": {
+    "matrices": 14,
+    "matrix_sha256": "6564026794dc0b462407039765e07ebcd695ab3aa3ae0e607907568174086524",
+    "max_error": 2.7755575615628914e-17,
+    "result_sha256": "2ba2eae7d1fbb8bf3d87c4cd84b629011315465c1cac95bb0500340f9c7102cf"
+  },
+  "SBERT:NCM-522_s85_e09": {
+    "matrices": 14,
+    "matrix_sha256": "413052cdd6d43caef3247ab2678f2f76ed542751dd0e25750c0f5296f273e0db",
+    "max_error": 5.551115123125783e-17,
+    "result_sha256": "fda8594a82741c9d3f5c604cac284ea0c089bfea55e8c570a0185fc2266e1286"
+  },
+  "SBERT:NCM-523_s85_e32": {
+    "matrices": 14,
+    "matrix_sha256": "04f76f21b917b85c724c61c2b0979cdaf9e3da1ce56787f92107396dd86a46b8",
+    "max_error": 1.3877787807814457e-17,
+    "result_sha256": "f9754730b50f5d063a40f1ce987a4bf5266ca2ee720177ad68410e88840335e2"
+  },
+  "SBERT:NCM-524_s86_e40": {
+    "matrices": 14,
+    "matrix_sha256": "56ca8b03292cad97b4ead063b3d9a7533eb466a567e0ddd1f336fbbaa59b0e8b",
+    "max_error": 1.3877787807814457e-17,
+    "result_sha256": "feeafd663042cf705c9a4dd707723c3113e5f0bea222b25fbb519adcbb52bba7"
+  },
+  "SBERT:NCM-525_s86_e07": {
+    "matrices": 14,
+    "matrix_sha256": "fd8e99a6b23077a89ff880ad90df108458e3df423f93e2c8ee2c3bf3236179c0",
+    "max_error": 1.3877787807814457e-17,
+    "result_sha256": "fef2a58dd8b20fc2e11bddb7a74e62e7d85051a422cf49aa2844b1feab533e1a"
+  },
+  "SBERT:NCM-526_s86_e28": {
+    "matrices": 14,
+    "matrix_sha256": "947e870b53d8c24d159654b01d734ad9f72f5cef79368cdc9bc6dbc85f2bae5a",
+    "max_error": 2.7755575615628914e-17,
+    "result_sha256": "81bddfcf3ed3e5043215ef601587f03e44e6ee6a0aaf560dff5ceca9ad567658"
+  },
+  "SBERT:NCM-530_e38": {
+    "matrices": 14,
+    "matrix_sha256": "ca106b5c24a59ac675263a6577e3cdb6b60df880dd7df3d0cba07c9426b6025d",
+    "max_error": 1.3877787807814457e-17,
+    "result_sha256": "2ed069b4919c3306fd469b003433221d8a1a4d61e011b52870609799d1274c2b"
+  }
+}
