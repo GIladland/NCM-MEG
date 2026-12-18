@@ -1,0 +1,20 @@
+{
+ "campaign":"principled_direct_contrastive_v1",
+ "date":"2026-11-15",
+ "user_authorization":"make sure it continue to run, as well as O768 ADA contrastive only coarse12 ... get it to40 ... start running direct with ADA contrastive only ... also direct/768 contrastive only with the corruption coding fix",
+ "arms":{"DIRECT_CONTRASTIVE":{"ids":[343,344,345,346],"principal_change":"Remove cosine3 only from original DIRECT; retain ADA contrastive2, codeCE1, no temporal branch and no strict word head.","corruption":false},"DIRECT_CONTRASTIVE_CC10":{"ids":[347,348,349,350],"principal_change":"Add training-only p10 same-level different-ID conditioning-code corruption to DIRECT_CONTRASTIVE, preserving clean labels and frozen VQ/codebooks.","corruption":true}},
+ "existing_O768_corruption":"Release registered NCM342 now; supersede only its after-NCM322-full60 scheduling restriction. Passed independent fitted gates and scientific lineage remain unchanged; keep native-only execution.",
+ "existing_NCM322":"Continue exact registered full60 lineage. Epoch40/update55480 is next minimum review, not an early stop. Re-enable native+coarse12 at next exact segment resume with original stable W&B identities; no historical backfill or model/RNG/optimizer reset. Record the native-only coarse trajectory gap explicitly.",
+ "new_profiles":["native"],
+ "new_stage_gates":"Independent fresh smoke2, capacity4/5000 with F1>=.8 and margin>=.5, capacity32/10000 with F1>=.5 and margin>=.25, then fresh full60/83220. Native-only gates retain every numeric threshold and every control including fitted frequency prior. Never warm-start later stages from capacity weights.",
+ "objective":{"prediction_CE":1,"cosine":0,"contrastive":2,"strict_presence":0},
+ "conditioning_code_corruption":{"version":"same_level_different_id_p10_v1","probability":0.1,"levels":[4,6,10,14,20,26,32,40,48],"corrupted_level_indices":[0,1,2,3,4,5,6,7],"replacement":"uniform_different_code_from_same_level","labels":"original_clean_codes","application":"training_gradient_forwards_only_including_condition_dropout_rows","evaluation":"clean_teacher_inputs_deterministic_eval","generation":"unmodified_free_generation_from_MEG_or_registered_controls","RNG":"checkpointed_global_torch_device_RNG","residual_requantization":false},
+ "data":"Only audited NCM261 training11092/development278; released XSum initializer pair and fresh seed82 encoders/bridges per stage. Full fitted ancestry, canonical recording/window/cache and training-only normalizer/source guards before submission and on workers. NCM034 descendants forbidden; protected panels closed.",
+ "telemetry":"Bind loss_dynamics_v2 before fitting: total/raw/weighted objectives, epoch means and distinct sampled loss, all9 clean train/development/control CE levels/gaps, exact masks/modes/checkpoint; realized corruption rates in corruption arm.",
+ "selection":"capability_matched_epoch_selection_v2; generated strict content F1 relative strongest registered control; all-word uplift/collapse/recovered vocabulary accompany. Frozen T5 epoch32 comparator; no promotion on losses or diversity alone.",
+ "seeds":[82],"seed83":"DEFERRED",
+ "resource_policy":{"maximum_project_GPU_jobs":4,"maximum_NAD_GPU_jobs":3,"QoS":"standard","shared_dispatcher_lock":"campaign-status/no_ada_20261111/dispatcher.lock","new_arm_admission":"Prioritize earlier stage gates across both DIRECT arms; queue when three NAD requests are admitted. No stopped/paused legacy arms resume."},
+ "old_dual":"Still deferred; dual-task architecture remains later.",
+ "infrastructure_retry":"One exact-state retry only for TIMEOUT/NODE_FAIL/PREEMPTED/BOOT_FAIL; no optimization, implementation or scientific-failure retries.",
+ "confirmation_opened":false,"final_test_opened":false
+}

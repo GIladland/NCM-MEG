@@ -1,0 +1,22 @@
+{
+  "baseline": "NCM-520 original NCM T5 recipe, fresh seed 84",
+  "baseline_sha256": "d18c90501c1115cf53a5dc9579ddb90690baa144587d81cef5d0e26a519ab8da",
+  "worker_sha256": "d32743646032378d90378b224ec53a26486e275984e0caddf05ebd8a81924387",
+  "objective_source_sha256": "1a2c2f6ea06c4439514c2e65ede2ff2500cf4df838aca6d790d2c1c359ee6871",
+  "initialization": "Same released XSum generator and VQ and fresh seed84 encoder/bridges as the original; no fitted checkpoint",
+  "epochs": 40,
+  "optimizer_updates": 55480,
+  "training_rows": 11092,
+  "validation_rows": 278,
+  "seed": 84,
+  "training_rng_seed": 20084,
+  "minimum_free_bytes": 37589352448,
+  "arms": {
+    "lower_lexical": "0.75\u00d7 lexical-to-contextual ratio, rescaled to preserve joint shared-trunk RMS gradient norm on the same 32 training examples",
+    "duration_negatives": "One additional same-recording nearest-duration nonidentical teacher per query; original in-batch contrast and directions retained, off-diagonal exact transcript duplicates masked",
+    "late_code_margin": "Every fourth update, softplus margin on clean late-level target-code CE for real MEG versus nearest-duration same-recording MEG; negative branch detached; auxiliary coefficient 0.15"
+  },
+  "comparison": "Same epoch to same epoch and fixed epochs 36, 38 and 40; apply strongest capability-matched control margin selection identically to baseline and experimental recipes; report content F1, all-word F1, WER and duration-shuffle uplift. Single-seed development comparison.",
+  "checkpoint_retention": "Best development-margin snapshot per arm if shared storage permits; intermediate weight snapshots local to allocation; no fitted parent checkpoint.",
+  "held_out_opened": false
+}

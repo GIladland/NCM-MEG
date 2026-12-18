@@ -1,0 +1,306 @@
+{
+  "schema": "brainncm_ncm_vs_t5_capability_matched_v2",
+  "registered_date": "2026-11-14",
+  "status": "USER_DESIGNATED_DEVELOPMENT_BASELINE_POST_INSPECTION",
+  "user_direction": "ok, that is the t5 baseline for us to beat",
+  "interpretation": "The user selects the already inspected T5 epoch32 point as the current baseline. This is a development comparison amendment, not a prospective preregistered selection or a scientific pass.",
+  "supersedes_for_current_development_comparison": "experiment-plans/ncm_vs_t5_capability_matched_v1.json",
+  "preserved_prior_sha256": "c5b37c26b295ea8d7efbdaee532ccdc1b11f41fba2fb3d21c190c1cc4c392d7d",
+  "historical_preservation": "Keep the original epoch34 comparator, saved reports and all manifest-bound source hashes unchanged. Active runs remain bound to their original scientific registrations; display the new user-designated epoch32 benchmark alongside any required original-policy audit.",
+  "comparison_scope": "Development-only seed82 provisional comparison on the identical278 validation rows. No confirmation or final-test access.",
+  "primary_compute_match": "NCM native versus T5 native. NCM coarse12 remains a separately labelled additional-inference-compute secondary profile.",
+  "frozen_T5_comparator": {
+    "experiment": "NCM-289",
+    "family": "T5O768",
+    "profile": "native",
+    "seed": 82,
+    "epoch": 32,
+    "update": 44384,
+    "manifest_sha256": "98e45275d27af68f8ffc3ebbfcd93f0a1464e3d347caa997e4babe1ed3a20eb8",
+    "model_state_sha256": "a926e5d130f63e0a0e611d46f0a4317918370632b9a81cd92778b7c9e1443bd3",
+    "panel_sha256": "ed5285d724e304c80fb54a07f14767962bdf5ebad50f158eb2d172bdda6a86a6",
+    "panel_path": "artifacts/NCM-289/validation278_native_epoch_032.json",
+    "model_identity_verification": "Matches the immutable saved panel and epoch32 loss record; no checkpoint weights loaded.",
+    "wandb": {
+      "entity": "giladland-university-of-oxford",
+      "expected_rows": 278,
+      "namespace": "validation278",
+      "phase": "full",
+      "project": "Principled_BrainNCM",
+      "run_id": "pnt-v1-t5o768-native-s82",
+      "run_name": "PrincipledNCM | T5O768 | native | seed82"
+    }
+  },
+  "population": {
+    "rows": 278,
+    "role": "development_exposed",
+    "recording_counts": {
+      "0:3:Sherlock9:1": 223,
+      "0:11:Sherlock1:2": 55
+    },
+    "ordered_group_target_sha256": "11417b19a7b0e3c1297ff1c4671098dcd8ab1bd61e74e7be627d47d0f751a0c3",
+    "identity_hash_encoding": "SHA256 of UTF-8 compact JSON array of ordered [recording,target] pairs; ensure_ascii=False.",
+    "historical400_varsity": "Separate comparison cohort; do not mix denominators or infer a same-cohort win."
+  },
+  "T5_thresholds": {
+    "strict_content_F1": {
+      "matched_absolute": 0.018486249961070105,
+      "matched_minus_shuffled": 0.0063902125053204185,
+      "matched_minus_circular": 0.007820676525712496,
+      "matched_minus_duration_matched": 0.009840050037891766,
+      "matched_minus_absent": 0.01456938345427554
+    },
+    "all_word_F1": {
+      "matched_absolute": 0.0859804755779423,
+      "matched_minus_shuffled": 0.012886903322658044,
+      "matched_minus_circular": 0.012104941481555151,
+      "matched_minus_duration_matched": 0.01448644769047408,
+      "matched_minus_absent": 0.019153545485295895
+    }
+  },
+  "T5_all_control_operands": {
+    "absent": {
+      "strict_content_F1": 0.003916866506794564,
+      "all_word_F1": 0.06682693009264641,
+      "matched_minus_control_strict_content_F1": 0.01456938345427554,
+      "matched_minus_control_all_word_F1": 0.019153545485295895
+    },
+    "circular": {
+      "strict_content_F1": 0.010665573435357609,
+      "all_word_F1": 0.07387553409638715,
+      "matched_minus_control_strict_content_F1": 0.007820676525712496,
+      "matched_minus_control_all_word_F1": 0.012104941481555151
+    },
+    "duration_matched": {
+      "strict_content_F1": 0.00864619992317834,
+      "all_word_F1": 0.07149402788746823,
+      "matched_minus_control_strict_content_F1": 0.009840050037891766,
+      "matched_minus_control_all_word_F1": 0.01448644769047408
+    },
+    "frequency_prior": {
+      "strict_content_F1": 0.04328147871313338,
+      "all_word_F1": 0.027664177179456594,
+      "matched_minus_control_strict_content_F1": -0.024795228752063272,
+      "matched_minus_control_all_word_F1": 0.05831629839848571
+    },
+    "matched": {
+      "strict_content_F1": 0.018486249961070105,
+      "all_word_F1": 0.0859804755779423,
+      "matched_minus_control_strict_content_F1": 0.0,
+      "matched_minus_control_all_word_F1": 0.0
+    },
+    "mean_prediction": {
+      "strict_content_F1": 0.001618705035971223,
+      "all_word_F1": 0.09866125737728457,
+      "matched_minus_control_strict_content_F1": 0.01686754492509888,
+      "matched_minus_control_all_word_F1": -0.012680781799342261
+    },
+    "shuffled": {
+      "strict_content_F1": 0.012096037455749687,
+      "all_word_F1": 0.07309357225528426,
+      "matched_minus_control_strict_content_F1": 0.0063902125053204185,
+      "matched_minus_control_all_word_F1": 0.012886903322658044
+    }
+  },
+  "T5_whole_sentence_concentration": {
+    "case_whitespace_normalized": {
+      "effective_modes": 164.60417719417336,
+      "most_repeated": [
+        [
+          "i have no doubt to be a good man",
+          9
+        ],
+        [
+          "holmes sat down with a sigh of relief",
+          5
+        ],
+        [
+          "i have not seen him before",
+          5
+        ],
+        [
+          "then he sat down and sat down in the chair",
+          5
+        ],
+        [
+          "i have no doubt to see him",
+          4
+        ],
+        [
+          "holmes sat down and sat down with his hand in his hand",
+          4
+        ],
+        [
+          "it is a very good thing to do",
+          4
+        ],
+        [
+          "i'll be glad to hear from you watson",
+          3
+        ],
+        [
+          "i'll be in the room watson",
+          3
+        ],
+        [
+          "i have heard of him",
+          3
+        ]
+      ],
+      "multi_input_output_fraction": 0.46402877697841727,
+      "multi_input_output_rows": 129,
+      "rows": 278,
+      "top10_fraction": 0.1618705035971223,
+      "top1_fraction": 0.03237410071942446,
+      "top5_fraction": 0.10071942446043165,
+      "unique_output_fraction": 0.697841726618705,
+      "unique_outputs": 194
+    },
+    "raw": {
+      "effective_modes": 164.60417719417336,
+      "most_repeated": [
+        [
+          "I have no doubt to be a good man",
+          9
+        ],
+        [
+          "Holmes sat down with a sigh of relief",
+          5
+        ],
+        [
+          "I have not seen him before",
+          5
+        ],
+        [
+          "Then he sat down and sat down in the chair",
+          5
+        ],
+        [
+          "I have no doubt to see him",
+          4
+        ],
+        [
+          "Holmes sat down and sat down with his hand in his hand",
+          4
+        ],
+        [
+          "It is a very good thing to do",
+          4
+        ],
+        [
+          "I'll be glad to hear from you Watson",
+          3
+        ],
+        [
+          "I'll be in the room Watson",
+          3
+        ],
+        [
+          "I have heard of him",
+          3
+        ]
+      ],
+      "multi_input_output_fraction": 0.46402877697841727,
+      "multi_input_output_rows": 129,
+      "rows": 278,
+      "top10_fraction": 0.1618705035971223,
+      "top1_fraction": 0.03237410071942446,
+      "top5_fraction": 0.10071942446043165,
+      "unique_output_fraction": 0.697841726618705,
+      "unique_outputs": 194
+    }
+  },
+  "T5_additional_collapse": {
+    "adjacent_repeat_row_fraction": 0.07553956834532374,
+    "effective_modes": 164.60417719417336,
+    "empty_fraction": 0.0,
+    "most_common": [
+      [
+        "I have no doubt to be a good man",
+        9
+      ],
+      [
+        "Holmes sat down with a sigh of relief",
+        5
+      ],
+      [
+        "I have not seen him before",
+        5
+      ],
+      [
+        "Then he sat down and sat down in the chair",
+        5
+      ],
+      [
+        "I have no doubt to see him",
+        4
+      ],
+      [
+        "Holmes sat down and sat down with his hand in his hand",
+        4
+      ],
+      [
+        "It is a very good thing to do",
+        4
+      ],
+      [
+        "I'll be glad to hear from you Watson",
+        3
+      ],
+      [
+        "I'll be in the room Watson",
+        3
+      ],
+      [
+        "I have heard of him",
+        3
+      ]
+    ],
+    "rows": 278,
+    "top100_fraction": 0.6618705035971223,
+    "top10_fraction": 0.1618705035971223,
+    "top1_fraction": 0.03237410071942446,
+    "top5_fraction": 0.10071942446043165,
+    "unique_output_fraction": 0.697841726618705,
+    "unique_outputs": 194
+  },
+  "T5_vocabulary": {
+    "matched": {
+      "content_hit_rows": 16,
+      "correct_content_tokens": 19,
+      "correct_content_types": 9,
+      "generated_content_words": 96,
+      "generated_words": 149
+    },
+    "shuffled": {
+      "content_hit_rows": 12,
+      "correct_content_tokens": 13,
+      "correct_content_types": 5,
+      "generated_content_words": 96,
+      "generated_words": 149
+    }
+  },
+  "T5_loss_telemetry": "artifacts/NCM-289/epoch032_loss_telemetry.json",
+  "provisional_NCM_win_definition": {
+    "required": "At one prespecified validation checkpoint/window, NCM native must exceed every listed T5 strict-content and all-word threshold using identical metric definitions and rows.",
+    "each_recording": "Report every operand and uplift separately for both validation recordings; pooled improvement cannot hide a negative recording.",
+    "collapse": "Retain the existing practical screen: normalized top1<=0.15, top10<=0.40 and empty fraction=0 at the endpoint and selection window. Lead reports with repeated sentences/counts and top1/top5/top10.",
+    "frequency_prior": "Report separately as a privileged training-corpus-statistics lexical reference; never include it in this win definition."
+  },
+  "collapse_comparison": "Show epoch32 raw and normalized top1/top5/top10, shared-output fraction, unique sentences and effective modes beside candidate lexical uplift. Interpret both jointly; the original scientific collapse gate is not rewritten.",
+  "reporting": {
+    "absolute_values_required": true,
+    "matched_and_every_control_required": true,
+    "uplift_definition": "matched F1 minus the same metric under the named control",
+    "generated_vocabulary_separate_from_correct_recovery": true,
+    "loss_cannot_replace_generation_endpoint": true
+  },
+  "source_report": "campaign-status/t5_epoch32_20261114/report.html",
+  "training_changed": false,
+  "epoch_budget_changed": false,
+  "active_scientific_sources_changed": false,
+  "active_manifests_changed": false,
+  "seed83_replication_requirement_waived": false,
+  "confirmation_opened": false,
+  "final_test_opened": false
+}

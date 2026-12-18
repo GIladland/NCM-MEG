@@ -1,0 +1,8 @@
+{
+  "scope": "One retrospective, development-only checkpoint selector for the three existing contextual-T5 NCM seeds. No changes to fitting, recipes, the previous registered decision, or the 1,026-row scaling analysis.",
+  "panel": "All archived epochs on the same 278 development utterances: Sherlock1 session 11 (55) and Sherlock9 session 3 (223).",
+  "objective": "For each seed and each epoch t from 5 through 40, calculate matched content-v2 F1 minus the higher of shuffled and duration-matched content-v2 F1 separately per recording at epochs t-4, t-2, and t. Average each recording's three margins. Rank endpoints by the smaller recording average, then the mean of the two averages, then earlier epoch.",
+  "retained_endpoints_verified_on_ARC": {"NCM-520": [31, 40], "NCM-523": [32, 40], "NCM-526": [28, 40]},
+  "selection": "Select independently per seed from its physically retained endpoints, then report the unrestricted development optimum for context. Do not substitute a different epoch if the frozen selection cannot run. The common retained endpoint 40 alone cannot support a search over common epochs.",
+  "evaluation": "If the selected lineup changes, compare it once with the old lineup on the same 345 retrospective held-out utterances and all original controls via the prior frozen scoring path. Reuse verified held-out predictions for any unchanged seed. Label the result a follow-up on a previously viewed panel. The alternative selector was proposed after viewing the first held-out results."
+}

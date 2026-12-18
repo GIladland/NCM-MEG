@@ -1,0 +1,16 @@
+{
+  "authorization": "User on 2026-12-02 requests continued experiments that build confidence or improve results.",
+  "question": "Does the original ordered ADA/p05 equal12 recipe retain useful held-MEG lexical recovery with an independent fresh training seed?",
+  "principal_change": "Seed 83 replaces seed 82 for fresh encoder and bridge initialization, training order, dropout and corruption. Released generator and VQ, inputs, masks, architecture, objective, optimizer, validation and native decoder are unchanged.",
+  "references": ["NCM-408", "NCM-467"],
+  "population": {"training_rows": 11092, "exposed_development_rows": 278, "namespace": "validation278"},
+  "metric": "core_lexical_relational_v2",
+  "budget": {"complete_epochs": 38, "optimizer_updates": 52706, "common_epochs": [34, 36, 38], "lr_horizon_updates": 60000},
+  "gates": "Train-only actual worker proof and fresh seed identity. Independent smoke2, capacity4 max5000 and capacity32 max10000 retain original numeric gates and fallback. Two consecutive passes 500 apart on both metric versions and every registered control can finish capacity early only with exact checkpoint and all-nine-level replay. Full begins independently from released generator/VQ and fresh seed83 encoder/bridges.",
+  "primary_endpoint": "Generated relational strict content F1 versus strongest capability-matched control at fixed epoch38 and common34/36/38 window versus original seed82 and its same-seed replay. Report each best observed lexical checkpoint separately using same completed budget, repetition screen, both recordings and retained snapshots. Report each seed and all controls, frequency prior separately, all nine loss levels, overlap recovery versus generated variety and raw/normalized sentence collapse. Do not choose a better seed or claim protected-test readiness.",
+  "resources": {"max_campaign_gpu_requests": 1, "max_project_gpu_requests": 4, "gpu_hours_per_allocation": 8, "gpu_cpu": 4, "host_gib": 48, "qos": "standard", "minimum_free_gib_on_registration": 64},
+  "retention": "Every full epoch 1 through 38, exact immutable weights with paired native output and loss identity, separate rolling own-optimizer/scheduler/RNG/cursor resume. No automatic pruning.",
+  "wandb_id": "pnt-ordered-equal12-p05-38-v1-native-s83",
+  "public_pretraining_text_exposure": "UNKNOWN",
+  "final_test_opened": false
+}

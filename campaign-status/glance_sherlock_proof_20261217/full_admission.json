@@ -1,0 +1,13 @@
+{
+  "artifact_path": "artifacts/glance_sherlock_fixed_full_b2eaf23f2d0e",
+  "contract_sha256": "b2eaf23f2d0e7729e1091ab24b53c4f2403216352198d1f268a8055bcd55883d",
+  "first_epoch": 1,
+  "full_plan_path": "artifacts/glance_sherlock_fixed8_plan_20261217.json",
+  "job_id": "9701822",
+  "last_epoch": 8,
+  "physical_reserve": "artifacts/glance_sherlock_fixed_full_b2eaf23f2d0e.reserve",
+  "qos": "standard",
+  "reserve_bytes_at_entry": 1076363264,
+  "shared_four_gpu_cap_verified": true,
+  "status": "ADMITTED_GLANCE_SHERLOCK_FIXED_FULL"
+}

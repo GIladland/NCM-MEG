@@ -1,0 +1,96 @@
+{
+  "ADA_endpoint_permission": "Existing explicit permission for eligibleSherlockstimulus-text embeddings; onlyclearedtrain/devtexts, noMEG/participantmetadata/protectedtexts.",
+  "authorization": "User explicitly adopts preferredT5 recipe, requests newW&B scaling11k/22k/33k and one lowerpriority8+12+16 run replacingADAbywhole-sentence contextualT5. User separately approves165completed varsitypre20snapshots cleanup.",
+  "comparisons": [
+    "All40complete-epoch trajectories inepochs andoptimizerupdates",
+    "Fixed final36/38/40window; perrecording content/allwordshuffleuplift/collapse and allgenerativecontrols; frequencyprior separate",
+    "Common55480updateceiling: latest actual complete checkpoint at/belowceiling (11k:e40/u55480;22k:e20/u55460;33k:e13/u54080), explicitly near-matchednotexactupdate equality",
+    "Historical278varsity scores are separate; new1027devpanel unchanged across newscales"
+  ],
+  "data": {
+    "assigned_development1027_retained": true,
+    "cohorts": "campaign-status/t5_scaling_20261207/cleared_cohorts/effective_cohort_manifest.json",
+    "held_signals_predictions_closed": true,
+    "new_text_clearance": "48training-span IDs excluded by trustedtextaudit; old9/16/25 selected matches trigger versioned fullcohortrebuild beforefit; no protectedsegmentation or modelaccess",
+    "normalizer": "Bind exact clean104training-recording ancestor; fixed across allscales",
+    "response_tail_seconds": 0.5,
+    "same_104_training_recordings": true,
+    "sampling_profile": "Exact common0.25s-bin proportions, nested11092/22184/33276, unchanged1027dev"
+  },
+  "date": "2026-12-07",
+  "first_pass_seed": 84,
+  "full_entry": "Same adopted varsity brief actual4update training32/all7controls/all9loss/exact2+2resume proof, followed by independent fresh full40; no repeated longcapacitytrial and no capacityPASSEDclaim. No proof weights initialise full.",
+  "lower_priority": {
+    "architecture": "Exactsame8+12+16widths/parameters/freshinitialisation aspairedNCM520; teacherintrinsic512dim stated",
+    "budget_epochs": 40,
+    "budget_updates": 55480,
+    "cosine_horizon": 60000,
+    "dataset": "Original11092train/278dev, exact NCM520 comparison",
+    "loss_policy": "Hold pairednative84coefficients fixed; do notclaim newlygradient-matchedbudget for differentprimarylabels. Actualrawgradientroutes/proof required",
+    "primary_comparison": "Paired84 fixed36/38/40window againstNCM520;28/30/32secondary preregistered; all40points/controls retained",
+    "primary_label": "google-t5/t5-small revisiondf1b051c49625cf57a3d0d8d3863ed4d13564fe4; mean allnon-special nonpadcontextualtoken states thenL2; fixedconcat(v,v,v)/sqrt3 isometric512\u21921536lift, no fittedprojection or addedinformation",
+    "principal_change": "Replace only primaryADA label with frozen whole-sentenceT5contextualmean; retain ordered12T5labels/temporal16/modelparameters and fixed pairedNCM520losscoefficients",
+    "priority": "Scaling11k primary; lowerarm onlyafter primaryfullhistoryreserve safeguarded andglobalcap allows. No primarypreemption.",
+    "scheduler_nice": 10000,
+    "seed": 84
+  },
+  "optimizer": "Original perrecipeAdamW groups/LRs/weightdecay/batch8/dropout/corruption, same epoch-scaled cosine rule60000/120000/180000 with.1floor; no outcome tuning",
+  "project": "BrainNCM_T5_Scaling_20261207",
+  "recipe_adoption": {
+    "adoption_basis": "USER_CHOICE_FOR_SCALING; not fabricated frozen stability pass",
+    "architecture": "ADA8 + ordered contextualT5seq12 + temporal16, p05, noaux, native",
+    "registered_varisty_outcome_preserved": "NO_STABLE_DEVELOPMENT_CANDIDATE"
+  },
+  "replication": "Paired seed84 initial data-scaling pilot; preserve all3fresh varsity seeds. No variance/power-law claim from one seed or3scales. Additional scaling-seed replication remains a subsequent registered step.",
+  "resources": {
+    "CPU_each": 4,
+    "CPU_preparation_GiB": 32,
+    "CPU_preparation_hours": 8,
+    "GPU_each": 1,
+    "expiry_days": 14,
+    "failure": "Failure blocks affectedscientificattempt; no automatic scientific retry, thresholdrelaxation orprotectedopening",
+    "full_history_reserved_before_full_GPU_admission": true,
+    "hard_project_GPU_requests_including_pending_held": 4,
+    "max_CPU_callbacks": 672,
+    "max_GPU_allocations": 128,
+    "qos": "standard",
+    "resident_GPU_allocation_hours": 8,
+    "storage_floor_GiB": 32
+  },
+  "retention": "All40new epochweights immutable plus exactoptimizer/scheduler/allRNG/order/cursor ownresumes; userapprovedcleanupappliesonlycompletedold518\u2013526 snapshots",
+  "scales": {
+    "11092": {
+      "cosine_horizon": 60000,
+      "development_rows": 1027,
+      "full_epochs": 40,
+      "full_updates": 55480,
+      "host_GiB": 48,
+      "launch_policy": "AFTER_ALL_DATA_AND_PRODUCTION_PROOF_GUARDS",
+      "training_rows": 11092,
+      "updates_per_epoch": 1387
+    },
+    "22184": {
+      "cosine_horizon": 120000,
+      "development_rows": 1027,
+      "full_epochs": 40,
+      "full_updates": 110920,
+      "host_GiB": 64,
+      "launch_policy": "USER_REVIEW_OF_FRESH11K_REQUIRED_BEFORE_GPU_TRAINING",
+      "training_rows": 22184,
+      "updates_per_epoch": 2773
+    },
+    "33276": {
+      "cosine_horizon": 180000,
+      "development_rows": 1027,
+      "full_epochs": 40,
+      "full_updates": 166400,
+      "host_GiB": 96,
+      "launch_policy": "USER_REVIEW_OF_FRESH11K_REQUIRED_BEFORE_GPU_TRAINING",
+      "training_rows": 33276,
+      "updates_per_epoch": 4160
+    }
+  },
+  "selection": "Preserve frozen development stability policy and allnegative outcomes; no old278score threshold applied to1027. Fresh11k reviewed beforelarger launch.",
+  "semantic_weights": "Unfitted calibration once on common32rows from fresh11k; freeze resulting coefficients across scales at pairedseed84. All capacity32 rowindices must be identical under exact prefix nesting. No dev fitting.",
+  "status": "USER_SELECTED_T5_SCALING_AND_ONE_LOW_PRIORITY_TEACHER_REPLACEMENT_AUTHORIZED"
+}

@@ -1,0 +1,111 @@
+{
+  "checkpoint": {
+    "checkpoint_sha256": "64add20ba721391ee5b205349252e6b494c2a56fe5db215a4f1934596d4720ce",
+    "epoch": 23,
+    "experiment": "t5-ar-scaling66842-s84",
+    "manifest_sha256": "4665e08d6e3dcaf2d5267fcaef938d7991a844403a4566bf2e09c14033ed47a3",
+    "model_state_sha256": "a2304f2b7d3058e58d19026f9759f87fb83faaf1d03da9bba8dd7ff0853cb291",
+    "replay_second_start": 512,
+    "seed": 84,
+    "update": 192188
+  },
+  "development_replay_rows": 16,
+  "group": "0:6:Sherlock8:1",
+  "job_id": "9698399",
+  "metrics": {
+    "all_word_f1": {
+      "absent": 0.08323019649859033,
+      "circular": 0.07049853660295696,
+      "duration_matched": 0.06987420292034714,
+      "frequency_prior": 0.02841626886123941,
+      "matched": 0.09193403339163334,
+      "mean_prediction": 0.11664069623752109,
+      "shuffled": 0.06832750394702483
+    },
+    "content_f1": {
+      "absent": 0.010836186326382405,
+      "circular": 0.008380254458685833,
+      "duration_matched": 0.006688971885050316,
+      "frequency_prior": 0.04127510107902266,
+      "matched": 0.019117695069252164,
+      "mean_prediction": 0.01276631864867159,
+      "shuffled": 0.00840319810908046
+    },
+    "rows": 306,
+    "wer": {
+      "absent": 1.0195369030390737,
+      "circular": 1.2199710564399422,
+      "duration_matched": 1.1414616497829233,
+      "frequency_prior": 0.9916787264833574,
+      "matched": 1.1136034732272069,
+      "mean_prediction": 1.176917510853835,
+      "shuffled": 1.215629522431259
+    }
+  },
+  "optimizer_updates": 0,
+  "paired_original_utterances_and_controls": true,
+  "prior_checkpoints": {
+    "NCM-479 epoch 34": {
+      "all_word_f1": {
+        "absent": 0.03580669398034006,
+        "circular": 0.07409919860994754,
+        "duration_matched": 0.0791802471859729,
+        "frequency_prior": 0.031231128686813738,
+        "matched": 0.08637315816940384,
+        "mean_prediction": 0.05620826019262551,
+        "shuffled": 0.07688794050770592
+      },
+      "content_f1": {
+        "absent": 0.0,
+        "circular": 0.011177248677248676,
+        "duration_matched": 0.011250768113513212,
+        "frequency_prior": 0.044606101959043125,
+        "matched": 0.012908197467020996,
+        "mean_prediction": 0.008421988323949107,
+        "shuffled": 0.00774446142093201
+      },
+      "rows": 306,
+      "wer": {
+        "absent": 1.3636034732272069,
+        "circular": 1.2004341534008682,
+        "duration_matched": 1.1219247467438496,
+        "frequency_prior": 0.9876989869753979,
+        "matched": 1.10383502170767,
+        "mean_prediction": 1.1244573082489147,
+        "shuffled": 1.2018813314037626
+      }
+    },
+    "NCM-539 epoch 28": {
+      "all_word_f1": {
+        "absent": 0.04909234448168291,
+        "circular": 0.05122449738109474,
+        "duration_matched": 0.06082424978535502,
+        "frequency_prior": 0.02841626886123941,
+        "matched": 0.06991833893038114,
+        "mean_prediction": 0.11853893554730359,
+        "shuffled": 0.052403966779953015
+      },
+      "content_f1": {
+        "absent": 0.003485838779956427,
+        "circular": 0.004414968601819813,
+        "duration_matched": 0.007262164124909223,
+        "frequency_prior": 0.04127510107902266,
+        "matched": 0.01343743402566932,
+        "mean_prediction": 0.008421988323949107,
+        "shuffled": 0.0016339869281045752
+      },
+      "rows": 306,
+      "wer": {
+        "absent": 1.3603473227206946,
+        "circular": 1.1573806078147613,
+        "duration_matched": 1.0832127351664256,
+        "frequency_prior": 0.9916787264833574,
+        "matched": 1.07561505065123,
+        "mean_prediction": 1.32561505065123,
+        "shuffled": 1.160998552821997
+      }
+    }
+  },
+  "rows": 306,
+  "status": "COMPLETED_T5_AR66_E23_SHERLOCK8"
+}

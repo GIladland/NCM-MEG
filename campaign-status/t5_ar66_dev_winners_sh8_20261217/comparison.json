@@ -1,0 +1,81 @@
+{
+  "held_rows": 1220,
+  "validation_rows": 1026,
+  "selection": {
+    "all_word_f1": 36,
+    "content_f1": 35,
+    "duration_content_f1_uplift": 31,
+    "strongest_control_margin": 23
+  },
+  "held_metrics_used_for_selection": false,
+  "results": {
+    "23": {
+      "matched": {
+        "all_word_f1": 0.09974386822168818,
+        "content_f1": 0.0174108450747795,
+        "content_hit_rows": 73,
+        "wer": 1.0996908809891808
+      },
+      "duration_matched": {
+        "all_word_f1": 0.07323066602769189,
+        "content_f1": 0.006498947318619449,
+        "content_hit_rows": 27,
+        "wer": 1.133404173106646
+      },
+      "source_job": "9698437",
+      "content_f1_uplift": 0.010911897756160052,
+      "all_word_f1_uplift": 0.02651320219399629
+    },
+    "31": {
+      "matched": {
+        "all_word_f1": 0.09995714766422813,
+        "content_f1": 0.013490662343121362,
+        "content_hit_rows": 48,
+        "wer": 1.08104714064915
+      },
+      "duration_matched": {
+        "all_word_f1": 0.07638422703688127,
+        "content_f1": 0.0039903721051262045,
+        "content_hit_rows": 17,
+        "wer": 1.1112828438948996
+      },
+      "source_job": "9701492",
+      "content_f1_uplift": 0.009500290237995156,
+      "all_word_f1_uplift": 0.023572920627346852
+    },
+    "35": {
+      "matched": {
+        "all_word_f1": 0.09924034329194682,
+        "content_f1": 0.01572500359385605,
+        "content_hit_rows": 62,
+        "wer": 1.081819938176198
+      },
+      "duration_matched": {
+        "all_word_f1": 0.08043765982259828,
+        "content_f1": 0.005142976331500922,
+        "content_hit_rows": 23,
+        "wer": 1.107612055641422
+      },
+      "source_job": "9701493",
+      "content_f1_uplift": 0.010582027262355128,
+      "all_word_f1_uplift": 0.018802683469348547
+    },
+    "36": {
+      "matched": {
+        "all_word_f1": 0.09983441188452205,
+        "content_f1": 0.015295319434663689,
+        "content_hit_rows": 62,
+        "wer": 1.081819938176198
+      },
+      "duration_matched": {
+        "all_word_f1": 0.0823866629930682,
+        "content_f1": 0.005306537724570511,
+        "content_hit_rows": 25,
+        "wer": 1.106163060278207
+      },
+      "source_job": "9701485",
+      "content_f1_uplift": 0.009988781710093177,
+      "all_word_f1_uplift": 0.017447748891453854
+    }
+  }
+}

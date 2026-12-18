@@ -1,0 +1,255 @@
+{
+  "checkpoint": {
+    "checkpoint_sha256": "40afbaebd4d23e67dd327f8106fb7993c13e3638bfaaf4dd798bcf4e336a9807",
+    "epoch": 28,
+    "experiment": "NCM-539",
+    "manifest_sha256": "cdccf26fffbde6247733555aebaae821cebd6e2dfebff6ece09a80c00ba00400",
+    "model_state_sha256": "5f117e6ebfa5fddd5a41106ccf2db1ae3721ddb467daef1ccecf787369b04cb0",
+    "replay_second_start": 512,
+    "seed": 84,
+    "update": 233968
+  },
+  "development_replay_rows": 16,
+  "job_id": "9689215",
+  "optimizer_updates": 0,
+  "protocol_sha256": "176f85b9a24d757bc44a57e6c2e43b483ff50b58515cd1230725b43466690ac7",
+  "rows": 1648,
+  "scopes": {
+    "0:12:Sherlock1:2": {
+      "metrics": {
+        "absent": {
+          "all_word_f1": 0.03667213871514582,
+          "content_f1": 0.0011682242990654205,
+          "content_hit_rows": 1,
+          "wer": 1.447286160841148
+        },
+        "circular": {
+          "all_word_f1": 0.05672630036568774,
+          "content_f1": 0.0018656188048711416,
+          "content_hit_rows": 4,
+          "wer": 1.2028985507246377
+        },
+        "duration_matched": {
+          "all_word_f1": 0.05720922086190707,
+          "content_f1": 0.002727762891314293,
+          "content_hit_rows": 5,
+          "wer": 1.123614663256607
+        },
+        "frequency_prior": {
+          "all_word_f1": 0.007778710737066976,
+          "content_f1": 0.0127707313454977,
+          "content_hit_rows": 19,
+          "wer": 0.9957374254049446
+        },
+        "matched": {
+          "all_word_f1": 0.06830247058553529,
+          "content_f1": 0.00604127181229985,
+          "content_hit_rows": 10,
+          "wer": 1.0997442455242967
+        },
+        "mean_prediction": {
+          "all_word_f1": 0.1445830618607833,
+          "content_f1": 0.005171425148060662,
+          "content_hit_rows": 9,
+          "wer": 1.3915885194657573
+        },
+        "shuffled": {
+          "all_word_f1": 0.06481620404238313,
+          "content_f1": 0.000778816199376947,
+          "content_hit_rows": 1,
+          "wer": 1.1886899687411197
+        }
+      },
+      "rows": 428
+    },
+    "0:6:Sherlock8:1": {
+      "metrics": {
+        "absent": {
+          "all_word_f1": 0.06344757347594399,
+          "content_f1": 0.002704918032786885,
+          "content_hit_rows": 7,
+          "wer": 1.3888137557959814
+        },
+        "circular": {
+          "all_word_f1": 0.06223194144820315,
+          "content_f1": 0.004364428831641947,
+          "content_hit_rows": 20,
+          "wer": 1.1663446676970635
+        },
+        "duration_matched": {
+          "all_word_f1": 0.06982549385867155,
+          "content_f1": 0.006467089376925444,
+          "content_hit_rows": 32,
+          "wer": 1.0795981452859351
+        },
+        "frequency_prior": {
+          "all_word_f1": 0.02144280114506728,
+          "content_f1": 0.034072357514980445,
+          "content_hit_rows": 132,
+          "wer": 0.9923686244204019
+        },
+        "matched": {
+          "all_word_f1": 0.08845883139678926,
+          "content_f1": 0.01376104314628904,
+          "content_hit_rows": 54,
+          "wer": 1.0600850077279753
+        },
+        "mean_prediction": {
+          "all_word_f1": 0.1287996551539555,
+          "content_f1": 0.007171480614103564,
+          "content_hit_rows": 36,
+          "wer": 1.356839258114374
+        },
+        "shuffled": {
+          "all_word_f1": 0.06555392155366582,
+          "content_f1": 0.0051627106954975814,
+          "content_hit_rows": 22,
+          "wer": 1.160838485316847
+        }
+      },
+      "rows": 1220
+    },
+    "overlaps_legacy_audio": {
+      "metrics": {
+        "absent": {
+          "all_word_f1": 0.049573518435572714,
+          "content_f1": 0.00404823428079242,
+          "content_hit_rows": 3,
+          "wer": 1.4009188361408882
+        },
+        "circular": {
+          "all_word_f1": 0.05856907589560159,
+          "content_f1": 0.00594930478651409,
+          "content_hit_rows": 10,
+          "wer": 1.1715160796324655
+        },
+        "duration_matched": {
+          "all_word_f1": 0.06465582063603531,
+          "content_f1": 0.008195092303619436,
+          "content_hit_rows": 13,
+          "wer": 1.0860643185298622
+        },
+        "frequency_prior": {
+          "all_word_f1": 0.02289228774636892,
+          "content_f1": 0.03399169019324058,
+          "content_hit_rows": 44,
+          "wer": 0.9920367534456356
+        },
+        "matched": {
+          "all_word_f1": 0.06865867084340292,
+          "content_f1": 0.011811530416181581,
+          "content_hit_rows": 17,
+          "wer": 1.0860643185298622
+        },
+        "mean_prediction": {
+          "all_word_f1": 0.12057803672411627,
+          "content_f1": 0.010483573274270947,
+          "content_hit_rows": 17,
+          "wer": 1.3647779479326188
+        },
+        "shuffled": {
+          "all_word_f1": 0.05201676119022861,
+          "content_f1": 0.008123128665764324,
+          "content_hit_rows": 10,
+          "wer": 1.1699846860643186
+        }
+      },
+      "rows": 387
+    },
+    "pooled": {
+      "metrics": {
+        "absent": {
+          "all_word_f1": 0.05649375910845527,
+          "content_f1": 0.0023058252427184465,
+          "content_hit_rows": 8,
+          "wer": 1.4036478984932592
+        },
+        "circular": {
+          "all_word_f1": 0.06080207835153065,
+          "content_f1": 0.003715466033427199,
+          "content_hit_rows": 24,
+          "wer": 1.175618196236753
+        },
+        "duration_matched": {
+          "all_word_f1": 0.06654893752213337,
+          "content_f1": 0.005495953614885654,
+          "content_hit_rows": 37,
+          "wer": 1.090764905197895
+        },
+        "frequency_prior": {
+          "all_word_f1": 0.017894117471144867,
+          "content_f1": 0.02854013906805168,
+          "content_hit_rows": 151,
+          "wer": 0.9932232715737871
+        },
+        "matched": {
+          "all_word_f1": 0.08322404837056567,
+          "content_f1": 0.01175615107653942,
+          "content_hit_rows": 64,
+          "wer": 1.0701463484968639
+        },
+        "mean_prediction": {
+          "all_word_f1": 0.13289874378898192,
+          "content_f1": 0.006652048733359413,
+          "content_hit_rows": 45,
+          "wer": 1.365654963593108
+        },
+        "shuffled": {
+          "all_word_f1": 0.06536232986991063,
+          "content_f1": 0.004024174988980814,
+          "content_hit_rows": 23,
+          "wer": 1.1679042606877659
+        }
+      },
+      "rows": 1648
+    },
+    "same_crop_as_legacy": {
+      "metrics": {
+        "absent": {
+          "all_word_f1": 0.05188674914914607,
+          "content_f1": 0.002551020408163265,
+          "content_hit_rows": 1,
+          "wer": 1.3914612146722791
+        },
+        "circular": {
+          "all_word_f1": 0.06271532555682709,
+          "content_f1": 0.010613054745707805,
+          "content_hit_rows": 9,
+          "wer": 1.1731809981960313
+        },
+        "duration_matched": {
+          "all_word_f1": 0.07201124107066004,
+          "content_f1": 0.013460037694731572,
+          "content_hit_rows": 11,
+          "wer": 1.0938063740228503
+        },
+        "frequency_prior": {
+          "all_word_f1": 0.03400267366353802,
+          "content_f1": 0.051032669144914056,
+          "content_hit_rows": 33,
+          "wer": 0.9885748647023451
+        },
+        "matched": {
+          "all_word_f1": 0.07242127274478083,
+          "content_f1": 0.01902207769554708,
+          "content_hit_rows": 13,
+          "wer": 1.100420926037282
+        },
+        "mean_prediction": {
+          "all_word_f1": 0.11460263766958978,
+          "content_f1": 0.008997408487204407,
+          "content_hit_rows": 8,
+          "wer": 1.3680096211665664
+        },
+        "shuffled": {
+          "all_word_f1": 0.05056540392087999,
+          "content_f1": 0.012354227405247815,
+          "content_hit_rows": 8,
+          "wer": 1.1864101022248947
+        }
+      },
+      "rows": 196
+    }
+  },
+  "status": "COMPLETED_SCALING_STYLE_HELD_EVALUATION"
+}

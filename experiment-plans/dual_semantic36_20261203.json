@@ -1,0 +1,195 @@
+{
+  "campaign": "dual_semantic36_20261203",
+  "authorization": "User2026-12-03: ok, try that; authorizes the proposed matched shared-trunk ADA+ADA versus ADA+Qwen12+12+12 comparison, eachseed82/full40, independent fresh gates. No full independent encoder variant, extra seeds, Qwen+Qwen arm or test evaluation is authorized.",
+  "question": "Does adding a distinct Qwen semantic teacher improve generated MEG lexical recovery over an equal-capacity second ADA teacher?",
+  "principal_change": "Between arms only second semantic supervision changes ADA to frozen Qwen3-Embedding-8B1536. Both use one shared fresh MEG trunk, distinct primary and secondary1536 prediction heads, two separate12-slot semantic bridges plus same12-slot mixed temporal bridge from eight original ordered bins;36active positions in512. Same architecture, parameters, initialization and calibrated total semantic shared-trunk gradient norm. Against original24-slot references, capacity and bridge architecture also change; only the new36-slot matched pair isolates target mixture.",
+  "recipe": {
+    "seed": 82,
+    "training_rows": 11092,
+    "development_rows": 278,
+    "semantic_tokens": 24,
+    "temporal_tokens": 12,
+    "temporal_bins": 8,
+    "temporal_frame_width": 192,
+    "NCM_prefix_width": 384,
+    "padded_prefix_positions": 512,
+    "active_prefix_positions": 36,
+    "masked_padding_positions": 476,
+    "temporal_mode": "mixed",
+    "temporal_hidden": 768,
+    "batch_size": 8,
+    "code_CE": 1,
+    "ADA_contrastive": "Static arm-specific primary and secondary coefficients from train32 calibration; combined shared-trunk gradient norm equals original singleADA contrastive2 at initialization",
+    "cosine": 0,
+    "strict_presence": 0,
+    "CTC": 0,
+    "conditioning_code_corruption_probability": 0.05,
+    "encoder_lr": 0.0001,
+    "bridge_lr": 0.0003,
+    "decoder_lr": 1e-05,
+    "LR_horizon": 60000,
+    "LR_floor_ratio": 0.1,
+    "weight_decay": 0.01,
+    "semantic_tokens_per_teacher": 12,
+    "semantic_teachers": 2,
+    "temporal_source": "same shared conformer frames in both arms",
+    "arms": [
+      "ada_ada",
+      "ada_qwen"
+    ]
+  },
+  "conditioning_corruption": "Preserve original same-level-different-ID p05 training conditioning-code corruption at levels0..7; all200teacher labels stay clean. Generation and eval use native clean inputs; no target codes/text/ADA enter generation.",
+  "budget": {
+    "proof_resume_boundaries": [
+      2,
+      4
+    ],
+    "smoke": 2,
+    "capacity4": 5000,
+    "capacity32": 10000,
+    "full_epochs": 40,
+    "common_reference_epochs": [
+      34,
+      36,
+      38
+    ],
+    "common_completed_budget_against_saved408": 38,
+    "proof_production_updates_per_arm": 4,
+    "full_updates_per_arm": 55480
+  },
+  "gates": "Actual train-only GPU production proof first. Independently fresh original smoke2/capacity4=5000/capacity32=10000, with unchanged .8/+.5 and .5/+.25 numeric gates, all six controls including frequency prior, on legacy-v1 and relational-v2. All-control generation/all-nine-level loss reload, frozenVQ and gradients required. Full40 starts independently released/fresh only after all pass. No early-capacity waiver; proof/capacity weights never initialize later stages.",
+  "controls": [
+    "matched",
+    "circular",
+    "shuffled",
+    "duration_matched",
+    "absent",
+    "mean_prediction",
+    "frequency_prior"
+  ],
+  "primary_endpoint": "Generated core_lexical_relational_v2 strict-content F1 relative strongest registered capability-matched control on same278rows, with legacyv1 companion. Compare both new arms at samecompleted budget and common34/36/38 window, separate40endpoint and best actual lexical checkpoint. Both recordings, all controls including privileged frequencyprior, recovered tokens/types/hitrows and all raw/normalized sentence concentration measures remain binding. No protected/test promotion.",
+  "references": {
+    "matched_primary": "New ADA+ADA36-slot arm with same shared encoder/twoheads/bridges/calibration recipe",
+    "original12_12": "NCM408e25 savedoutputs and distinct retainede30; fresh ordered467 same-seed context, all common first38 trajectories; no same40causal claim",
+    "Qwen": "NCM451 separate singleQwen semantic12+temporal12 trajectory as descriptive context",
+    "16_8": "NCM384e38 balanced reference; different active-slot architecture",
+    "inflight": "T5equal12, balanced16+16 and orderedseed83 remain untouched"
+  },
+  "loss_telemetry": "Bind loss_dynamics_v2 before fitting: total and unweighted/weighted primaryADA and secondaryADA/Qwen contrastive losses, codeCE1/cosine0/strict0, every50updates sampled values and complete training epoch means, exactmodel/epoch/update, train32 and full278eval objectives/codeCE/all9levels matched/control absolute losses and gaps. Report gradnorm/cosine and staticcoeffidentities without recalibration. Preserve p05 realization telemetry, masks/reductions/train-eval modes, generated lexical recovery and sentencecollapse. Loss never selects a winner.",
+  "checkpoint_retention": "Exact immutable generation-model snapshot for every completed full epoch1..40, paired with matching panel/loss/epoch/update/model identity and fileSHA sidecar; full optimizer/scheduler/Python/NumPy/CPU/CUDA RNG/order/cursor resumes separately. No pruning. Reserve128GiB for twoarms before launch and16GiB perworker before admission; audit retained files at boundaries.",
+  "provenance": "Full original NCM261 train-only normalization/derivative/cache/canonical-recording/window/held-exclusion guards plus released XSum generator/VQ/GPT2 identities at registration/admission and actual workers. Unknown local ancestry blocks launch. Full CPU-input-pack producer COMPLETED0:0, full bytes and actual cold/packed32 tensor/ADA/VQlabels/length/index/RNG parity before use. No fitted NCM/MEG ancestor initializes; labels supervise only. Secondarycachedlabels must pass dual_semantic36_lineage_20261203.validate_target_lineage: exact originalADA/Qwen READY, rowmetadata/sourceindices/embeddingpositions, actualvectorfilehashes, frozen released Qwen producer revision/shards and completed0:0 producer9541687. Never load fittedQwen/ADA NCM state asinitializer. No targetsemanticvectors/text enters freegeneration.",
+  "resources": {
+    "project_GPU_cap": 4,
+    "campaign_GPU_requests": 2,
+    "GPU_per_allocation": 1,
+    "CPU_per_GPU": 4,
+    "host_GiB": 48,
+    "allocation_hours": 8,
+    "QoS": "standard",
+    "CPU_watcher_hours": 1,
+    "handoff_seconds": 15,
+    "max_GPU_allocations": 60,
+    "max_CPU_allocations": 336,
+    "expiry_days": 14
+  },
+  "public_pretraining_text_exposure": "UNKNOWN",
+  "protected_opened": false,
+  "test_access_authorized": false,
+  "other_arms": "Do not stop or adopt existing campaigns. Shared4projectGPU cap includes proof, training, pending and held requests. No stopped412/443/447/451 continuation is revived. No newseed,48slot,independenttrunk or Qwen+Qwen followup is automatically authorized.",
+  "semantic_gradient_calibration": {
+    "training_probe": "all original32 capacity32 indices, immutable order",
+    "microbatch_size": 8,
+    "microbatches": 4,
+    "objective_reduction": "mean of four originalbatch8 contrastive objectives; preserve training InfoNCE denominators",
+    "mode": "eval_with_gradients; zero optimizer updates; all training RNG restored",
+    "reference": "original primaryADA contrastive2 gradient on exactly shared trunk parameters; exclude teacher-specific heads and bridges",
+    "allocation": "equal weighted primary and secondary shared-trunk gradient norms, then common rescale so norm(weightedg_primary+weightedg_secondary)=norm(2*g_primary)",
+    "cancellation_guard": "Fail if combined norm / sum of separate weighted branch norms <0.1 or any zero/nonfinite norm/coefficient; preserve failure instead of changing calibration",
+    "coefficient_policy": "One immutable train-only calibration per arm before independent scientific stages; coefficients remain static across all fresh gates and full40",
+    "receipt": "campaign-status/dual_semantic36_20261203/calibration.json"
+  },
+  "branch_control_policy": "Keep original seven controls and numeric gates unchanged. Add secondary_route_shuffled as a diagnostic: primarysemantic and temporal remain same-row MEG; only secondsemantic predictions use original registered same-recording shuffled donors. This adds no teacher-derived generation input. Preserve its score separately; do not silently alter strongest-control gate inventory.",
+  "semantic_targets": {
+    "ada_ada": {
+      "development": {
+        "base_row_ids_path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-261/validation/embedding_positions.npy",
+        "base_row_ids_sha256": "1d2aae161a23a11406a8b0c2c8c19e7bf701f52fc56c728034577527728f735b",
+        "metadata_sha256": "1d5f82beeacc3495d263b7f8c51d612f457313e353648bbb58a190257ac66b1b",
+        "ordered_group_text_sha256": "b172e0ae541efbf65ef9b0856f0be2892fdc1fc31827579fb468c173e338e7d2",
+        "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-261/validation/embeddings_ada.npy",
+        "row_ids_path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-261/validation/embedding_positions.npy",
+        "row_ids_sha256": "1d2aae161a23a11406a8b0c2c8c19e7bf701f52fc56c728034577527728f735b",
+        "rows": 278,
+        "sha256": "78a603f9b07e00fbd7d1b2f8f389633b875a85e2b0bf2bb66afab894d052e507",
+        "source_indices_sha256": "1edb1da8fe01dec2fa20db5bc7b24b9d6d0901eeaad531849b9d01a128d8ca18"
+      },
+      "role": "labels_only",
+      "training": {
+        "base_row_ids_path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-261/train/embedding_positions.npy",
+        "base_row_ids_sha256": "95d51cfa5fa11c52df70a260485378871cfaf3081ca24a55bcf0a8fce959086b",
+        "metadata_sha256": "f4afd0a9c8c91613ef58e42808c545c72a557ac83b42477a1e57313538d4aa9c",
+        "ordered_group_text_sha256": "465525f8edb59289b488f8ef90ecc94c99671b8fb41af8ae79f9f54961c44d94",
+        "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-261/train/embeddings_ada.npy",
+        "row_ids_path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-261/train/embedding_positions.npy",
+        "row_ids_sha256": "95d51cfa5fa11c52df70a260485378871cfaf3081ca24a55bcf0a8fce959086b",
+        "rows": 11092,
+        "sha256": "5ac8c7c308a47adac55d9c671572291c0b43db26fae8bbefd58c3a8a1f370a38",
+        "source_indices_sha256": "3ab279ae0535fa01994352d4262b9e7beced44bd44278d97a5a562a4aa0740d0"
+      }
+    },
+    "ada_qwen": {
+      "development": {
+        "base_row_ids_path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-261/validation/embedding_positions.npy",
+        "base_row_ids_sha256": "1d2aae161a23a11406a8b0c2c8c19e7bf701f52fc56c728034577527728f735b",
+        "metadata_sha256": "1d5f82beeacc3495d263b7f8c51d612f457313e353648bbb58a190257ac66b1b",
+        "ordered_group_text_sha256": "b172e0ae541efbf65ef9b0856f0be2892fdc1fc31827579fb468c173e338e7d2",
+        "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/qwen8b_11k_targets_20261130/validation/embeddings_ada.npy",
+        "row_ids_path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/qwen8b_11k_targets_20261130/validation/embedding_positions.npy",
+        "row_ids_sha256": "1d2aae161a23a11406a8b0c2c8c19e7bf701f52fc56c728034577527728f735b",
+        "rows": 278,
+        "sha256": "c340c035a59d4fccb0dfb2529fc656a090219e015db1bac85972d293fcafc256",
+        "source_indices_sha256": "1edb1da8fe01dec2fa20db5bc7b24b9d6d0901eeaad531849b9d01a128d8ca18"
+      },
+      "role": "labels_only",
+      "training": {
+        "base_row_ids_path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/NCM-261/train/embedding_positions.npy",
+        "base_row_ids_sha256": "95d51cfa5fa11c52df70a260485378871cfaf3081ca24a55bcf0a8fce959086b",
+        "metadata_sha256": "f4afd0a9c8c91613ef58e42808c545c72a557ac83b42477a1e57313538d4aa9c",
+        "ordered_group_text_sha256": "465525f8edb59289b488f8ef90ecc94c99671b8fb41af8ae79f9f54961c44d94",
+        "path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/qwen8b_11k_targets_20261130/train/embeddings_ada.npy",
+        "row_ids_path": "/data/engs-pnpl/glandau/BrainNCM/artifacts/qwen8b_11k_targets_20261130/train/embedding_positions.npy",
+        "row_ids_sha256": "95d51cfa5fa11c52df70a260485378871cfaf3081ca24a55bcf0a8fce959086b",
+        "rows": 11092,
+        "sha256": "e49f1817785c4a53b28eeea22569708250a173a58f20c19a840dcf87e85fb223",
+        "source_indices_sha256": "3ab279ae0535fa01994352d4262b9e7beced44bd44278d97a5a562a4aa0740d0"
+      }
+    }
+  },
+  "target_lineage": {
+    "MEG_arrays_read_by_label_producer": false,
+    "dimensions_per_teacher": 1536,
+    "fitted_optimizer_updates": 0,
+    "generation_inputs": "MEG_predictions_or_registered_controls_only",
+    "pins": {
+      "artifacts/NCM-261/READY.json": "128222859e1f42d0282b8327db75b2569c66b405c6caeb0f36ea467bfe5326ee",
+      "artifacts/qwen8b_11k_targets_20261130/READY.json": "7409fdd6728705edf381a0ecd0af7b099a13535eec53a80afdb4434519c6aded",
+      "artifacts/qwen8b_11k_targets_20261130/semantic_target_receipt.json": "759bc03a36d9f0db07b930f651ca72571a8ba38add3615c3203f440b28cde3d0",
+      "campaign-status/load_ahead_cached_targets_20261130/registration.json": "956313f66e191154b9f49d3949a1ce77188c52c3f5d134afe84c48b2d9087ec3",
+      "campaign-status/qwen8b_11k_20261130/qwen_release.json": "95fd843332190218c29707a67fd9a89f2f5e85b233e3da9c7d69f951551766a3",
+      "experiment-manifests/NCM-449.json": "36ead3b318ee6917c02d20bdec5477a6ac89eb262bc642166c24574249e75998"
+    },
+    "producer_accounting": {
+      "exit_code": "0:0",
+      "job_id": 9541687,
+      "state": "COMPLETED"
+    },
+    "protected_opened": false,
+    "public_pretraining_text_exposure": "UNKNOWN",
+    "repo": "Qwen/Qwen3-Embedding-8B",
+    "revision": "1d8ad4ca9b3dd8059ad90a75d4983776a23d44af",
+    "schema": "original_row_aligned_dual_semantic_labels_v1"
+  },
+  "additional_controls": [
+    "secondary_route_shuffled"
+  ]
+}

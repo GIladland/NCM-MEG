@@ -1,0 +1,40 @@
+{
+  "scope": "11k seed-84 controlled development-only screen",
+  "starting_checkpoint": "NCM-520 e31/u42997",
+  "training_rows": 11092,
+  "validation_rows": 278,
+  "training_rng_seed": 20084,
+  "epochs_per_arm": 2,
+  "updates_per_arm": 2774,
+  "unchanged_control_reference": "Exact prior seed84 unchanged-loss arm, same starting weights, RNG, row order, optimizer schedule and two-epoch budget",
+  "control_job": "9701690",
+  "control_aggregate_sha256": "02440122829ae6cad86e4ae3f44603e69f3c70f87d4c53bd9d658e5e551606f0",
+  "arms": [
+    {
+      "name": "lower_lexical",
+      "change": "0.75\u00d7 lexical-to-contextual ratio, rescaled to preserve joint shared-trunk RMS gradient norm on the same 32 training examples"
+    },
+    {
+      "name": "duration_negatives",
+      "change": "One additional same-recording nearest-duration nonidentical teacher per query; original in-batch contrast and directions retained, off-diagonal exact transcript duplicates masked"
+    },
+    {
+      "name": "late_code_margin",
+      "change": "Every fourth update, softplus margin on clean late-level target-code CE for real MEG versus nearest-duration same-recording MEG; negative branch detached; auxiliary coefficient 0.15"
+    }
+  ],
+  "primary_endpoint": "Epoch-two matched content F1 minus duration-shuffled MEG F1, with exact fixed donor map",
+  "secondary_endpoints": [
+    "Matched content F1",
+    "Margin over strongest capability-matched control",
+    "All-word F1",
+    "WER",
+    "Per-recording consistency"
+  ],
+  "decode": "Native for every arm; independent fixed guidance results are descriptive",
+  "advancement": "Compare with the unchanged control and original parent. A seed-84 development win is a screen, not a T5 result; replicate or scale before recording-held evaluation.",
+  "held_out_opened": false,
+  "persistent_weights": false,
+  "shared_artifacts": "numeric metrics and receipts only",
+  "worker_sha256": "1a2c2f6ea06c4439514c2e65ede2ff2500cf4df838aca6d790d2c1c359ee6871"
+}

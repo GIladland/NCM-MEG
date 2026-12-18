@@ -1,0 +1,24 @@
+{
+  "scaling_66k_t5_ar": {
+    "accounting": [
+      "PENDING",
+      "0:0",
+      "00:00:00"
+    ],
+    "committed_update": 335000,
+    "epoch40_checkpoint_sha256": "643bc4ffa2f59a3c137aba0ea24da4c344bac3f6edad39661ad8df99caa3fbbe",
+    "epoch40_panel_sha256": "43cad087623345f5d50dcb3f049924bb0812219bdbe0f1a1fbbba7f17b588a06",
+    "epoch40_verified": true,
+    "gpu_job": 9700682,
+    "last_training_sample": {
+      "epoch": 41,
+      "optimizer_update": 335000
+    },
+    "manifest_sha256": "4665e08d6e3dcaf2d5267fcaef938d7991a844403a4566bf2e09c14033ed47a3",
+    "observed_utc": "2026-12-17T08:50:23.656245+00:00",
+    "required_bytes": 39126053818,
+    "saved_epochs_through_40": 40,
+    "status": "SUBMITTED_TRAIN",
+    "target_update": 334240
+  }
+}

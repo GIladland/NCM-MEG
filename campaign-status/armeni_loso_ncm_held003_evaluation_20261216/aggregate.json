@@ -1,0 +1,58 @@
+{
+  "fixed_held_rows_and_control_maps": true,
+  "job_id": 9698962,
+  "optimizer_updates": 0,
+  "results": {
+    "ncm": {
+      "all_word_f1": {
+        "absent": 0.0707813238521014,
+        "circular": 0.08232533019724983,
+        "duration_matched": 0.08332435831231323,
+        "frequency_prior": 0.027275100006902635,
+        "matched": 0.09614770162571332,
+        "mean_prediction": 0.05689861904466175,
+        "shuffled": 0.0724465945108375
+      },
+      "content_f1": {
+        "absent": 0.0,
+        "circular": 0.011868084198646859,
+        "duration_matched": 0.007341838594912567,
+        "frequency_prior": 0.04589913121111026,
+        "matched": 0.010328274050499476,
+        "mean_prediction": 0.0009157509157509159,
+        "shuffled": 0.005823025085795984
+      },
+      "content_hit_rows": {
+        "absent": 0,
+        "circular": 17,
+        "duration_matched": 14,
+        "frequency_prior": 64,
+        "matched": 21,
+        "mean_prediction": 1,
+        "shuffled": 14
+      },
+      "epoch": 27,
+      "rows": 312,
+      "wer": {
+        "absent": 0.9699816214008576,
+        "circular": 1.0622830304267918,
+        "duration_matched": 0.9742699612007352,
+        "frequency_prior": 0.9914233204002451,
+        "matched": 0.9710026546865428,
+        "mean_prediction": 1.0055135797426995,
+        "shuffled": 1.1284459873391872
+      }
+    }
+  },
+  "row_order_sha256": "48d6ed9ae54f9a136d261bf03a92396873860658bb84152aa76f5ee1f171b7e7",
+  "rows": 312,
+  "session": "009",
+  "session010_opened": false,
+  "status": "COMPLETED_ARMENI_NCM_HELD003",
+  "subject": "003",
+  "text_overlap": {
+    "evaluation_rows_matching_selection": 0,
+    "evaluation_rows_matching_training": 0,
+    "selection_rows_matching_training": 8
+  }
+}

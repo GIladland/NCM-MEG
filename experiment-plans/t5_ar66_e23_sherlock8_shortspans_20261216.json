@@ -1,0 +1,16 @@
+{
+  "checkpoint": {
+    "checkpoint_sha256": "64add20ba721391ee5b205349252e6b494c2a56fe5db215a4f1934596d4720ce",
+    "epoch": 23,
+    "experiment": "t5-ar-scaling66842-s84",
+    "manifest_sha256": "4665e08d6e3dcaf2d5267fcaef938d7991a844403a4566bf2e09c14033ed47a3",
+    "model_state_sha256": "a2304f2b7d3058e58d19026f9759f87fb83faaf1d03da9bba8dd7ff0853cb291",
+    "replay_second_start": 512,
+    "seed": 84,
+    "update": 192188
+  },
+  "worker_sha256": "0e0495f2aa06f4365eb3af332621600f106deb3b2d28055d231d9bbf847b57d9",
+  "preparation_receipt_sha256": "37af73c35ec8242f2b0368b139f1bb535697ddba89c81b00d5b2bba7414fb6ca",
+  "66k_panel_sha256": "d003ecb908b37f7a8aa28b3282c4f6ffe8c810af9561a2894be9e275d0fb8835",
+  "scope": "Retrospective scoring only on the same Sherlock 8 short-span rows and control maps as the existing 66k NCM e28 and earlier T5 e34 reports."
+}

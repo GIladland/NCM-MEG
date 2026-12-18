@@ -1,0 +1,130 @@
+{
+  "utc": "2026-12-15T10:03:56.448484+00:00",
+  "job_id": "9684423",
+  "scheduler_state": "COMPLETED",
+  "exit_code": "0:0",
+  "status": "VERIFIED_COMPLETED",
+  "epoch": 28,
+  "update": 233968,
+  "rows": 7,
+  "archived_gpu_replays": 16,
+  "result_sha256": "28ae2d8c467c6e3d299b00c564b5c32dcfdde10066d254015bf54c1820e8e10a",
+  "content_f1": {
+    "matched": 0.145124716553288,
+    "circular": 0.0,
+    "shuffled": 0.0,
+    "duration_matched": 0.08403361344537816,
+    "absent": 0.0,
+    "mean_prediction": 0.0,
+    "frequency_prior": 0.023809523809523808
+  },
+  "secondary": {
+    "matched": {
+      "reference_words": 67,
+      "substitutions": 44,
+      "deletions": 5,
+      "insertions": 8,
+      "wer": 0.8507462686567164,
+      "all_word_macro_f1": 0.20130731337627888
+    },
+    "circular": {
+      "reference_words": 67,
+      "substitutions": 51,
+      "deletions": 12,
+      "insertions": 15,
+      "wer": 1.164179104477612,
+      "all_word_macro_f1": 0.10521541950113379
+    },
+    "shuffled": {
+      "reference_words": 67,
+      "substitutions": 49,
+      "deletions": 13,
+      "insertions": 16,
+      "wer": 1.164179104477612,
+      "all_word_macro_f1": 0.09863945578231292
+    },
+    "duration_matched": {
+      "reference_words": 67,
+      "substitutions": 47,
+      "deletions": 10,
+      "insertions": 13,
+      "wer": 1.044776119402985,
+      "all_word_macro_f1": 0.16489795918367348
+    },
+    "absent": {
+      "reference_words": 67,
+      "substitutions": 64,
+      "deletions": 3,
+      "insertions": 20,
+      "wer": 1.2985074626865671,
+      "all_word_macro_f1": 0.0
+    },
+    "mean_prediction": {
+      "reference_words": 67,
+      "substitutions": 55,
+      "deletions": 3,
+      "insertions": 20,
+      "wer": 1.164179104477612,
+      "all_word_macro_f1": 0.14721611721611721
+    },
+    "frequency_prior": {
+      "reference_words": 67,
+      "substitutions": 20,
+      "deletions": 46,
+      "insertions": 0,
+      "wer": 0.9850746268656716,
+      "all_word_macro_f1": 0.017857142857142856
+    }
+  },
+  "vocabulary": {
+    "matched": {
+      "generated_words": 36,
+      "generated_content_words": 21,
+      "correct_content_tokens": 10,
+      "correct_content_types": 6,
+      "content_hit_rows": 2
+    },
+    "circular": {
+      "generated_words": 36,
+      "generated_content_words": 21,
+      "correct_content_tokens": 0,
+      "correct_content_types": 0,
+      "content_hit_rows": 0
+    },
+    "shuffled": {
+      "generated_words": 36,
+      "generated_content_words": 21,
+      "correct_content_tokens": 0,
+      "correct_content_types": 0,
+      "content_hit_rows": 0
+    },
+    "duration_matched": {
+      "generated_words": 36,
+      "generated_content_words": 21,
+      "correct_content_tokens": 5,
+      "correct_content_types": 5,
+      "content_hit_rows": 1
+    },
+    "absent": {
+      "generated_words": 8,
+      "generated_content_words": 1,
+      "correct_content_tokens": 0,
+      "correct_content_types": 0,
+      "content_hit_rows": 0
+    },
+    "mean_prediction": {
+      "generated_words": 9,
+      "generated_content_words": 2,
+      "correct_content_tokens": 0,
+      "correct_content_types": 0,
+      "content_hit_rows": 0
+    },
+    "frequency_prior": {
+      "generated_words": 3,
+      "generated_content_words": 3,
+      "correct_content_tokens": 1,
+      "correct_content_types": 1,
+      "content_hit_rows": 1
+    }
+  }
+}

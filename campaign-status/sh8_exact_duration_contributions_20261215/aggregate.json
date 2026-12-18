@@ -1,0 +1,138 @@
+{
+  "checkpoint": {
+    "checkpoint_sha256": "40afbaebd4d23e67dd327f8106fb7993c13e3638bfaaf4dd798bcf4e336a9807",
+    "epoch": 28,
+    "experiment": "NCM-539",
+    "manifest_sha256": "cdccf26fffbde6247733555aebaae821cebd6e2dfebff6ece09a80c00ba00400",
+    "model_state_sha256": "5f117e6ebfa5fddd5a41106ccf2db1ae3721ddb467daef1ccecf787369b04cb0",
+    "replay_second_start": 512,
+    "seed": 84,
+    "update": 233968
+  },
+  "exact_joint_donor_replay_rows": 32,
+  "exact_matched_replay_rows": 32,
+  "job_id": "9690617",
+  "optimizer_updates": 0,
+  "protocol_sha256": "f5209af21901dc0b655494d808d6a3de52592223904aab3e642cc2f79022458a",
+  "route_effects": {
+    "ADA": {
+      "all_words": {
+        "matched_only_lost": 51,
+        "matched_only_retained": 422,
+        "matched_only_tokens": 473,
+        "new_correct_tokens": 86,
+        "shared_with_control_lost": 29,
+        "shared_with_control_retained": 289,
+        "shared_with_control_tokens": 318
+      },
+      "changed_generations": 476,
+      "content": {
+        "matched_only_lost": 6,
+        "matched_only_retained": 35,
+        "matched_only_tokens": 41,
+        "new_correct_tokens": 12,
+        "shared_with_control_lost": 0,
+        "shared_with_control_retained": 7,
+        "shared_with_control_tokens": 7
+      }
+    },
+    "Contextual T5": {
+      "all_words": {
+        "matched_only_lost": 13,
+        "matched_only_retained": 460,
+        "matched_only_tokens": 473,
+        "new_correct_tokens": 20,
+        "shared_with_control_lost": 6,
+        "shared_with_control_retained": 312,
+        "shared_with_control_tokens": 318
+      },
+      "changed_generations": 162,
+      "content": {
+        "matched_only_lost": 1,
+        "matched_only_retained": 40,
+        "matched_only_tokens": 41,
+        "new_correct_tokens": 4,
+        "shared_with_control_lost": 0,
+        "shared_with_control_retained": 7,
+        "shared_with_control_tokens": 7
+      }
+    },
+    "Joint": {
+      "all_words": {
+        "matched_only_lost": 419,
+        "matched_only_retained": 54,
+        "matched_only_tokens": 473,
+        "new_correct_tokens": 422,
+        "shared_with_control_lost": 152,
+        "shared_with_control_retained": 166,
+        "shared_with_control_tokens": 318
+      },
+      "changed_generations": 1007,
+      "content": {
+        "matched_only_lost": 40,
+        "matched_only_retained": 1,
+        "matched_only_tokens": 41,
+        "new_correct_tokens": 25,
+        "shared_with_control_lost": 5,
+        "shared_with_control_retained": 2,
+        "shared_with_control_tokens": 7
+      }
+    },
+    "Temporal": {
+      "all_words": {
+        "matched_only_lost": 407,
+        "matched_only_retained": 66,
+        "matched_only_tokens": 473,
+        "new_correct_tokens": 419,
+        "shared_with_control_lost": 164,
+        "shared_with_control_retained": 154,
+        "shared_with_control_tokens": 318
+      },
+      "changed_generations": 1006,
+      "content": {
+        "matched_only_lost": 38,
+        "matched_only_retained": 3,
+        "matched_only_tokens": 41,
+        "new_correct_tokens": 24,
+        "shared_with_control_lost": 5,
+        "shared_with_control_retained": 2,
+        "shared_with_control_tokens": 7
+      }
+    }
+  },
+  "rows": 1017,
+  "scores": {
+    "ADA": {
+      "all_word_f1": 0.08954743098908481,
+      "content_f1": 0.0164354546360446,
+      "content_hit_rows": 51,
+      "wer": 1.0643240023823703
+    },
+    "Contextual T5": {
+      "all_word_f1": 0.08930607393434474,
+      "content_f1": 0.01604128964010969,
+      "content_hit_rows": 50,
+      "wer": 1.0628945801072067
+    },
+    "Joint": {
+      "all_word_f1": 0.06979687271194839,
+      "content_f1": 0.0076706806795302385,
+      "content_hit_rows": 28,
+      "wer": 1.078141751042287
+    },
+    "Temporal": {
+      "all_word_f1": 0.06979102951865235,
+      "content_f1": 0.008237878149382576,
+      "content_hit_rows": 28,
+      "wer": 1.0768314472900535
+    },
+    "matched": {
+      "all_word_f1": 0.08905965963468458,
+      "content_f1": 0.015019766642185517,
+      "content_hit_rows": 47,
+      "wer": 1.0628945801072067
+    }
+  },
+  "source_rows": 1220,
+  "status": "COMPLETED_SH8_EXACT_DURATION_CONTRIBUTIONS"
+}

@@ -1,0 +1,274 @@
+{
+  "job_id": "9701822",
+  "state": "RUNNING",
+  "exit_code": "0:0",
+  "elapsed": "02:59:42",
+  "planned_epochs": 8,
+  "candidate_count": 50,
+  "epochs": [
+    {
+      "epoch": 1,
+      "update": 173,
+      "train_loss": 4.1923075867625705,
+      "epoch_seconds": 3243.0581431537867,
+      "rows": 11014,
+      "banks": {
+        "standard": {
+          "matched": {
+            "queries": 276,
+            "recall_at_1": 0.025362318840579712,
+            "recall_at_10": 0.18840579710144928,
+            "mrr": 0.09070764086269698
+          },
+          "duration_swap": {
+            "queries": 276,
+            "recall_at_1": 0.014492753623188406,
+            "recall_at_10": 0.17753623188405798,
+            "mrr": 0.08195101427599884
+          },
+          "frequency_free_controls": {
+            "shuffled_meg_swap": {
+              "queries": 276,
+              "recall_at_1": 0.010869565217391304,
+              "recall_at_10": 0.1956521739130435,
+              "mrr": 0.08651077493756239
+            },
+            "absent_meg": {
+              "queries": 276,
+              "recall_at_1": 0.018115942028985508,
+              "recall_at_10": 0.19927536231884058,
+              "mrr": 0.0901925913590934
+            },
+            "training_mean_meg": {
+              "queries": 276,
+              "recall_at_1": 0.018115942028985508,
+              "recall_at_10": 0.20652173913043478,
+              "mrr": 0.087947303803615
+            }
+          },
+          "chance": {
+            "recall_at_1": 0.02,
+            "recall_at_10": 0.2,
+            "mrr": 0.08998410676658848
+          }
+        },
+        "duration_matched": {
+          "matched": {
+            "queries": 276,
+            "recall_at_1": 0.028985507246376812,
+            "recall_at_10": 0.19927536231884058,
+            "mrr": 0.09638336344242127
+          },
+          "duration_swap": {
+            "queries": 276,
+            "recall_at_1": 0.014492753623188406,
+            "recall_at_10": 0.2028985507246377,
+            "mrr": 0.08481211136337437
+          },
+          "frequency_free_controls": {
+            "shuffled_meg_swap": {
+              "queries": 276,
+              "recall_at_1": 0.018115942028985508,
+              "recall_at_10": 0.21739130434782608,
+              "mrr": 0.09207743320297714
+            },
+            "absent_meg": {
+              "queries": 276,
+              "recall_at_1": 0.021739130434782608,
+              "recall_at_10": 0.20652173913043478,
+              "mrr": 0.09192356449616305
+            },
+            "training_mean_meg": {
+              "queries": 276,
+              "recall_at_1": 0.028985507246376812,
+              "recall_at_10": 0.19927536231884058,
+              "mrr": 0.09455745128993608
+            }
+          },
+          "chance": {
+            "recall_at_1": 0.02,
+            "recall_at_10": 0.2,
+            "mrr": 0.08998410676658848
+          }
+        }
+      },
+      "report_sha256": "898fc9b3798b4763c9281d63702b5703234394194c6ae746077fba98c4ffd759"
+    },
+    {
+      "epoch": 2,
+      "update": 346,
+      "train_loss": 4.166629075809206,
+      "epoch_seconds": 3140.542013289407,
+      "rows": 11014,
+      "banks": {
+        "standard": {
+          "matched": {
+            "queries": 276,
+            "recall_at_1": 0.03260869565217391,
+            "recall_at_10": 0.21739130434782608,
+            "mrr": 0.09890700346254343
+          },
+          "duration_swap": {
+            "queries": 276,
+            "recall_at_1": 0.014492753623188406,
+            "recall_at_10": 0.19927536231884058,
+            "mrr": 0.08376034209721649
+          },
+          "frequency_free_controls": {
+            "shuffled_meg_swap": {
+              "queries": 276,
+              "recall_at_1": 0.021739130434782608,
+              "recall_at_10": 0.2028985507246377,
+              "mrr": 0.08959838314159568
+            },
+            "absent_meg": {
+              "queries": 276,
+              "recall_at_1": 0.018115942028985508,
+              "recall_at_10": 0.1956521739130435,
+              "mrr": 0.09407232759866867
+            },
+            "training_mean_meg": {
+              "queries": 276,
+              "recall_at_1": 0.021739130434782608,
+              "recall_at_10": 0.21014492753623187,
+              "mrr": 0.08907507994259775
+            }
+          },
+          "chance": {
+            "recall_at_1": 0.02,
+            "recall_at_10": 0.2,
+            "mrr": 0.08998410676658848
+          }
+        },
+        "duration_matched": {
+          "matched": {
+            "queries": 276,
+            "recall_at_1": 0.03260869565217391,
+            "recall_at_10": 0.21739130434782608,
+            "mrr": 0.09880481256130894
+          },
+          "duration_swap": {
+            "queries": 276,
+            "recall_at_1": 0.018115942028985508,
+            "recall_at_10": 0.213768115942029,
+            "mrr": 0.08860655597051799
+          },
+          "frequency_free_controls": {
+            "shuffled_meg_swap": {
+              "queries": 276,
+              "recall_at_1": 0.014492753623188406,
+              "recall_at_10": 0.18840579710144928,
+              "mrr": 0.08682187968232487
+            },
+            "absent_meg": {
+              "queries": 276,
+              "recall_at_1": 0.018115942028985508,
+              "recall_at_10": 0.19927536231884058,
+              "mrr": 0.08776795489338607
+            },
+            "training_mean_meg": {
+              "queries": 276,
+              "recall_at_1": 0.018115942028985508,
+              "recall_at_10": 0.213768115942029,
+              "mrr": 0.09376533842773407
+            }
+          },
+          "chance": {
+            "recall_at_1": 0.02,
+            "recall_at_10": 0.2,
+            "mrr": 0.08998410676658848
+          }
+        }
+      },
+      "report_sha256": "eb6d5f9008092ff65cbc7f8612d4df229f155bdab5ae9317161e084c83089aa0"
+    },
+    {
+      "epoch": 3,
+      "update": 519,
+      "train_loss": 4.158283481629072,
+      "epoch_seconds": 2858.073310183361,
+      "rows": 11014,
+      "banks": {
+        "standard": {
+          "matched": {
+            "queries": 276,
+            "recall_at_1": 0.021739130434782608,
+            "recall_at_10": 0.18840579710144928,
+            "mrr": 0.09020023544480375
+          },
+          "duration_swap": {
+            "queries": 276,
+            "recall_at_1": 0.010869565217391304,
+            "recall_at_10": 0.16666666666666666,
+            "mrr": 0.07420664402416062
+          },
+          "frequency_free_controls": {
+            "shuffled_meg_swap": {
+              "queries": 276,
+              "recall_at_1": 0.010869565217391304,
+              "recall_at_10": 0.15217391304347827,
+              "mrr": 0.07535002331399462
+            },
+            "absent_meg": {
+              "queries": 276,
+              "recall_at_1": 0.018115942028985508,
+              "recall_at_10": 0.2028985507246377,
+              "mrr": 0.08859949081655309
+            },
+            "training_mean_meg": {
+              "queries": 276,
+              "recall_at_1": 0.018115942028985508,
+              "recall_at_10": 0.21014492753623187,
+              "mrr": 0.08994125855590528
+            }
+          },
+          "chance": {
+            "recall_at_1": 0.02,
+            "recall_at_10": 0.2,
+            "mrr": 0.08998410676658848
+          }
+        },
+        "duration_matched": {
+          "matched": {
+            "queries": 276,
+            "recall_at_1": 0.021739130434782608,
+            "recall_at_10": 0.2028985507246377,
+            "mrr": 0.08734440320418867
+          },
+          "duration_swap": {
+            "queries": 276,
+            "recall_at_1": 0.010869565217391304,
+            "recall_at_10": 0.13405797101449277,
+            "mrr": 0.0739937176467353
+          },
+          "frequency_free_controls": {
+            "shuffled_meg_swap": {
+              "queries": 276,
+              "recall_at_1": 0.010869565217391304,
+              "recall_at_10": 0.15942028985507245,
+              "mrr": 0.07575565928772646
+            },
+            "absent_meg": {
+              "queries": 276,
+              "recall_at_1": 0.018115942028985508,
+              "recall_at_10": 0.1956521739130435,
+              "mrr": 0.08857448136565621
+            },
+            "training_mean_meg": {
+              "queries": 276,
+              "recall_at_1": 0.021739130434782608,
+              "recall_at_10": 0.18840579710144928,
+              "mrr": 0.09056801496732254
+            }
+          },
+          "chance": {
+            "recall_at_1": 0.02,
+            "recall_at_10": 0.2,
+            "mrr": 0.08998410676658848
+          }
+        }
+      },
+      "report_sha256": "bfebde733fbddfca5be9f971703cf51ae38a49487f999f2771bb5b997b187157"
+    }
+  ]
+}

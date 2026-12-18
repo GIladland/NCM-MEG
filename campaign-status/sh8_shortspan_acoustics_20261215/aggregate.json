@@ -1,0 +1,143 @@
+{
+  "candidate_held_rows": 1220,
+  "checkpoint": {
+    "checkpoint_sha256": "40afbaebd4d23e67dd327f8106fb7993c13e3638bfaaf4dd798bcf4e336a9807",
+    "epoch": 28,
+    "experiment": "NCM-539",
+    "manifest_sha256": "cdccf26fffbde6247733555aebaae821cebd6e2dfebff6ece09a80c00ba00400",
+    "model_state_sha256": "5f117e6ebfa5fddd5a41106ccf2db1ae3721ddb467daef1ccecf787369b04cb0",
+    "replay_second_start": 512,
+    "seed": 84,
+    "update": 233968
+  },
+  "envelope_change_contrasts": {
+    "ada_8": {
+      "block_bootstrap_95": [
+        0.0057754578014819905,
+        0.05904286090812537
+      ],
+      "delta_r2": 0.03170992882943437
+    },
+    "duration_matched_temporal": {
+      "block_bootstrap_95": [
+        0.17043174346565138,
+        0.24400799582051472
+      ],
+      "delta_r2": 0.20730103020789484
+    },
+    "nuisance": {
+      "block_bootstrap_95": [
+        0.01457278928671442,
+        0.07030160730183013
+      ],
+      "delta_r2": 0.0424692982963657
+    },
+    "t5_12": {
+      "block_bootstrap_95": [
+        -0.012291019621352466,
+        0.026623202879967216
+      ],
+      "delta_r2": 0.006998572852233113
+    }
+  },
+  "held_audio_unmapped_reasons": {
+    "ValueError:Speech interval lies outside the source WAV within tolerance": 1
+  },
+  "held_recording": "0:6:Sherlock8:1",
+  "job_id": "9690218",
+  "metrics": {
+    "ada_8": {
+      "alpha": 100.0,
+      "envelope_change": {
+        "correlation": 0.15987965453514932,
+        "r2": 0.012944040384758493
+      },
+      "slow_envelope": {
+        "correlation": 0.2650014553304905,
+        "r2": 0.05793925103185893
+      }
+    },
+    "duration_matched_temporal": {
+      "envelope_change": {
+        "correlation": 0.02118213901547224,
+        "r2": -0.16264706099370208
+      },
+      "slow_envelope": {
+        "correlation": 0.04173034167358907,
+        "r2": -0.19196189007973485
+      }
+    },
+    "nuisance": {
+      "alpha": 10.0,
+      "envelope_change": {
+        "correlation": 0.07926083237979477,
+        "r2": 0.0021846709178271473
+      },
+      "slow_envelope": {
+        "correlation": 0.11353502702660936,
+        "r2": 0.004336444578423748
+      }
+    },
+    "t5_12": {
+      "alpha": 1000.0,
+      "envelope_change": {
+        "correlation": 0.25285078416590284,
+        "r2": 0.03765539636195958
+      },
+      "slow_envelope": {
+        "correlation": 0.32696559460536634,
+        "r2": 0.08595290991803739
+      }
+    },
+    "temporal_16": {
+      "alpha": 1000.0,
+      "envelope_change": {
+        "correlation": 0.2674580168468734,
+        "r2": 0.044653969214192735
+      },
+      "slow_envelope": {
+        "correlation": 0.3427697617318601,
+        "r2": 0.09559993066912287
+      }
+    }
+  },
+  "optimizer_updates": 0,
+  "physical_playback_alignment_verified": false,
+  "primary_target_contrasts": {
+    "ada_8": {
+      "block_bootstrap_95": [
+        0.015456299500244129,
+        0.06063378540023638
+      ],
+      "delta_r2": 0.03766067963726388
+    },
+    "duration_matched_temporal": {
+      "block_bootstrap_95": [
+        0.24834547162769915,
+        0.32907925660912984
+      ],
+      "delta_r2": 0.2875618207488577
+    },
+    "nuisance": {
+      "block_bootstrap_95": [
+        0.06086706939042773,
+        0.12157133266217512
+      ],
+      "delta_r2": 0.09126348609069912
+    },
+    "t5_12": {
+      "block_bootstrap_95": [
+        -0.0066694431009538795,
+        0.026522808184583257
+      ],
+      "delta_r2": 0.00964702075108543
+    }
+  },
+  "protocol_sha256": "6cb8e07a93334f5574927ce37beec6f83dd8fec2e32c85a0399b8b622e065c44",
+  "rows": 1219,
+  "speech_interval_boundary_informed": true,
+  "status": "COMPLETED_SH8_FROZEN_ACOUSTIC_READOUT",
+  "training_candidates_without_verified_audio": 1,
+  "training_recordings": 104,
+  "training_rows": 2048
+}

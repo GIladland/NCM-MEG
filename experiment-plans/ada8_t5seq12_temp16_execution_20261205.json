@@ -1,0 +1,46 @@
+{
+  "authorization": "User2026-12-05 explicitly approves8ADA+12orderedT5+16temporal now,40epochs,seed82, aiming for end of day. No gate waiver or other run stop.",
+  "checkpoint_retention": "Every completed full epoch1..40 retained immutably with exact model/manifest/epoch/update/generation/loss/fileSHA identity; full optimizer/scheduler/allRNG/cursor resumes separate. No pruning.64GiB prelaunch reserve and32GiB atomic admission reserve for one arm.",
+  "gates": "Actual train-only GPU production proof first. Independently fresh original smoke2/capacity4=5000/capacity32=10000, with unchanged .8/+.5 and .5/+.25 numeric gates, all six controls including frequency prior, on legacy-v1 and relational-v2. All-control generation/all-nine-level loss reload, frozenVQ and gradients required. Full40 starts independently released/fresh only after all pass. No early-capacity waiver; proof/capacity weights never initialize later stages.",
+  "parent_plan": "experiment-plans/ada_t5_sequence36_execution_20261204.json",
+  "primary_endpoint": "core_lexical_relational_v2 generated contentF1 relative to strongest registered capability-matched control; unchanged scientific gates and common selection policy.",
+  "principal_change": "Prefix allocation12ADA/12T5/12temporal ->8ADA/12T5/16temporal. Same36active/512positions, same12T5targets/predictor/adapter,8original temporal input bins, fresh shared encoder/native NCM/p05/noaux/data/seed/optimizer/40epochs. ADA projection and temporal bridge parameter counts change; practical allocation comparison, not parameter-matched isolated causality.",
+  "question": "With the same12slot orderedT5target, does reallocating4output slots from globalADA to temporal improve lexical recovery and collapse?",
+  "resources": {
+    "CPU_per_GPU": 4,
+    "CPU_watcher_hours": 1,
+    "GPU_per_allocation": 1,
+    "QoS": "standard",
+    "allocation_hours": 8,
+    "campaign_GPU_requests": 1,
+    "expiry_days": 14,
+    "handoff_seconds": 15,
+    "host_GiB": 48,
+    "max_CPU_allocations": 672,
+    "max_GPU_allocations": 64,
+    "project_GPU_cap": 4
+  },
+  "status": "USER_AUTHORIZED_PROSPECTIVE_BEFORE_SCIENCE_REGISTRATION",
+  "prefix": {
+    "ADA": 8,
+    "ordered_contextual_T5": 12,
+    "temporal": 16,
+    "total": 36,
+    "temporal_input_bins": 8,
+    "T5_input_bins": 12
+  },
+  "timing": "End-of-day is a target; unchanged fresh smoke2/capacity4=5000/capacity32=10000 precede independently fresh full40=55480. Scheduler delay/gate duration may push completion beyond today. No automatic scientific retry or gate/budget change.",
+  "teacher_cache": "Reuse exact immutable original12x512 T5 target descriptors with full original producer/release/row-order/fileSHA lineage rechecked. No new teacher download, embedding call, MEG export or target generation.",
+  "controls": [
+    "matched",
+    "shuffled",
+    "circular",
+    "duration_matched",
+    "absent",
+    "mean_prediction",
+    "frequency_prior",
+    "secondary_route_shuffled diagnostic"
+  ],
+  "comparisons": "Compare best actual lexical checkpoints over matching completed budget with50912/12/12,491Qwen36,501ADA+ADA32 and471seed83 context. Original scientific primary strongest capability-control content-v2 endpoint unchanged. Include allword, recovery, both recordings, raw/normalized top1/5/10/shared sentence collapse, losses/all9levels. No protected access.",
+  "test_access_authorized": false
+}

@@ -1,0 +1,48 @@
+{
+  "complete": true,
+  "project": "Principled_BrainNCM",
+  "publisher_job": "9702256",
+  "runs": {
+    "coarse": {
+      "epochs_verified": [
+        31,
+        32,
+        33
+      ],
+      "run_id": "pnt-11k-ncm520-e31-coarse-s84-v1",
+      "upload": "numeric_epoch_metrics_only",
+      "url": "https://wandb.ai/giladland-university-of-oxford/Principled_BrainNCM/runs/pnt-11k-ncm520-e31-coarse-s84-v1"
+    },
+    "coarse_lexical": {
+      "epochs_verified": [
+        31,
+        32,
+        33
+      ],
+      "run_id": "pnt-11k-ncm520-e31-coarse-lexical-s84-v1",
+      "upload": "numeric_epoch_metrics_only",
+      "url": "https://wandb.ai/giladland-university-of-oxford/Principled_BrainNCM/runs/pnt-11k-ncm520-e31-coarse-lexical-s84-v1"
+    },
+    "control": {
+      "epochs_verified": [
+        31,
+        32,
+        33
+      ],
+      "run_id": "pnt-11k-ncm520-e31-control-s84-v1",
+      "upload": "numeric_epoch_metrics_only",
+      "url": "https://wandb.ai/giladland-university-of-oxford/Principled_BrainNCM/runs/pnt-11k-ncm520-e31-control-s84-v1"
+    },
+    "lexical": {
+      "epochs_verified": [
+        31,
+        32,
+        33
+      ],
+      "run_id": "pnt-11k-ncm520-e31-lexical-s84-v1",
+      "upload": "numeric_epoch_metrics_only",
+      "url": "https://wandb.ai/giladland-university-of-oxford/Principled_BrainNCM/runs/pnt-11k-ncm520-e31-lexical-s84-v1"
+    }
+  },
+  "training_job": "9701690"
+}

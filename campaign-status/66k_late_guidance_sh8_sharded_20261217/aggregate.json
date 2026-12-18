@@ -1,0 +1,98 @@
+{
+  "checkpoint": {
+    "checkpoint_sha256": "40afbaebd4d23e67dd327f8106fb7993c13e3638bfaaf4dd798bcf4e336a9807",
+    "epoch": 28,
+    "experiment": "NCM-539",
+    "manifest_sha256": "cdccf26fffbde6247733555aebaae821cebd6e2dfebff6ece09a80c00ba00400",
+    "model_state_sha256": "5f117e6ebfa5fddd5a41106ccf2db1ae3721ddb467daef1ccecf787369b04cb0",
+    "replay_second_start": 512,
+    "seed": 84,
+    "update": 233968
+  },
+  "development_guidance_sha256": "f250e442ce9da766ce9d911739cd98c270f2849cb4468bb7ec3fca56e7be4842",
+  "development_replay_per_shard": 16,
+  "group": "0:6:Sherlock8:1",
+  "job_id": "9701723",
+  "late_ramp": {
+    "absent": {
+      "all_word_f1": 0.06344757347594399,
+      "content_f1": 0.002704918032786885,
+      "content_hit_rows": 7,
+      "wer": 1.3888137557959814
+    },
+    "circular": {
+      "all_word_f1": 0.0644015553623131,
+      "content_f1": 0.005526850198981347,
+      "content_hit_rows": 25,
+      "wer": 1.1788060278207109
+    },
+    "duration_matched": {
+      "all_word_f1": 0.0678289015385205,
+      "content_f1": 0.00783624390181767,
+      "content_hit_rows": 37,
+      "wer": 1.0928323029366307
+    },
+    "frequency_prior": {
+      "all_word_f1": 0.02144280114506728,
+      "content_f1": 0.034072357514980445,
+      "content_hit_rows": 132,
+      "wer": 0.9923686244204019
+    },
+    "matched": {
+      "all_word_f1": 0.09150917050183976,
+      "content_f1": 0.017221385172204843,
+      "content_hit_rows": 66,
+      "wer": 1.0703245749613601
+    },
+    "shuffled": {
+      "all_word_f1": 0.06557107299424265,
+      "content_f1": 0.005806047322440766,
+      "content_hit_rows": 26,
+      "wer": 1.1711746522411128
+    }
+  },
+  "native": {
+    "absent": {
+      "all_word_f1": 0.06344757347594399,
+      "content_f1": 0.002704918032786885,
+      "content_hit_rows": 7,
+      "wer": 1.3888137557959814
+    },
+    "circular": {
+      "all_word_f1": 0.06223194144820315,
+      "content_f1": 0.004364428831641947,
+      "content_hit_rows": 20,
+      "wer": 1.1663446676970635
+    },
+    "duration_matched": {
+      "all_word_f1": 0.06982549385867155,
+      "content_f1": 0.006467089376925444,
+      "content_hit_rows": 32,
+      "wer": 1.0795981452859351
+    },
+    "frequency_prior": {
+      "all_word_f1": 0.02144280114506728,
+      "content_f1": 0.034072357514980445,
+      "content_hit_rows": 132,
+      "wer": 0.9923686244204019
+    },
+    "matched": {
+      "all_word_f1": 0.08845883139678926,
+      "content_f1": 0.01376104314628904,
+      "content_hit_rows": 54,
+      "wer": 1.0600850077279753
+    },
+    "shuffled": {
+      "all_word_f1": 0.06555392155366582,
+      "content_f1": 0.0051627106954975814,
+      "content_hit_rows": 22,
+      "wer": 1.160838485316847
+    }
+  },
+  "native_held_replay_rows": 56,
+  "native_outputs_reused": 1220,
+  "new_guided_outputs": 1220,
+  "optimizer_updates": 0,
+  "rows": 1220,
+  "status": "COMPLETED_FIXED_SH8_LATE_GUIDANCE"
+}

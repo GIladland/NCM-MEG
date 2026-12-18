@@ -1,0 +1,86 @@
+{
+  "scope": "Prospective, single-seed matched warm-start screen on training and the fixed 278-row development panel",
+  "parent": "NCM-520 seed 84 epoch 31 u42997",
+  "epochs_per_arm": 2,
+  "updates_per_arm": 2774,
+  "training_rng_seed": 20084,
+  "same_order_and_initial_weights": true,
+  "optimizer": "Fresh AdamW in every arm, original learning rates and cosine schedule at the epoch-31 offset",
+  "original_contextual_coefficient": 1.4728973813445327,
+  "original_lexical_coefficient": 1.0369509144379174,
+  "primary_endpoint": "Final native matched content F1 minus strongest capability-matched control, compared with the unchanged-objective arm",
+  "secondary_endpoints": [
+    "Matched content F1",
+    "Duration-matched content-F1 gain",
+    "All-word F1",
+    "WER",
+    "Per-recording consistency"
+  ],
+  "promotion_policy": "Single-seed pilot cannot establish a T5 win. Inspect epoch two as the registered endpoint and epoch one as a trajectory diagnostic. Replicate a promising arm on other seeds before escalation. Do not use any held result for training or promotion.",
+  "aggregation": "All nine clean-label mean cross-entropies weighted by level width times multiplier, normalized to sum one",
+  "persistent_new_weights": false,
+  "protected_opened": false,
+  "worker_sha256": "67e66d24015addef2a6dc6c964ea0972db23a0c00a80b16763d0e4f6cc3c5cd3",
+  "arms": [
+    {
+      "name": "control",
+      "code_position_multipliers": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "lexical_contrastive_multiplier": 1.0
+    },
+    {
+      "name": "coarse",
+      "code_position_multipliers": [
+        1.5,
+        1.5,
+        1.5,
+        1.0,
+        1.0,
+        1.0,
+        0.75,
+        0.75,
+        0.75
+      ],
+      "lexical_contrastive_multiplier": 1.0
+    },
+    {
+      "name": "lexical",
+      "code_position_multipliers": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "lexical_contrastive_multiplier": 1.25
+    },
+    {
+      "name": "coarse_lexical",
+      "code_position_multipliers": [
+        1.5,
+        1.5,
+        1.5,
+        1.0,
+        1.0,
+        1.0,
+        0.75,
+        0.75,
+        0.75
+      ],
+      "lexical_contrastive_multiplier": 1.25
+    }
+  ]
+}

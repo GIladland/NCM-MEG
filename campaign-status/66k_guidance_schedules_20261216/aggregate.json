@@ -1,0 +1,839 @@
+{
+  "checkpoint": {
+    "checkpoint_sha256": "40afbaebd4d23e67dd327f8106fb7993c13e3638bfaaf4dd798bcf4e336a9807",
+    "epoch": 28,
+    "experiment": "NCM-539",
+    "manifest_sha256": "cdccf26fffbde6247733555aebaae821cebd6e2dfebff6ece09a80c00ba00400",
+    "model_state_sha256": "5f117e6ebfa5fddd5a41106ccf2db1ae3721ddb467daef1ccecf787369b04cb0",
+    "replay_second_start": 512,
+    "seed": 84,
+    "update": 233968
+  },
+  "device": "cuda",
+  "guidance_source_sha256": "f7c6d0346c8ee016e65e6aff35135074b16f8d184c56f4b90c4edd2c480a90e5",
+  "job_id": "9698627",
+  "native_archived_replay_rows": 1026,
+  "optimizer_updates": 0,
+  "panel": "validation1026",
+  "rows": 1026,
+  "schedules": {
+    "early_ramp": {
+      "guidance": [
+        1.0,
+        0.875,
+        0.75,
+        0.625,
+        0.5,
+        0.375,
+        0.25,
+        0.125,
+        0.0
+      ],
+      "levels": [
+        {
+          "duration_matched": {
+            "all_word_f1": 0.09090863536211026,
+            "content_f1": 0.002738327299730809,
+            "content_hit_rows": 9,
+            "wer": 1.1660390277302293
+          },
+          "level": 1,
+          "matched": {
+            "all_word_f1": 0.09864096360899677,
+            "content_f1": 0.0006970287672042058,
+            "content_hit_rows": 3,
+            "wer": 1.1640990528357869
+          },
+          "matched_minus_duration_matched": {
+            "all_word_f1": 0.007732328246886508,
+            "content_f1": -0.002041298532526603,
+            "content_hit_rows": -6,
+            "wer": -0.00193997489444242
+          }
+        },
+        {
+          "duration_matched": {
+            "all_word_f1": 0.06866722729702418,
+            "content_f1": 0.0024443825613416257,
+            "content_hit_rows": 8,
+            "wer": 1.1185667009015177
+          },
+          "level": 2,
+          "matched": {
+            "all_word_f1": 0.07841010148309646,
+            "content_f1": 0.0058837469656183115,
+            "content_hit_rows": 15,
+            "wer": 1.1087527102590438
+          },
+          "matched_minus_duration_matched": {
+            "all_word_f1": 0.009742874186072281,
+            "content_f1": 0.003439364404276686,
+            "content_hit_rows": 7,
+            "wer": -0.009813990642473902
+          }
+        },
+        {
+          "duration_matched": {
+            "all_word_f1": 0.06220709574180614,
+            "content_f1": 0.0033940501776759083,
+            "content_hit_rows": 12,
+            "wer": 1.1125185438776675
+          },
+          "level": 3,
+          "matched": {
+            "all_word_f1": 0.07549954773155886,
+            "content_f1": 0.004698623338974217,
+            "content_hit_rows": 14,
+            "wer": 1.0998516489786603
+          },
+          "matched_minus_duration_matched": {
+            "all_word_f1": 0.013292451989752714,
+            "content_f1": 0.0013045731612983083,
+            "content_hit_rows": 2,
+            "wer": -0.012666894899007186
+          }
+        },
+        {
+          "duration_matched": {
+            "all_word_f1": 0.058133012158063865,
+            "content_f1": 0.0035652402611466936,
+            "content_hit_rows": 12,
+            "wer": 1.1256419034577199
+          },
+          "level": 4,
+          "matched": {
+            "all_word_f1": 0.06849971189254676,
+            "content_f1": 0.0032357757417956936,
+            "content_hit_rows": 14,
+            "wer": 1.1125185438776675
+          },
+          "matched_minus_duration_matched": {
+            "all_word_f1": 0.010366699734482898,
+            "content_f1": -0.00032946451935099994,
+            "content_hit_rows": 2,
+            "wer": -0.013123359580052396
+          }
+        },
+        {
+          "duration_matched": {
+            "all_word_f1": 0.06056375272384327,
+            "content_f1": 0.005595189806650899,
+            "content_hit_rows": 21,
+            "wer": 1.124272509414584
+          },
+          "level": 5,
+          "matched": {
+            "all_word_f1": 0.07020884844734679,
+            "content_f1": 0.004605980693871991,
+            "content_hit_rows": 23,
+            "wer": 1.1135455894100195
+          },
+          "matched_minus_duration_matched": {
+            "all_word_f1": 0.00964509572350352,
+            "content_f1": -0.0009892091127789082,
+            "content_hit_rows": 2,
+            "wer": -0.010726920004564544
+          }
+        },
+        {
+          "duration_matched": {
+            "all_word_f1": 0.06417912980523673,
+            "content_f1": 0.006123327073619472,
+            "content_hit_rows": 24,
+            "wer": 1.113431473239758
+          },
+          "level": 6,
+          "matched": {
+            "all_word_f1": 0.07504495754656275,
+            "content_f1": 0.005153355957449525,
+            "content_hit_rows": 26,
+            "wer": 1.1040739472783294
+          },
+          "matched_minus_duration_matched": {
+            "all_word_f1": 0.010865827741326023,
+            "content_f1": -0.000969971116169947,
+            "content_hit_rows": 2,
+            "wer": -0.009357525961428692
+          }
+        },
+        {
+          "duration_matched": {
+            "all_word_f1": 0.06984597470352728,
+            "content_f1": 0.007079090641256928,
+            "content_hit_rows": 26,
+            "wer": 1.100079881319183
+          },
+          "level": 7,
+          "matched": {
+            "all_word_f1": 0.08322147864834364,
+            "content_f1": 0.008275412588278084,
+            "content_hit_rows": 37,
+            "wer": 1.0914070523793222
+          },
+          "matched_minus_duration_matched": {
+            "all_word_f1": 0.013375503944816361,
+            "content_f1": 0.0011963219470211553,
+            "content_hit_rows": 11,
+            "wer": -0.008672828939860766
+          }
+        },
+        {
+          "duration_matched": {
+            "all_word_f1": 0.0723407399161712,
+            "content_f1": 0.007120118889124738,
+            "content_hit_rows": 26,
+            "wer": 1.1035033664270226
+          },
+          "level": 8,
+          "matched": {
+            "all_word_f1": 0.08624057367159473,
+            "content_f1": 0.009599206910295087,
+            "content_hit_rows": 41,
+            "wer": 1.0925482140819354
+          },
+          "matched_minus_duration_matched": {
+            "all_word_f1": 0.01389983375542353,
+            "content_f1": 0.0024790880211703484,
+            "content_hit_rows": 15,
+            "wer": -0.01095515234508726
+          }
+        },
+        {
+          "duration_matched": {
+            "all_word_f1": 0.07736030470459807,
+            "content_f1": 0.0075493634947826,
+            "content_hit_rows": 28,
+            "wer": 1.1114914983453155
+          },
+          "level": 9,
+          "matched": {
+            "all_word_f1": 0.09427680762186284,
+            "content_f1": 0.012280640342215847,
+            "content_hit_rows": 49,
+            "wer": 1.096314047700559
+          },
+          "matched_minus_duration_matched": {
+            "all_word_f1": 0.016916502917264778,
+            "content_f1": 0.004731276847433246,
+            "content_hit_rows": 21,
+            "wer": -0.015177450644756396
+          }
+        }
+      ]
+    },
+    "flat": {
+      "guidance": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "levels": [
+        {
+          "duration_matched": {
+            "all_word_f1": 0.100162683185275,
+            "content_f1": 0.0020653485565766266,
+            "content_hit_rows": 7,
+            "wer": 1.0556886910875272
+          },
+          "level": 1,
+          "matched": {
+            "all_word_f1": 0.10943189773955914,
+            "content_f1": 0.0008934372969460688,
+            "content_hit_rows": 3,
+            "wer": 1.0529499030012552
+          },
+          "matched_minus_duration_matched": {
+            "all_word_f1": 0.00926921455428413,
+            "content_f1": -0.0011719112596305578,
+            "content_hit_rows": -4,
+            "wer": -0.002738788086271926
+          }
+        },
+        {
+          "duration_matched": {
+            "all_word_f1": 0.06988738310958847,
+            "content_f1": 0.002176738141650422,
+            "content_hit_rows": 8,
+            "wer": 1.0508958119365515
+          },
+          "level": 2,
+          "matched": {
+            "all_word_f1": 0.08631707683595133,
+            "content_f1": 0.004798331406518541,
+            "content_hit_rows": 11,
+            "wer": 1.0410818212940773
+          },
+          "matched_minus_duration_matched": {
+            "all_word_f1": 0.016429693726362854,
+            "content_f1": 0.0026215932648681194,
+            "content_hit_rows": 3,
+            "wer": -0.009813990642474124
+          }
+        },
+        {
+          "duration_matched": {
+            "all_word_f1": 0.06270478428546611,
+            "content_f1": 0.002534837914954874,
+            "content_hit_rows": 10,
+            "wer": 1.0673285404541824
+          },
+          "level": 3,
+          "matched": {
+            "all_word_f1": 0.07926437822245894,
+            "content_f1": 0.0063275689006683155,
+            "content_hit_rows": 16,
+            "wer": 1.0527216706607325
+          },
+          "matched_minus_duration_matched": {
+            "all_word_f1": 0.016559593936992828,
+            "content_f1": 0.0037927309857134417,
+            "content_hit_rows": 6,
+            "wer": -0.014606869793449828
+          }
+        },
+        {
+          "duration_matched": {
+            "all_word_f1": 0.05676431615333273,
+            "content_f1": 0.0025038963635454865,
+            "content_hit_rows": 8,
+            "wer": 1.082277758758416
+          },
+          "level": 4,
+          "matched": {
+            "all_word_f1": 0.06824913381676352,
+            "content_f1": 0.0045631269315479835,
+            "content_hit_rows": 15,
+            "wer": 1.0688120506675796
+          },
+          "matched_minus_duration_matched": {
+            "all_word_f1": 0.01148481766343079,
+            "content_f1": 0.002059230568002497,
+            "content_hit_rows": 7,
+            "wer": -0.01346570809083647
+          }
+        },
+        {
+          "duration_matched": {
+            "all_word_f1": 0.059470689727598336,
+            "content_f1": 0.004207234889752587,
+            "content_hit_rows": 17,
+            "wer": 1.0813648293963254
+          },
+          "level": 5,
+          "matched": {
+            "all_word_f1": 0.07002101081469872,
+            "content_f1": 0.00661919922755836,
+            "content_hit_rows": 29,
+            "wer": 1.0677850051352276
+          },
+          "matched_minus_duration_matched": {
+            "all_word_f1": 0.010550321087100384,
+            "content_f1": 0.002411964337805773,
+            "content_hit_rows": 12,
+            "wer": -0.013579824261097828
+          }
+        },
+        {
+          "duration_matched": {
+            "all_word_f1": 0.06469866738792203,
+            "content_f1": 0.004413144964083715,
+            "content_hit_rows": 18,
+            "wer": 1.0746319753509073
+          },
+          "level": 6,
+          "matched": {
+            "all_word_f1": 0.07492834152782661,
+            "content_f1": 0.007887324106794354,
+            "content_hit_rows": 30,
+            "wer": 1.0613944996005935
+          },
+          "matched_minus_duration_matched": {
+            "all_word_f1": 0.010229674139904582,
+            "content_f1": 0.0034741791427106393,
+            "content_hit_rows": 12,
+            "wer": -0.013237475750313754
+          }
+        },
+        {
+          "duration_matched": {
+            "all_word_f1": 0.07182784959152318,
+            "content_f1": 0.005802856076017048,
+            "content_hit_rows": 22,
+            "wer": 1.069268515348625
+          },
+          "level": 7,
+          "matched": {
+            "all_word_f1": 0.0858674618698262,
+            "content_f1": 0.009957617615856347,
+            "content_hit_rows": 38,
+            "wer": 1.0527216706607325
+          },
+          "matched_minus_duration_matched": {
+            "all_word_f1": 0.014039612278303026,
+            "content_f1": 0.004154761539839299,
+            "content_hit_rows": 16,
+            "wer": -0.01654684468789247
+          }
+        },
+        {
+          "duration_matched": {
+            "all_word_f1": 0.07489248113670702,
+            "content_f1": 0.00602841295362071,
+            "content_hit_rows": 22,
+            "wer": 1.0690402830081023
+          },
+          "level": 8,
+          "matched": {
+            "all_word_f1": 0.08840589034026586,
+            "content_f1": 0.010728989156061738,
+            "content_hit_rows": 40,
+            "wer": 1.0516946251283807
+          },
+          "matched_minus_duration_matched": {
+            "all_word_f1": 0.01351340920355884,
+            "content_f1": 0.004700576202441028,
+            "content_hit_rows": 18,
+            "wer": -0.017345657879721532
+          }
+        },
+        {
+          "duration_matched": {
+            "all_word_f1": 0.080966558320134,
+            "content_f1": 0.005984868467668605,
+            "content_hit_rows": 23,
+            "wer": 1.0761154855643045
+          },
+          "level": 9,
+          "matched": {
+            "all_word_f1": 0.09547364223292035,
+            "content_f1": 0.013251952725636937,
+            "content_hit_rows": 50,
+            "wer": 1.0594545247061509
+          },
+          "matched_minus_duration_matched": {
+            "all_word_f1": 0.01450708391278635,
+            "content_f1": 0.007267084257968332,
+            "content_hit_rows": 27,
+            "wer": -0.016660960858153606
+          }
+        }
+      ]
+    },
+    "late_ramp": {
+      "guidance": [
+        0.0,
+        0.125,
+        0.25,
+        0.375,
+        0.5,
+        0.625,
+        0.75,
+        0.875,
+        1.0
+      ],
+      "levels": [
+        {
+          "duration_matched": {
+            "all_word_f1": 0.1082022350940395,
+            "content_f1": 0.0022819394164423404,
+            "content_hit_rows": 6,
+            "wer": 1.0206550268173
+          },
+          "level": 1,
+          "matched": {
+            "all_word_f1": 0.1144305721970703,
+            "content_f1": 0.0017590271976236887,
+            "content_hit_rows": 5,
+            "wer": 1.0155197991555402
+          },
+          "matched_minus_duration_matched": {
+            "all_word_f1": 0.006228337103030793,
+            "content_f1": -0.0005229122188186517,
+            "content_hit_rows": -1,
+            "wer": -0.005135227661759778
+          }
+        },
+        {
+          "duration_matched": {
+            "all_word_f1": 0.06825745013146904,
+            "content_f1": 0.0017868745938921377,
+            "content_hit_rows": 6,
+            "wer": 1.047928791509757
+          },
+          "level": 2,
+          "matched": {
+            "all_word_f1": 0.08495164151169353,
+            "content_f1": 0.005684877176105246,
+            "content_hit_rows": 15,
+            "wer": 1.0334360378865686
+          },
+          "matched_minus_duration_matched": {
+            "all_word_f1": 0.016694191380224488,
+            "content_f1": 0.0038980025822131087,
+            "content_hit_rows": 9,
+            "wer": -0.01449275362318847
+          }
+        },
+        {
+          "duration_matched": {
+            "all_word_f1": 0.06189388767561226,
+            "content_f1": 0.0031955590435122604,
+            "content_hit_rows": 12,
+            "wer": 1.0613944996005935
+          },
+          "level": 3,
+          "matched": {
+            "all_word_f1": 0.07682354153364856,
+            "content_f1": 0.008909571044073968,
+            "content_hit_rows": 26,
+            "wer": 1.0471299783179278
+          },
+          "matched_minus_duration_matched": {
+            "all_word_f1": 0.014929653858036303,
+            "content_f1": 0.005714012000561708,
+            "content_hit_rows": 14,
+            "wer": -0.014264521282665754
+          }
+        },
+        {
+          "duration_matched": {
+            "all_word_f1": 0.054946349105904964,
+            "content_f1": 0.0040509036123071215,
+            "content_hit_rows": 15,
+            "wer": 1.0795389706721443
+          },
+          "level": 4,
+          "matched": {
+            "all_word_f1": 0.06879867556392864,
+            "content_f1": 0.00805964124677575,
+            "content_hit_rows": 28,
+            "wer": 1.0634485906652973
+          },
+          "matched_minus_duration_matched": {
+            "all_word_f1": 0.01385232645802368,
+            "content_f1": 0.004008737634468629,
+            "content_hit_rows": 13,
+            "wer": -0.016090380006847038
+          }
+        },
+        {
+          "duration_matched": {
+            "all_word_f1": 0.05701826547202955,
+            "content_f1": 0.0038592066369844144,
+            "content_hit_rows": 16,
+            "wer": 1.0750884400319525
+          },
+          "level": 5,
+          "matched": {
+            "all_word_f1": 0.07091082998761175,
+            "content_f1": 0.010402233847909441,
+            "content_hit_rows": 42,
+            "wer": 1.0585415953440602
+          },
+          "matched_minus_duration_matched": {
+            "all_word_f1": 0.013892564515582198,
+            "content_f1": 0.0065430272109250264,
+            "content_hit_rows": 26,
+            "wer": -0.016546844687892248
+          }
+        },
+        {
+          "duration_matched": {
+            "all_word_f1": 0.0637960634250162,
+            "content_f1": 0.005194059498325065,
+            "content_hit_rows": 21,
+            "wer": 1.0725778842862033
+          },
+          "level": 6,
+          "matched": {
+            "all_word_f1": 0.0771577855651914,
+            "content_f1": 0.010599726243001097,
+            "content_hit_rows": 40,
+            "wer": 1.0539769485336072
+          },
+          "matched_minus_duration_matched": {
+            "all_word_f1": 0.013361722140175197,
+            "content_f1": 0.005405666744676032,
+            "content_hit_rows": 19,
+            "wer": -0.018600935752596026
+          }
+        },
+        {
+          "duration_matched": {
+            "all_word_f1": 0.06856457217557908,
+            "content_f1": 0.005655442132050319,
+            "content_hit_rows": 22,
+            "wer": 1.0683555859865344
+          },
+          "level": 7,
+          "matched": {
+            "all_word_f1": 0.08661139238003504,
+            "content_f1": 0.011931821125147575,
+            "content_hit_rows": 46,
+            "wer": 1.050439347255506
+          },
+          "matched_minus_duration_matched": {
+            "all_word_f1": 0.018046820204455957,
+            "content_f1": 0.006276378993097256,
+            "content_hit_rows": 24,
+            "wer": -0.017916238731028322
+          }
+        },
+        {
+          "duration_matched": {
+            "all_word_f1": 0.07345205219131623,
+            "content_f1": 0.005267307670988442,
+            "content_hit_rows": 21,
+            "wer": 1.0671003081136596
+          },
+          "level": 8,
+          "matched": {
+            "all_word_f1": 0.09119318043303276,
+            "content_f1": 0.014044632538784584,
+            "content_hit_rows": 52,
+            "wer": 1.0478146753394957
+          },
+          "matched_minus_duration_matched": {
+            "all_word_f1": 0.01774112824171653,
+            "content_f1": 0.008777324867796144,
+            "content_hit_rows": 31,
+            "wer": -0.019285632774163952
+          }
+        },
+        {
+          "duration_matched": {
+            "all_word_f1": 0.0794466411428889,
+            "content_f1": 0.006562084477461154,
+            "content_hit_rows": 26,
+            "wer": 1.0797672030126668
+          },
+          "level": 9,
+          "matched": {
+            "all_word_f1": 0.09579991510572569,
+            "content_f1": 0.01576611605851372,
+            "content_hit_rows": 60,
+            "wer": 1.0592262923656282
+          },
+          "matched_minus_duration_matched": {
+            "all_word_f1": 0.016353273962836798,
+            "content_f1": 0.009204031581052565,
+            "content_hit_rows": 34,
+            "wer": -0.020540910647038668
+          }
+        }
+      ]
+    },
+    "native": {
+      "guidance": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "levels": [
+        {
+          "duration_matched": {
+            "all_word_f1": 0.1082022350940395,
+            "content_f1": 0.0022819394164423404,
+            "content_hit_rows": 6,
+            "wer": 1.0206550268173
+          },
+          "level": 1,
+          "matched": {
+            "all_word_f1": 0.1144305721970703,
+            "content_f1": 0.0017590271976236887,
+            "content_hit_rows": 5,
+            "wer": 1.0155197991555402
+          },
+          "matched_minus_duration_matched": {
+            "all_word_f1": 0.006228337103030793,
+            "content_f1": -0.0005229122188186517,
+            "content_hit_rows": -1,
+            "wer": -0.005135227661759778
+          }
+        },
+        {
+          "duration_matched": {
+            "all_word_f1": 0.06803572730008828,
+            "content_f1": 0.0018680961663417805,
+            "content_hit_rows": 6,
+            "wer": 1.048271140020541
+          },
+          "level": 2,
+          "matched": {
+            "all_word_f1": 0.08396630904206213,
+            "content_f1": 0.005684877176105246,
+            "content_hit_rows": 15,
+            "wer": 1.0336642702270913
+          },
+          "matched_minus_duration_matched": {
+            "all_word_f1": 0.015930581741973857,
+            "content_f1": 0.003816781009763466,
+            "content_hit_rows": 9,
+            "wer": -0.014606869793449606
+          }
+        },
+        {
+          "duration_matched": {
+            "all_word_f1": 0.06087001882195672,
+            "content_f1": 0.0026338995637241254,
+            "content_hit_rows": 9,
+            "wer": 1.062649777473468
+          },
+          "level": 3,
+          "matched": {
+            "all_word_f1": 0.07689490223874947,
+            "content_f1": 0.007176844165148259,
+            "content_hit_rows": 21,
+            "wer": 1.0484993723610636
+          },
+          "matched_minus_duration_matched": {
+            "all_word_f1": 0.016024883416792743,
+            "content_f1": 0.004542944601424133,
+            "content_hit_rows": 12,
+            "wer": -0.014150405112404396
+          }
+        },
+        {
+          "duration_matched": {
+            "all_word_f1": 0.053390043079412426,
+            "content_f1": 0.003623325991747044,
+            "content_hit_rows": 13,
+            "wer": 1.0720073034348967
+          },
+          "level": 4,
+          "matched": {
+            "all_word_f1": 0.06827248657160725,
+            "content_f1": 0.007032381739984079,
+            "content_hit_rows": 23,
+            "wer": 1.0540910647038686
+          },
+          "matched_minus_duration_matched": {
+            "all_word_f1": 0.014882443492194829,
+            "content_f1": 0.003409055748237035,
+            "content_hit_rows": 10,
+            "wer": -0.0179162387310281
+          }
+        },
+        {
+          "duration_matched": {
+            "all_word_f1": 0.055826421855240706,
+            "content_f1": 0.004986788173922676,
+            "content_hit_rows": 19,
+            "wer": 1.072121419605158
+          },
+          "level": 5,
+          "matched": {
+            "all_word_f1": 0.06931167860193313,
+            "content_f1": 0.009688290800805058,
+            "content_hit_rows": 37,
+            "wer": 1.0581992468332764
+          },
+          "matched_minus_duration_matched": {
+            "all_word_f1": 0.013485256746692424,
+            "content_f1": 0.004701502626882382,
+            "content_hit_rows": 18,
+            "wer": -0.01392217277188168
+          }
+        },
+        {
+          "duration_matched": {
+            "all_word_f1": 0.0613923692629234,
+            "content_f1": 0.005404681127075347,
+            "content_hit_rows": 22,
+            "wer": 1.0730343489672487
+          },
+          "level": 6,
+          "matched": {
+            "all_word_f1": 0.07385052064331231,
+            "content_f1": 0.009216315045031575,
+            "content_hit_rows": 32,
+            "wer": 1.0579710144927537
+          },
+          "matched_minus_duration_matched": {
+            "all_word_f1": 0.012458151380388909,
+            "content_f1": 0.0038116339179562276,
+            "content_hit_rows": 10,
+            "wer": -0.015063334474495038
+          }
+        },
+        {
+          "duration_matched": {
+            "all_word_f1": 0.06741948600357335,
+            "content_f1": 0.00540195942242726,
+            "content_hit_rows": 21,
+            "wer": 1.0635627068355586
+          },
+          "level": 7,
+          "matched": {
+            "all_word_f1": 0.08446110919709811,
+            "content_f1": 0.011229464136240881,
+            "content_hit_rows": 39,
+            "wer": 1.0473582106584503
+          },
+          "matched_minus_duration_matched": {
+            "all_word_f1": 0.017041623193524758,
+            "content_f1": 0.005827504713813621,
+            "content_hit_rows": 18,
+            "wer": -0.016204496177108396
+          }
+        },
+        {
+          "duration_matched": {
+            "all_word_f1": 0.07121939873767456,
+            "content_f1": 0.006223780264887935,
+            "content_hit_rows": 24,
+            "wer": 1.0618509642816387
+          },
+          "level": 8,
+          "matched": {
+            "all_word_f1": 0.08776319378885361,
+            "content_f1": 0.013070360438781485,
+            "content_hit_rows": 46,
+            "wer": 1.0442770740613945
+          },
+          "matched_minus_duration_matched": {
+            "all_word_f1": 0.016543795051179047,
+            "content_f1": 0.006846580173893549,
+            "content_hit_rows": 22,
+            "wer": -0.017573890220244248
+          }
+        },
+        {
+          "duration_matched": {
+            "all_word_f1": 0.0762582774978663,
+            "content_f1": 0.007977447580130758,
+            "content_hit_rows": 31,
+            "wer": 1.0714367225835901
+          },
+          "level": 9,
+          "matched": {
+            "all_word_f1": 0.0935010506492501,
+            "content_f1": 0.014937158358210984,
+            "content_hit_rows": 55,
+            "wer": 1.0528357868309939
+          },
+          "matched_minus_duration_matched": {
+            "all_word_f1": 0.017242773151383797,
+            "content_f1": 0.006959710778080226,
+            "content_hit_rows": 24,
+            "wer": -0.018600935752596248
+          }
+        }
+      ]
+    }
+  },
+  "script_sha256": "c2a34940e76ee6206a345eb7512b57dab25b4d9e31640bea58e4e672bf1b42c5",
+  "status": "COMPLETED_FIXED_DEVELOPMENT_GUIDANCE_SWEEP"
+}

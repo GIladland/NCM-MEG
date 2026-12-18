@@ -1,0 +1,19 @@
+{
+  "scope": "Apply the already frozen scaling validation segmentation to the two legacy retrospective holdout recordings.",
+  "rule": "Use the identical word-event partitioner, 5\u201314 words, at most six spoken seconds, fixed onset/end rounding, 125-sample response tail, parent boilerplate removal plus the scaling clean-panel closing-span mask. Keep removed boilerplate in a separate private supplement. No selection by predictions, scores, or target count.",
+  "reporting": "Prepare a separate comparison panel on the same two historically observed recordings. Use the original 66k training-only normalizer and new within-recording control maps. Record text overlap and legacy crop overlap without altering eligibility.",
+  "execution": "ARC custodian segmentation and binding only. Transfer scalar counts and hashes. No new fitting or decoding.",
+  "configuration": {
+    "path": "artifacts/sherlock_shortspans_v1/release/configuration.json",
+    "sha256": "d7b3917d42154f804c1985ff05e55becbe45801233b21ea26345b8ab22d1f1da"
+  },
+  "segmenter_sha256": "8ee556c1a7481006eeb2f82c4fa695d1d56dc3518b854999f740f27defb3d7fe",
+  "held_events": {
+    "path": "campaign-status/scaling_shortspan_holdout_20261215/recovery_inputs/held_events.json.gz",
+    "sha256": "5589875b8864b9dc87a5a0e6e05edd4f61174b36a41eac7b9157bc362dddae0c"
+  },
+  "66k_manifest_sha256": "cdccf26fffbde6247733555aebaae821cebd6e2dfebff6ece09a80c00ba00400",
+  "worker_sha256": "1406b35b0e2b4200d001dff06a726ae9dcc59ac9d18709ef33c8ebf6bb680b7a",
+  "original_protocol_sha256": "9d76aabed9b9cdaaf0ad3d3cbb848205b5c9c5263105c976f654421d77b777c2",
+  "source_recovery": "Missing custodian bundle rebuilt from both originally checksum-verified original TSVs and the archived 345-row crop and reference pairs. The segmentation worker and all its parameters are byte-identical."
+}

@@ -1,0 +1,195 @@
+{
+  "status": "PUBLIC_TRAINING_WORD_EVENTS_PILOT",
+  "sherlock_config_sha256": "4993a6dd109ecf13d5483381c1a14803c68537a1ed951dfed6e7c64410349dad",
+  "builder_sha256": "8ee556c1a7481006eeb2f82c4fa695d1d56dc3518b854999f740f27defb3d7fe",
+  "settings": {
+    "min_words": 5,
+    "max_words": 14,
+    "max_window_seconds": 6.0,
+    "sample_frequency": 250,
+    "response_tail_seconds": 0.0
+  },
+  "physical_recording_samples_verified": false,
+  "held_episode_event_tables_opened": false,
+  "alternate_comparison": "Same word-count/span-duration limits, with boundaries preferred at original sentence breaks and hard stops at gaps over one second or invalid word events.",
+  "episodes": [
+    {
+      "episode": 1,
+      "event_url": "https://huggingface.co/datasets/pnpl/LibriBrain2/resolve/main/TheMoth/derivatives/events/sub-0_ses-1_task-TheMoth_run-1_events.tsv",
+      "event_sha256": "8aed346e65b24e2b206386bcf01aac7503de4331b0b23c4a14422842099514e1",
+      "original_parent_sentences": 252,
+      "eligible_whole_parent_spans": 128,
+      "source_word_events": 2145,
+      "retained_word_events": 1879,
+      "source_lexical_words": 2145,
+      "retained_lexical_words": 1879,
+      "spans": 223,
+      "word_count": {
+        "n": 223,
+        "min": 5,
+        "p10": 5.0,
+        "median": 8.0,
+        "p90": 12.0,
+        "max": 14,
+        "mean": 8.426008968609866
+      },
+      "duration_seconds": {
+        "n": 223,
+        "min": 0.668,
+        "p10": 1.0688,
+        "median": 1.948,
+        "p90": 3.0376000000000003,
+        "max": 4.988,
+        "mean": 2.0142062780269057
+      },
+      "spans_with_internal_gap_gt_1s": 0,
+      "overlapping_candidates_rejected": 2,
+      "word_rejections": {
+        "ineligible_fragment_or_partition_gap": 240
+      },
+      "pause_bounded": {
+        "spans": 261,
+        "retained_lexical_words": 2113,
+        "word_count": {
+          "n": 261,
+          "min": 5,
+          "p10": 5.0,
+          "median": 8.0,
+          "p90": 12.0,
+          "max": 14,
+          "mean": 8.095785440613026
+        },
+        "duration_seconds": {
+          "n": 261,
+          "min": 0.668,
+          "p10": 1.08,
+          "median": 2.1,
+          "p90": 3.08,
+          "max": 5.356,
+          "mean": 2.0966590038314177
+        },
+        "spans_crossing_original_sentence_boundary": 64,
+        "overlapping_candidates_rejected": 2
+      }
+    },
+    {
+      "episode": 14,
+      "event_url": "https://huggingface.co/datasets/pnpl/LibriBrain2/resolve/main/TheMoth/derivatives/events/sub-0_ses-14_task-TheMoth_run-1_events.tsv",
+      "event_sha256": "d933e88c747019021ea77228484fcd566382d9141a649d35b22227a5d2c29e25",
+      "original_parent_sentences": 463,
+      "eligible_whole_parent_spans": 143,
+      "source_word_events": 1933,
+      "retained_word_events": 1263,
+      "source_lexical_words": 1933,
+      "retained_lexical_words": 1263,
+      "spans": 175,
+      "word_count": {
+        "n": 175,
+        "min": 5,
+        "p10": 5.0,
+        "median": 7.0,
+        "p90": 11.0,
+        "max": 14,
+        "mean": 7.217142857142857
+      },
+      "duration_seconds": {
+        "n": 175,
+        "min": 0.6,
+        "p10": 0.98,
+        "median": 1.6,
+        "p90": 2.772,
+        "max": 4.104,
+        "mean": 1.7630857142857144
+      },
+      "spans_with_internal_gap_gt_1s": 0,
+      "overlapping_candidates_rejected": 0,
+      "word_rejections": {
+        "ineligible_fragment_or_partition_gap": 669,
+        "invalid_timing_or_word_index": 1
+      },
+      "pause_bounded": {
+        "spans": 244,
+        "retained_lexical_words": 1857,
+        "word_count": {
+          "n": 244,
+          "min": 5,
+          "p10": 5.0,
+          "median": 7.0,
+          "p90": 11.0,
+          "max": 14,
+          "mean": 7.610655737704918
+        },
+        "duration_seconds": {
+          "n": 244,
+          "min": 0.628,
+          "p10": 1.2212,
+          "median": 2.2779999999999996,
+          "p90": 3.6304000000000007,
+          "max": 5.692,
+          "mean": 2.4168852459016392
+        },
+        "spans_crossing_original_sentence_boundary": 138,
+        "overlapping_candidates_rejected": 0
+      }
+    },
+    {
+      "episode": 28,
+      "event_url": "https://huggingface.co/datasets/pnpl/LibriBrain2/resolve/main/TheMoth/derivatives/events/sub-0_ses-28_task-TheMoth_run-1_events.tsv",
+      "event_sha256": "297cd2fd774096daa0c882fd37b2fe922e79c831ecb6127b845cbc3fa978f9b5",
+      "original_parent_sentences": 261,
+      "eligible_whole_parent_spans": 137,
+      "source_word_events": 2044,
+      "retained_word_events": 1801,
+      "source_lexical_words": 2044,
+      "retained_lexical_words": 1801,
+      "spans": 213,
+      "word_count": {
+        "n": 213,
+        "min": 5,
+        "p10": 5.0,
+        "median": 8.0,
+        "p90": 12.0,
+        "max": 14,
+        "mean": 8.455399061032864
+      },
+      "duration_seconds": {
+        "n": 213,
+        "min": 0.8,
+        "p10": 1.3216,
+        "median": 2.352,
+        "p90": 3.5072,
+        "max": 5.304,
+        "mean": 2.4266103286384975
+      },
+      "spans_with_internal_gap_gt_1s": 0,
+      "overlapping_candidates_rejected": 3,
+      "word_rejections": {
+        "ineligible_fragment_or_partition_gap": 220
+      },
+      "pause_bounded": {
+        "spans": 251,
+        "retained_lexical_words": 2008,
+        "word_count": {
+          "n": 251,
+          "min": 5,
+          "p10": 5.0,
+          "median": 7.0,
+          "p90": 11.0,
+          "max": 14,
+          "mean": 8
+        },
+        "duration_seconds": {
+          "n": 251,
+          "min": 0.9,
+          "p10": 1.308,
+          "median": 2.36,
+          "p90": 3.536,
+          "max": 5.44,
+          "mean": 2.46200796812749
+        },
+        "spans_crossing_original_sentence_boundary": 65,
+        "overlapping_candidates_rejected": 3
+      }
+    }
+  ]
+}

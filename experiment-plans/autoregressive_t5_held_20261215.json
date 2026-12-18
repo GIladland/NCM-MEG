@@ -1,0 +1,17 @@
+{
+  "scope": "Add the existing native autoregressive T5-small decoder baseline to the same retrospective 345-row evaluation. Report Sherlock1 session 12 (39 rows) and complete pooled and per-recording metrics. All original rows, reference assignment, normalization and seven controls retained.",
+  "checkpoint": {
+    "experiment": "NCM-479",
+    "epoch": 34,
+    "seed": 82,
+    "update": 47158,
+    "replay_second_start": 128,
+    "manifest_sha256": "80a377bc37a93f0ffb764be653cba237653d68fae9514a621ed804c73a16fcd1",
+    "model_state_sha256": "08fb73ec58dffb94711f30c06237f5f62cf54b8a1908a84c67e64b9ebfddd562",
+    "checkpoint_sha256": "bc7c052ffe5eed5db82c375aeeee9f131a7a07de9fddb0e74801b9146f77f22e"
+  },
+  "selection": "Already-designated autoregressive architecture comparator in the development record. No new checkpoint choice or fitness evaluation.",
+  "original_lock_sha256": "863031b4d409e9437c5fc60987e854c7f91473b96ae36948262b8a32dda88a25",
+  "original_worker_sha256": "282af31a6c05513c7a58b5fe13667b71dd1ad2277100f5f03f301d222b66c471",
+  "worker_sha256": "947ebbe6b4d31d5e3d80aab2b4cb0c37d41228db976f5404816c09d86c2b77ac"
+}

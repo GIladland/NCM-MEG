@@ -1,0 +1,54 @@
+{
+  "authorization": "User 2026-12-15 approved a one-time descriptive held-recording evaluation after disclosure that the registered development stability gate did not pass.",
+  "classification": "Retrospective recording-held-out transfer. The 345-row native recording panel is project-exposed historically. The formal development decision stays NO_STABLE_DEVELOPMENT_CANDIDATE.",
+  "held_rows": "Exact NCM-261 ordered confirmation_opaque_inventory matching its original raw source row identities, 39 Sherlock1 and 306 Sherlock8. Preserve every row and original aligned crop including +0.5 s tail.",
+  "native_asset_ready_sha256": "128222859e1f42d0282b8327db75b2569c66b405c6caeb0f36ea467bfe5326ee",
+  "checkpoints": [
+    {
+      "experiment": "NCM-520",
+      "epoch": 31,
+      "seed": 84,
+      "update": 42997,
+      "replay_second_start": 128,
+      "manifest_sha256": "d18c90501c1115cf53a5dc9579ddb90690baa144587d81cef5d0e26a519ab8da",
+      "model_state_sha256": "ed9f923e4a219e7c1a0978b7c890c85761033d8da2a0da1bad00ff5898802221",
+      "checkpoint_sha256": "a3b7361ee27ff4c508265f86688f79f0053a40f51ccfd828fd8ba6e2bc876dfa"
+    },
+    {
+      "experiment": "NCM-523",
+      "epoch": 32,
+      "seed": 85,
+      "update": 44384,
+      "replay_second_start": 128,
+      "manifest_sha256": "e9f8e70d3d71575c4d7284ac780e70edf81e8ca637744ba29f55e8f005741704",
+      "model_state_sha256": "c7a719216a6e9dbd32b7820adc501900c0543d5c70623a0171ac7dd83c6a9576",
+      "checkpoint_sha256": "baa51cd094b178894524b4f4bf82a369de347f53198f150fad4557790deea1a7"
+    },
+    {
+      "experiment": "NCM-526",
+      "epoch": 28,
+      "seed": 86,
+      "update": 38836,
+      "replay_second_start": 128,
+      "manifest_sha256": "717c3a91d3608e5f9aea3f9466780bded9c5a02c68f5668ad032e0cd72baf9a0",
+      "model_state_sha256": "74115817be8ccd8a1b4f7a8d720d9b38d742980964f628e4af448ee4b30dfc4c",
+      "checkpoint_sha256": "bfeb454156afbaf4f2b0f54a7e32e69c5ec38df2f899455a504ee385a505c6f2"
+    },
+    {
+      "experiment": "NCM-539",
+      "epoch": 28,
+      "seed": 84,
+      "update": 233968,
+      "replay_second_start": 512,
+      "manifest_sha256": "cdccf26fffbde6247733555aebaae821cebd6e2dfebff6ece09a80c00ba00400",
+      "model_state_sha256": "5f117e6ebfa5fddd5a41106ccf2db1ae3721ddb467daef1ccecf787369b04cb0",
+      "checkpoint_sha256": "40afbaebd4d23e67dd327f8106fb7993c13e3638bfaaf4dd798bcf4e336a9807"
+    }
+  ],
+  "checkpoint_selection": "The three individually selected varsity development peaks already used in the paper diagnostics, plus preexisting NCM-539 epoch 28, the best saved 1026-row matched content-F1 checkpoint established in the immediately preceding score review. The 66k training trajectory is still underway and this is a fixed interim checkpoint.",
+  "inference": "Native decoding, existing training-only normalization and output priors, original crop and batch size 8. Validate exact archived native text for two fixed development batches before decoding held MEG per model. No training, calibration, held-signal statistics or target embeddings.",
+  "controls": "Same within-recording circular, seed82 shuffle and duration-near maps for all four checkpoints. Reuse each checkpoint’s fixed archived absent, training mean and frequency strings.",
+  "outcomes": "Pooled and per-recording matched and all-control content-v2 F1, all-word macro F1 and WER. Equal-weight metric mean across three native seeds. Report directed held-text overlap against each model’s actual training text for exact, shared 8-gram and strong 5-gram matches in that precedence order. All rows remain in the denominator.",
+  "analysis": "Single descriptive read with all controls and seeds. Restrict raw signals, reference text and outputs to ARC. No published benchmarks or external submission in this execution. Future model and checkpoint choices must use development only. An untouched claim requires separate data.",
+  "worker_sha256": "282af31a6c05513c7a58b5fe13667b71dd1ad2277100f5f03f301d222b66c471"
+}

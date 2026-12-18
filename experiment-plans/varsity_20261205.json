@@ -1,0 +1,70 @@
+{
+  "status": "USER_AUTHORIZED_THREE_RECIPE_THREE_FRESH_SEED_REPLICATION",
+  "date": "2026-12-05",
+  "timezone": "Europe/London",
+  "authorization": "User: commit new contender results, close trial recipe search, create new W&B project and run winning recipes with3seeds each before deciding recipe and later scaling. Latest authorization supersedes earlier new-seed deferral. Established preference stops long capacity trials; brief actual implementation/reload proofs precede independent fresh full training. No stopped worker restart, protected evaluation or larger-data fitting.",
+  "recipes": {
+    "ada12_temp12": "NCM471/408/467 original ordered12+12 p05 CE1+ADAcontrastive2 noaux",
+    "ada12_qwen12_temp12": "NCM491 shared12+12+12 calibrated joint semantic budget p05 noaux",
+    "ada8_t5seq12_temp16": "NCM513 shared8+12+16 ordered contextual T5 sequence joint semantic budget p05 noaux"
+  },
+  "seeds": [
+    84,
+    85,
+    86
+  ],
+  "seed_reason": "Fresh paired seeds; exploratory82/83 histories remain descriptive and do not count as unbiased replicas.",
+  "wandb_project": "BrainNCM_Varsity_20261205",
+  "data": "Original audited11092train/278exposeddevelopment,104/2recordings, all protected exclusions unchanged.",
+  "budget": {
+    "epochs": 40,
+    "updates": 55480,
+    "batch_rows": 8,
+    "cosine_horizon": 60000,
+    "floor_ratio": 0.1,
+    "optimizer": "Frozen original per-recipe AdamW groups/LRs/weight_decay"
+  },
+  "entry": "Fresh actual training32four-update production2+2resume proof per recipe/seed; calibration unfitted/perseed/trainingonly; no long fitted capacity stages, no fabricated PASSED marker, no fitted initialization.",
+  "selection": {
+    "metric_version": "core_lexical_relational_v2",
+    "even_endpoints": [
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40
+    ],
+    "window": "[t-4,t-2,t], same endpoint across all3seeds for a recipe; rank recipe by maximum across eligible common windows of seed-mean (window matched F1 minus maximum window mean over circular/shuffled/duration_matched/absent/mean_prediction). Frequency prior preserved separately.",
+    "ties": "Higher minimum seed margin, then lower normalized mean top1, then earlier endpoint, then recipe key.",
+    "joint_screen": "All3seeds: positive recording-specific window content and allword shuffle uplift; raw+normalized top1<=.15/top10<=.40/empty0 at each window point and endpoint; each positive seed-window lexical measure at least90% of that seed best positive window matchedcontent/shuffleuplift/matchedallword/allworduplift; pooled positive endpoint content/allword uplift. No eligible recipe => NO_STABLE_DEVELOPMENT_CANDIDATE.",
+    "report": "All3seeds mean/spread and full trajectories, failures retained. Separate best-epoch descriptive views and fixed36/38/40 endpoint window. No best-seed architecture winner.",
+    "test": "Closed; separate final lock/authorization required."
+  },
+  "retention": "Every epoch exact immutable generation weights plus full optimizer/scheduler/allRNG/order/cursor own resumes; no pruning.",
+  "reporting": "All7generation conditions, legacy/v2/allword, contenttokens/types/hitrows, raw+normalized repetition, all9losses/raw+weighted objective/recordings. Fuzzy spans qualitative posthoc only, zero hits and counterexamples retained.",
+  "resources": {
+    "hard_project_GPU_requests_including_pending_held": 4,
+    "qos": "standard",
+    "gpus_per_cell": 1,
+    "cpu_per_gpu": 4,
+    "mem_gib": 48,
+    "allocation_hours": 8,
+    "expiry_days": 14,
+    "max_GPU_allocations": 128,
+    "max_CPU_allocations": 672,
+    "storage_floor_GiB": 32,
+    "admission": "Reserve complete per-cell histories before request; excess cells WAITING_STORAGE; no existing writer interrupted.",
+    "failure": "No automatic failed-science/execution retry; stop affected cell with original receipt."
+  },
+  "later": "Freeze winning recipe after seed comparison; then preregister data/segmentation/schedule/compute scaling. Existing autoregressiveT5reference retained; matched3seed T5benchmark deferred until recipe interface frozen. No newT5decoder/scaling/Armeni fitting from this registration.",
+  "protected_opened": false
+}

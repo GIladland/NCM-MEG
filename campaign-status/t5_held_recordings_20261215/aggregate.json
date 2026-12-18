@@ -1,0 +1,424 @@
+{
+  "groups": {
+    "0:12:Sherlock1:2": 39,
+    "0:6:Sherlock8:1": 306
+  },
+  "lock_sha256": "863031b4d409e9437c5fc60987e854c7f91473b96ae36948262b8a32dda88a25",
+  "native_three_seed_mean": {
+    "all_word_f1": {
+      "absent": 0.0810974447789688,
+      "circular": 0.061804863732601016,
+      "duration_matched": 0.060452139260518706,
+      "frequency_prior": 0.029637923983057902,
+      "matched": 0.07082266409748131,
+      "mean_prediction": 0.08231597020939385,
+      "shuffled": 0.0603887522082148
+    },
+    "content_f1": {
+      "absent": 0.004764274909202446,
+      "circular": 0.0045571023022003415,
+      "duration_matched": 0.007030983446158211,
+      "frequency_prior": 0.042549495592973836,
+      "matched": 0.010939524580885015,
+      "mean_prediction": 0.00210407760279883,
+      "shuffled": 0.006275635261142508
+    },
+    "wer": {
+      "absent": 1.319040166927491,
+      "circular": 1.1334376630151277,
+      "duration_matched": 1.0402712571726656,
+      "frequency_prior": 0.9884194053208137,
+      "matched": 1.0309859154929577,
+      "mean_prediction": 1.3232133541992697,
+      "shuffled": 1.1333333333333333
+    }
+  },
+  "optimizer_updates": 0,
+  "report": {
+    "NCM-520": {
+      "development_replays": 16,
+      "held_rows_with_training_text_overlap_by_first_reason": {},
+      "per_recording": {
+        "0:12:Sherlock1:2": {
+          "all_word_f1": {
+            "absent": 0.058527434135871435,
+            "circular": 0.05207837480162498,
+            "duration_matched": 0.07893712537644246,
+            "frequency_prior": 0.017137394768973715,
+            "matched": 0.06255508423371361,
+            "mean_prediction": 0.07192406349741307,
+            "shuffled": 0.07749166230018563
+          },
+          "content_f1": {
+            "absent": 0.007326007326007327,
+            "circular": 0.0,
+            "duration_matched": 0.0030165912518853697,
+            "frequency_prior": 0.02641304564381488,
+            "matched": 0.01282051282051282,
+            "mean_prediction": 0.0,
+            "shuffled": 0.018902038132807365
+          },
+          "rows": 39,
+          "wer": {
+            "absent": 1.174013921113689,
+            "circular": 1.1461716937354989,
+            "duration_matched": 1.011600928074246,
+            "frequency_prior": 0.9930394431554525,
+            "matched": 1.011600928074246,
+            "mean_prediction": 1.174013921113689,
+            "shuffled": 1.074245939675174
+          }
+        },
+        "0:6:Sherlock8:1": {
+          "all_word_f1": {
+            "absent": 0.07315402927647821,
+            "circular": 0.058841114717086904,
+            "duration_matched": 0.05907095426737618,
+            "frequency_prior": 0.031231128686813738,
+            "matched": 0.06904216084976555,
+            "mean_prediction": 0.07397346394178647,
+            "shuffled": 0.0566313858774482
+          },
+          "content_f1": {
+            "absent": 0.002240896358543417,
+            "circular": 0.004881211743956843,
+            "duration_matched": 0.008097784568372802,
+            "frequency_prior": 0.044606101959043125,
+            "matched": 0.010969858028681556,
+            "mean_prediction": 0.003485838779956427,
+            "shuffled": 0.008330739703288724
+          },
+          "rows": 306,
+          "wer": {
+            "absent": 1.3429811866859624,
+            "circular": 1.1374819102749638,
+            "duration_matched": 1.0405209840810419,
+            "frequency_prior": 0.9876989869753979,
+            "matched": 1.036903039073806,
+            "mean_prediction": 1.3509406657018814,
+            "shuffled": 1.142547033285094
+          }
+        }
+      },
+      "pooled": {
+        "all_word_f1": {
+          "absent": 0.07150058808667048,
+          "circular": 0.05807663107446943,
+          "duration_matched": 0.06131669534927062,
+          "frequency_prior": 0.029637923983057902,
+          "matched": 0.0683088391453423,
+          "mean_prediction": 0.0737417925872051,
+          "shuffled": 0.05898950408175766
+        },
+        "content_f1": {
+          "absent": 0.0028157349896480335,
+          "circular": 0.004329422590292157,
+          "duration_matched": 0.00752338880216118,
+          "frequency_prior": 0.042549495592973836,
+          "matched": 0.011179062483410307,
+          "mean_prediction": 0.0030917874396135265,
+          "shuffled": 0.00952575604749518
+        },
+        "rows": 345,
+        "wer": {
+          "absent": 1.3201877934272301,
+          "circular": 1.1386541471048512,
+          "duration_matched": 1.036619718309859,
+          "frequency_prior": 0.9884194053208137,
+          "matched": 1.033489827856025,
+          "mean_prediction": 1.3270735524256652,
+          "shuffled": 1.1333333333333333
+        }
+      }
+    },
+    "NCM-523": {
+      "development_replays": 16,
+      "held_rows_with_training_text_overlap_by_first_reason": {},
+      "per_recording": {
+        "0:12:Sherlock1:2": {
+          "all_word_f1": {
+            "absent": 0.10180094921071843,
+            "circular": 0.06054576729744719,
+            "duration_matched": 0.056524319245089924,
+            "frequency_prior": 0.017137394768973715,
+            "matched": 0.06948945465672633,
+            "mean_prediction": 0.07386409877078168,
+            "shuffled": 0.04449251062523373
+          },
+          "content_f1": {
+            "absent": 0.018518518518518517,
+            "circular": 0.010256410256410256,
+            "duration_matched": 0.006033182503770739,
+            "frequency_prior": 0.02641304564381488,
+            "matched": 0.017760180995475116,
+            "mean_prediction": 0.007326007326007327,
+            "shuffled": 0.004662004662004661
+          },
+          "rows": 39,
+          "wer": {
+            "absent": 1.1554524361948957,
+            "circular": 1.148491879350348,
+            "duration_matched": 1.025522041763341,
+            "frequency_prior": 0.9930394431554525,
+            "matched": 1.025522041763341,
+            "mean_prediction": 1.1670533642691416,
+            "shuffled": 1.1090487238979119
+          }
+        },
+        "0:6:Sherlock8:1": {
+          "all_word_f1": {
+            "absent": 0.09752863545974262,
+            "circular": 0.056249393824993055,
+            "duration_matched": 0.05342426653723868,
+            "frequency_prior": 0.031231128686813738,
+            "matched": 0.06602106999577087,
+            "mean_prediction": 0.08709181493056498,
+            "shuffled": 0.059727644728217184
+          },
+          "content_f1": {
+            "absent": 0.00676701657093814,
+            "circular": 0.004496667948225041,
+            "duration_matched": 0.006034808456953786,
+            "frequency_prior": 0.044606101959043125,
+            "matched": 0.008415930474754004,
+            "mean_prediction": 0.0013071895424836603,
+            "shuffled": 0.003425786268923524
+          },
+          "rows": 306,
+          "wer": {
+            "absent": 1.3422575976845152,
+            "circular": 1.1316931982633864,
+            "duration_matched": 1.050289435600579,
+            "frequency_prior": 0.9876989869753979,
+            "matched": 1.03328509406657,
+            "mean_prediction": 1.3451519536903038,
+            "shuffled": 1.135672937771346
+          }
+        }
+      },
+      "pooled": {
+        "all_word_f1": {
+          "absent": 0.09801159266637469,
+          "circular": 0.056735070826227,
+          "duration_matched": 0.0537747072781262,
+          "frequency_prior": 0.029637923983057902,
+          "matched": 0.0664131482617919,
+          "mean_prediction": 0.08559650788641554,
+          "shuffled": 0.05800541217744514
+        },
+        "content_f1": {
+          "absent": 0.00809544722588201,
+          "circular": 0.005147769252628587,
+          "duration_matched": 0.006034624653550484,
+          "frequency_prior": 0.042549495592973836,
+          "matched": 0.00947223705535726,
+          "mean_prediction": 0.001987577639751553,
+          "shuffled": 0.0035655326959674787
+        },
+        "rows": 345,
+        "wer": {
+          "absent": 1.317057902973396,
+          "circular": 1.1339593114241002,
+          "duration_matched": 1.0469483568075117,
+          "frequency_prior": 0.9884194053208137,
+          "matched": 1.0322378716744913,
+          "mean_prediction": 1.3211267605633803,
+          "shuffled": 1.1320813771517997
+        }
+      }
+    },
+    "NCM-526": {
+      "development_replays": 16,
+      "held_rows_with_training_text_overlap_by_first_reason": {},
+      "per_recording": {
+        "0:12:Sherlock1:2": {
+          "all_word_f1": {
+            "absent": 0.06355749179750804,
+            "circular": 0.07404623547611532,
+            "duration_matched": 0.059309980030246075,
+            "frequency_prior": 0.017137394768973715,
+            "matched": 0.06705588086027627,
+            "mean_prediction": 0.06939445848990228,
+            "shuffled": 0.047437631078043475
+          },
+          "content_f1": {
+            "absent": 0.008547008547008546,
+            "circular": 0.00641025641025641,
+            "duration_matched": 0.002849002849002849,
+            "frequency_prior": 0.02641304564381488,
+            "matched": 0.015527065527065526,
+            "mean_prediction": 0.0,
+            "shuffled": 0.0
+          },
+          "rows": 39,
+          "wer": {
+            "absent": 1.17169373549884,
+            "circular": 1.1415313225058004,
+            "duration_matched": 1.0417633410672853,
+            "frequency_prior": 0.9930394431554525,
+            "matched": 1.0208816705336428,
+            "mean_prediction": 1.174013921113689,
+            "shuffled": 1.1299303944315546
+          }
+        },
+        "0:6:Sherlock8:1": {
+          "all_word_f1": {
+            "absent": 0.07508304185074939,
+            "circular": 0.07016403145076236,
+            "duration_matched": 0.06715144119936395,
+            "frequency_prior": 0.031231128686813738,
+            "matched": 0.07910847167281398,
+            "mean_prediction": 0.0899311490922135,
+            "shuffled": 0.06630406801971783
+          },
+          "content_f1": {
+            "absent": 0.0027233115468409583,
+            "circular": 0.0039116656763715585,
+            "duration_matched": 0.008132163769418672,
+            "frequency_prior": 0.044606101959043125,
+            "matched": 0.011739065505835372,
+            "mean_prediction": 0.001389997929790317,
+            "shuffled": 0.006466627054862349
+          },
+          "rows": 306,
+          "wer": {
+            "absent": 1.3429811866859624,
+            "circular": 1.1255426917510853,
+            "duration_matched": 1.0365412445730824,
+            "frequency_prior": 0.9876989869753979,
+            "matched": 1.02821997105644,
+            "mean_prediction": 1.3444283646888566,
+            "shuffled": 1.1353111432706222
+          }
+        }
+      },
+      "pooled": {
+        "all_word_f1": {
+          "absent": 0.07378015358386122,
+          "circular": 0.07060288929710662,
+          "duration_matched": 0.0662650151541593,
+          "frequency_prior": 0.029637923983057902,
+          "matched": 0.07774600488530971,
+          "mean_prediction": 0.08760961015456092,
+          "shuffled": 0.06417134036544161
+        },
+        "content_f1": {
+          "absent": 0.0033816425120772944,
+          "circular": 0.0041941150636802815,
+          "duration_matched": 0.00753493688276297,
+          "frequency_prior": 0.042549495592973836,
+          "matched": 0.012167274203887475,
+          "mean_prediction": 0.0012328677290314117,
+          "shuffled": 0.005735617039964866
+        },
+        "rows": 345,
+        "wer": {
+          "absent": 1.3198748043818467,
+          "circular": 1.127699530516432,
+          "duration_matched": 1.037245696400626,
+          "frequency_prior": 0.9884194053208137,
+          "matched": 1.0272300469483568,
+          "mean_prediction": 1.3214397496087638,
+          "shuffled": 1.134585289514867
+        }
+      }
+    },
+    "NCM-539": {
+      "development_replays": 16,
+      "held_rows_with_training_text_overlap_by_first_reason": {},
+      "per_recording": {
+        "0:12:Sherlock1:2": {
+          "all_word_f1": {
+            "absent": 0.05907106624813099,
+            "circular": 0.060938535435439464,
+            "duration_matched": 0.06415340067092128,
+            "frequency_prior": 0.009642778873548105,
+            "matched": 0.058448211936843734,
+            "mean_prediction": 0.13474310974407488,
+            "shuffled": 0.06215357962379338
+          },
+          "content_f1": {
+            "absent": 0.01282051282051282,
+            "circular": 0.0,
+            "duration_matched": 0.0,
+            "frequency_prior": 0.01373626373626374,
+            "matched": 0.014201183431952664,
+            "mean_prediction": 0.014304783535552769,
+            "shuffled": 0.0
+          },
+          "rows": 39,
+          "wer": {
+            "absent": 1.1786542923433874,
+            "circular": 1.1090487238979119,
+            "duration_matched": 1.0533642691415313,
+            "frequency_prior": 0.9976798143851509,
+            "matched": 1.062645011600928,
+            "mean_prediction": 1.136890951276102,
+            "shuffled": 1.1044083526682134
+          }
+        },
+        "0:6:Sherlock8:1": {
+          "all_word_f1": {
+            "absent": 0.04909234448168291,
+            "circular": 0.05122449738109474,
+            "duration_matched": 0.06082424978535502,
+            "frequency_prior": 0.02841626886123941,
+            "matched": 0.06991833893038114,
+            "mean_prediction": 0.11853893554730359,
+            "shuffled": 0.052403966779953015
+          },
+          "content_f1": {
+            "absent": 0.003485838779956427,
+            "circular": 0.004414968601819813,
+            "duration_matched": 0.007262164124909223,
+            "frequency_prior": 0.04127510107902266,
+            "matched": 0.01343743402566932,
+            "mean_prediction": 0.008421988323949107,
+            "shuffled": 0.0016339869281045752
+          },
+          "rows": 306,
+          "wer": {
+            "absent": 1.3603473227206946,
+            "circular": 1.1573806078147613,
+            "duration_matched": 1.0832127351664256,
+            "frequency_prior": 0.9916787264833574,
+            "matched": 1.07561505065123,
+            "mean_prediction": 1.32561505065123,
+            "shuffled": 1.160998552821997
+          }
+        }
+      },
+      "pooled": {
+        "all_word_f1": {
+          "absent": 0.05022037389875963,
+          "circular": 0.05232260603071632,
+          "duration_matched": 0.06120058858111468,
+          "frequency_prior": 0.026294048253935175,
+          "matched": 0.06862171587893778,
+          "mean_prediction": 0.12037071176085168,
+          "shuffled": 0.053506096927517566
+        },
+        "content_f1": {
+          "absent": 0.004541062801932367,
+          "circular": 0.003915885194657573,
+          "duration_matched": 0.00644122383252818,
+          "frequency_prior": 0.03816201511853687,
+          "matched": 0.013523770915075265,
+          "mean_prediction": 0.009086999956565173,
+          "shuffled": 0.0014492753623188406
+        },
+        "rows": 345,
+        "wer": {
+          "absent": 1.3358372456964007,
+          "circular": 1.1508607198748044,
+          "duration_matched": 1.079186228482003,
+          "frequency_prior": 0.9924882629107982,
+          "matched": 1.0738654147104851,
+          "mean_prediction": 1.3001564945226918,
+          "shuffled": 1.1533646322378717
+        }
+      }
+    }
+  },
+  "status": "COMPLETED_RETROSPECTIVE_RECORDING_TRANSFER"
+}

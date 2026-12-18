@@ -1,0 +1,17 @@
+{
+  "scope": "Apply the already frozen scaling validation segmentation to the two legacy retrospective holdout recordings.",
+  "rule": "Use the identical word-event partitioner, 5\u201314 words, at most six spoken seconds, fixed onset/end rounding, 125-sample response tail, parent boilerplate removal plus the scaling clean-panel closing-span mask. Keep removed boilerplate in a separate private supplement. No selection by predictions, scores, or target count.",
+  "reporting": "Prepare a separate comparison panel on the same two historically observed recordings. Use the original 66k training-only normalizer and new within-recording control maps. Record text overlap and legacy crop overlap without altering eligibility.",
+  "execution": "ARC custodian segmentation and binding only. Transfer scalar counts and hashes. No new fitting or decoding.",
+  "configuration": {
+    "path": "artifacts/sherlock_shortspans_v1/release/configuration.json",
+    "sha256": "d7b3917d42154f804c1985ff05e55becbe45801233b21ea26345b8ab22d1f1da"
+  },
+  "segmenter_sha256": "8ee556c1a7481006eeb2f82c4fa695d1d56dc3518b854999f740f27defb3d7fe",
+  "held_events": {
+    "path": "artifacts/sherlock29k_v1/custodian/test_word_events.json.gz",
+    "sha256": "dd8e59809bfe625cefed981c24dea0c6c1d01d0761b8e70b759ee0d1be1d91b9"
+  },
+  "66k_manifest_sha256": "cdccf26fffbde6247733555aebaae821cebd6e2dfebff6ece09a80c00ba00400",
+  "worker_sha256": "1406b35b0e2b4200d001dff06a726ae9dcc59ac9d18709ef33c8ebf6bb680b7a"
+}

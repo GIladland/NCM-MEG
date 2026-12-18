@@ -1,0 +1,379 @@
+{
+  "development_replays": 16,
+  "execution_sha256": "441f22d507e647fe1977de53bec1d46ce57e195c3d64b4844289b101f03bf09e",
+  "groups": {
+    "0:12:Sherlock1:2": 39,
+    "0:6:Sherlock8:1": 306
+  },
+  "optimizer_updates": 0,
+  "previous_seed85": {
+    "development_replays": 16,
+    "held_rows_with_training_text_overlap_by_first_reason": {},
+    "per_recording": {
+      "0:12:Sherlock1:2": {
+        "all_word_f1": {
+          "absent": 0.10180094921071843,
+          "circular": 0.06054576729744719,
+          "duration_matched": 0.056524319245089924,
+          "frequency_prior": 0.017137394768973715,
+          "matched": 0.06948945465672633,
+          "mean_prediction": 0.07386409877078168,
+          "shuffled": 0.04449251062523373
+        },
+        "content_f1": {
+          "absent": 0.018518518518518517,
+          "circular": 0.010256410256410256,
+          "duration_matched": 0.006033182503770739,
+          "frequency_prior": 0.02641304564381488,
+          "matched": 0.017760180995475116,
+          "mean_prediction": 0.007326007326007327,
+          "shuffled": 0.004662004662004661
+        },
+        "rows": 39,
+        "wer": {
+          "absent": 1.1554524361948957,
+          "circular": 1.148491879350348,
+          "duration_matched": 1.025522041763341,
+          "frequency_prior": 0.9930394431554525,
+          "matched": 1.025522041763341,
+          "mean_prediction": 1.1670533642691416,
+          "shuffled": 1.1090487238979119
+        }
+      },
+      "0:6:Sherlock8:1": {
+        "all_word_f1": {
+          "absent": 0.09752863545974262,
+          "circular": 0.056249393824993055,
+          "duration_matched": 0.05342426653723868,
+          "frequency_prior": 0.031231128686813738,
+          "matched": 0.06602106999577087,
+          "mean_prediction": 0.08709181493056498,
+          "shuffled": 0.059727644728217184
+        },
+        "content_f1": {
+          "absent": 0.00676701657093814,
+          "circular": 0.004496667948225041,
+          "duration_matched": 0.006034808456953786,
+          "frequency_prior": 0.044606101959043125,
+          "matched": 0.008415930474754004,
+          "mean_prediction": 0.0013071895424836603,
+          "shuffled": 0.003425786268923524
+        },
+        "rows": 306,
+        "wer": {
+          "absent": 1.3422575976845152,
+          "circular": 1.1316931982633864,
+          "duration_matched": 1.050289435600579,
+          "frequency_prior": 0.9876989869753979,
+          "matched": 1.03328509406657,
+          "mean_prediction": 1.3451519536903038,
+          "shuffled": 1.135672937771346
+        }
+      }
+    },
+    "pooled": {
+      "all_word_f1": {
+        "absent": 0.09801159266637469,
+        "circular": 0.056735070826227,
+        "duration_matched": 0.0537747072781262,
+        "frequency_prior": 0.029637923983057902,
+        "matched": 0.0664131482617919,
+        "mean_prediction": 0.08559650788641554,
+        "shuffled": 0.05800541217744514
+      },
+      "content_f1": {
+        "absent": 0.00809544722588201,
+        "circular": 0.005147769252628587,
+        "duration_matched": 0.006034624653550484,
+        "frequency_prior": 0.042549495592973836,
+        "matched": 0.00947223705535726,
+        "mean_prediction": 0.001987577639751553,
+        "shuffled": 0.0035655326959674787
+      },
+      "rows": 345,
+      "wer": {
+        "absent": 1.317057902973396,
+        "circular": 1.1339593114241002,
+        "duration_matched": 1.0469483568075117,
+        "frequency_prior": 0.9884194053208137,
+        "matched": 1.0322378716744913,
+        "mean_prediction": 1.3211267605633803,
+        "shuffled": 1.1320813771517997
+      }
+    }
+  },
+  "previous_three_seed_mean": {
+    "all_word_f1": {
+      "absent": 0.0810974447789688,
+      "circular": 0.061804863732601016,
+      "duration_matched": 0.060452139260518706,
+      "frequency_prior": 0.029637923983057902,
+      "matched": 0.07082266409748131,
+      "mean_prediction": 0.08231597020939385,
+      "shuffled": 0.0603887522082148
+    },
+    "content_f1": {
+      "absent": 0.004764274909202446,
+      "circular": 0.0045571023022003415,
+      "duration_matched": 0.007030983446158211,
+      "frequency_prior": 0.042549495592973836,
+      "matched": 0.010939524580885015,
+      "mean_prediction": 0.00210407760279883,
+      "shuffled": 0.006275635261142508
+    },
+    "wer": {
+      "absent": 1.319040166927491,
+      "circular": 1.1334376630151277,
+      "duration_matched": 1.0402712571726656,
+      "frequency_prior": 0.9884194053208137,
+      "matched": 1.0309859154929577,
+      "mean_prediction": 1.3232133541992697,
+      "shuffled": 1.1333333333333333
+    }
+  },
+  "previous_three_seed_mean_by_recording": {
+    "0:12:Sherlock1:2": {
+      "all_word_f1": {
+        "absent": 0.07462862504803264,
+        "circular": 0.06222345919172916,
+        "duration_matched": 0.06492380821725949,
+        "frequency_prior": 0.017137394768973715,
+        "matched": 0.06636680658357207,
+        "mean_prediction": 0.071727540252699,
+        "shuffled": 0.05647393466782095
+      },
+      "content_f1": {
+        "absent": 0.01146384479717813,
+        "circular": 0.005555555555555556,
+        "duration_matched": 0.003966258868219653,
+        "frequency_prior": 0.02641304564381488,
+        "matched": 0.015369253114351155,
+        "mean_prediction": 0.0024420024420024424,
+        "shuffled": 0.007854680931604009
+      },
+      "wer": {
+        "absent": 1.1670533642691416,
+        "circular": 1.145398298530549,
+        "duration_matched": 1.0262954369682908,
+        "frequency_prior": 0.9930394431554525,
+        "matched": 1.0193348801237432,
+        "mean_prediction": 1.17169373549884,
+        "shuffled": 1.1044083526682136
+      }
+    },
+    "0:6:Sherlock8:1": {
+      "all_word_f1": {
+        "absent": 0.08192190219565675,
+        "circular": 0.06175151333094744,
+        "duration_matched": 0.05988222066799294,
+        "frequency_prior": 0.031231128686813738,
+        "matched": 0.0713905675061168,
+        "mean_prediction": 0.08366547598818831,
+        "shuffled": 0.060887699541794404
+      },
+      "content_f1": {
+        "absent": 0.0039104081587741715,
+        "circular": 0.004429848456184481,
+        "duration_matched": 0.00742158559824842,
+        "frequency_prior": 0.044606101959043125,
+        "matched": 0.010374951336423644,
+        "mean_prediction": 0.002061008750743468,
+        "shuffled": 0.0060743843423581995
+      },
+      "wer": {
+        "absent": 1.3427399903521466,
+        "circular": 1.1315726000964785,
+        "duration_matched": 1.0424505547515677,
+        "frequency_prior": 0.9876989869753979,
+        "matched": 1.0328027013989387,
+        "mean_prediction": 1.346840328027014,
+        "shuffled": 1.1378437047756873
+      }
+    }
+  },
+  "same_rows_targets_and_controls": true,
+  "selected_seed85": {
+    "per_recording": {
+      "0:12:Sherlock1:2": {
+        "all_word_f1": {
+          "absent": 0.0756956006022835,
+          "circular": 0.04675936345364283,
+          "duration_matched": 0.05455407489523431,
+          "frequency_prior": 0.017137394768973715,
+          "matched": 0.054131554107126265,
+          "mean_prediction": 0.0613189895590058,
+          "shuffled": 0.055101469181651555
+        },
+        "content_f1": {
+          "absent": 0.007326007326007327,
+          "circular": 0.004662004662004662,
+          "duration_matched": 0.0030165912518853697,
+          "frequency_prior": 0.02641304564381488,
+          "matched": 0.0030165912518853697,
+          "mean_prediction": 0.00641025641025641,
+          "shuffled": 0.004273504273504273
+        },
+        "rows": 39,
+        "wer": {
+          "absent": 1.1647331786542923,
+          "circular": 1.160092807424594,
+          "duration_matched": 1.0394431554524362,
+          "frequency_prior": 0.9930394431554525,
+          "matched": 1.051044083526682,
+          "mean_prediction": 1.17169373549884,
+          "shuffled": 1.1206496519721578
+        }
+      },
+      "0:6:Sherlock8:1": {
+        "all_word_f1": {
+          "absent": 0.08797016363500064,
+          "circular": 0.0587081882806846,
+          "duration_matched": 0.06507219984309018,
+          "frequency_prior": 0.031231128686813738,
+          "matched": 0.06751992255287692,
+          "mean_prediction": 0.07413867347245094,
+          "shuffled": 0.0629367950356029
+        },
+        "content_f1": {
+          "absent": 0.0013071895424836603,
+          "circular": 0.003676470588235294,
+          "duration_matched": 0.008166203696768863,
+          "frequency_prior": 0.044606101959043125,
+          "matched": 0.009701708966414849,
+          "mean_prediction": 0.0,
+          "shuffled": 0.001924473493100944
+        },
+        "rows": 306,
+        "wer": {
+          "absent": 1.3350217076700435,
+          "circular": 1.1548480463096962,
+          "duration_matched": 1.0531837916063675,
+          "frequency_prior": 0.9876989869753979,
+          "matched": 1.0445007235890014,
+          "mean_prediction": 1.3487698986975398,
+          "shuffled": 1.1519536903039074
+        }
+      }
+    },
+    "pooled": {
+      "all_word_f1": {
+        "absent": 0.08658260433565,
+        "circular": 0.057357451561105936,
+        "duration_matched": 0.06388319441420212,
+        "frequency_prior": 0.029637923983057902,
+        "matched": 0.06600645481553116,
+        "mean_prediction": 0.07268949181267015,
+        "shuffled": 0.062051062547764914
+      },
+      "content_f1": {
+        "absent": 0.001987577639751553,
+        "circular": 0.003787878787878788,
+        "duration_matched": 0.007584073594303772,
+        "frequency_prior": 0.042549495592973836,
+        "matched": 0.008946000007381083,
+        "mean_prediction": 0.0007246376811594203,
+        "shuffled": 0.002190016103059581
+      },
+      "rows": 345,
+      "wer": {
+        "absent": 1.3120500782472613,
+        "circular": 1.1555555555555554,
+        "duration_matched": 1.0513302034428795,
+        "frequency_prior": 0.9884194053208137,
+        "matched": 1.0453834115805947,
+        "mean_prediction": 1.3248826291079812,
+        "shuffled": 1.1477308294209703
+      }
+    }
+  },
+  "selected_three_seed_mean": {
+    "all_word_f1": {
+      "absent": 0.07728778200206057,
+      "circular": 0.06201232397756066,
+      "duration_matched": 0.06382163497254402,
+      "frequency_prior": 0.029637923983057902,
+      "matched": 0.07068709961539439,
+      "mean_prediction": 0.07801363151814539,
+      "shuffled": 0.06173730233165473
+    },
+    "content_f1": {
+      "absent": 0.0027283183804922935,
+      "circular": 0.004103805480617075,
+      "duration_matched": 0.007547466426409307,
+      "frequency_prior": 0.042549495592973836,
+      "matched": 0.010764112231559621,
+      "mean_prediction": 0.0016830976166014528,
+      "shuffled": 0.005817129730173209
+    },
+    "wer": {
+      "absent": 1.3173708920187794,
+      "circular": 1.1406364110589462,
+      "duration_matched": 1.0417318727177882,
+      "frequency_prior": 0.9884194053208137,
+      "matched": 1.0353677621283255,
+      "mean_prediction": 1.3244653103808033,
+      "shuffled": 1.1385498174230568
+    }
+  },
+  "selected_three_seed_mean_by_recording": {
+    "0:12:Sherlock1:2": {
+      "all_word_f1": {
+        "absent": 0.06592684217855432,
+        "circular": 0.05762799124379438,
+        "duration_matched": 0.06426706010064095,
+        "frequency_prior": 0.017137394768973715,
+        "matched": 0.06124750640037205,
+        "mean_prediction": 0.06754583718210705,
+        "shuffled": 0.06001025418662689
+      },
+      "content_f1": {
+        "absent": 0.007733007733007734,
+        "circular": 0.0036907536907536905,
+        "duration_matched": 0.0029607284509245296,
+        "frequency_prior": 0.02641304564381488,
+        "matched": 0.010454723199821239,
+        "mean_prediction": 0.0021367521367521365,
+        "shuffled": 0.00772518080210388
+      },
+      "wer": {
+        "absent": 1.1701469450889403,
+        "circular": 1.1492652745552978,
+        "duration_matched": 1.0309358081979891,
+        "frequency_prior": 0.9930394431554525,
+        "matched": 1.0278422273781902,
+        "mean_prediction": 1.1732405259087393,
+        "shuffled": 1.108275328692962
+      }
+    },
+    "0:6:Sherlock8:1": {
+      "all_word_f1": {
+        "absent": 0.07873574492074274,
+        "circular": 0.06257111148284462,
+        "duration_matched": 0.06376486510327677,
+        "frequency_prior": 0.031231128686813738,
+        "matched": 0.07189018502515215,
+        "mean_prediction": 0.07934776216881698,
+        "shuffled": 0.061957416310922976
+      },
+      "content_f1": {
+        "absent": 0.002090465815956012,
+        "circular": 0.004156449336187898,
+        "duration_matched": 0.00813205067818678,
+        "frequency_prior": 0.044606101959043125,
+        "matched": 0.010803544166977258,
+        "mean_prediction": 0.0016252789032489146,
+        "shuffled": 0.005573946750417339
+      },
+      "wer": {
+        "absent": 1.3403280270139895,
+        "circular": 1.1392908827785817,
+        "duration_matched": 1.0434153400868307,
+        "frequency_prior": 0.9876989869753979,
+        "matched": 1.0365412445730824,
+        "mean_prediction": 1.3480463096960926,
+        "shuffled": 1.1432706222865412
+      }
+    }
+  },
+  "status": "COMPLETED_RETROSPECTIVE_EPOCH_SELECTION_FOLLOWUP"
+}

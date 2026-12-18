@@ -1,0 +1,32 @@
+{
+  "scope": "One frozen route-contribution analysis on the already evaluated 345-row retrospective holdout.",
+  "checkpoint": {
+    "experiment": "NCM-539",
+    "epoch": 28,
+    "seed": 84,
+    "update": 233968,
+    "replay_second_start": 512,
+    "manifest_sha256": "cdccf26fffbde6247733555aebaae821cebd6e2dfebff6ece09a80c00ba00400",
+    "model_state_sha256": "5f117e6ebfa5fddd5a41106ccf2db1ae3721ddb467daef1ccecf787369b04cb0",
+    "checkpoint_sha256": "40afbaebd4d23e67dd327f8106fb7993c13e3638bfaaf4dd798bcf4e336a9807"
+  },
+  "held_evaluation_registration_sha256": "863031b4d409e9437c5fc60987e854c7f91473b96ae36948262b8a32dda88a25",
+  "held_panel_sha256": "8ea9e648b64a932a6d5d6ec56d0ab97bbb6fbc142120ce6ac0e1d6ef98c0ad1a",
+  "held_signals_sha256": "01c9ab08dd7c12a90de065257685b6b7e326bf06882a31ab966c871b147b196e",
+  "interventions": "Swap 8 ADA, 12 contextual-T5, or 16 temporal prefix positions, plus all 36 together. Use the original within-recording shuffled donor map. Evaluate both all levels jointly and each of nine refinement levels in isolation.",
+  "requirements": "Training32 scheduled/native equivalence and nine same-prefix no-ops, earlier-code invariance, exact 16 development and 345 retrospective held-out text replays, joint donor output replay, frozen training normalization and unchanged model.",
+  "reporting": "Final lexical changes, code changes, per-recording metrics, and gained/lost lexical token counts. Local export limited to aggregate report and figure files. This is a sensitivity experiment using frozen donor swaps.",
+  "new_training": false,
+  "reserve_bytes": 33554432,
+  "source_sha256": {
+    "scripts/run_66k_held_contributions_20261215.py": "184f4494c2729057416f2cdbc8e01b2fc0e34e31055bd408d0ba298b8c8b063b",
+    "scripts/render_66k_held_contributions_20261215.py": "f82a8827013889fee44c9ee6692a7e166cb63b2e6a83b4c89bf395a2563b7b19",
+    "submit-jobs/66k_held_contributions_20261215.sbatch": "59dfcd354d37460cc8eade6a1d6eef1ad13edd8bcf84638828dc7923529bf80b",
+    "scripts/evaluate_t5_held_recordings_20261215.py": "282af31a6c05513c7a58b5fe13667b71dd1ad2277100f5f03f301d222b66c471",
+    "brainncm/o768_hierarchy_20261120.py": "e7b7fad31949bbdff57f5842f9ad5b17213a856de918644c35af6795f588ac85",
+    "brainncm/ada8_t5seq12_temp16_20261205.py": "e50d9043eafb07e0aa0ead9798d2c2663e87e014f17bf4591cf92e9c1c1c9027",
+    "brainncm/deterministic_execution_20261210.py": "bf05b7ed49ef0263f24c39dd304debf5172269e22a8544c81165f463375abd66",
+    "brainncm/generation_diagnostics.py": "9d024a1475193a33c2a9bfd04b4d951507803a9fe6ed6d37ac9e30bdf0a65fe4",
+    "scripts/run_new_contender_contributions_20261211.py": "c803a984ed3375e0d0989d55177e32590324fb38fa545d142c7eebd0f97136a5"
+  }
+}

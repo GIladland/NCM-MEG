@@ -1,0 +1,16 @@
+{
+  "schema": "brainncm_native_only_execution_v1",
+  "decision_date": "2026-11-15",
+  "user_authorization": "we can remove the coarse12 runs from now on ... we will only try it once we find a good run",
+  "policy": "Native greedy generation only for future stages and resume segments. Defer all new coarse12 generation, candidate pools and coarse-profile W&B updates until a later explicit user decision after a good native run.",
+  "existing_running_allocations": "Finish their current registered allocation; switch at the next exact segment resume. Preserve every existing output and full optimizer/RNG/sampler state. Replace zero-runtime pending model requests before they start.",
+  "fitted_gates": "User-directed profile amendment: future fitted/reload gates evaluate native only, retaining the original numeric F1/control-margin thresholds, budgets and all controls. Historical native/coarse12 fitted outcomes remain unchanged.",
+  "training_unchanged": ["model", "data", "initialization", "objective", "optimizer", "scheduler", "RNG", "sampler", "update_budget", "seed", "normalization", "controls"],
+  "metadata": "Keep original scientific manifest hashes. Add a separately hash-bound native-only execution amendment to new artifact/checkpoint metadata and lane receipts; never rewrite the original manifests or scientific sources.",
+  "active_families": ["NAD_CONTRASTIVE", "DUAL_CONTRASTIVE", "CONTRASTIVE_CC10"],
+  "future_registrations": "Register native-only profiles/gates from the outset. Keep the same T5 epoch32 benchmark and lexical/collapse endpoints.",
+  "resource_policy": {"maximum_project_GPU_jobs": 4, "maximum_NAD_GPU_jobs": 3, "QoS": "standard", "shared_dispatcher_lock": "campaign-status/no_ada_20261111/dispatcher.lock"},
+  "paused_stopped_arms": "Do not resume any paused/stopped/deferred arm or seed83.",
+  "confirmation_opened": false,
+  "final_test_opened": false
+}

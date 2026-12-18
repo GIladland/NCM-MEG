@@ -1,0 +1,140 @@
+{
+  "rows": 276,
+  "candidates_per_query": 50,
+  "metric": "archived BERTScore F1, uniform exact ties",
+  "candidate_panels_sha256": {
+    "duration_matched": "593a4a839fc5b5f85b7323e2d9d9db05caf1bfd68d59148543a212eed4c52124",
+    "standard": "4bf2a457cc03b319f23d5ad1ce3ecca27e5cfdad4620db4517ff3948e8a06d6d"
+  },
+  "donor_maps_sha256": "20f81f7b1624d730fd155192cad68a3a1eee5618495101f56fdf6fdb912a4f82",
+  "new_generations": 0,
+  "overlapping_dev_rows": true,
+  "NCM_signal_windows": "original variable length, archived generations",
+  "results": {
+    "NCM-520_s84_e31": {
+      "full_bank_278": {
+        "recall_at_1": 0.014388489208633094,
+        "recall_at_10": 0.11510791366906475,
+        "mrr": 0.05074175663320948
+      },
+      "glance_banks_276": {
+        "standard": {
+          "matched": {
+            "recall_at_1": 0.028985507246376812,
+            "recall_at_10": 0.2608695652173913,
+            "mrr": 0.10947930714920806
+          },
+          "duration_matched_meg_swap": {
+            "recall_at_1": 0.018115942028985508,
+            "recall_at_10": 0.2246376811594203,
+            "mrr": 0.09276364328595944
+          }
+        },
+        "duration_matched": {
+          "matched": {
+            "recall_at_1": 0.03260869565217391,
+            "recall_at_10": 0.2246376811594203,
+            "mrr": 0.10711995949787478
+          },
+          "duration_matched_meg_swap": {
+            "recall_at_1": 0.025362318840579712,
+            "recall_at_10": 0.1956521739130435,
+            "mrr": 0.08998599271623714
+          }
+        }
+      }
+    },
+    "NCM-523_s85_e32": {
+      "full_bank_278": {
+        "recall_at_1": 0.02158273381294964,
+        "recall_at_10": 0.13309352517985612,
+        "mrr": 0.06573678268243595
+      },
+      "glance_banks_276": {
+        "standard": {
+          "matched": {
+            "recall_at_1": 0.06159420289855073,
+            "recall_at_10": 0.2717391304347826,
+            "mrr": 0.14066557227550336
+          },
+          "duration_matched_meg_swap": {
+            "recall_at_1": 0.014492753623188406,
+            "recall_at_10": 0.2028985507246377,
+            "mrr": 0.09081304242994218
+          }
+        },
+        "duration_matched": {
+          "matched": {
+            "recall_at_1": 0.03985507246376811,
+            "recall_at_10": 0.2572463768115942,
+            "mrr": 0.1236194607695674
+          },
+          "duration_matched_meg_swap": {
+            "recall_at_1": 0.014492753623188406,
+            "recall_at_10": 0.1956521739130435,
+            "mrr": 0.0880665553547692
+          }
+        }
+      }
+    },
+    "NCM-526_s86_e28": {
+      "full_bank_278": {
+        "recall_at_1": 0.007194244604316547,
+        "recall_at_10": 0.10431654676258993,
+        "mrr": 0.0457674725604198
+      },
+      "glance_banks_276": {
+        "standard": {
+          "matched": {
+            "recall_at_1": 0.021739130434782608,
+            "recall_at_10": 0.2898550724637681,
+            "mrr": 0.10901572705714456
+          },
+          "duration_matched_meg_swap": {
+            "recall_at_1": 0.018115942028985508,
+            "recall_at_10": 0.2427536231884058,
+            "mrr": 0.09102410389848542
+          }
+        },
+        "duration_matched": {
+          "matched": {
+            "recall_at_1": 0.018115942028985508,
+            "recall_at_10": 0.2753623188405797,
+            "mrr": 0.09985945186789377
+          },
+          "duration_matched_meg_swap": {
+            "recall_at_1": 0.014492753623188406,
+            "recall_at_10": 0.213768115942029,
+            "mrr": 0.08764484317700758
+          }
+        }
+      }
+    }
+  },
+  "equal_weight_three_seed_mean": {
+    "standard": {
+      "matched": {
+        "recall_at_1": 0.03743961352657005,
+        "recall_at_10": 0.2741545893719807,
+        "mrr": 0.11972020216061866
+      },
+      "duration_matched_meg_swap": {
+        "recall_at_1": 0.016908212560386472,
+        "recall_at_10": 0.22342995169082125,
+        "mrr": 0.09153359653812901
+      }
+    },
+    "duration_matched": {
+      "matched": {
+        "recall_at_1": 0.030193236714975844,
+        "recall_at_10": 0.2524154589371981,
+        "mrr": 0.11019962404511198
+      },
+      "duration_matched_meg_swap": {
+        "recall_at_1": 0.018115942028985508,
+        "recall_at_10": 0.20169082125603865,
+        "mrr": 0.0885657970826713
+      }
+    }
+  }
+}

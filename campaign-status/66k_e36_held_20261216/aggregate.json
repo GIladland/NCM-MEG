@@ -1,0 +1,203 @@
+{
+  "checkpoint": {
+    "checkpoint_sha256": "ab850caf53a3e7dac31713b44f3414318e8fb2238dadd9874340503fae9a2c48",
+    "epoch": 36,
+    "experiment": "NCM-539",
+    "manifest_sha256": "cdccf26fffbde6247733555aebaae821cebd6e2dfebff6ece09a80c00ba00400",
+    "model_state_sha256": "42f76a4e43f310a757b56bfc9ae97049e768edbb964bce46bb13b30223479a9e",
+    "replay_second_start": 512,
+    "seed": 84,
+    "update": 300816
+  },
+  "development_replay_rows": 16,
+  "epoch28_same_panel": {
+    "per_recording": {
+      "0:12:Sherlock1:2": {
+        "all_word_f1": {
+          "absent": 0.05907106624813099,
+          "circular": 0.060938535435439464,
+          "duration_matched": 0.06415340067092128,
+          "frequency_prior": 0.009642778873548105,
+          "matched": 0.058448211936843734,
+          "mean_prediction": 0.13474310974407488,
+          "shuffled": 0.06215357962379338
+        },
+        "content_f1": {
+          "absent": 0.01282051282051282,
+          "circular": 0.0,
+          "duration_matched": 0.0,
+          "frequency_prior": 0.01373626373626374,
+          "matched": 0.014201183431952664,
+          "mean_prediction": 0.014304783535552769,
+          "shuffled": 0.0
+        },
+        "rows": 39,
+        "wer": {
+          "absent": 1.1786542923433874,
+          "circular": 1.1090487238979119,
+          "duration_matched": 1.0533642691415313,
+          "frequency_prior": 0.9976798143851509,
+          "matched": 1.062645011600928,
+          "mean_prediction": 1.136890951276102,
+          "shuffled": 1.1044083526682134
+        }
+      },
+      "0:6:Sherlock8:1": {
+        "all_word_f1": {
+          "absent": 0.04909234448168291,
+          "circular": 0.05122449738109474,
+          "duration_matched": 0.06082424978535502,
+          "frequency_prior": 0.02841626886123941,
+          "matched": 0.06991833893038114,
+          "mean_prediction": 0.11853893554730359,
+          "shuffled": 0.052403966779953015
+        },
+        "content_f1": {
+          "absent": 0.003485838779956427,
+          "circular": 0.004414968601819813,
+          "duration_matched": 0.007262164124909223,
+          "frequency_prior": 0.04127510107902266,
+          "matched": 0.01343743402566932,
+          "mean_prediction": 0.008421988323949107,
+          "shuffled": 0.0016339869281045752
+        },
+        "rows": 306,
+        "wer": {
+          "absent": 1.3603473227206946,
+          "circular": 1.1573806078147613,
+          "duration_matched": 1.0832127351664256,
+          "frequency_prior": 0.9916787264833574,
+          "matched": 1.07561505065123,
+          "mean_prediction": 1.32561505065123,
+          "shuffled": 1.160998552821997
+        }
+      }
+    },
+    "pooled": {
+      "all_word_f1": {
+        "absent": 0.05022037389875963,
+        "circular": 0.05232260603071632,
+        "duration_matched": 0.06120058858111468,
+        "frequency_prior": 0.026294048253935175,
+        "matched": 0.06862171587893778,
+        "mean_prediction": 0.12037071176085168,
+        "shuffled": 0.053506096927517566
+      },
+      "content_f1": {
+        "absent": 0.004541062801932367,
+        "circular": 0.003915885194657573,
+        "duration_matched": 0.00644122383252818,
+        "frequency_prior": 0.03816201511853687,
+        "matched": 0.013523770915075265,
+        "mean_prediction": 0.009086999956565173,
+        "shuffled": 0.0014492753623188406
+      },
+      "rows": 345,
+      "wer": {
+        "absent": 1.3358372456964007,
+        "circular": 1.1508607198748044,
+        "duration_matched": 1.079186228482003,
+        "frequency_prior": 0.9924882629107982,
+        "matched": 1.0738654147104851,
+        "mean_prediction": 1.3001564945226918,
+        "shuffled": 1.1533646322378717
+      }
+    }
+  },
+  "job_id": "9692750",
+  "optimizer_updates": 0,
+  "per_recording": {
+    "0:12:Sherlock1:2": {
+      "all_word_f1": {
+        "absent": 0.024181497514830848,
+        "circular": 0.054941931038422265,
+        "duration_matched": 0.04183707732738282,
+        "frequency_prior": 0.009642778873548105,
+        "matched": 0.04937477058539665,
+        "mean_prediction": 0.012332112332112332,
+        "shuffled": 0.036430531499181386
+      },
+      "content_f1": {
+        "absent": 0.010256410256410256,
+        "circular": 0.005698005698005698,
+        "duration_matched": 0.0,
+        "frequency_prior": 0.01373626373626374,
+        "matched": 0.008547008547008546,
+        "mean_prediction": 0.0,
+        "shuffled": 0.004273504273504273
+      },
+      "rows": 39,
+      "wer": {
+        "absent": 1.2041763341067286,
+        "circular": 1.1183294663573087,
+        "duration_matched": 1.0649651972157772,
+        "frequency_prior": 0.9976798143851509,
+        "matched": 1.062645011600928,
+        "mean_prediction": 0.9930394431554525,
+        "shuffled": 1.1136890951276102
+      }
+    },
+    "0:6:Sherlock8:1": {
+      "all_word_f1": {
+        "absent": 0.026900546356097628,
+        "circular": 0.0557869048223621,
+        "duration_matched": 0.04982484417616396,
+        "frequency_prior": 0.02841626886123941,
+        "matched": 0.06370188596840469,
+        "mean_prediction": 0.030344643788460943,
+        "shuffled": 0.0462512827773992
+      },
+      "content_f1": {
+        "absent": 0.0027233115468409583,
+        "circular": 0.010762052890080571,
+        "duration_matched": 0.006053532524120759,
+        "frequency_prior": 0.04127510107902266,
+        "matched": 0.011845108413735863,
+        "mean_prediction": 0.0,
+        "shuffled": 0.0036933291835252627
+      },
+      "rows": 306,
+      "wer": {
+        "absent": 1.3755426917510853,
+        "circular": 1.1483357452966716,
+        "duration_matched": 1.081041968162084,
+        "frequency_prior": 0.9916787264833574,
+        "matched": 1.0701881331403762,
+        "mean_prediction": 0.9916787264833574,
+        "shuffled": 1.158465991316932
+      }
+    }
+  },
+  "pooled": {
+    "all_word_f1": {
+      "absent": 0.026593175617519636,
+      "circular": 0.055691386046786265,
+      "duration_matched": 0.048921879228040865,
+      "frequency_prior": 0.026294048253935175,
+      "matched": 0.06208229901206465,
+      "mean_prediction": 0.02830844458035196,
+      "shuffled": 0.04514111089377458
+    },
+    "content_f1": {
+      "absent": 0.00357487922705314,
+      "circular": 0.010189595381411239,
+      "duration_matched": 0.005369220151828847,
+      "frequency_prior": 0.03816201511853687,
+      "matched": 0.011472279733149298,
+      "mean_prediction": 0.0,
+      "shuffled": 0.0037589141936968033
+    },
+    "rows": 345,
+    "wer": {
+      "absent": 1.3524256651017215,
+      "circular": 1.1442879499217526,
+      "duration_matched": 1.0788732394366196,
+      "frequency_prior": 0.9924882629107982,
+      "matched": 1.069170579029734,
+      "mean_prediction": 0.9918622848200312,
+      "shuffled": 1.1524256651017215
+    }
+  },
+  "status": "COMPLETED_EPOCH36_RETROSPECTIVE_HELD",
+  "training_recording_aliases": 0
+}

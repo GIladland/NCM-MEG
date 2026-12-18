@@ -1,0 +1,24 @@
+{
+  "status": "REGISTERED_TRAINING_ONLY_PREPARATION",
+  "upstream": {
+    "repository": "https://github.com/Erikaqvq/BrainMosaic_ICLR26",
+    "commit": "398ac25c3e8a425e6e784b5ea7930885fbf52572"
+  },
+  "preparation_worker_sha256": "3e28540c86da817318f927e2113fd8d373b27279203d89af500aac6c46c618e8",
+  "baseline_manifest_sha256": "d18c90501c1115cf53a5dc9579ddb90690baa144587d81cef5d0e26a519ab8da",
+  "baseline": "NCM-520 native Sherlock cohort, training normalizer and recording split",
+  "training_rows": 11092,
+  "development_rows": 278,
+  "training_preparation": "Build one ordered lexical unit inventory and labels from the registered training texts only. Numeric codes, negation and contractions preserved. Set the proposed slot cap from training count coverage. This is unembedded and is not the original author annotation set.",
+  "planned_science": "BrainMosaic semantic-unit prediction with Hungarian matching, then a single English sentence from a pinned local instruction model using predicted units only. The pooled multilabel alternative uses the same inventory and renderer.",
+  "proposed_controls": [
+    "matched MEG",
+    "within-recording duration-matched MEG permutation",
+    "training-frequency concept prior",
+    "empty concept prompt",
+    "count-preserving concept shuffle"
+  ],
+  "scoring": "Reuse the fixed development labels only at scoring. Report content F1, all-word F1, WER, and matched-minus-duration control uplift. No reference-conditioned candidate choice.",
+  "preparation_reads_validation": false,
+  "preparation_transmits_data": false
+}

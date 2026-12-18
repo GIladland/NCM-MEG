@@ -1,0 +1,27 @@
+{
+  "campaign":"direct_o768_p05_20261118_v1",
+  "user_authorization":"2026-11-18 user: now try5percent corruption and make sure whether DIRECT is better than O768. Preserve current DIRECT until the separate finish/stop clarification is resolved.",
+  "question":"At fixed p05 conditioning corruption, contrastive2/cosine0/strict-word0, does the original DIRECT16 architecture outperform O768 semantic16+ordered8?",
+  "principal_change":"Architecture: add the ordered eight-bin768-wide side bridge and eight active tokens to the shared fresh semantic16 route. All loss coefficients and corruption settings are identical.",
+  "arms":{
+    "DIRECT_CC05":{"ids":[377,378,379,380],"architecture":"DIRECT","active_prefix_tokens":16,"strict_weight":0,"run_id":"pnt-direct-contrastive-cc05-v1-native-s82","label":"DIRECT ADA contrastive only + conditioning-code corruption p05"},
+    "O768_CC05_NOAUX":{"ids":[381,382,383,384],"architecture":"O768","active_prefix_tokens":24,"strict_weight":0,"run_id":"pnt-o768-contrastive-cc05-noaux-v1-native-s82","label":"O768 ADA contrastive only + conditioning-code corruption p05 + no word auxiliary"}
+  },
+  "seed":82,
+  "seed83":"DEFERRED; no seed replication or final-stage promotion claimed",
+  "objective":{"prediction_CE":1,"cosine":0,"contrastive":2,"strict_presence":0},
+  "conditioning_code_corruption":{"version":"same_level_different_id_p05_v1","probability":0.05,"corrupted_level_indices":[0,1,2,3,4,5,6,7],"levels":[4,6,10,14,20,26,32,40,48],"replacement":"uniform_different_code_from_same_level","application":"training_gradient_forwards_only_including_condition_dropout_rows","labels":"original_clean_codes","evaluation":"clean_teacher_inputs_deterministic_eval","generation":"unmodified_free_generation_from_MEG_or_registered_controls","RNG":"checkpointed_global_torch_device_RNG","residual_requantization":false},
+  "initialization":"Every smoke/capacity/full stage independently loads only the pinned released XSum generator/VQ and fresh seed82 Conformer/semantic bridge/side bridge where applicable. No capacity, p10, NCM376 or other locally fitted state initializes a later gate. Resumes load only the exact same arm/stage's complete state.",
+  "data":"Unchanged NCM261 audited11092 training/278 development rows, training-only normalizer and canonical acquisition controls. Old exposed400 and protected345 remain separate; protected data stay closed.",
+  "gates":{"smoke":{"updates":2},"capacity4":{"updates":5000,"matched_F1_min":0.8,"strongest_control_margin_min":0.5},"capacity32":{"updates":10000,"matched_F1_min":0.5,"strongest_control_margin_min":0.25},"full":{"epochs":60,"updates":83220,"no_early_stopping":true,"LR_horizon_updates":60000,"LR_floor_ratio":0.1}},
+  "profiles":["native"],
+  "selection":"Generated strict-content F1 relative strongest registered capability-matched generative control. Compare both architectures at identical complete epochs/updates and fixed full endpoint; preserve every epoch, control and recording. Original epoch-selection policy and T5 gates remain binding; no best-peak mixing.",
+  "comparators":{"primary":"The two fresh p05 arms, same losses and age","secondary":"Original DIRECT p10 lineage350 at matched age changes only corruption probability; historical O768 p10 also has word auxiliary.2 and is not a pure rate control for this new no-aux arm.","T5":"Fixed epoch32/update44384 policyv2; preserve prior v1 audit","varsity":"Binding historical400 v1 points, separately labelled cohort"},
+  "limits":"This compares the complete DIRECT16 and O76824 architectures. It does not isolate order from extra prefix positions/side parameters; that would require a separate pooled24 control. One seed is development evidence, not independent replication.",
+  "telemetry":"loss_dynamics_v2: complete epoch raw/weighted objective components, training32/development clean CE and all9 absolute/control-gap losses, sampled updates and realized per-level/overall corruption. Lead metrics with strict/all-word matched/shuffled and both uplifts; raw/normalized repeated sentences/counts, top1/5/10 and shared rows, modes/uniques, recovered versus generated vocabulary. No loss-only selection.",
+  "resource_policy":{"maximum_project_GPU_requests":4,"maximum_NAD_GPU_requests":3,"shared_dispatcher_lock":"campaign-status/no_ada_20261111/dispatcher.lock","QoS":"standard","atomic_storage_reserve_GiB":256,"controller_wait_limit":432,"controller_wait_minutes":10,"no_existing_job_cancellation":true},
+  "retry":"One own-state infrastructure retry for TIMEOUT/NODE_FAIL/PREEMPTED/BOOT_FAIL only; no implementation, replay, gate or scientific failure waiver.",
+  "prior376":"Preserve the exact-parent replay failure and its original sources/manifest. These independent fresh stages do not reuse or bypass376 fitted evidence.",
+  "confirmation_opened":false,
+  "final_test_opened":false
+}

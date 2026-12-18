@@ -1,0 +1,12 @@
+{
+  "contract_sha256": "93eba16ba3f8158f463e4f67611197d6a89b24d2dc3bbe24812e893297835955",
+  "job_id": "9701505",
+  "physical_reserve": "artifacts/glance_sherlock_fixed_profile_93eba16ba3f8.reserve",
+  "profile_receipt_path": "artifacts/glance_sherlock_fixed_profile_93eba16ba3f8/proof.json",
+  "proof_job_id": "9701494",
+  "qos": "standard",
+  "recipe_path": "artifacts/glance_sherlock_fixed_batch64_recipe_20261217.json",
+  "reserve_bytes_at_entry": 536870912,
+  "shared_four_gpu_cap_verified": true,
+  "status": "ADMITTED_GLANCE_SHERLOCK_FIXED_PROFILE"
+}
