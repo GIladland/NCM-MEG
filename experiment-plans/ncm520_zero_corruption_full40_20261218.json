@@ -1,0 +1,28 @@
+{
+  "baseline": "NCM-520 original 5% corruption T5 NCM recipe",
+  "baseline_sha256": "d18c90501c1115cf53a5dc9579ddb90690baa144587d81cef5d0e26a519ab8da",
+  "worker_sha256": "10f5582f4a3230bf03cb4f1ee57a5ab5fd6e0923359b77bd60f982765e6cd075",
+  "objective_source_sha256": "1a2c2f6ea06c4439514c2e65ede2ff2500cf4df838aca6d790d2c1c359ee6871",
+  "source_sha256": {
+    "experiment-manifests/NCM-520.json": "d18c90501c1115cf53a5dc9579ddb90690baa144587d81cef5d0e26a519ab8da",
+    "scripts/train_ncm520_meg_objective_pilot_20261217.py": "1a2c2f6ea06c4439514c2e65ede2ff2500cf4df838aca6d790d2c1c359ee6871",
+    "scripts/run_ncm520_refinement_full40_20261218.py": "765b6781e35d46a08ae01cba88d375c30a9a889f8b1aed1216c0037a52752ee7",
+    "scripts/train_ncm520_objectives_full40_20261218.py": "d32743646032378d90378b224ec53a26486e275984e0caddf05ebd8a81924387",
+    "brainncm/future_o768_combined_runtime_20261124.py": "9c50fb544f4f679012cd46618c8ad7b652a4ea74688406b82ab589ee3e799ee8"
+  },
+  "baseline_probability": 0.05,
+  "probability": 0,
+  "seed": 84,
+  "training_rng_seed": 20084,
+  "epochs": 40,
+  "optimizer_updates": 55480,
+  "training_rows": 11092,
+  "validation_rows": 278,
+  "minimum_free_bytes": 37589352448,
+  "arms": {
+    "zero_code_corruption": "Feed clean conditioning IDs to the decoder on every training forward. Advance the same code-corruption RNG calls as p05. Preserve clean target labels, original code and semantic losses, and 10% full MEG-prefix dropout."
+  },
+  "comparison": "Archived p05 on the same seed and fixed Sherlock dev278 panel. Report matched content and all-word F1, WER, content uplift over duration-matched and strongest registered controls, and output diversity, repetition and empty rates. Compare same epochs, the fixed 36/38/40 mean, and checkpoints selected by the same control-margin rule.",
+  "checkpoint_retention": "Keep the best control-margin checkpoint subject to the existing shared storage floor.",
+  "held_out_opened": false
+}

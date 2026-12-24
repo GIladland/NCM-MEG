@@ -1,0 +1,33 @@
+{
+  "baseline": "NCM-513 | shared8+12+16 contextual T5 sequence ADA+T5 joint semantic budget p05 noaux | seed82",
+  "baseline_sha256": "bccd5a43295e255157fb56b7ebdbd21d1537c86227b56524a0e5c39e85ee977c",
+  "worker_sha256": "1bd7ccdd13562f670c527ec7e8cad64ebe4277824c5963e8a7e1902dd833294b",
+  "objective_source_sha256": "1a2c2f6ea06c4439514c2e65ede2ff2500cf4df838aca6d790d2c1c359ee6871",
+  "source_sha256": {
+    "experiment-manifests/NCM-513.json": "bccd5a43295e255157fb56b7ebdbd21d1537c86227b56524a0e5c39e85ee977c",
+    "scripts/run_ncm520_refinement_full40_20261218.py": "765b6781e35d46a08ae01cba88d375c30a9a889f8b1aed1216c0037a52752ee7",
+    "scripts/train_ncm520_objectives_full40_20261218.py": "d32743646032378d90378b224ec53a26486e275984e0caddf05ebd8a81924387",
+    "scripts/train_ncm520_meg_objective_pilot_20261217.py": "1a2c2f6ea06c4439514c2e65ede2ff2500cf4df838aca6d790d2c1c359ee6871"
+  },
+  "calibration_sha256": "97082ddbb21a3743952c13e61e0d42cda1ea585aa8052620ea2128e258d1cb7e",
+  "seed": 82,
+  "training_rng_seed": 20082,
+  "epochs": 40,
+  "optimizer_updates": 55480,
+  "training_rows": 11092,
+  "validation_rows": 278,
+  "minimum_free_bytes": 37589352448,
+  "joint_contrastive_multiplier": 0.5,
+  "arms": {
+    "half_contrastive": "Use both original calibrated seed-82 contrastive coefficients at half strength on every update. Preserve their ratio, code cross-entropy, architecture, original p05 corruption and whole-prefix dropout."
+  },
+  "wandb": {
+    "project": "Principled_BrainNCM",
+    "run_id": "ncm513-full40-half-contrastive-s82-v1",
+    "baseline_run_id": "pnt-ada8-t5seq12-temp16-ada-t5-40-v1-native-s82",
+    "namespace": "validation278/*",
+    "axis": "epoch"
+  },
+  "comparison": "Original seed-82 archive on the same 278 Sherlock dev utterances. Compare the frozen strongest-control-margin selection, epoch 40, and mean over epochs 36, 38 and 40. No protected data.",
+  "held_out_opened": false
+}

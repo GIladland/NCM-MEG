@@ -1,0 +1,27 @@
+{
+  "baseline": "NCM-520, original T5 NCM recipe, fresh seed 84",
+  "baseline_sha256": "d18c90501c1115cf53a5dc9579ddb90690baa144587d81cef5d0e26a519ab8da",
+  "worker_sha256": "0f87147b7adead8f3690c5293078624e922b64f0a474f24ee26a444f8e16b372",
+  "objective_source_sha256": "1a2c2f6ea06c4439514c2e65ede2ff2500cf4df838aca6d790d2c1c359ee6871",
+  "source_sha256": {
+    "experiment-manifests/NCM-520.json": "d18c90501c1115cf53a5dc9579ddb90690baa144587d81cef5d0e26a519ab8da",
+    "scripts/train_ncm520_objectives_full40_20261218.py": "d32743646032378d90378b224ec53a26486e275984e0caddf05ebd8a81924387",
+    "scripts/train_ncm520_meg_objective_pilot_20261217.py": "1a2c2f6ea06c4439514c2e65ede2ff2500cf4df838aca6d790d2c1c359ee6871",
+    "scripts/run_ncm520_refinement_full40_20261218.py": "765b6781e35d46a08ae01cba88d375c30a9a889f8b1aed1216c0037a52752ee7",
+    "brainncm/late_ramp_training_20261219.py": "5f5695652bf97fa354b30d180e9b1a87aac0f33b1d420cce779235ad942e4ec9",
+    "brainncm/soft_prefix_cfg.py": "f7c6d0346c8ee016e65e6aff35135074b16f8d184c56f4b90c4edd2c480a90e5",
+    "brainncm/direct_o768_p05_runtime.py": "02f67b62b585afc6adbcbfe4625b144dfb984624f006ba33fe5b276fd4f0bdb3"
+  },
+  "arms": {"late_ramp_training": "Use code cross-entropy on guided logits for conditioned rows. The null pass is detached and sees the same corrupted conditioning codes and decoder dropout masks. Prefix-dropped rows keep the original unconditional cross-entropy. Preserve original semantic coefficients, level weights, code corruption and schedule."},
+  "ramp": [0, 0.125, 0.25, 0.375, 0.5, 0.625, 0.75, 0.875, 1],
+  "seed": 84,
+  "training_rng_seed": 20084,
+  "epochs": 40,
+  "optimizer_updates": 55480,
+  "training_rows": 11092,
+  "validation_rows": 278,
+  "minimum_free_bytes": 37589352448,
+  "selected_checkpoint_budget_bytes": 536870912,
+  "reporting": "Score native and late-ramp free generation separately at every epoch on the frozen dev278 controls. Use existing native metrics and identical selection for the direct seed-84 training comparison. Report duration and shuffle content uplift and WER reductions for both decode modes. The guided readout includes effects of trained weights and inference guidance.",
+  "held_out_opened": false
+}

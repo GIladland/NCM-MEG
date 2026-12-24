@@ -1,0 +1,32 @@
+{
+  "status": "MATCHED_FRESH_TRAINING_ARM",
+  "comparison": "NCM-539, original un-guided training objective, seed 84",
+  "baseline_manifest_sha256": "cdccf26fffbde6247733555aebaae821cebd6e2dfebff6ece09a80c00ba00400",
+  "baseline_training_source_sha256": "aa40d7d7d3313da3befff6099b97b583ea7a23b498a129ebf5edf4fe16ce4c7b",
+  "late_ramp_training_source_sha256": "77804b23cb01984444c75c327b2c7b71f40d71222eaef251c556ac7d27eacd0f",
+  "technical_proof_source_sha256": "ea87f8094e47f7849c0555f05f4be00524a581d9676defd646a83b04f008d5b2",
+  "seed": 84,
+  "training_rng_seed": 20084,
+  "training_rows": 66842,
+  "includes_eligible_training_boilerplate": true,
+  "validation_rows": 1026,
+  "epochs": 40,
+  "optimizer_updates_per_epoch": 8356,
+  "optimizer_updates": 334240,
+  "late_ramp": [0, 0.125, 0.25, 0.375, 0.5, 0.625, 0.75, 0.875, 1],
+  "objective_change": "Use guided logits for conditioned code CE, detach the null branch, reuse the same corrupted code inputs and decoder dropout masks, and keep dropped-prefix rows on the original unconditional objective.",
+  "comparison_controls": "Use paired fresh initialization, optimizer, example order, calibrated semantic coefficients and epoch budget. Keep native decoding at every saved epoch as the training-only comparison. Score late-ramp inference independently on the same controls and compare agreed epochs, including epoch 28 where the baseline has an archived guided result.",
+  "wandb": {
+    "entity": "giladland-university-of-oxford",
+    "project": "BrainNCM_T5_Scaling_20261207",
+    "baseline_run_id": "t5-scaling-66842-boilerplate-cleandev1026-s84-v2",
+    "new_run_id": "t5-scaling-66842-boilerplate-cleandev1026-s84-late-ramp-cfg-train-v1",
+    "native_namespace": "validation1026",
+    "guided_namespace": "validation1026_late_ramp",
+    "step_metric": "epoch"
+  },
+  "destination": "First ready eligible ARC allocation, with engs-asr preferred when the queues are comparable",
+  "allocation_election": "Monitor engs-asr and engs-pnpl. Once staged inputs and storage allow admission, choose one eligible allocation. If both are ready, compare equivalent standard-QoS test forecasts. Issue one durable allocation lease before submitting proof or training. The original allocation uses the resident frozen assets. Both paths share one W&B run ID and a single writer.",
+  "gpu_policy": "Use the first available A100, L40S, or H100 for the training-only proof. Bind every training allocation for this arm to the GPU model that passed that proof.",
+  "full_admission": "Require verified training receipt, actual four optimizer updates with exact two-plus-two replay, free storage above 34 GiB plus full checkpoint reservation, available standard-QoS GPU slot, and working access to the registered W&B project. Read back both decoder namespaces against saved epoch 1 before considering telemetry verified."
+}
