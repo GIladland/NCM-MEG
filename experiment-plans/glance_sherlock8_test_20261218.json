@@ -1,0 +1,27 @@
+{
+  "status": "REGISTERED_HELD_RECORDING_COMPARISON",
+  "authorization": "Use the existing resegmented Sherlock 8 held recording for all available models, after fixed model selection.",
+  "group": "0:6:Sherlock8:1",
+  "test_rows": 1220,
+  "classification": "Previously exposed recording-held-out transfer; no protected untouched test is opened.",
+  "test_preparation_sha256": "37af73c35ec8242f2b0368b139f1bb535697ddba89c81b00d5b2bba7414fb6ca",
+  "baseline_manifest_sha256": "d18c90501c1115cf53a5dc9579ddb90690baa144587d81cef5d0e26a519ab8da",
+  "source_sha256": {
+    "scripts/prepare_glance_sherlock8_test_20261218.py": "e00b7f7f436cb8deea1cda819797da64ddeeea4122927bbe8c69cd6263e23d62"
+  },
+  "glance_checkpoint_selection": "After the registered plateau rule or epoch cap, select the earliest committed epoch at the minimum training mean loss. No test signal, text score, or retrieval metric may select it.",
+  "glance_epoch_cap": 24,
+  "checkpoints": {
+    "T5_NCM_11k": [
+      "NCM-520 e31",
+      "NCM-523 e32",
+      "NCM-526 e28"
+    ],
+    "T5_NCM_66k": "NCM-539 e28 native, plus frozen late guidance as a separate condition",
+    "AR_T5_66k": "epoch 23 by the existing development control margin rule",
+    "BrainMOSAIC": "Concept epoch 4 and fixed train-only sentence renderer epoch 2"
+  },
+  "retrieval": "Use the 343-sample GLANCE eligibility filter to freeze common rows, candidate banks of 50, and within-recording swaps. Compare GLANCE native ranker and per-model SBERT and BERTScore ranking of generated text. Report Recall@1, Recall@10, MRR and matched-minus-duration uplifts.",
+  "free_generation": "Report content F1, all-word F1, WER, and duration uplift on the full 1220 rows for available generative models. GLANCE contributes candidate retrieval.",
+  "selection_uses_test_metrics": false
+}

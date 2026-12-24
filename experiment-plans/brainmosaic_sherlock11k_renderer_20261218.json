@@ -1,0 +1,24 @@
+{
+  "status": "REGISTERED_TRAIN_ONLY_BRAINMOSAIC_SENTENCE_RENDERER",
+  "worker_sha256": "d2ccaa36891e4c1cf4f29d4b12a4b371613007030df80d27f4e7a04b701e20c9",
+  "baseline_manifest_sha256": "d18c90501c1115cf53a5dc9579ddb90690baa144587d81cef5d0e26a519ab8da",
+  "inventory_sha256": "484a1c01d1fa3e9b8adbbcd1a7ba6f13c5155769231a991c10a9c6c8ecc5b615",
+  "base_model": "google-t5/t5-small",
+  "base_revision": "df1b051c49625cf57a3d0d8d3863ed4d13564fe4",
+  "base_model_sha256": {
+    "config.json": "530e25060e3a8d5f7b0fcf53bfea9f3601165161f3b1914676e98d97cf07bcf1",
+    "model.safetensors": "bd944e5f1b3ad9b70dd9d00010a517059e19265671076b8b0a4a58d9491842bc",
+    "spiece.model": "d60acb128cf7b7f2536e8f38a5b18a05535c9e14c7a355904270e15b0945ea86",
+    "tokenizer.json": "d2acde0d8d71dd30a711834b07781b9c89feaac33fd332f60507699282740066",
+    "tokenizer_config.json": "d1e7146101aa96282057f374aa9c3b260fba2109e5990edb1775d6efc70ffa3c"
+  },
+  "training_rows": 11092,
+  "concept_slot_cap": 10,
+  "rank": 8,
+  "seed": 84,
+  "batch_size": 16,
+  "learning_rate": 0.0003,
+  "epochs": 2,
+  "selection": "Fixed epoch 2 train-only renderer. Generation is greedy, 64 tokens maximum, predicted units only for every control.",
+  "protected_opened": false
+}

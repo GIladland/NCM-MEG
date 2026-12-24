@@ -1,0 +1,40 @@
+{
+  "status": "BRAINMOSAIC_INSPIRED_SHERLOCK_CONCEPT_PILOT",
+  "upstream": {
+    "repository": "https://github.com/Erikaqvq/BrainMosaic_ICLR26",
+    "commit": "398ac25c3e8a425e6e784b5ea7930885fbf52572"
+  },
+  "baseline_manifest_sha256": "d18c90501c1115cf53a5dc9579ddb90690baa144587d81cef5d0e26a519ab8da",
+  "inventory_sha256": "484a1c01d1fa3e9b8adbbcd1a7ba6f13c5155769231a991c10a9c6c8ecc5b615",
+  "sbert_release": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "sbert_sha256": {
+    "1_Pooling/config.json": "4be450dde3b0273bb9787637cfbd28fe04a7ba6ab9d36ac48e92b11e350ffc23",
+    "README.md": "dcd602d2fd35c203a247304a06fec6654a12f7941b739f9221a064fe8dc3b7f0",
+    "config.json": "953f9c0d463486b10a6871cc2fd59f223b2c70184f49815e7efbcab5d8908b41",
+    "config_sentence_transformers.json": "061ca9d39661d6c6d6de5ba27f79a1cd5770ea247f8d46412a68a498dc5ac9f3",
+    "model.safetensors": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db",
+    "modules.json": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf",
+    "sentence_bert_config.json": "fc1993fde0a95c24ec6c022539d41cf6e2f7c9721e5415d6fb6897472a9cd4b7",
+    "special_tokens_map.json": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3",
+    "tokenizer.json": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037",
+    "tokenizer_config.json": "acb92769e8195aabd29b7b2137a9e6d6e25c476a4f15aa4355c233426c61576b",
+    "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+  },
+  "worker_sha256": "7c31dadf0066673cf27615d1c10323fc792eb0d5155bf45cbe99448e8a3ec06d",
+  "admission_sha256": "76f7baf567548ba1493a0321b9dce372d555bf63040033cd94a75d7573377f71",
+  "earlier_controllers": [
+    "9714900",
+    "9715398"
+  ],
+  "minimum_free_bytes": 37589352448,
+  "seed": 84,
+  "slots": 10,
+  "epochs": 4,
+  "training_rows": 11092,
+  "development_rows": 278,
+  "sequence_model": "Fresh matched Sherlock Conformer, ten learned queries over masked frames, Hungarian cosine assignment, in-batch unit retrieval and occupancy losses.",
+  "local_concept_teacher": "Hash-pinned MiniLM; training-only lexical unit vocabulary.",
+  "comparison": "Matched vs duration-matched, shuffled, empty and count-preserving training-frequency controls on fixed development rows. Save private predicted concept IDs for later local sentence reconstruction.",
+  "sentence_generation_in_this_pilot": false,
+  "protected_opened": false
+}
