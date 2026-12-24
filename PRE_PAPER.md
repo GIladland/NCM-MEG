@@ -11,6 +11,35 @@ This file records the research plan. It does not register or launch jobs, change
 recording-transfer and scaling comparisons, and the Armeni held-subject run.
 It records the last verified statuses separately from completed scores.
 
+On the fixed 276-query, 50-candidate duration-matched dev bank, GLANCE's epoch 13
+leads the T5 NCM three-seed mean on Recall@1 (5.07% versus 3.02%). The T5 NCM
+BERTScore ranker leads that checkpoint on Recall@10 (25.24% versus 23.55%).
+The matched-minus-duration MEG-swap uplifts at Recall@1 and Recall@10 are
++2.90 and +3.26 percentage points for GLANCE epoch 13, +1.21 and +5.07 for
+T5 NCM with BERTScore, and +1.69 and +3.62 with SBERT. GLANCE epoch 16 reaches
+26.45% Recall@10 with +7.61 points of uplift. A proposed NCM retrieval head
+would learn to rank candidate sentences directly from MEG while preserving
+the original generator for free decoding. The BrainMOSAIC Sherlock concept
+pilot uses the registered 11k training cohort, a frozen MiniLM concept bank,
+and ten Hungarian-matched slots. CPU preflight 9716203 and conditional GPU
+admission 9716204 were queued for the four-epoch pilot. Full sentence
+reconstruction is a separate downstream stage. GLANCE recovery job 9716264
+was queued from its committed epoch 16 after an ARC checkpoint storage error.
+[Shared retrieval results](campaign-status/ncm520_sbert_glance_banks_20261218/aggregate.json) ·
+[BrainMOSAIC fit plan](experiment-plans/brainmosaic_sherlock11k_fit_20261218.json)
+
+**Sherlock 8 evaluation.** Freeze GLANCE at the earliest committed epoch with
+the lowest mean training loss after the registered stop decision. Use the
+resegmented 1,220-row Sherlock 8 recording for generation. The same-recording
+50-candidate retrieval banks have 1,145 common queries after applying the
+fixed-window eligibility rule. This is a retrospective recording-held-out
+comparison. Selector 9716413 follows the GLANCE training controller and the
+archived 66k NCM and T5 AR generations are queued for SBERT scoring. BrainMOSAIC
+concept preflight 9716391 retries the corrected reader path, and its independent
+T5-small concept-to-sentence renderer is queued as CPU job 9716363.
+[Test selection and comparison plan](experiment-plans/glance_sherlock8_test_20261218.json) ·
+[Renderer plan](experiment-plans/brainmosaic_sherlock11k_renderer_20261218.json)
+
 ## Completed varsity review — 2026-12-07
 
 All nine fresh runs NCM518–526 completed 40 epochs / update55,480; final
@@ -456,6 +485,14 @@ Detailed plans: [replication and scaling](experiment-plans/replication_and_data_
 | ELF | Flow/diffusion generation baseline | Audit permitted released initialization; implement and verify target-free MEG conditioning and native sampling. |
 | AURORA-LM | Additional diffusion language baseline | XSum CFG release and source interface verified; model/AE revisions and published hashes recorded. GPT-2 pin, actual weight verification, MEG adapter and production proofs remain. |
 | BrainMosaic | Concept-slot retrieval followed by LLM sentence reconstruction | Public-code Sherlock adaptation, with both concept and full-sentence evaluation. |
+
+### Related work on perceived speech
+
+**NEURAL-VOX.** Jin, Z., Li, D., Zhou, Q., and Wang, Z. (2026). NEURAL-VOX: NEURal auditory language decoding for voice and text reconstruction. *Neural Networks*, 204, 109221. [Published article](https://doi.org/10.1016/j.neunet.2026.109221)
+
+NEURAL-VOX jointly decodes text, phoneme sequences, and mel spectrograms from non-invasive recordings of listeners. Its evaluation on Brennan EEG and Gwilliams MEG makes it directly relevant to perceived-speech decoding and to our discussion of how phonetic and acoustic supervision can support text generation. [Methods and datasets](https://www.sciencedirect.com/science/article/pii/S0893608026006829)
+
+### Matched evaluation protocol
 
 Match information available to each system, training rows, split boundaries, controls, scoring references and selection policy. Declare native adapters, trainable/frozen groups, objectives, samplers and stopping rules. Report capacity and compute differences rather than treating equal epochs as equal compute. Existing ELF/Aurora planning proposes three seeds per system for one frozen conditioning protocol; a full backbone × recipe × scale grid has not been budgeted or frozen.
 
