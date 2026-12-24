@@ -1,0 +1,24 @@
+{
+  "name": "final-varsity 01",
+  "checkpoint": {
+    "experiment": "NCM-539",
+    "epoch": 28,
+    "seed": 84,
+    "update": 233968,
+    "replay_second_start": 512,
+    "manifest_sha256": "cdccf26fffbde6247733555aebaae821cebd6e2dfebff6ece09a80c00ba00400",
+    "model_state_sha256": "5f117e6ebfa5fddd5a41106ccf2db1ae3721ddb467daef1ccecf787369b04cb0",
+    "checkpoint_sha256": "40afbaebd4d23e67dd327f8106fb7993c13e3638bfaaf4dd798bcf4e336a9807"
+  },
+  "guidance": [0, 0.125, 0.25, 0.375, 0.5, 0.625, 0.75, 0.875, 1],
+  "prior_guidance_result_sha256": "f250e442ce9da766ce9d911739cd98c270f2849cb4468bb7ec3fca56e7be4842",
+  "panel": "validation1026",
+  "training_rows": 66842,
+  "rows": 1026,
+  "donor_map": "duration_matched",
+  "routes": {"ADA": [0, 8], "Contextual T5": [8, 20], "Temporal": [20, 36], "Joint": [0, 36]},
+  "intervention": "Replace the indicated conditional prefix slots at one refinement level, keeping the learned null branch and the guidance schedule fixed. Retain all earlier greedy codes and regenerate later levels.",
+  "primary_effect": "Percentage of codes changed at the intervention level",
+  "output_effects": ["matched minus intervention content-word F1", "matched minus intervention all-word F1", "intervention minus matched word error rate"],
+  "scope": "Mechanistic analysis on the frozen scaling development panel, with pooled and by-recording summaries. The three-seed paper comparison and supplementary boilerplate retain their registered panels. No training or protected test access."
+}

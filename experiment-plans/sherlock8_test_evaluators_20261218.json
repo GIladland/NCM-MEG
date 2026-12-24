@@ -1,0 +1,11 @@
+{
+  "comparison_plan_sha256": "066561701a5cd750e1a7878b22fbc724f49d8c20a5fa1d6c62211943d0271307",
+  "source_sha256": {
+    "scripts/dispatch_sherlock8_comparison_20261218.py": "91c5643e52084d907747e28d5ffb9b93679a289b9e112811a511675636003fa3",
+    "scripts/evaluate_glance_sherlock8_test_20261218.py": "cf48e17f6ad43acf64e2a1cdb60fae57728a5b2edf236b91487b12b59557a316",
+    "scripts/evaluate_generators_sherlock8_test_20261218.py": "f9a2ab4847e8e3b764f5473ad844001181ba9643466adbba2fc9b3b5ba5e4863"
+  },
+  "glance_text_backend": "Pinned EmbeddingGemma candidate features on ARC only; model loads only after the loss-selected checkpoint receipt.",
+  "full_outputs": "T5 NCM three preselected 11k checkpoints, archived 66k NCM and AR generations, and BrainMOSAIC concept epoch 4 plus renderer epoch 2 once both are committed.",
+  "protected_opened": false
+}

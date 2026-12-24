@@ -1,0 +1,10 @@
+{
+  "model": "Final-varsity 01",
+  "checkpoint": "NCM-539 seed84 epoch28 update233968, same weights and frozen late-ramp schedule as the validation analysis",
+  "panel": "sherlock8_retrospective_test1220",
+  "rows": 1220,
+  "prior_test_guidance_result_sha256": "762ffd83845be241a0646e014d979229870991681a79d359c6fd2ac1355751b2",
+  "donor_map": "duration_matched",
+  "scope": "Already evaluated Sherlock 8 retrospective held-out recording and frozen crop order. Replay the saved guided test texts, then score ADA, contextual T5, temporal and joint route swaps at the nine individual levels. Count paired correct content and all-word tokens lost and gained at the intervened level and at the final level.",
+  "outputs": "Aggregate code-change fractions, word-token counts and F1/WER changes. Evaluate on the original allocation and collect aggregate-only figures. Keep development and retrospective test figures separately labeled."
+}
