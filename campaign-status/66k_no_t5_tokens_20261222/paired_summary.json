@@ -1,0 +1,18 @@
+{
+  "sherlock8": {
+    "changed_final_rows": 1183,
+    "content_uplift_vs_duration_difference_pp": -0.20521031791523608,
+    "matched_all_word_f1_difference_pp": -0.12443944196462997,
+    "matched_content_f1_after": 0.0144040886254001,
+    "matched_content_f1_before": 0.017221385172204843,
+    "matched_content_f1_difference_pp": -0.28172965468047423
+  },
+  "validation1026": {
+    "changed_final_rows": 996,
+    "content_uplift_vs_duration_difference_pp": -0.11141709327123876,
+    "matched_all_word_f1_difference_pp": 0.2861926188751848,
+    "matched_content_f1_after": 0.012559114304900336,
+    "matched_content_f1_before": 0.01576611605851372,
+    "matched_content_f1_difference_pp": -0.32070017536133827
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "validation_rows": 1026,
+  "seed": 84,
+  "decoding": "native",
+  "metric_order": [
+    "content_f1_pct",
+    "duration_control_gain_pp",
+    "shuffle_control_gain_pp",
+    "word_f1_pct",
+    "wer_pct"
+  ],
+  "arms": {
+    "no-t5-family": {
+      "paired_epochs": 36,
+      "mean_ablated": [
+        0.9928989444444447,
+        0.4077360833333334,
+        0.37914616666666673,
+        7.656282166666666,
+        106.77247772222219
+      ],
+      "mean_full": [
+        1.1439277777777779,
+        0.5276722222222223,
+        0.5387388888888888,
+        8.16922777777778,
+        106.44882777777775
+      ],
+      "epochs_with_higher_duration_gain": 13
+    },
+    "no-ada-family": {
+      "paired_epochs": 5,
+      "mean_ablated": [
+        0.6026538,
+        0.1721538,
+        0.2460194,
+        6.038374,
+        107.25094119999999
+      ],
+      "mean_full": [
+        0.6064999999999999,
+        0.18761999999999998,
+        0.14514,
+        5.4109799999999995,
+        106.91314
+      ],
+      "epochs_with_higher_duration_gain": 2
+    }
+  }
+}

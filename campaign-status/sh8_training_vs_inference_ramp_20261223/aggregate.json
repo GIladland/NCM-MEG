@@ -1,0 +1,181 @@
+{
+  "array": "9751173",
+  "late_ramp_training": {
+    "18": {
+      "late_ramp": {
+        "circular": {
+          "all_word_f1": 0.06435855561770255,
+          "content_f1": 0.005738432787613117,
+          "content_hit_rows": 24,
+          "wer": 1.177550231839258
+        },
+        "duration_matched": {
+          "all_word_f1": 0.06632918447086757,
+          "content_f1": 0.0062311527270543675,
+          "content_hit_rows": 28,
+          "wer": 1.0957302936630602
+        },
+        "matched": {
+          "all_word_f1": 0.08133392298842253,
+          "content_f1": 0.013835947749882175,
+          "content_hit_rows": 52,
+          "wer": 1.0759273570324575
+        },
+        "shuffled": {
+          "all_word_f1": 0.05976880933306646,
+          "content_f1": 0.004435011709601874,
+          "content_hit_rows": 18,
+          "wer": 1.1741692426584236
+        }
+      },
+      "native": {
+        "circular": {
+          "all_word_f1": 0.06257033206239651,
+          "content_f1": 0.005221199565461861,
+          "content_hit_rows": 22,
+          "wer": 1.177550231839258
+        },
+        "duration_matched": {
+          "all_word_f1": 0.06710991876095762,
+          "content_f1": 0.006545938792804753,
+          "content_hit_rows": 27,
+          "wer": 1.0914799072642967
+        },
+        "matched": {
+          "all_word_f1": 0.07892048181855,
+          "content_f1": 0.012661682579715366,
+          "content_hit_rows": 46,
+          "wer": 1.0731259659969088
+        },
+        "shuffled": {
+          "all_word_f1": 0.05943878110952831,
+          "content_f1": 0.0044122020966283265,
+          "content_hit_rows": 17,
+          "wer": 1.1713678516228747
+        }
+      }
+    },
+    "28": {
+      "late_ramp": {
+        "circular": {
+          "all_word_f1": 0.06588401304947247,
+          "content_f1": 0.0060318051711494335,
+          "content_hit_rows": 24,
+          "wer": 1.1639296754250386
+        },
+        "duration_matched": {
+          "all_word_f1": 0.06791215366929299,
+          "content_f1": 0.006780894424337048,
+          "content_hit_rows": 30,
+          "wer": 1.0865533230293662
+        },
+        "matched": {
+          "all_word_f1": 0.09172494166725834,
+          "content_f1": 0.01639170550332556,
+          "content_hit_rows": 65,
+          "wer": 1.0653979907264297
+        },
+        "shuffled": {
+          "all_word_f1": 0.063642616749432,
+          "content_f1": 0.005571618727356432,
+          "content_hit_rows": 24,
+          "wer": 1.1678902627511591
+        }
+      },
+      "native": {
+        "circular": {
+          "all_word_f1": 0.06296695900523128,
+          "content_f1": 0.005673302107728337,
+          "content_hit_rows": 22,
+          "wer": 1.16016228748068
+        },
+        "duration_matched": {
+          "all_word_f1": 0.06584624548811271,
+          "content_f1": 0.006745399409333835,
+          "content_hit_rows": 30,
+          "wer": 1.0819165378670788
+        },
+        "matched": {
+          "all_word_f1": 0.08839540107429059,
+          "content_f1": 0.013965303821861197,
+          "content_hit_rows": 51,
+          "wer": 1.0604714064914993
+        },
+        "shuffled": {
+          "all_word_f1": 0.06270073706883787,
+          "content_f1": 0.005082335697089796,
+          "content_hit_rows": 22,
+          "wer": 1.1594860896445132
+        }
+      }
+    }
+  },
+  "optimizer_updates": 0,
+  "original_training_epoch_28": {
+    "checkpoint": {
+      "checkpoint_sha256": "40afbaebd4d23e67dd327f8106fb7993c13e3638bfaaf4dd798bcf4e336a9807",
+      "epoch": 28,
+      "experiment": "NCM-539",
+      "manifest_sha256": "cdccf26fffbde6247733555aebaae821cebd6e2dfebff6ece09a80c00ba00400",
+      "model_state_sha256": "5f117e6ebfa5fddd5a41106ccf2db1ae3721ddb467daef1ccecf787369b04cb0",
+      "replay_second_start": 512,
+      "seed": 84,
+      "update": 233968
+    },
+    "late_ramp": {
+      "circular": {
+        "all_word_f1": 0.0644015553623131,
+        "content_f1": 0.005526850198981347,
+        "content_hit_rows": 25,
+        "wer": 1.1788060278207109
+      },
+      "duration_matched": {
+        "all_word_f1": 0.0678289015385205,
+        "content_f1": 0.00783624390181767,
+        "content_hit_rows": 37,
+        "wer": 1.0928323029366307
+      },
+      "matched": {
+        "all_word_f1": 0.09150917050183976,
+        "content_f1": 0.017221385172204843,
+        "content_hit_rows": 66,
+        "wer": 1.0703245749613601
+      },
+      "shuffled": {
+        "all_word_f1": 0.06557107299424265,
+        "content_f1": 0.005806047322440766,
+        "content_hit_rows": 26,
+        "wer": 1.1711746522411128
+      }
+    },
+    "native": {
+      "circular": {
+        "all_word_f1": 0.06223194144820315,
+        "content_f1": 0.004364428831641947,
+        "content_hit_rows": 20,
+        "wer": 1.1663446676970635
+      },
+      "duration_matched": {
+        "all_word_f1": 0.06982549385867155,
+        "content_f1": 0.006467089376925444,
+        "content_hit_rows": 32,
+        "wer": 1.0795981452859351
+      },
+      "matched": {
+        "all_word_f1": 0.08845883139678926,
+        "content_f1": 0.01376104314628904,
+        "content_hit_rows": 54,
+        "wer": 1.0600850077279753
+      },
+      "shuffled": {
+        "all_word_f1": 0.06555392155366582,
+        "content_f1": 0.0051627106954975814,
+        "content_hit_rows": 22,
+        "wer": 1.160838485316847
+      }
+    }
+  },
+  "panel_signature": "abf087733340631287850cb66bb79386338b1935776d89c43565d5029c431293",
+  "rows": 1220,
+  "status": "COMPLETED_FIXED_SHERLOCK8_RAMP_COMPARISON"
+}

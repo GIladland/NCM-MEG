@@ -1,0 +1,478 @@
+{
+  "BERTScore_archive_replayed_at_tolerance": 1e-12,
+  "BERTScore_reference_artifact_sha256": "ab186377c54e83725528320bdca36425ce40b47bb4da54846fc2a1f51778cebc",
+  "candidate_panels_sha256": {
+    "duration_matched": "593a4a839fc5b5f85b7323e2d9d9db05caf1bfd68d59148543a212eed4c52124",
+    "standard": "4bf2a457cc03b319f23d5ad1ce3ecca27e5cfdad4620db4517ff3948e8a06d6d"
+  },
+  "candidates_per_query": 50,
+  "donor_maps_sha256": "20f81f7b1624d730fd155192cad68a3a1eee5618495101f56fdf6fdb912a4f82",
+  "equal_weight_three_seed_mean": {
+    "BERTScore": {
+      "duration_matched": {
+        "duration_matched_meg_swap": {
+          "mrr": 0.08856579708267137,
+          "recall_at_1": 0.018115942028985508,
+          "recall_at_10": 0.20169082125603865
+        },
+        "matched": {
+          "mrr": 0.1101996240451121,
+          "recall_at_1": 0.030193236714975844,
+          "recall_at_10": 0.2524154589371981
+        }
+      },
+      "standard": {
+        "duration_matched_meg_swap": {
+          "mrr": 0.09153359653812905,
+          "recall_at_1": 0.016908212560386472,
+          "recall_at_10": 0.22342995169082125
+        },
+        "matched": {
+          "mrr": 0.11972020216061874,
+          "recall_at_1": 0.03743961352657005,
+          "recall_at_10": 0.2741545893719807
+        }
+      }
+    },
+    "SBERT": {
+      "duration_matched": {
+        "duration_matched_meg_swap": {
+          "mrr": 0.08699617628411668,
+          "recall_at_1": 0.013285024154589372,
+          "recall_at_10": 0.20410628019323673
+        },
+        "matched": {
+          "mrr": 0.10667124923262829,
+          "recall_at_1": 0.030193236714975844,
+          "recall_at_10": 0.24033816425120771
+        }
+      },
+      "standard": {
+        "duration_matched_meg_swap": {
+          "mrr": 0.10020810194407553,
+          "recall_at_1": 0.02777777777777778,
+          "recall_at_10": 0.22222222222222224
+        },
+        "matched": {
+          "mrr": 0.12160538852585968,
+          "recall_at_1": 0.043478260869565216,
+          "recall_at_10": 0.2669082125603865
+        }
+      }
+    }
+  },
+  "glance_epochs": {
+    "1": {
+      "dev_duration_matched/duration_matched_meg_swap_mrr": 0.08481211136337437,
+      "dev_duration_matched/duration_matched_meg_swap_recall_at_1": 0.014492753623188406,
+      "dev_duration_matched/duration_matched_meg_swap_recall_at_10": 0.2028985507246377,
+      "dev_duration_matched/matched_mrr": 0.09638336344242127,
+      "dev_duration_matched/matched_recall_at_1": 0.028985507246376812,
+      "dev_duration_matched/matched_recall_at_10": 0.19927536231884058,
+      "dev_standard/duration_matched_meg_swap_mrr": 0.08195101427599884,
+      "dev_standard/duration_matched_meg_swap_recall_at_1": 0.014492753623188406,
+      "dev_standard/duration_matched_meg_swap_recall_at_10": 0.17753623188405798,
+      "dev_standard/matched_mrr": 0.09070764086269698,
+      "dev_standard/matched_recall_at_1": 0.025362318840579712,
+      "dev_standard/matched_recall_at_10": 0.18840579710144928
+    },
+    "10": {
+      "dev_duration_matched/duration_matched_meg_swap_mrr": 0.09773114234071585,
+      "dev_duration_matched/duration_matched_meg_swap_recall_at_1": 0.025362318840579712,
+      "dev_duration_matched/duration_matched_meg_swap_recall_at_10": 0.1956521739130435,
+      "dev_duration_matched/matched_mrr": 0.10953231742166208,
+      "dev_duration_matched/matched_recall_at_1": 0.036231884057971016,
+      "dev_duration_matched/matched_recall_at_10": 0.2210144927536232,
+      "dev_standard/duration_matched_meg_swap_mrr": 0.0972447362989684,
+      "dev_standard/duration_matched_meg_swap_recall_at_1": 0.03260869565217391,
+      "dev_standard/duration_matched_meg_swap_recall_at_10": 0.19927536231884058,
+      "dev_standard/matched_mrr": 0.10462679740268253,
+      "dev_standard/matched_recall_at_1": 0.021739130434782608,
+      "dev_standard/matched_recall_at_10": 0.21739130434782608
+    },
+    "11": {
+      "dev_duration_matched/duration_matched_meg_swap_mrr": 0.08567344942552522,
+      "dev_duration_matched/duration_matched_meg_swap_recall_at_1": 0.014492753623188406,
+      "dev_duration_matched/duration_matched_meg_swap_recall_at_10": 0.18115942028985507,
+      "dev_duration_matched/matched_mrr": 0.11907333304512112,
+      "dev_duration_matched/matched_recall_at_1": 0.04710144927536232,
+      "dev_duration_matched/matched_recall_at_10": 0.2210144927536232,
+      "dev_standard/duration_matched_meg_swap_mrr": 0.08691231829779483,
+      "dev_standard/duration_matched_meg_swap_recall_at_1": 0.014492753623188406,
+      "dev_standard/duration_matched_meg_swap_recall_at_10": 0.1956521739130435,
+      "dev_standard/matched_mrr": 0.11830562413038773,
+      "dev_standard/matched_recall_at_1": 0.04710144927536232,
+      "dev_standard/matched_recall_at_10": 0.22826086956521738
+    },
+    "12": {
+      "dev_duration_matched/duration_matched_meg_swap_mrr": 0.08289204081353978,
+      "dev_duration_matched/duration_matched_meg_swap_recall_at_1": 0.014492753623188406,
+      "dev_duration_matched/duration_matched_meg_swap_recall_at_10": 0.18115942028985507,
+      "dev_duration_matched/matched_mrr": 0.11429934698204153,
+      "dev_duration_matched/matched_recall_at_1": 0.036231884057971016,
+      "dev_duration_matched/matched_recall_at_10": 0.25,
+      "dev_standard/duration_matched_meg_swap_mrr": 0.0864161738414173,
+      "dev_standard/duration_matched_meg_swap_recall_at_1": 0.018115942028985508,
+      "dev_standard/duration_matched_meg_swap_recall_at_10": 0.1956521739130435,
+      "dev_standard/matched_mrr": 0.11692870776112423,
+      "dev_standard/matched_recall_at_1": 0.043478260869565216,
+      "dev_standard/matched_recall_at_10": 0.2572463768115942
+    },
+    "13": {
+      "dev_duration_matched/duration_matched_meg_swap_mrr": 0.09205706328505235,
+      "dev_duration_matched/duration_matched_meg_swap_recall_at_1": 0.021739130434782608,
+      "dev_duration_matched/duration_matched_meg_swap_recall_at_10": 0.2028985507246377,
+      "dev_duration_matched/matched_mrr": 0.12637487853670012,
+      "dev_duration_matched/matched_recall_at_1": 0.050724637681159424,
+      "dev_duration_matched/matched_recall_at_10": 0.23550724637681159,
+      "dev_standard/duration_matched_meg_swap_mrr": 0.09122609148883684,
+      "dev_standard/duration_matched_meg_swap_recall_at_1": 0.021739130434782608,
+      "dev_standard/duration_matched_meg_swap_recall_at_10": 0.20652173913043478,
+      "dev_standard/matched_mrr": 0.12901057540073219,
+      "dev_standard/matched_recall_at_1": 0.050724637681159424,
+      "dev_standard/matched_recall_at_10": 0.2391304347826087
+    },
+    "14": {
+      "dev_duration_matched/duration_matched_meg_swap_mrr": 0.0848022605524327,
+      "dev_duration_matched/duration_matched_meg_swap_recall_at_1": 0.018115942028985508,
+      "dev_duration_matched/duration_matched_meg_swap_recall_at_10": 0.18115942028985507,
+      "dev_duration_matched/matched_mrr": 0.11388421154092164,
+      "dev_duration_matched/matched_recall_at_1": 0.028985507246376812,
+      "dev_duration_matched/matched_recall_at_10": 0.2463768115942029,
+      "dev_standard/duration_matched_meg_swap_mrr": 0.08102552839007915,
+      "dev_standard/duration_matched_meg_swap_recall_at_1": 0.010869565217391304,
+      "dev_standard/duration_matched_meg_swap_recall_at_10": 0.16666666666666666,
+      "dev_standard/matched_mrr": 0.11497717269231937,
+      "dev_standard/matched_recall_at_1": 0.03985507246376811,
+      "dev_standard/matched_recall_at_10": 0.22826086956521738
+    },
+    "15": {
+      "dev_duration_matched/duration_matched_meg_swap_mrr": 0.08472804783863852,
+      "dev_duration_matched/duration_matched_meg_swap_recall_at_1": 0.018115942028985508,
+      "dev_duration_matched/duration_matched_meg_swap_recall_at_10": 0.1956521739130435,
+      "dev_duration_matched/matched_mrr": 0.11033430245742766,
+      "dev_duration_matched/matched_recall_at_1": 0.03985507246376811,
+      "dev_duration_matched/matched_recall_at_10": 0.2246376811594203,
+      "dev_standard/duration_matched_meg_swap_mrr": 0.08531961450848204,
+      "dev_standard/duration_matched_meg_swap_recall_at_1": 0.018115942028985508,
+      "dev_standard/duration_matched_meg_swap_recall_at_10": 0.18478260869565216,
+      "dev_standard/matched_mrr": 0.10720297347913926,
+      "dev_standard/matched_recall_at_1": 0.03985507246376811,
+      "dev_standard/matched_recall_at_10": 0.21739130434782608
+    },
+    "16": {
+      "dev_duration_matched/duration_matched_meg_swap_mrr": 0.08484038280722403,
+      "dev_duration_matched/duration_matched_meg_swap_recall_at_1": 0.014492753623188406,
+      "dev_duration_matched/duration_matched_meg_swap_recall_at_10": 0.18840579710144928,
+      "dev_duration_matched/matched_mrr": 0.10728593631646702,
+      "dev_duration_matched/matched_recall_at_1": 0.03260869565217391,
+      "dev_duration_matched/matched_recall_at_10": 0.2644927536231884,
+      "dev_standard/duration_matched_meg_swap_mrr": 0.08742367211846215,
+      "dev_standard/duration_matched_meg_swap_recall_at_1": 0.018115942028985508,
+      "dev_standard/duration_matched_meg_swap_recall_at_10": 0.1956521739130435,
+      "dev_standard/matched_mrr": 0.10313854716034221,
+      "dev_standard/matched_recall_at_1": 0.025362318840579712,
+      "dev_standard/matched_recall_at_10": 0.2572463768115942
+    },
+    "2": {
+      "dev_duration_matched/duration_matched_meg_swap_mrr": 0.08860655597051799,
+      "dev_duration_matched/duration_matched_meg_swap_recall_at_1": 0.018115942028985508,
+      "dev_duration_matched/duration_matched_meg_swap_recall_at_10": 0.213768115942029,
+      "dev_duration_matched/matched_mrr": 0.09880481256130894,
+      "dev_duration_matched/matched_recall_at_1": 0.03260869565217391,
+      "dev_duration_matched/matched_recall_at_10": 0.21739130434782608,
+      "dev_standard/duration_matched_meg_swap_mrr": 0.08376034209721649,
+      "dev_standard/duration_matched_meg_swap_recall_at_1": 0.014492753623188406,
+      "dev_standard/duration_matched_meg_swap_recall_at_10": 0.19927536231884058,
+      "dev_standard/matched_mrr": 0.09890700346254343,
+      "dev_standard/matched_recall_at_1": 0.03260869565217391,
+      "dev_standard/matched_recall_at_10": 0.21739130434782608
+    },
+    "3": {
+      "dev_duration_matched/duration_matched_meg_swap_mrr": 0.0739937176467353,
+      "dev_duration_matched/duration_matched_meg_swap_recall_at_1": 0.010869565217391304,
+      "dev_duration_matched/duration_matched_meg_swap_recall_at_10": 0.13405797101449277,
+      "dev_duration_matched/matched_mrr": 0.08734440320418867,
+      "dev_duration_matched/matched_recall_at_1": 0.021739130434782608,
+      "dev_duration_matched/matched_recall_at_10": 0.2028985507246377,
+      "dev_standard/duration_matched_meg_swap_mrr": 0.07420664402416062,
+      "dev_standard/duration_matched_meg_swap_recall_at_1": 0.010869565217391304,
+      "dev_standard/duration_matched_meg_swap_recall_at_10": 0.16666666666666666,
+      "dev_standard/matched_mrr": 0.09020023544480375,
+      "dev_standard/matched_recall_at_1": 0.021739130434782608,
+      "dev_standard/matched_recall_at_10": 0.18840579710144928
+    },
+    "4": {
+      "dev_duration_matched/duration_matched_meg_swap_mrr": 0.07902319463868655,
+      "dev_duration_matched/duration_matched_meg_swap_recall_at_1": 0.010869565217391304,
+      "dev_duration_matched/duration_matched_meg_swap_recall_at_10": 0.17028985507246377,
+      "dev_duration_matched/matched_mrr": 0.0845376277688407,
+      "dev_duration_matched/matched_recall_at_1": 0.010869565217391304,
+      "dev_duration_matched/matched_recall_at_10": 0.19202898550724637,
+      "dev_standard/duration_matched_meg_swap_mrr": 0.08199179874052108,
+      "dev_standard/duration_matched_meg_swap_recall_at_1": 0.014492753623188406,
+      "dev_standard/duration_matched_meg_swap_recall_at_10": 0.18478260869565216,
+      "dev_standard/matched_mrr": 0.09351494353925201,
+      "dev_standard/matched_recall_at_1": 0.025362318840579712,
+      "dev_standard/matched_recall_at_10": 0.2028985507246377
+    },
+    "5": {
+      "dev_duration_matched/duration_matched_meg_swap_mrr": 0.07408623518527965,
+      "dev_duration_matched/duration_matched_meg_swap_recall_at_1": 0.014492753623188406,
+      "dev_duration_matched/duration_matched_meg_swap_recall_at_10": 0.14855072463768115,
+      "dev_duration_matched/matched_mrr": 0.09277723230552916,
+      "dev_duration_matched/matched_recall_at_1": 0.025362318840579712,
+      "dev_duration_matched/matched_recall_at_10": 0.17753623188405798,
+      "dev_standard/duration_matched_meg_swap_mrr": 0.08127698890110863,
+      "dev_standard/duration_matched_meg_swap_recall_at_1": 0.021739130434782608,
+      "dev_standard/duration_matched_meg_swap_recall_at_10": 0.13768115942028986,
+      "dev_standard/matched_mrr": 0.09610052548157672,
+      "dev_standard/matched_recall_at_1": 0.03260869565217391,
+      "dev_standard/matched_recall_at_10": 0.19202898550724637
+    },
+    "6": {
+      "dev_duration_matched/duration_matched_meg_swap_mrr": 0.0843371132989591,
+      "dev_duration_matched/duration_matched_meg_swap_recall_at_1": 0.021739130434782608,
+      "dev_duration_matched/duration_matched_meg_swap_recall_at_10": 0.17391304347826086,
+      "dev_duration_matched/matched_mrr": 0.101181454425097,
+      "dev_duration_matched/matched_recall_at_1": 0.025362318840579712,
+      "dev_duration_matched/matched_recall_at_10": 0.22826086956521738,
+      "dev_standard/duration_matched_meg_swap_mrr": 0.0841420405753262,
+      "dev_standard/duration_matched_meg_swap_recall_at_1": 0.018115942028985508,
+      "dev_standard/duration_matched_meg_swap_recall_at_10": 0.17028985507246377,
+      "dev_standard/matched_mrr": 0.09967774275693549,
+      "dev_standard/matched_recall_at_1": 0.025362318840579712,
+      "dev_standard/matched_recall_at_10": 0.2318840579710145
+    },
+    "7": {
+      "dev_duration_matched/duration_matched_meg_swap_mrr": 0.0814604026731585,
+      "dev_duration_matched/duration_matched_meg_swap_recall_at_1": 0.010869565217391304,
+      "dev_duration_matched/duration_matched_meg_swap_recall_at_10": 0.20652173913043478,
+      "dev_duration_matched/matched_mrr": 0.1039196537200814,
+      "dev_duration_matched/matched_recall_at_1": 0.025362318840579712,
+      "dev_duration_matched/matched_recall_at_10": 0.2391304347826087,
+      "dev_standard/duration_matched_meg_swap_mrr": 0.08767043557923355,
+      "dev_standard/duration_matched_meg_swap_recall_at_1": 0.021739130434782608,
+      "dev_standard/duration_matched_meg_swap_recall_at_10": 0.20652173913043478,
+      "dev_standard/matched_mrr": 0.10114107174195294,
+      "dev_standard/matched_recall_at_1": 0.028985507246376812,
+      "dev_standard/matched_recall_at_10": 0.2391304347826087
+    },
+    "8": {
+      "dev_duration_matched/duration_matched_meg_swap_mrr": 0.0836644316790429,
+      "dev_duration_matched/duration_matched_meg_swap_recall_at_1": 0.014492753623188406,
+      "dev_duration_matched/duration_matched_meg_swap_recall_at_10": 0.19202898550724637,
+      "dev_duration_matched/matched_mrr": 0.10945737904322227,
+      "dev_duration_matched/matched_recall_at_1": 0.03985507246376811,
+      "dev_duration_matched/matched_recall_at_10": 0.2318840579710145,
+      "dev_standard/duration_matched_meg_swap_mrr": 0.08553006623371373,
+      "dev_standard/duration_matched_meg_swap_recall_at_1": 0.018115942028985508,
+      "dev_standard/duration_matched_meg_swap_recall_at_10": 0.2028985507246377,
+      "dev_standard/matched_mrr": 0.10378490467878082,
+      "dev_standard/matched_recall_at_1": 0.025362318840579712,
+      "dev_standard/matched_recall_at_10": 0.2210144927536232
+    },
+    "9": {
+      "dev_duration_matched/duration_matched_meg_swap_mrr": 0.08815645475590068,
+      "dev_duration_matched/duration_matched_meg_swap_recall_at_1": 0.010869565217391304,
+      "dev_duration_matched/duration_matched_meg_swap_recall_at_10": 0.19202898550724637,
+      "dev_duration_matched/matched_mrr": 0.10589784150370418,
+      "dev_duration_matched/matched_recall_at_1": 0.03260869565217391,
+      "dev_duration_matched/matched_recall_at_10": 0.22826086956521738,
+      "dev_standard/duration_matched_meg_swap_mrr": 0.09372900955723583,
+      "dev_standard/duration_matched_meg_swap_recall_at_1": 0.025362318840579712,
+      "dev_standard/duration_matched_meg_swap_recall_at_10": 0.19927536231884058,
+      "dev_standard/matched_mrr": 0.10204220575424731,
+      "dev_standard/matched_recall_at_1": 0.021739130434782608,
+      "dev_standard/matched_recall_at_10": 0.213768115942029
+    }
+  },
+  "glance_wandb_verified_through": 16,
+  "new_generations": 0,
+  "provenance": {
+    "NCM-520_s84_e31": {
+      "BERTScore_matrix_sha256": "37162f53ae4bb16c2c7aef436e056c1afd2ce5be304683feef873a8a4904d8ae",
+      "SBERT_matrix_sha256": "005147445bd920532681693161ac60fae65d0ed2e7b2deb9785ab36020ea31c4",
+      "panel_sha256": "baaded693abacd7c20258083559c02359f596669b13b6ef23959a59973c8b671"
+    },
+    "NCM-523_s85_e32": {
+      "BERTScore_matrix_sha256": "b75dbd8915177a3490c1b98f6c99cab686286d9b4224a88627aa5dc2b357c983",
+      "SBERT_matrix_sha256": "04f76f21b917b85c724c61c2b0979cdaf9e3da1ce56787f92107396dd86a46b8",
+      "panel_sha256": "a751661eb7a75ce8631c7c27e2506892f3c7b481c8afd47d9cabcf174f8c1d96"
+    },
+    "NCM-526_s86_e28": {
+      "BERTScore_matrix_sha256": "cc470c4ac0607824a271544d3d713b1c83821cba7d641a3fe78ff3084270c200",
+      "SBERT_matrix_sha256": "947e870b53d8c24d159654b01d734ad9f72f5cef79368cdc9bc6dbc85f2bae5a",
+      "panel_sha256": "fdf62b53c27a69b5613706ced2faa83e9954ee83a25125083b3c027bfcd83904"
+    }
+  },
+  "results": {
+    "NCM-520_s84_e31": {
+      "BERTScore": {
+        "duration_matched": {
+          "duration_matched_meg_swap": {
+            "mrr": 0.0899859927162372,
+            "recall_at_1": 0.025362318840579712,
+            "recall_at_10": 0.1956521739130435
+          },
+          "matched": {
+            "mrr": 0.10711995949787488,
+            "recall_at_1": 0.03260869565217391,
+            "recall_at_10": 0.2246376811594203
+          }
+        },
+        "standard": {
+          "duration_matched_meg_swap": {
+            "mrr": 0.09276364328595947,
+            "recall_at_1": 0.018115942028985508,
+            "recall_at_10": 0.2246376811594203
+          },
+          "matched": {
+            "mrr": 0.10947930714920809,
+            "recall_at_1": 0.028985507246376812,
+            "recall_at_10": 0.2608695652173913
+          }
+        }
+      },
+      "SBERT": {
+        "duration_matched": {
+          "duration_matched_meg_swap": {
+            "mrr": 0.08806841975564685,
+            "recall_at_1": 0.021739130434782608,
+            "recall_at_10": 0.2028985507246377
+          },
+          "matched": {
+            "mrr": 0.11082390640367484,
+            "recall_at_1": 0.03260869565217391,
+            "recall_at_10": 0.2391304347826087
+          }
+        },
+        "standard": {
+          "duration_matched_meg_swap": {
+            "mrr": 0.09858360445272513,
+            "recall_at_1": 0.025362318840579712,
+            "recall_at_10": 0.2246376811594203
+          },
+          "matched": {
+            "mrr": 0.12454718612473484,
+            "recall_at_1": 0.04710144927536232,
+            "recall_at_10": 0.2608695652173913
+          }
+        }
+      }
+    },
+    "NCM-523_s85_e32": {
+      "BERTScore": {
+        "duration_matched": {
+          "duration_matched_meg_swap": {
+            "mrr": 0.08806655535476926,
+            "recall_at_1": 0.014492753623188406,
+            "recall_at_10": 0.1956521739130435
+          },
+          "matched": {
+            "mrr": 0.12361946076956756,
+            "recall_at_1": 0.03985507246376811,
+            "recall_at_10": 0.2572463768115942
+          }
+        },
+        "standard": {
+          "duration_matched_meg_swap": {
+            "mrr": 0.09081304242994222,
+            "recall_at_1": 0.014492753623188406,
+            "recall_at_10": 0.2028985507246377
+          },
+          "matched": {
+            "mrr": 0.14066557227550355,
+            "recall_at_1": 0.06159420289855073,
+            "recall_at_10": 0.2717391304347826
+          }
+        }
+      },
+      "SBERT": {
+        "duration_matched": {
+          "duration_matched_meg_swap": {
+            "mrr": 0.08798597905935186,
+            "recall_at_1": 0.010869565217391304,
+            "recall_at_10": 0.213768115942029
+          },
+          "matched": {
+            "mrr": 0.10362196873452281,
+            "recall_at_1": 0.028985507246376812,
+            "recall_at_10": 0.2246376811594203
+          }
+        },
+        "standard": {
+          "duration_matched_meg_swap": {
+            "mrr": 0.10682657408763988,
+            "recall_at_1": 0.03260869565217391,
+            "recall_at_10": 0.2463768115942029
+          },
+          "matched": {
+            "mrr": 0.11542144931649895,
+            "recall_at_1": 0.036231884057971016,
+            "recall_at_10": 0.2536231884057971
+          }
+        }
+      }
+    },
+    "NCM-526_s86_e28": {
+      "BERTScore": {
+        "duration_matched": {
+          "duration_matched_meg_swap": {
+            "mrr": 0.08764484317700767,
+            "recall_at_1": 0.014492753623188406,
+            "recall_at_10": 0.213768115942029
+          },
+          "matched": {
+            "mrr": 0.09985945186789387,
+            "recall_at_1": 0.018115942028985508,
+            "recall_at_10": 0.2753623188405797
+          }
+        },
+        "standard": {
+          "duration_matched_meg_swap": {
+            "mrr": 0.09102410389848545,
+            "recall_at_1": 0.018115942028985508,
+            "recall_at_10": 0.2427536231884058
+          },
+          "matched": {
+            "mrr": 0.10901572705714459,
+            "recall_at_1": 0.021739130434782608,
+            "recall_at_10": 0.2898550724637681
+          }
+        }
+      },
+      "SBERT": {
+        "duration_matched": {
+          "duration_matched_meg_swap": {
+            "mrr": 0.08493413003735133,
+            "recall_at_1": 0.007246376811594203,
+            "recall_at_10": 0.1956521739130435
+          },
+          "matched": {
+            "mrr": 0.1055678725596872,
+            "recall_at_1": 0.028985507246376812,
+            "recall_at_10": 0.2572463768115942
+          }
+        },
+        "standard": {
+          "duration_matched_meg_swap": {
+            "mrr": 0.09521412729186159,
+            "recall_at_1": 0.025362318840579712,
+            "recall_at_10": 0.1956521739130435
+          },
+          "matched": {
+            "mrr": 0.12484753013634528,
+            "recall_at_1": 0.04710144927536232,
+            "recall_at_10": 0.286231884057971
+          }
+        }
+      }
+    }
+  },
+  "rows": 276,
+  "sbert_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "sbert_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "source_bank_binding_sha256": "f4576a04e92a6740a857f33f4e2a72f577936695ecc75b40b5c46acd40420adf",
+  "status": "VERIFIED_PAIRED_ARCHIVE_RERANKING"
+}

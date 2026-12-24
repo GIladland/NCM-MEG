@@ -1,0 +1,52 @@
+{
+  "concept_epoch": 4,
+  "gains": {
+    "duration_matched": {
+      "all_word_f1": 9.022595514335263e-05,
+      "bertscore": -6.24927340960868e-05,
+      "bleu1_corpus": 0.0,
+      "content_v2_f1": -1.8214936247723133e-05,
+      "rouge1_macro_f1": 8.475165197327494e-05,
+      "wer_corpus": 0.0008693972179287801
+    },
+    "shuffled": {
+      "all_word_f1": 0.002721393003183553,
+      "bertscore": 0.00024738692846448807,
+      "bleu1_corpus": 0.0013066851408076452,
+      "content_v2_f1": -0.00013471956094906925,
+      "rouge1_macro_f1": 0.0027024280138790713,
+      "wer_corpus": 0.008307573415764935
+    }
+  },
+  "job_id": "9758131",
+  "renderer_epoch": 2,
+  "rows": 1220,
+  "scorer_hash": "/home/glandau/.cache/huggingface/hub/models--roberta-large/snapshots/722cf37b1afa9454edce342e7895e588b6ff1d59_L17_no-idf_version=0.3.12(hug_trans=4.55.4)",
+  "scores": {
+    "duration_matched": {
+      "all_word_f1": 0.07671312414590907,
+      "bertscore": 0.8326722172928638,
+      "bleu1_corpus": 0.06617426891661551,
+      "content_v2_f1": 0.0010408534998698933,
+      "rouge1_macro_f1": 0.07623109330964226,
+      "wer_corpus": 1.0020285935085007
+    },
+    "matched": {
+      "all_word_f1": 0.07680335010105242,
+      "bertscore": 0.8326097245587677,
+      "bleu1_corpus": 0.06617426891661551,
+      "content_v2_f1": 0.0010226385636221702,
+      "rouge1_macro_f1": 0.07631584496161553,
+      "wer_corpus": 1.001159196290572
+    },
+    "shuffled": {
+      "all_word_f1": 0.07408195709786887,
+      "bertscore": 0.8323623376303032,
+      "bleu1_corpus": 0.06486758377580787,
+      "content_v2_f1": 0.0011573581245712394,
+      "rouge1_macro_f1": 0.07361341694773646,
+      "wer_corpus": 1.0094667697063369
+    }
+  },
+  "status": "COMPLETED_BRAINMOSAIC66K_SHERLOCK8"
+}

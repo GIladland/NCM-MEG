@@ -1,0 +1,487 @@
+{
+  "status": "COMPLETED_MEG_PHASE_DOSE",
+  "job_id": "9743574",
+  "checkpoint": {
+    "experiment": "NCM-526",
+    "epoch": 28,
+    "seed": 86,
+    "update": 38836,
+    "replay_second_start": 128,
+    "manifest_sha256": "717c3a91d3608e5f9aea3f9466780bded9c5a02c68f5668ad032e0cd72baf9a0",
+    "model_state_sha256": "74115817be8ccd8a1b4f7a8d720d9b38d742980964f628e4af448ee4b30dfc4c",
+    "checkpoint_sha256": "bfeb454156afbaf4f2b0f54a7e32e69c5ec38df2f899455a504ee385a505c6f2"
+  },
+  "rows": 20,
+  "selection_sha256": "586ab21ce519307162948fe1ee2b7e39fbca22de5461c79a938374b10dcce4d7",
+  "native_text_replayed": true,
+  "fourier_roundtrip_verified": true,
+  "shared_phase_verified": true,
+  "seeds": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108
+  ],
+  "phase": [
+    {
+      "seed": null,
+      "family": "ADA",
+      "strength": 0.0,
+      "mean_distance_x100": 3.469446951953614e-16
+    },
+    {
+      "seed": null,
+      "family": "Contextual T5",
+      "strength": 0.0,
+      "mean_distance_x100": 0.0
+    },
+    {
+      "seed": null,
+      "family": "Temporal",
+      "strength": 0.0,
+      "mean_distance_x100": 3.122502256758253e-16
+    },
+    {
+      "seed": 101,
+      "family": "ADA",
+      "strength": 0.3333333333333333,
+      "mean_distance_x100": 3.465606011047444
+    },
+    {
+      "seed": 101,
+      "family": "Contextual T5",
+      "strength": 0.3333333333333333,
+      "mean_distance_x100": 1.134736743986424
+    },
+    {
+      "seed": 101,
+      "family": "Temporal",
+      "strength": 0.3333333333333333,
+      "mean_distance_x100": 7.609684410975457
+    },
+    {
+      "seed": 102,
+      "family": "ADA",
+      "strength": 0.3333333333333333,
+      "mean_distance_x100": 3.7907757930988835
+    },
+    {
+      "seed": 102,
+      "family": "Contextual T5",
+      "strength": 0.3333333333333333,
+      "mean_distance_x100": 1.0448417086153556
+    },
+    {
+      "seed": 102,
+      "family": "Temporal",
+      "strength": 0.3333333333333333,
+      "mean_distance_x100": 6.117944491672658
+    },
+    {
+      "seed": 103,
+      "family": "ADA",
+      "strength": 0.3333333333333333,
+      "mean_distance_x100": 4.481149148888293
+    },
+    {
+      "seed": 103,
+      "family": "Contextual T5",
+      "strength": 0.3333333333333333,
+      "mean_distance_x100": 1.1747041138302177
+    },
+    {
+      "seed": 103,
+      "family": "Temporal",
+      "strength": 0.3333333333333333,
+      "mean_distance_x100": 6.7057679808025785
+    },
+    {
+      "seed": 104,
+      "family": "ADA",
+      "strength": 0.3333333333333333,
+      "mean_distance_x100": 4.905190610278819
+    },
+    {
+      "seed": 104,
+      "family": "Contextual T5",
+      "strength": 0.3333333333333333,
+      "mean_distance_x100": 1.2759727435245665
+    },
+    {
+      "seed": 104,
+      "family": "Temporal",
+      "strength": 0.3333333333333333,
+      "mean_distance_x100": 8.49866564367306
+    },
+    {
+      "seed": 105,
+      "family": "ADA",
+      "strength": 0.3333333333333333,
+      "mean_distance_x100": 4.7858786835430065
+    },
+    {
+      "seed": 105,
+      "family": "Contextual T5",
+      "strength": 0.3333333333333333,
+      "mean_distance_x100": 1.2171024858753132
+    },
+    {
+      "seed": 105,
+      "family": "Temporal",
+      "strength": 0.3333333333333333,
+      "mean_distance_x100": 7.88040632646142
+    },
+    {
+      "seed": 106,
+      "family": "ADA",
+      "strength": 0.3333333333333333,
+      "mean_distance_x100": 2.7656664934248103
+    },
+    {
+      "seed": 106,
+      "family": "Contextual T5",
+      "strength": 0.3333333333333333,
+      "mean_distance_x100": 0.8666125462896149
+    },
+    {
+      "seed": 106,
+      "family": "Temporal",
+      "strength": 0.3333333333333333,
+      "mean_distance_x100": 5.932266387833443
+    },
+    {
+      "seed": 107,
+      "family": "ADA",
+      "strength": 0.3333333333333333,
+      "mean_distance_x100": 4.307664994180798
+    },
+    {
+      "seed": 107,
+      "family": "Contextual T5",
+      "strength": 0.3333333333333333,
+      "mean_distance_x100": 0.9885062245451792
+    },
+    {
+      "seed": 107,
+      "family": "Temporal",
+      "strength": 0.3333333333333333,
+      "mean_distance_x100": 6.437874696002976
+    },
+    {
+      "seed": 108,
+      "family": "ADA",
+      "strength": 0.3333333333333333,
+      "mean_distance_x100": 3.1100827484413567
+    },
+    {
+      "seed": 108,
+      "family": "Contextual T5",
+      "strength": 0.3333333333333333,
+      "mean_distance_x100": 1.1513864243303291
+    },
+    {
+      "seed": 108,
+      "family": "Temporal",
+      "strength": 0.3333333333333333,
+      "mean_distance_x100": 7.774369296123543
+    },
+    {
+      "seed": 101,
+      "family": "ADA",
+      "strength": 0.6666666666666666,
+      "mean_distance_x100": 6.873369842925295
+    },
+    {
+      "seed": 101,
+      "family": "Contextual T5",
+      "strength": 0.6666666666666666,
+      "mean_distance_x100": 2.16285608840443
+    },
+    {
+      "seed": 101,
+      "family": "Temporal",
+      "strength": 0.6666666666666666,
+      "mean_distance_x100": 15.497177484665745
+    },
+    {
+      "seed": 102,
+      "family": "ADA",
+      "strength": 0.6666666666666666,
+      "mean_distance_x100": 7.038717185014204
+    },
+    {
+      "seed": 102,
+      "family": "Contextual T5",
+      "strength": 0.6666666666666666,
+      "mean_distance_x100": 1.5649179817763963
+    },
+    {
+      "seed": 102,
+      "family": "Temporal",
+      "strength": 0.6666666666666666,
+      "mean_distance_x100": 13.248977698824271
+    },
+    {
+      "seed": 103,
+      "family": "ADA",
+      "strength": 0.6666666666666666,
+      "mean_distance_x100": 8.33732289471598
+    },
+    {
+      "seed": 103,
+      "family": "Contextual T5",
+      "strength": 0.6666666666666666,
+      "mean_distance_x100": 1.8317601821037788
+    },
+    {
+      "seed": 103,
+      "family": "Temporal",
+      "strength": 0.6666666666666666,
+      "mean_distance_x100": 17.196939461714774
+    },
+    {
+      "seed": 104,
+      "family": "ADA",
+      "strength": 0.6666666666666666,
+      "mean_distance_x100": 8.037196074909387
+    },
+    {
+      "seed": 104,
+      "family": "Contextual T5",
+      "strength": 0.6666666666666666,
+      "mean_distance_x100": 1.9769878312277558
+    },
+    {
+      "seed": 104,
+      "family": "Temporal",
+      "strength": 0.6666666666666666,
+      "mean_distance_x100": 16.648170488445878
+    },
+    {
+      "seed": 105,
+      "family": "ADA",
+      "strength": 0.6666666666666666,
+      "mean_distance_x100": 7.607892907870154
+    },
+    {
+      "seed": 105,
+      "family": "Contextual T5",
+      "strength": 0.6666666666666666,
+      "mean_distance_x100": 1.8625131397659338
+    },
+    {
+      "seed": 105,
+      "family": "Temporal",
+      "strength": 0.6666666666666666,
+      "mean_distance_x100": 17.586359931885205
+    },
+    {
+      "seed": 106,
+      "family": "ADA",
+      "strength": 0.6666666666666666,
+      "mean_distance_x100": 4.450359687593233
+    },
+    {
+      "seed": 106,
+      "family": "Contextual T5",
+      "strength": 0.6666666666666666,
+      "mean_distance_x100": 1.4926579427194775
+    },
+    {
+      "seed": 106,
+      "family": "Temporal",
+      "strength": 0.6666666666666666,
+      "mean_distance_x100": 11.469243133214809
+    },
+    {
+      "seed": 107,
+      "family": "ADA",
+      "strength": 0.6666666666666666,
+      "mean_distance_x100": 7.275961531019751
+    },
+    {
+      "seed": 107,
+      "family": "Contextual T5",
+      "strength": 0.6666666666666666,
+      "mean_distance_x100": 1.7372787535511953
+    },
+    {
+      "seed": 107,
+      "family": "Temporal",
+      "strength": 0.6666666666666666,
+      "mean_distance_x100": 15.303631383530703
+    },
+    {
+      "seed": 108,
+      "family": "ADA",
+      "strength": 0.6666666666666666,
+      "mean_distance_x100": 7.7000096698155955
+    },
+    {
+      "seed": 108,
+      "family": "Contextual T5",
+      "strength": 0.6666666666666666,
+      "mean_distance_x100": 1.982809573126503
+    },
+    {
+      "seed": 108,
+      "family": "Temporal",
+      "strength": 0.6666666666666666,
+      "mean_distance_x100": 17.769702987268822
+    },
+    {
+      "seed": 101,
+      "family": "ADA",
+      "strength": 1.0,
+      "mean_distance_x100": 10.259591594236282
+    },
+    {
+      "seed": 101,
+      "family": "Contextual T5",
+      "strength": 1.0,
+      "mean_distance_x100": 2.3474801539017003
+    },
+    {
+      "seed": 101,
+      "family": "Temporal",
+      "strength": 1.0,
+      "mean_distance_x100": 22.918929938328304
+    },
+    {
+      "seed": 102,
+      "family": "ADA",
+      "strength": 1.0,
+      "mean_distance_x100": 7.7418607690561485
+    },
+    {
+      "seed": 102,
+      "family": "Contextual T5",
+      "strength": 1.0,
+      "mean_distance_x100": 1.9566963408197484
+    },
+    {
+      "seed": 102,
+      "family": "Temporal",
+      "strength": 1.0,
+      "mean_distance_x100": 18.254988056561803
+    },
+    {
+      "seed": 103,
+      "family": "ADA",
+      "strength": 1.0,
+      "mean_distance_x100": 9.383828625568158
+    },
+    {
+      "seed": 103,
+      "family": "Contextual T5",
+      "strength": 1.0,
+      "mean_distance_x100": 2.1870047129345758
+    },
+    {
+      "seed": 103,
+      "family": "Temporal",
+      "strength": 1.0,
+      "mean_distance_x100": 21.09329749688452
+    },
+    {
+      "seed": 104,
+      "family": "ADA",
+      "strength": 1.0,
+      "mean_distance_x100": 8.899175093913788
+    },
+    {
+      "seed": 104,
+      "family": "Contextual T5",
+      "strength": 1.0,
+      "mean_distance_x100": 2.214525223683106
+    },
+    {
+      "seed": 104,
+      "family": "Temporal",
+      "strength": 1.0,
+      "mean_distance_x100": 21.7260039528771
+    },
+    {
+      "seed": 105,
+      "family": "ADA",
+      "strength": 1.0,
+      "mean_distance_x100": 8.64601197663482
+    },
+    {
+      "seed": 105,
+      "family": "Contextual T5",
+      "strength": 1.0,
+      "mean_distance_x100": 2.2532378634617505
+    },
+    {
+      "seed": 105,
+      "family": "Temporal",
+      "strength": 1.0,
+      "mean_distance_x100": 22.480987236136475
+    },
+    {
+      "seed": 106,
+      "family": "ADA",
+      "strength": 1.0,
+      "mean_distance_x100": 5.7748183525310885
+    },
+    {
+      "seed": 106,
+      "family": "Contextual T5",
+      "strength": 1.0,
+      "mean_distance_x100": 1.8350030026904935
+    },
+    {
+      "seed": 106,
+      "family": "Temporal",
+      "strength": 1.0,
+      "mean_distance_x100": 16.33498491090244
+    },
+    {
+      "seed": 107,
+      "family": "ADA",
+      "strength": 1.0,
+      "mean_distance_x100": 7.584014641885848
+    },
+    {
+      "seed": 107,
+      "family": "Contextual T5",
+      "strength": 1.0,
+      "mean_distance_x100": 1.9509574596783676
+    },
+    {
+      "seed": 107,
+      "family": "Temporal",
+      "strength": 1.0,
+      "mean_distance_x100": 20.233690024743247
+    },
+    {
+      "seed": 108,
+      "family": "ADA",
+      "strength": 1.0,
+      "mean_distance_x100": 8.87453627984309
+    },
+    {
+      "seed": 108,
+      "family": "Contextual T5",
+      "strength": 1.0,
+      "mean_distance_x100": 2.182891910174702
+    },
+    {
+      "seed": 108,
+      "family": "Temporal",
+      "strength": 1.0,
+      "mean_distance_x100": 21.767298866303808
+    }
+  ],
+  "strengths": [
+    0.3333333333333333,
+    0.6666666666666666,
+    1.0
+  ],
+  "exact_endpoint_replay": true
+}

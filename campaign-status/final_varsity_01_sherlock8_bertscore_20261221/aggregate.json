@@ -1,0 +1,46 @@
+{
+  "status": "COMPLETED_FROZEN_SHERLOCK8_BERTSCORE",
+  "job_id": "9732421",
+  "checkpoint": {
+    "checkpoint_sha256": "40afbaebd4d23e67dd327f8106fb7993c13e3638bfaaf4dd798bcf4e336a9807",
+    "epoch": 28,
+    "experiment": "NCM-539",
+    "manifest_sha256": "cdccf26fffbde6247733555aebaae821cebd6e2dfebff6ece09a80c00ba00400",
+    "model_state_sha256": "5f117e6ebfa5fddd5a41106ccf2db1ae3721ddb467daef1ccecf787369b04cb0",
+    "replay_second_start": 512,
+    "seed": 84,
+    "update": 233968
+  },
+  "rows": 1220,
+  "panel": "Sherlock 8 retrospective",
+  "metric": "Mean raw BERTScore F1, RoBERTa-large layer 17, no IDF or baseline rescaling",
+  "revision": "722cf37b1afa9454edce342e7895e588b6ff1d59",
+  "scorer_hash": "/home/glandau/.cache/huggingface/hub/models--roberta-large/snapshots/722cf37b1afa9454edce342e7895e588b6ff1d59_L17_no-idf_version=0.3.12(hug_trans=4.55.4)",
+  "scores": {
+    "native": {
+      "matched": 0.8324639473293648,
+      "duration_matched": 0.8291060332392083,
+      "shuffled": 0.8281376491804592
+    },
+    "late_ramp": {
+      "matched": 0.8328460590761216,
+      "duration_matched": 0.8291371331840265,
+      "shuffled": 0.8280026223815855
+    }
+  },
+  "matched_minus_control": {
+    "native": {
+      "duration_matched": 0.0033579140901565108,
+      "shuffled": 0.004326298148905616
+    },
+    "late_ramp": {
+      "duration_matched": 0.0037089258920951496,
+      "shuffled": 0.00484343669453613
+    }
+  },
+  "late_ramp_minus_native_matched": 0.00038211174675684134,
+  "change_in_duration_matched_uplift": 0.0003510118019386388,
+  "maximum_tokens": 49,
+  "new_generations": 0,
+  "external_requests": 0
+}

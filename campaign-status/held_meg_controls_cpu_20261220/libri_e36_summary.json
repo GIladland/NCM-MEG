@@ -1,0 +1,1930 @@
+{
+  "cell": "libri_e36",
+  "job_id": "14290400",
+  "optimizer_updates": 0,
+  "session010_opened": false,
+  "statuses_are_descriptive": true,
+  "conditions": {
+    "standard_s17": {
+      "name": "standard",
+      "seed": 17,
+      "metrics": {
+        "pooled": {
+          "rows": 345,
+          "content_f1": 0.0027605244996549345,
+          "content_hit_rows": 3,
+          "content_hit_tokens": 3,
+          "all_word_f1": 0.040534560496322175,
+          "wer": 1.0826291079812207,
+          "unique_generations": 228
+        },
+        "per_recording": {
+          "0:12:Sherlock1:2": {
+            "rows": 39,
+            "content_f1": 0.0,
+            "content_hit_rows": 0,
+            "content_hit_tokens": 0,
+            "all_word_f1": 0.037723096301691614,
+            "wer": 1.062645011600928,
+            "unique_generations": 39
+          },
+          "0:6:Sherlock8:1": {
+            "rows": 306,
+            "content_f1": 0.003112356053532524,
+            "content_hit_rows": 3,
+            "content_hit_tokens": 3,
+            "all_word_f1": 0.04089288436426529,
+            "wer": 1.0857452966714907,
+            "unique_generations": 200
+          }
+        }
+      },
+      "matched_minus_control": {
+        "content_f1": 0.008711755233494364,
+        "all_word_f1": 0.021547738515742473,
+        "wer_reduction": 0.013458528951486803
+      },
+      "changed_generation_rows": 344,
+      "changed_code_fraction_by_level": [
+        0.6811594367027283,
+        0.3241545855998993,
+        0.3150724768638611,
+        0.2594202756881714,
+        0.39550724625587463,
+        0.338015615940094,
+        0.4879528880119324,
+        0.3626087009906769,
+        0.5324275493621826
+      ],
+      "mean_prefix_cosine_distance": {
+        "contextual_semantic": 0.026564196356828662,
+        "lexical_semantic": 0.006948055509660069,
+        "temporal": 0.20527322706968887
+      },
+      "seconds": 904.26
+    },
+    "statmatched_s17": {
+      "name": "statmatched",
+      "seed": 17,
+      "metrics": {
+        "pooled": {
+          "rows": 345,
+          "content_f1": 0.007156514982601939,
+          "content_hit_rows": 6,
+          "content_hit_tokens": 6,
+          "all_word_f1": 0.0780717398283496,
+          "wer": 1.0269170579029734,
+          "unique_generations": 270
+        },
+        "per_recording": {
+          "0:12:Sherlock1:2": {
+            "rows": 39,
+            "content_f1": 0.0,
+            "content_hit_rows": 0,
+            "content_hit_tokens": 0,
+            "all_word_f1": 0.0633032394705809,
+            "wer": 1.011600928074246,
+            "unique_generations": 39
+          },
+          "0:6:Sherlock8:1": {
+            "rows": 306,
+            "content_f1": 0.008068619833325717,
+            "content_hit_rows": 6,
+            "content_hit_tokens": 6,
+            "all_word_f1": 0.07995399967786918,
+            "wer": 1.0293053545586106,
+            "unique_generations": 239
+          }
+        }
+      },
+      "matched_minus_control": {
+        "content_f1": 0.004315764750547359,
+        "all_word_f1": -0.01598944081628495,
+        "wer_reduction": -0.04225352112676051
+      },
+      "changed_generation_rows": 344,
+      "changed_code_fraction_by_level": [
+        0.852173924446106,
+        0.37342995405197144,
+        0.3478260934352875,
+        0.2745341658592224,
+        0.4457971155643463,
+        0.3832775950431824,
+        0.5574275255203247,
+        0.4013768136501312,
+        0.5922101736068726
+      ],
+      "mean_prefix_cosine_distance": {
+        "contextual_semantic": 0.050822284968866815,
+        "lexical_semantic": 0.00837651951115349,
+        "temporal": 0.27642859000226727
+      },
+      "seconds": 731.25
+    },
+    "channel_shuffle_s101": {
+      "name": "channel_shuffle",
+      "seed": 101,
+      "metrics": {
+        "pooled": {
+          "rows": 345,
+          "content_f1": 0.0007246376811594203,
+          "content_hit_rows": 2,
+          "content_hit_tokens": 2,
+          "all_word_f1": 0.058246453890015995,
+          "wer": 1.051017214397496,
+          "unique_generations": 310
+        },
+        "per_recording": {
+          "0:12:Sherlock1:2": {
+            "rows": 39,
+            "content_f1": 0.0,
+            "content_hit_rows": 0,
+            "content_hit_tokens": 0,
+            "all_word_f1": 0.05206914601563431,
+            "wer": 1.060324825986079,
+            "unique_generations": 39
+          },
+          "0:6:Sherlock8:1": {
+            "rows": 306,
+            "content_f1": 0.0008169934640522876,
+            "content_hit_rows": 2,
+            "content_hit_tokens": 2,
+            "all_word_f1": 0.05903375783479018,
+            "wer": 1.0495658465991318,
+            "unique_generations": 276
+          }
+        }
+      },
+      "matched_minus_control": {
+        "content_f1": 0.010747642051989878,
+        "all_word_f1": 0.0038358451220486534,
+        "wer_reduction": -0.018153364632237823
+      },
+      "changed_generation_rows": 344,
+      "changed_code_fraction_by_level": [
+        0.7898550629615784,
+        0.3458937108516693,
+        0.343478262424469,
+        0.27267080545425415,
+        0.4072463810443878,
+        0.3756967782974243,
+        0.539402186870575,
+        0.38456520438194275,
+        0.5743961334228516
+      ],
+      "mean_prefix_cosine_distance": {
+        "contextual_semantic": 0.03744561253250509,
+        "lexical_semantic": 0.008463886292462332,
+        "temporal": 0.26138927148304125
+      },
+      "seconds": 751.78
+    },
+    "time_shift_s101": {
+      "name": "time_shift",
+      "seed": 101,
+      "metrics": {
+        "pooled": {
+          "rows": 345,
+          "content_f1": 0.008115188307004162,
+          "content_hit_rows": 10,
+          "content_hit_tokens": 10,
+          "all_word_f1": 0.06710955866735337,
+          "wer": 1.0284820031298905,
+          "unique_generations": 317
+        },
+        "per_recording": {
+          "0:12:Sherlock1:2": {
+            "rows": 39,
+            "content_f1": 0.007678595913890031,
+            "content_hit_rows": 2,
+            "content_hit_tokens": 2,
+            "all_word_f1": 0.0685247734456013,
+            "wer": 1.037122969837587,
+            "unique_generations": 39
+          },
+          "0:6:Sherlock8:1": {
+            "rows": 306,
+            "content_f1": 0.008170832435538317,
+            "content_hit_rows": 8,
+            "content_hit_tokens": 8,
+            "all_word_f1": 0.06692918815640021,
+            "wer": 1.0271345875542692,
+            "unique_generations": 279
+          }
+        }
+      },
+      "matched_minus_control": {
+        "content_f1": 0.003357091426145136,
+        "all_word_f1": -0.005027259655288718,
+        "wer_reduction": -0.04068857589984343
+      },
+      "changed_generation_rows": 340,
+      "changed_code_fraction_by_level": [
+        0.7057970762252808,
+        0.30869564414024353,
+        0.3223188519477844,
+        0.2519668638706207,
+        0.37521737813949585,
+        0.34983277320861816,
+        0.4942029118537903,
+        0.3499999940395355,
+        0.5256642699241638
+      ],
+      "mean_prefix_cosine_distance": {
+        "contextual_semantic": 0.03115324773218321,
+        "lexical_semantic": 0.007900507019793081,
+        "temporal": 0.2484888862872469
+      },
+      "seconds": 751.44
+    },
+    "phase_randomized_s101": {
+      "name": "phase_randomized",
+      "seed": 101,
+      "metrics": {
+        "pooled": {
+          "rows": 345,
+          "content_f1": 0.007264426394861178,
+          "content_hit_rows": 8,
+          "content_hit_tokens": 8,
+          "all_word_f1": 0.0648213426234807,
+          "wer": 1.0535211267605633,
+          "unique_generations": 295
+        },
+        "per_recording": {
+          "0:12:Sherlock1:2": {
+            "rows": 39,
+            "content_f1": 0.0,
+            "content_hit_rows": 0,
+            "content_hit_tokens": 0,
+            "all_word_f1": 0.05868598876001046,
+            "wer": 1.051044083526682,
+            "unique_generations": 38
+          },
+          "0:6:Sherlock8:1": {
+            "rows": 306,
+            "content_f1": 0.008190284660872895,
+            "content_hit_rows": 8,
+            "content_hit_tokens": 8,
+            "all_word_f1": 0.06560329948843281,
+            "wer": 1.0539073806078147,
+            "unique_generations": 261
+          }
+        }
+      },
+      "matched_minus_control": {
+        "content_f1": 0.004207853338288121,
+        "all_word_f1": -0.0027390436114160532,
+        "wer_reduction": -0.015649452269170583
+      },
+      "changed_generation_rows": 343,
+      "changed_code_fraction_by_level": [
+        0.7760869860649109,
+        0.3425120711326599,
+        0.3391304314136505,
+        0.26563146710395813,
+        0.4053623080253601,
+        0.3683389127254486,
+        0.5362318754196167,
+        0.3788405656814575,
+        0.5535628199577332
+      ],
+      "mean_prefix_cosine_distance": {
+        "contextual_semantic": 0.03465277403593063,
+        "lexical_semantic": 0.008477563860936283,
+        "temporal": 0.253505669037501
+      },
+      "seconds": 714.61
+    },
+    "phase_common_s101": {
+      "name": "phase_common",
+      "seed": 101,
+      "metrics": {
+        "pooled": {
+          "rows": 345,
+          "content_f1": 0.008741000752038578,
+          "content_hit_rows": 11,
+          "content_hit_tokens": 11,
+          "all_word_f1": 0.06514866652881214,
+          "wer": 1.036619718309859,
+          "unique_generations": 310
+        },
+        "per_recording": {
+          "0:12:Sherlock1:2": {
+            "rows": 39,
+            "content_f1": 0.014245014245014245,
+            "content_hit_rows": 2,
+            "content_hit_tokens": 2,
+            "all_word_f1": 0.07015859855383412,
+            "wer": 1.0278422273781902,
+            "unique_generations": 39
+          },
+          "0:6:Sherlock8:1": {
+            "rows": 306,
+            "content_f1": 0.008039508836267167,
+            "content_hit_rows": 9,
+            "content_hit_tokens": 9,
+            "all_word_f1": 0.06451014578052502,
+            "wer": 1.0379884225759768,
+            "unique_generations": 274
+          }
+        }
+      },
+      "matched_minus_control": {
+        "content_f1": 0.0027312789811107206,
+        "all_word_f1": -0.0030663675167474924,
+        "wer_reduction": -0.032550860719874786
+      },
+      "changed_generation_rows": 338,
+      "changed_code_fraction_by_level": [
+        0.6920289993286133,
+        0.31449276208877563,
+        0.3162318766117096,
+        0.2571428716182709,
+        0.3718840479850769,
+        0.3457079231739044,
+        0.48260870575904846,
+        0.35384058952331543,
+        0.5299516916275024
+      ],
+      "mean_prefix_cosine_distance": {
+        "contextual_semantic": 0.032262333493301834,
+        "lexical_semantic": 0.007793902223014468,
+        "temporal": 0.2445829440286194
+      },
+      "seconds": 732.18
+    },
+    "remove_beta_s49": {
+      "name": "remove_beta",
+      "seed": 49,
+      "metrics": {
+        "pooled": {
+          "rows": 345,
+          "content_f1": 0.011801992645982416,
+          "content_hit_rows": 13,
+          "content_hit_tokens": 13,
+          "all_word_f1": 0.06982477775373502,
+          "wer": 1.0544600938967137,
+          "unique_generations": 307
+        },
+        "per_recording": {
+          "0:12:Sherlock1:2": {
+            "rows": 39,
+            "content_f1": 0.008547008547008546,
+            "content_hit_rows": 1,
+            "content_hit_tokens": 1,
+            "all_word_f1": 0.06395581932575158,
+            "wer": 1.051044083526682,
+            "unique_generations": 39
+          },
+          "0:6:Sherlock8:1": {
+            "rows": 306,
+            "content_f1": 0.012216843560557515,
+            "content_hit_rows": 12,
+            "content_hit_tokens": 12,
+            "all_word_f1": 0.07057278225926235,
+            "wer": 1.0549927641099854,
+            "unique_generations": 271
+          }
+        }
+      },
+      "matched_minus_control": {
+        "content_f1": -0.0003297129128331175,
+        "all_word_f1": -0.007742478741670375,
+        "wer_reduction": -0.014710485133020201
+      },
+      "changed_generation_rows": 301,
+      "changed_code_fraction_by_level": [
+        0.3688405752182007,
+        0.21352657675743103,
+        0.21623188257217407,
+        0.19192546606063843,
+        0.2744927406311035,
+        0.2530657649040222,
+        0.34664854407310486,
+        0.27036231756210327,
+        0.3634057939052582
+      ],
+      "mean_prefix_cosine_distance": {
+        "contextual_semantic": 0.00251495941825535,
+        "lexical_semantic": 0.001201128280238505,
+        "temporal": 0.027871548211660938
+      },
+      "seconds": 865.45
+    },
+    "energy_beta_s49": {
+      "name": "energy_beta",
+      "seed": 49,
+      "metrics": {
+        "pooled": {
+          "rows": 345,
+          "content_f1": 0.012096848401196228,
+          "content_hit_rows": 12,
+          "content_hit_tokens": 12,
+          "all_word_f1": 0.05904207184799931,
+          "wer": 1.0719874804381846,
+          "unique_generations": 303
+        },
+        "per_recording": {
+          "0:12:Sherlock1:2": {
+            "rows": 39,
+            "content_f1": 0.008547008547008546,
+            "content_hit_rows": 1,
+            "content_hit_tokens": 1,
+            "all_word_f1": 0.05427660174113869,
+            "wer": 1.0556844547563806,
+            "unique_generations": 39
+          },
+          "0:6:Sherlock8:1": {
+            "rows": 306,
+            "content_f1": 0.012549278970847597,
+            "content_hit_rows": 11,
+            "content_hit_tokens": 11,
+            "all_word_f1": 0.059649435685148224,
+            "wer": 1.0745296671490594,
+            "unique_generations": 264
+          }
+        }
+      },
+      "matched_minus_control": {
+        "content_f1": -0.0006245686680469292,
+        "all_word_f1": 0.0030402271640653372,
+        "wer_reduction": 0.0028169014084507005
+      },
+      "changed_generation_rows": 177,
+      "changed_code_fraction_by_level": [
+        0.09565217047929764,
+        0.0555555559694767,
+        0.07101449370384216,
+        0.07329192757606506,
+        0.10246376693248749,
+        0.10267558693885803,
+        0.14193840324878693,
+        0.12050724774599075,
+        0.15434782207012177
+      ],
+      "mean_prefix_cosine_distance": {
+        "contextual_semantic": 0.0002882710401562677,
+        "lexical_semantic": 8.465153878691508e-05,
+        "temporal": 0.002262269457181295
+      },
+      "seconds": 860.47
+    },
+    "standard_s29": {
+      "name": "standard",
+      "seed": 29,
+      "metrics": {
+        "pooled": {
+          "rows": 345,
+          "content_f1": 0.0037497124453646194,
+          "content_hit_rows": 4,
+          "content_hit_tokens": 4,
+          "all_word_f1": 0.04418781014495295,
+          "wer": 1.0766823161189358,
+          "unique_generations": 214
+        },
+        "per_recording": {
+          "0:12:Sherlock1:2": {
+            "rows": 39,
+            "content_f1": 0.0,
+            "content_hit_rows": 0,
+            "content_hit_tokens": 0,
+            "all_word_f1": 0.039069780762212694,
+            "wer": 1.0649651972157772,
+            "unique_generations": 36
+          },
+          "0:6:Sherlock8:1": {
+            "rows": 306,
+            "content_f1": 0.004227616972715012,
+            "content_hit_rows": 4,
+            "content_hit_tokens": 4,
+            "all_word_f1": 0.044840108007459065,
+            "wer": 1.0785094066570189,
+            "unique_generations": 190
+          }
+        }
+      },
+      "matched_minus_control": {
+        "content_f1": 0.007722567287784679,
+        "all_word_f1": 0.017894488867111695,
+        "wer_reduction": 0.007511737089201942
+      },
+      "changed_generation_rows": 342,
+      "changed_code_fraction_by_level": [
+        0.6833333373069763,
+        0.32463768124580383,
+        0.31362318992614746,
+        0.26045548915863037,
+        0.39652174711227417,
+        0.3379041254520416,
+        0.49266305565834045,
+        0.35695651173591614,
+        0.5299516916275024
+      ],
+      "mean_prefix_cosine_distance": {
+        "contextual_semantic": 0.026890928438608196,
+        "lexical_semantic": 0.006797906400912536,
+        "temporal": 0.20317029732724895
+      },
+      "seconds": 845.09
+    },
+    "statmatched_s29": {
+      "name": "statmatched",
+      "seed": 29,
+      "metrics": {
+        "pooled": {
+          "rows": 345,
+          "content_f1": 0.0022498274672187717,
+          "content_hit_rows": 3,
+          "content_hit_tokens": 3,
+          "all_word_f1": 0.07832740095203905,
+          "wer": 1.0253521126760563,
+          "unique_generations": 270
+        },
+        "per_recording": {
+          "0:12:Sherlock1:2": {
+            "rows": 39,
+            "content_f1": 0.0,
+            "content_hit_rows": 0,
+            "content_hit_tokens": 0,
+            "all_word_f1": 0.08916764596424527,
+            "wer": 1.0301624129930393,
+            "unique_generations": 39
+          },
+          "0:6:Sherlock8:1": {
+            "rows": 306,
+            "content_f1": 0.002536570183629007,
+            "content_hit_rows": 3,
+            "content_hit_tokens": 3,
+            "all_word_f1": 0.07694580109754219,
+            "wer": 1.0246020260492041,
+            "unique_generations": 239
+          }
+        }
+      },
+      "matched_minus_control": {
+        "content_f1": 0.009222452265930527,
+        "all_word_f1": -0.016245101939974402,
+        "wer_reduction": -0.04381846635367759
+      },
+      "changed_generation_rows": 345,
+      "changed_code_fraction_by_level": [
+        0.8572463989257812,
+        0.3671497702598572,
+        0.36086955666542053,
+        0.27370601892471313,
+        0.4447826147079468,
+        0.39085841178894043,
+        0.5596014261245728,
+        0.3976811468601227,
+        0.5983091592788696
+      ],
+      "mean_prefix_cosine_distance": {
+        "contextual_semantic": 0.05108130153106607,
+        "lexical_semantic": 0.008076737847759564,
+        "temporal": 0.27583717162842336
+      },
+      "seconds": 869.6
+    },
+    "standard_s43": {
+      "name": "standard",
+      "seed": 43,
+      "metrics": {
+        "pooled": {
+          "rows": 345,
+          "content_f1": 0.0069703243616287104,
+          "content_hit_rows": 5,
+          "content_hit_tokens": 5,
+          "all_word_f1": 0.046829256464119964,
+          "wer": 1.077621283255086,
+          "unique_generations": 209
+        },
+        "per_recording": {
+          "0:12:Sherlock1:2": {
+            "rows": 39,
+            "content_f1": 0.0,
+            "content_hit_rows": 0,
+            "content_hit_tokens": 0,
+            "all_word_f1": 0.03412178308499378,
+            "wer": 1.051044083526682,
+            "unique_generations": 35
+          },
+          "0:6:Sherlock8:1": {
+            "rows": 306,
+            "content_f1": 0.007858699035169624,
+            "content_hit_rows": 5,
+            "content_hit_tokens": 5,
+            "all_word_f1": 0.04844883640459683,
+            "wer": 1.0817655571635312,
+            "unique_generations": 184
+          }
+        }
+      },
+      "matched_minus_control": {
+        "content_f1": 0.004501955371520588,
+        "all_word_f1": 0.015253042547944684,
+        "wer_reduction": 0.008450704225352101
+      },
+      "changed_generation_rows": 343,
+      "changed_code_fraction_by_level": [
+        0.6920289993286133,
+        0.32801932096481323,
+        0.3150724768638611,
+        0.25776398181915283,
+        0.40086957812309265,
+        0.3423634469509125,
+        0.4955615997314453,
+        0.36231884360313416,
+        0.5291666388511658
+      ],
+      "mean_prefix_cosine_distance": {
+        "contextual_semantic": 0.025278646315353506,
+        "lexical_semantic": 0.006852049437820561,
+        "temporal": 0.2039925349255403
+      },
+      "seconds": 883.31
+    },
+    "statmatched_s43": {
+      "name": "statmatched",
+      "seed": 43,
+      "metrics": {
+        "pooled": {
+          "rows": 345,
+          "content_f1": 0.008230609969740404,
+          "content_hit_rows": 8,
+          "content_hit_tokens": 8,
+          "all_word_f1": 0.07982132765788502,
+          "wer": 1.0403755868544602,
+          "unique_generations": 272
+        },
+        "per_recording": {
+          "0:12:Sherlock1:2": {
+            "rows": 39,
+            "content_f1": 0.0,
+            "content_hit_rows": 0,
+            "content_hit_tokens": 0,
+            "all_word_f1": 0.09371223873090348,
+            "wer": 1.0301624129930393,
+            "unique_generations": 39
+          },
+          "0:6:Sherlock8:1": {
+            "rows": 306,
+            "content_f1": 0.00927960927960928,
+            "content_hit_rows": 8,
+            "content_hit_tokens": 8,
+            "all_word_f1": 0.07805091742308858,
+            "wer": 1.0419681620839363,
+            "unique_generations": 238
+          }
+        }
+      },
+      "matched_minus_control": {
+        "content_f1": 0.0032416697634088942,
+        "all_word_f1": -0.017739028645820373,
+        "wer_reduction": -0.028794992175273704
+      },
+      "changed_generation_rows": 345,
+      "changed_code_fraction_by_level": [
+        0.8615942001342773,
+        0.36570048332214355,
+        0.355942040681839,
+        0.27246376872062683,
+        0.43086957931518555,
+        0.38795986771583557,
+        0.5578804612159729,
+        0.40471014380455017,
+        0.5986111164093018
+      ],
+      "mean_prefix_cosine_distance": {
+        "contextual_semantic": 0.0504311442591142,
+        "lexical_semantic": 0.008580314463841311,
+        "temporal": 0.27437943984632907
+      },
+      "seconds": 872.93
+    },
+    "channel_shuffle_s102": {
+      "name": "channel_shuffle",
+      "seed": 102,
+      "metrics": {
+        "pooled": {
+          "rows": 345,
+          "content_f1": 0.00732981993851559,
+          "content_hit_rows": 8,
+          "content_hit_tokens": 8,
+          "all_word_f1": 0.05534150409745398,
+          "wer": 1.0622848200312989,
+          "unique_generations": 301
+        },
+        "per_recording": {
+          "0:12:Sherlock1:2": {
+            "rows": 39,
+            "content_f1": 0.011072261072261072,
+            "content_hit_rows": 2,
+            "content_hit_tokens": 2,
+            "all_word_f1": 0.059808847219930746,
+            "wer": 1.0533642691415313,
+            "unique_generations": 39
+          },
+          "0:6:Sherlock8:1": {
+            "rows": 306,
+            "content_f1": 0.006852842146959795,
+            "content_hit_rows": 6,
+            "content_hit_tokens": 6,
+            "all_word_f1": 0.05477213683674618,
+            "wer": 1.0636758321273516,
+            "unique_generations": 268
+          }
+        }
+      },
+      "matched_minus_control": {
+        "content_f1": 0.004142459794633708,
+        "all_word_f1": 0.006740794914610666,
+        "wer_reduction": -0.006885758998435021
+      },
+      "changed_generation_rows": 344,
+      "changed_code_fraction_by_level": [
+        0.7963768243789673,
+        0.3584541082382202,
+        0.3336232006549835,
+        0.2677018642425537,
+        0.4127536118030548,
+        0.37513935565948486,
+        0.5420289635658264,
+        0.3944927453994751,
+        0.5671497583389282
+      ],
+      "mean_prefix_cosine_distance": {
+        "contextual_semantic": 0.039081392080887505,
+        "lexical_semantic": 0.008683851032443615,
+        "temporal": 0.2657212090233098
+      },
+      "seconds": 819.38
+    },
+    "channel_shuffle_s103": {
+      "name": "channel_shuffle",
+      "seed": 103,
+      "metrics": {
+        "pooled": {
+          "rows": 345,
+          "content_f1": 0.005170674735892127,
+          "content_hit_rows": 7,
+          "content_hit_tokens": 7,
+          "all_word_f1": 0.05875050491568564,
+          "wer": 1.049452269170579,
+          "unique_generations": 303
+        },
+        "per_recording": {
+          "0:12:Sherlock1:2": {
+            "rows": 39,
+            "content_f1": 0.0036630036630036634,
+            "content_hit_rows": 1,
+            "content_hit_tokens": 1,
+            "all_word_f1": 0.03869866309724316,
+            "wer": 1.0464037122969838,
+            "unique_generations": 39
+          },
+          "0:6:Sherlock8:1": {
+            "rows": 306,
+            "content_f1": 0.005362828892240656,
+            "content_hit_rows": 6,
+            "content_hit_tokens": 6,
+            "all_word_f1": 0.0613061318141146,
+            "wer": 1.0499276410998553,
+            "unique_generations": 268
+          }
+        }
+      },
+      "matched_minus_control": {
+        "content_f1": 0.0063016049972571715,
+        "all_word_f1": 0.003331794096379008,
+        "wer_reduction": -0.019718309859154903
+      },
+      "changed_generation_rows": 345,
+      "changed_code_fraction_by_level": [
+        0.782608687877655,
+        0.3526569902896881,
+        0.33623188734054565,
+        0.2687370479106903,
+        0.4208695590496063,
+        0.3733556270599365,
+        0.529076099395752,
+        0.38876810669898987,
+        0.5717995166778564
+      ],
+      "mean_prefix_cosine_distance": {
+        "contextual_semantic": 0.0397328844104988,
+        "lexical_semantic": 0.009163378967998036,
+        "temporal": 0.26713690211375557
+      },
+      "seconds": 763.72
+    },
+    "time_shift_s102": {
+      "name": "time_shift",
+      "seed": 102,
+      "metrics": {
+        "pooled": {
+          "rows": 345,
+          "content_f1": 0.006918564527260179,
+          "content_hit_rows": 7,
+          "content_hit_tokens": 9,
+          "all_word_f1": 0.06710122038381387,
+          "wer": 1.0291079812206574,
+          "unique_generations": 311
+        },
+        "per_recording": {
+          "0:12:Sherlock1:2": {
+            "rows": 39,
+            "content_f1": 0.007326007326007327,
+            "content_hit_rows": 1,
+            "content_hit_tokens": 1,
+            "all_word_f1": 0.06409550464384309,
+            "wer": 1.0023201856148491,
+            "unique_generations": 38
+          },
+          "0:6:Sherlock8:1": {
+            "rows": 306,
+            "content_f1": 0.0068666355431061315,
+            "content_hit_rows": 6,
+            "content_hit_tokens": 8,
+            "all_word_f1": 0.06748430180165332,
+            "wer": 1.03328509406657,
+            "unique_generations": 277
+          }
+        }
+      },
+      "matched_minus_control": {
+        "content_f1": 0.004553715205889119,
+        "all_word_f1": -0.005018921371749224,
+        "wer_reduction": -0.040062597809076506
+      },
+      "changed_generation_rows": 342,
+      "changed_code_fraction_by_level": [
+        0.7398550510406494,
+        0.32028985023498535,
+        0.3231883943080902,
+        0.261904776096344,
+        0.3815942108631134,
+        0.36153846979141235,
+        0.5146738886833191,
+        0.3634057939052582,
+        0.5513888597488403
+      ],
+      "mean_prefix_cosine_distance": {
+        "contextual_semantic": 0.03343347840119099,
+        "lexical_semantic": 0.007972220398453604,
+        "temporal": 0.2614559637031693
+      },
+      "seconds": 697.45
+    },
+    "time_shift_s103": {
+      "name": "time_shift",
+      "seed": 103,
+      "metrics": {
+        "pooled": {
+          "rows": 345,
+          "content_f1": 0.009995608256477821,
+          "content_hit_rows": 11,
+          "content_hit_tokens": 13,
+          "all_word_f1": 0.07533334129327503,
+          "wer": 1.0278560250391235,
+          "unique_generations": 319
+        },
+        "per_recording": {
+          "0:12:Sherlock1:2": {
+            "rows": 39,
+            "content_f1": 0.004273504273504273,
+            "content_hit_rows": 1,
+            "content_hit_tokens": 1,
+            "all_word_f1": 0.07423058175566535,
+            "wer": 1.025522041763341,
+            "unique_generations": 39
+          },
+          "0:6:Sherlock8:1": {
+            "rows": 306,
+            "content_f1": 0.010724896019013665,
+            "content_hit_rows": 10,
+            "content_hit_tokens": 12,
+            "all_word_f1": 0.0754738890774802,
+            "wer": 1.02821997105644,
+            "unique_generations": 282
+          }
+        }
+      },
+      "matched_minus_control": {
+        "content_f1": 0.0014766714766714772,
+        "all_word_f1": -0.013251042281210379,
+        "wer_reduction": -0.04131455399061035
+      },
+      "changed_generation_rows": 344,
+      "changed_code_fraction_by_level": [
+        0.7405797243118286,
+        0.29661837220191956,
+        0.31478261947631836,
+        0.2530020773410797,
+        0.3765217363834381,
+        0.3547380268573761,
+        0.5136775374412537,
+        0.3644927442073822,
+        0.5434178709983826
+      ],
+      "mean_prefix_cosine_distance": {
+        "contextual_semantic": 0.031784125320289444,
+        "lexical_semantic": 0.007903794926781869,
+        "temporal": 0.2511049426552178
+      },
+      "seconds": 706.25
+    },
+    "phase_randomized_s102": {
+      "name": "phase_randomized",
+      "seed": 102,
+      "metrics": {
+        "pooled": {
+          "rows": 345,
+          "content_f1": 0.003924545663676098,
+          "content_hit_rows": 5,
+          "content_hit_tokens": 5,
+          "all_word_f1": 0.054680487163452654,
+          "wer": 1.0622848200312989,
+          "unique_generations": 302
+        },
+        "per_recording": {
+          "0:12:Sherlock1:2": {
+            "rows": 39,
+            "content_f1": 0.0,
+            "content_hit_rows": 0,
+            "content_hit_tokens": 0,
+            "all_word_f1": 0.0442284809595272,
+            "wer": 1.0719257540603249,
+            "unique_generations": 39
+          },
+          "0:6:Sherlock8:1": {
+            "rows": 306,
+            "content_f1": 0.004424732856105404,
+            "content_hit_rows": 5,
+            "content_hit_tokens": 5,
+            "all_word_f1": 0.05601260560120787,
+            "wer": 1.060781476121563,
+            "unique_generations": 266
+          }
+        }
+      },
+      "matched_minus_control": {
+        "content_f1": 0.0075477340694732,
+        "all_word_f1": 0.007401811848611994,
+        "wer_reduction": -0.006885758998435021
+      },
+      "changed_generation_rows": 343,
+      "changed_code_fraction_by_level": [
+        0.7673913240432739,
+        0.3449275493621826,
+        0.33971014618873596,
+        0.27142858505249023,
+        0.4085507392883301,
+        0.37123745679855347,
+        0.5268115997314453,
+        0.38340580463409424,
+        0.5689009428024292
+      ],
+      "mean_prefix_cosine_distance": {
+        "contextual_semantic": 0.03502770757329637,
+        "lexical_semantic": 0.008145225145731735,
+        "temporal": 0.2501558832716251
+      },
+      "seconds": 826.38
+    },
+    "phase_randomized_s103": {
+      "name": "phase_randomized",
+      "seed": 103,
+      "metrics": {
+        "pooled": {
+          "rows": 345,
+          "content_f1": 0.005523349436392915,
+          "content_hit_rows": 7,
+          "content_hit_tokens": 7,
+          "all_word_f1": 0.05505156561550017,
+          "wer": 1.0553990610328638,
+          "unique_generations": 303
+        },
+        "per_recording": {
+          "0:12:Sherlock1:2": {
+            "rows": 39,
+            "content_f1": 0.005698005698005698,
+            "content_hit_rows": 1,
+            "content_hit_tokens": 1,
+            "all_word_f1": 0.06101310579340675,
+            "wer": 1.048723897911833,
+            "unique_generations": 39
+          },
+          "0:6:Sherlock8:1": {
+            "rows": 306,
+            "content_f1": 0.005501089324618736,
+            "content_hit_rows": 6,
+            "content_hit_tokens": 6,
+            "all_word_f1": 0.05429176147517876,
+            "wer": 1.0564399421128798,
+            "unique_generations": 264
+          }
+        }
+      },
+      "matched_minus_control": {
+        "content_f1": 0.005948930296756383,
+        "all_word_f1": 0.00703073339656448,
+        "wer_reduction": -0.013771517996870042
+      },
+      "changed_generation_rows": 341,
+      "changed_code_fraction_by_level": [
+        0.7630434632301331,
+        0.3256038725376129,
+        0.3318840563297272,
+        0.2639751434326172,
+        0.3875362277030945,
+        0.3691192865371704,
+        0.5270833373069763,
+        0.3828985393047333,
+        0.5699275135993958
+      ],
+      "mean_prefix_cosine_distance": {
+        "contextual_semantic": 0.03579291915116103,
+        "lexical_semantic": 0.008237844047244584,
+        "temporal": 0.25668084199229874
+      },
+      "seconds": 851.2
+    },
+    "phase_common_s102": {
+      "name": "phase_common",
+      "seed": 102,
+      "metrics": {
+        "pooled": {
+          "rows": 345,
+          "content_f1": 0.0061780329171633504,
+          "content_hit_rows": 8,
+          "content_hit_tokens": 8,
+          "all_word_f1": 0.0708921747027171,
+          "wer": 1.0328638497652582,
+          "unique_generations": 309
+        },
+        "per_recording": {
+          "0:12:Sherlock1:2": {
+            "rows": 39,
+            "content_f1": 0.004662004662004661,
+            "content_hit_rows": 1,
+            "content_hit_tokens": 1,
+            "all_word_f1": 0.066409686347879,
+            "wer": 1.023201856148492,
+            "unique_generations": 39
+          },
+          "0:6:Sherlock8:1": {
+            "rows": 306,
+            "content_f1": 0.006371252204585537,
+            "content_hit_rows": 7,
+            "content_hit_tokens": 7,
+            "all_word_f1": 0.07146347223813766,
+            "wer": 1.034370477568741,
+            "unique_generations": 273
+          }
+        }
+      },
+      "matched_minus_control": {
+        "content_f1": 0.005294246815985948,
+        "all_word_f1": -0.008809875690652447,
+        "wer_reduction": -0.036306729264475646
+      },
+      "changed_generation_rows": 341,
+      "changed_code_fraction_by_level": [
+        0.7311594486236572,
+        0.32367148995399475,
+        0.32956522703170776,
+        0.2585921287536621,
+        0.38884058594703674,
+        0.3590858280658722,
+        0.5088768005371094,
+        0.3676811456680298,
+        0.5583333373069763
+      ],
+      "mean_prefix_cosine_distance": {
+        "contextual_semantic": 0.03363377970197926,
+        "lexical_semantic": 0.00794160715267408,
+        "temporal": 0.24602896181353626
+      },
+      "seconds": 821.73
+    },
+    "phase_common_s103": {
+      "name": "phase_common",
+      "seed": 103,
+      "metrics": {
+        "pooled": {
+          "rows": 345,
+          "content_f1": 0.006724386724386724,
+          "content_hit_rows": 6,
+          "content_hit_tokens": 6,
+          "all_word_f1": 0.06886948192267557,
+          "wer": 1.0406885758998434,
+          "unique_generations": 321
+        },
+        "per_recording": {
+          "0:12:Sherlock1:2": {
+            "rows": 39,
+            "content_f1": 0.0,
+            "content_hit_rows": 0,
+            "content_hit_tokens": 0,
+            "all_word_f1": 0.0704636312820456,
+            "wer": 1.0417633410672853,
+            "unique_generations": 39
+          },
+          "0:6:Sherlock8:1": {
+            "rows": 306,
+            "content_f1": 0.007581416404945816,
+            "content_hit_rows": 6,
+            "content_hit_tokens": 6,
+            "all_word_f1": 0.06866630602393234,
+            "wer": 1.0405209840810419,
+            "unique_generations": 283
+          }
+        }
+      },
+      "matched_minus_control": {
+        "content_f1": 0.004747893008762574,
+        "all_word_f1": -0.006787182910610923,
+        "wer_reduction": -0.028482003129890465
+      },
+      "changed_generation_rows": 343,
+      "changed_code_fraction_by_level": [
+        0.7442029118537903,
+        0.3299517035484314,
+        0.33159419894218445,
+        0.26273292303085327,
+        0.3873912990093231,
+        0.36198440194129944,
+        0.5216485261917114,
+        0.3686956465244293,
+        0.553260862827301
+      ],
+      "mean_prefix_cosine_distance": {
+        "contextual_semantic": 0.03272990569256354,
+        "lexical_semantic": 0.007912883628497198,
+        "temporal": 0.2447767190311266
+      },
+      "seconds": 846.04
+    },
+    "remove_alpha_s49": {
+      "name": "remove_alpha",
+      "seed": 49,
+      "metrics": {
+        "pooled": {
+          "rows": 345,
+          "content_f1": 0.016728169528681038,
+          "content_hit_rows": 21,
+          "content_hit_tokens": 22,
+          "all_word_f1": 0.07396944397153907,
+          "wer": 1.0378716744913927,
+          "unique_generations": 287
+        },
+        "per_recording": {
+          "0:12:Sherlock1:2": {
+            "rows": 39,
+            "content_f1": 0.014957264957264956,
+            "content_hit_rows": 2,
+            "content_hit_tokens": 2,
+            "all_word_f1": 0.07925259186302751,
+            "wer": 1.037122969837587,
+            "unique_generations": 39
+          },
+          "0:6:Sherlock8:1": {
+            "rows": 306,
+            "content_f1": 0.01695387305248897,
+            "content_hit_rows": 19,
+            "content_hit_tokens": 20,
+            "all_word_f1": 0.07329610159321212,
+            "wer": 1.0379884225759768,
+            "unique_generations": 248
+          }
+        }
+      },
+      "matched_minus_control": {
+        "content_f1": -0.005255889795531739,
+        "all_word_f1": -0.011887144959474419,
+        "wer_reduction": -0.031298904538341166
+      },
+      "changed_generation_rows": 315,
+      "changed_code_fraction_by_level": [
+        0.5420289635658264,
+        0.2811594307422638,
+        0.2791304290294647,
+        0.23188406229019165,
+        0.3414492607116699,
+        0.29609811305999756,
+        0.4048007130622864,
+        0.31369563937187195,
+        0.4446256160736084
+      ],
+      "mean_prefix_cosine_distance": {
+        "contextual_semantic": 0.006276303875273553,
+        "lexical_semantic": 0.001759227367838848,
+        "temporal": 0.08249827982938808
+      },
+      "seconds": 860.07
+    },
+    "energy_alpha_s49": {
+      "name": "energy_alpha",
+      "seed": 49,
+      "metrics": {
+        "pooled": {
+          "rows": 345,
+          "content_f1": 0.0121256038647343,
+          "content_hit_rows": 10,
+          "content_hit_tokens": 10,
+          "all_word_f1": 0.06063888715325705,
+          "wer": 1.0694835680751174,
+          "unique_generations": 298
+        },
+        "per_recording": {
+          "0:12:Sherlock1:2": {
+            "rows": 39,
+            "content_f1": 0.008547008547008546,
+            "content_hit_rows": 1,
+            "content_hit_tokens": 1,
+            "all_word_f1": 0.04525747312831547,
+            "wer": 1.060324825986079,
+            "unique_generations": 39
+          },
+          "0:6:Sherlock8:1": {
+            "rows": 306,
+            "content_f1": 0.012581699346405227,
+            "content_hit_rows": 9,
+            "content_hit_tokens": 9,
+            "all_word_f1": 0.06259926345055351,
+            "wer": 1.0709117221418234,
+            "unique_generations": 259
+          }
+        }
+      },
+      "matched_minus_control": {
+        "content_f1": -0.0006533241315850018,
+        "all_word_f1": 0.0014434118588076,
+        "wer_reduction": 0.0003129890453834605
+      },
+      "changed_generation_rows": 197,
+      "changed_code_fraction_by_level": [
+        0.10652174055576324,
+        0.07246376574039459,
+        0.08637680858373642,
+        0.08633540570735931,
+        0.11869565397500992,
+        0.12251950800418854,
+        0.16757246851921082,
+        0.145652174949646,
+        0.17572464048862457
+      ],
+      "mean_prefix_cosine_distance": {
+        "contextual_semantic": 0.00030009178579717445,
+        "lexical_semantic": 9.947004514551604e-05,
+        "temporal": 0.002623356457637704
+      },
+      "seconds": 872.86
+    },
+    "remove_gamma_s49": {
+      "name": "remove_gamma",
+      "seed": 49,
+      "metrics": {
+        "pooled": {
+          "rows": 345,
+          "content_f1": 0.012884394188742015,
+          "content_hit_rows": 12,
+          "content_hit_tokens": 12,
+          "all_word_f1": 0.0643643527828053,
+          "wer": 1.0676056338028168,
+          "unique_generations": 301
+        },
+        "per_recording": {
+          "0:12:Sherlock1:2": {
+            "rows": 39,
+            "content_f1": 0.0,
+            "content_hit_rows": 0,
+            "content_hit_tokens": 0,
+            "all_word_f1": 0.05263580375128509,
+            "wer": 1.0394431554524362,
+            "unique_generations": 39
+          },
+          "0:6:Sherlock8:1": {
+            "rows": 306,
+            "content_f1": 0.014526522859856193,
+            "content_hit_rows": 12,
+            "content_hit_tokens": 12,
+            "all_word_f1": 0.06585916785545005,
+            "wer": 1.0719971056439943,
+            "unique_generations": 262
+          }
+        }
+      },
+      "matched_minus_control": {
+        "content_f1": -0.001412114455592717,
+        "all_word_f1": -0.002282053770740658,
+        "wer_reduction": -0.0015649452269170805
+      },
+      "changed_generation_rows": 188,
+      "changed_code_fraction_by_level": [
+        0.08405797183513641,
+        0.058454107493162155,
+        0.07971014827489853,
+        0.07267080992460251,
+        0.10376811772584915,
+        0.11348941177129745,
+        0.14420290291309357,
+        0.12913043797016144,
+        0.15253622829914093
+      ],
+      "mean_prefix_cosine_distance": {
+        "contextual_semantic": 0.0002364514530568883,
+        "lexical_semantic": 8.583270420614639e-05,
+        "temporal": 0.002122929443915685
+      },
+      "seconds": 867.06
+    },
+    "energy_gamma_s49": {
+      "name": "energy_gamma",
+      "seed": 49,
+      "metrics": {
+        "pooled": {
+          "rows": 345,
+          "content_f1": 0.012148608235564755,
+          "content_hit_rows": 12,
+          "content_hit_tokens": 12,
+          "all_word_f1": 0.05932409576567817,
+          "wer": 1.0701095461658843,
+          "unique_generations": 303
+        },
+        "per_recording": {
+          "0:12:Sherlock1:2": {
+            "rows": 39,
+            "content_f1": 0.008547008547008546,
+            "content_hit_rows": 1,
+            "content_hit_tokens": 1,
+            "all_word_f1": 0.050716662128831344,
+            "wer": 1.060324825986079,
+            "unique_generations": 39
+          },
+          "0:6:Sherlock8:1": {
+            "rows": 306,
+            "content_f1": 0.012607635646851332,
+            "content_hit_rows": 11,
+            "content_hit_tokens": 11,
+            "all_word_f1": 0.06042112162135476,
+            "wer": 1.0716353111432706,
+            "unique_generations": 264
+          }
+        }
+      },
+      "matched_minus_control": {
+        "content_f1": -0.0006763285024154568,
+        "all_word_f1": 0.0027582032463864814,
+        "wer_reduction": 0.0009389671361503815
+      },
+      "changed_generation_rows": 90,
+      "changed_code_fraction_by_level": [
+        0.032608695328235626,
+        0.022705314680933952,
+        0.03217391297221184,
+        0.032919254153966904,
+        0.043623186647892,
+        0.04804905131459236,
+        0.06186594069004059,
+        0.055942028760910034,
+        0.06847826391458511
+      ],
+      "mean_prefix_cosine_distance": {
+        "contextual_semantic": 2.995668977930926e-05,
+        "lexical_semantic": 9.33020010050073e-06,
+        "temporal": 0.0002740754921367203
+      },
+      "seconds": 869.62
+    },
+    "mask_early_s49": {
+      "name": "mask_early",
+      "seed": 49,
+      "metrics": {
+        "pooled": {
+          "rows": 345,
+          "content_f1": 0.007195413282369804,
+          "content_hit_rows": 8,
+          "content_hit_tokens": 8,
+          "all_word_f1": 0.06536414860801235,
+          "wer": 1.0306729264475742,
+          "unique_generations": 282
+        },
+        "per_recording": {
+          "0:12:Sherlock1:2": {
+            "rows": 39,
+            "content_f1": 0.01373626373626374,
+            "content_hit_rows": 2,
+            "content_hit_tokens": 2,
+            "all_word_f1": 0.07481400208555743,
+            "wer": 1.0,
+            "unique_generations": 39
+          },
+          "0:6:Sherlock8:1": {
+            "rows": 306,
+            "content_f1": 0.006361775479422537,
+            "content_hit_rows": 6,
+            "content_hit_tokens": 6,
+            "all_word_f1": 0.06415975551773702,
+            "wer": 1.0354558610709117,
+            "unique_generations": 245
+          }
+        }
+      },
+      "matched_minus_control": {
+        "content_f1": 0.004276866450779494,
+        "all_word_f1": -0.0032818495959476973,
+        "wer_reduction": -0.03849765258215965
+      },
+      "changed_generation_rows": 345,
+      "changed_code_fraction_by_level": [
+        0.7398550510406494,
+        0.25893720984458923,
+        0.3046376705169678,
+        0.24803312122821808,
+        0.34797102212905884,
+        0.36309921741485596,
+        0.5118659138679504,
+        0.372318834066391,
+        0.5526570081710815
+      ],
+      "mean_prefix_cosine_distance": {
+        "contextual_semantic": 0.04148348010536553,
+        "lexical_semantic": 0.0063429715440007925,
+        "temporal": 0.16861337737544724
+      },
+      "seconds": 845.16
+    },
+    "energy_early_s49": {
+      "name": "energy_early",
+      "seed": 49,
+      "metrics": {
+        "pooled": {
+          "rows": 345,
+          "content_f1": 0.01179434092477571,
+          "content_hit_rows": 12,
+          "content_hit_tokens": 12,
+          "all_word_f1": 0.06825649430444407,
+          "wer": 1.0694835680751174,
+          "unique_generations": 298
+        },
+        "per_recording": {
+          "0:12:Sherlock1:2": {
+            "rows": 39,
+            "content_f1": 0.008547008547008546,
+            "content_hit_rows": 1,
+            "content_hit_tokens": 1,
+            "all_word_f1": 0.056042797709905695,
+            "wer": 1.0556844547563806,
+            "unique_generations": 39
+          },
+          "0:6:Sherlock8:1": {
+            "rows": 306,
+            "content_f1": 0.012208216619981326,
+            "content_hit_rows": 11,
+            "content_hit_tokens": 11,
+            "all_word_f1": 0.06981314190963031,
+            "wer": 1.0716353111432706,
+            "unique_generations": 260
+          }
+        }
+      },
+      "matched_minus_control": {
+        "content_f1": -0.00032206119162641114,
+        "all_word_f1": -0.00617419529237942,
+        "wer_reduction": 0.0003129890453834605
+      },
+      "changed_generation_rows": 274,
+      "changed_code_fraction_by_level": [
+        0.2340579777956009,
+        0.1246376782655716,
+        0.1530434787273407,
+        0.1405797153711319,
+        0.19594202935695648,
+        0.1946488320827484,
+        0.2653079628944397,
+        0.22637681663036346,
+        0.2890096604824066
+      ],
+      "mean_prefix_cosine_distance": {
+        "contextual_semantic": 0.0021601482577945875,
+        "lexical_semantic": 0.0007277049310384124,
+        "temporal": 0.014915134390627128
+      },
+      "seconds": 835.05
+    },
+    "mask_middle_s49": {
+      "name": "mask_middle",
+      "seed": 49,
+      "metrics": {
+        "pooled": {
+          "rows": 345,
+          "content_f1": 0.00932367149758454,
+          "content_hit_rows": 7,
+          "content_hit_tokens": 7,
+          "all_word_f1": 0.05184844060976033,
+          "wer": 1.022848200312989,
+          "unique_generations": 238
+        },
+        "per_recording": {
+          "0:12:Sherlock1:2": {
+            "rows": 39,
+            "content_f1": 0.0,
+            "content_hit_rows": 0,
+            "content_hit_tokens": 0,
+            "all_word_f1": 0.04917639311973096,
+            "wer": 0.9953596287703016,
+            "unique_generations": 35
+          },
+          "0:6:Sherlock8:1": {
+            "rows": 306,
+            "content_f1": 0.0105119825708061,
+            "content_hit_rows": 7,
+            "content_hit_tokens": 7,
+            "all_word_f1": 0.052188995682018964,
+            "wer": 1.0271345875542692,
+            "unique_generations": 209
+          }
+        }
+      },
+      "matched_minus_control": {
+        "content_f1": 0.0021486082355647584,
+        "all_word_f1": 0.01023385840230432,
+        "wer_reduction": -0.04632237871674483
+      },
+      "changed_generation_rows": 338,
+      "changed_code_fraction_by_level": [
+        0.6413043737411499,
+        0.30772948265075684,
+        0.3275362253189087,
+        0.24575568735599518,
+        0.36942028999328613,
+        0.32073578238487244,
+        0.4593297243118286,
+        0.343478262424469,
+        0.4766908288002014
+      ],
+      "mean_prefix_cosine_distance": {
+        "contextual_semantic": 0.03141464036012041,
+        "lexical_semantic": 0.02090432944174424,
+        "temporal": 0.14402585793016615
+      },
+      "seconds": 874.53
+    },
+    "energy_middle_s49": {
+      "name": "energy_middle",
+      "seed": 49,
+      "metrics": {
+        "pooled": {
+          "rows": 345,
+          "content_f1": 0.01178743961352657,
+          "content_hit_rows": 11,
+          "content_hit_tokens": 11,
+          "all_word_f1": 0.0693466822316476,
+          "wer": 1.0672926447574336,
+          "unique_generations": 302
+        },
+        "per_recording": {
+          "0:12:Sherlock1:2": {
+            "rows": 39,
+            "content_f1": 0.010256410256410256,
+            "content_hit_rows": 1,
+            "content_hit_tokens": 1,
+            "all_word_f1": 0.0733552698157125,
+            "wer": 1.062645011600928,
+            "unique_generations": 39
+          },
+          "0:6:Sherlock8:1": {
+            "rows": 306,
+            "content_f1": 0.011982570806100218,
+            "content_hit_rows": 10,
+            "content_hit_tokens": 10,
+            "all_word_f1": 0.06883578381407073,
+            "wer": 1.0680173661360348,
+            "unique_generations": 264
+          }
+        }
+      },
+      "matched_minus_control": {
+        "content_f1": -0.0003151598803772717,
+        "all_word_f1": -0.007264383219582948,
+        "wer_reduction": -0.001877934272300319
+      },
+      "changed_generation_rows": 256,
+      "changed_code_fraction_by_level": [
+        0.19420289993286133,
+        0.11304347962141037,
+        0.13565216958522797,
+        0.12608695030212402,
+        0.1768115907907486,
+        0.17413601279258728,
+        0.23641304671764374,
+        0.19413043558597565,
+        0.2537439465522766
+      ],
+      "mean_prefix_cosine_distance": {
+        "contextual_semantic": 0.0014170064226440762,
+        "lexical_semantic": 0.0004990650530709135,
+        "temporal": 0.010615337596855302
+      },
+      "seconds": 882.77
+    },
+    "mask_late_s49": {
+      "name": "mask_late",
+      "seed": 49,
+      "metrics": {
+        "pooled": {
+          "rows": 345,
+          "content_f1": 0.008950855907377646,
+          "content_hit_rows": 9,
+          "content_hit_tokens": 9,
+          "all_word_f1": 0.055659129282277196,
+          "wer": 1.0209702660406885,
+          "unique_generations": 246
+        },
+        "per_recording": {
+          "0:12:Sherlock1:2": {
+            "rows": 39,
+            "content_f1": 0.010256410256410256,
+            "content_hit_rows": 1,
+            "content_hit_tokens": 1,
+            "all_word_f1": 0.06954618325996433,
+            "wer": 0.9860788863109049,
+            "unique_generations": 38
+          },
+          "0:6:Sherlock8:1": {
+            "rows": 306,
+            "content_f1": 0.008784461725638196,
+            "content_hit_rows": 8,
+            "content_hit_tokens": 8,
+            "all_word_f1": 0.05388921063806221,
+            "wer": 1.026410998552822,
+            "unique_generations": 215
+          }
+        }
+      },
+      "matched_minus_control": {
+        "content_f1": 0.0025214238257716525,
+        "all_word_f1": 0.006423169729787452,
+        "wer_reduction": -0.04820031298904537
+      },
+      "changed_generation_rows": 341,
+      "changed_code_fraction_by_level": [
+        0.5673912763595581,
+        0.30000001192092896,
+        0.32492753863334656,
+        0.24741201102733612,
+        0.36000001430511475,
+        0.3177257478237152,
+        0.4421195685863495,
+        0.33818840980529785,
+        0.4466787576675415
+      ],
+      "mean_prefix_cosine_distance": {
+        "contextual_semantic": 0.025034046151499817,
+        "lexical_semantic": 0.018933982192538678,
+        "temporal": 0.198941411121168
+      },
+      "seconds": 866.46
+    },
+    "energy_late_s49": {
+      "name": "energy_late",
+      "seed": 49,
+      "metrics": {
+        "pooled": {
+          "rows": 345,
+          "content_f1": 0.01520893996597321,
+          "content_hit_rows": 16,
+          "content_hit_tokens": 17,
+          "all_word_f1": 0.06745646103226564,
+          "wer": 1.0701095461658843,
+          "unique_generations": 302
+        },
+        "per_recording": {
+          "0:12:Sherlock1:2": {
+            "rows": 39,
+            "content_f1": 0.008547008547008546,
+            "content_hit_rows": 1,
+            "content_hit_tokens": 1,
+            "all_word_f1": 0.057531266322063214,
+            "wer": 1.0464037122969838,
+            "unique_generations": 39
+          },
+          "0:6:Sherlock8:1": {
+            "rows": 306,
+            "content_f1": 0.01605800965662557,
+            "content_hit_rows": 15,
+            "content_hit_tokens": 16,
+            "all_word_f1": 0.06872143682866401,
+            "wer": 1.0738060781476122,
+            "unique_generations": 265
+          }
+        }
+      },
+      "matched_minus_control": {
+        "content_f1": -0.003736660232823912,
+        "all_word_f1": -0.005374162020200995,
+        "wer_reduction": 0.0009389671361503815
+      },
+      "changed_generation_rows": 276,
+      "changed_code_fraction_by_level": [
+        0.1985507309436798,
+        0.11062801629304886,
+        0.13855072855949402,
+        0.12732918560504913,
+        0.180724635720253,
+        0.18361203372478485,
+        0.24655796587467194,
+        0.21043477952480316,
+        0.26564010977745056
+      ],
+      "mean_prefix_cosine_distance": {
+        "contextual_semantic": 0.0010213514385016068,
+        "lexical_semantic": 0.0004487564892005521,
+        "temporal": 0.010822875225457593
+      },
+      "seconds": 846.93
+    }
+  },
+  "rows": 345,
+  "routes": {
+    "contextual_semantic": [
+      0,
+      8
+    ],
+    "lexical_semantic": [
+      8,
+      20
+    ],
+    "temporal": [
+      20,
+      36
+    ]
+  },
+  "padded_tail_zero": true,
+  "sample_rate_hz": 250,
+  "input_length_range": [
+    308,
+    2035
+  ],
+  "saved_controls": {
+    "shuffled": {
+      "pooled": {
+        "rows": 345,
+        "content_f1": 0.0037589141936968033,
+        "content_hit_rows": 5,
+        "content_hit_tokens": 5,
+        "all_word_f1": 0.04514111089377458,
+        "wer": 1.1524256651017215,
+        "unique_generations": 302
+      },
+      "per_recording": {
+        "0:12:Sherlock1:2": {
+          "rows": 39,
+          "content_f1": 0.004273504273504273,
+          "content_hit_rows": 1,
+          "content_hit_tokens": 1,
+          "all_word_f1": 0.036430531499181386,
+          "wer": 1.1136890951276102,
+          "unique_generations": 39
+        },
+        "0:6:Sherlock8:1": {
+          "rows": 306,
+          "content_f1": 0.0036933291835252627,
+          "content_hit_rows": 4,
+          "content_hit_tokens": 4,
+          "all_word_f1": 0.0462512827773992,
+          "wer": 1.158465991316932,
+          "unique_generations": 264
+        }
+      }
+    },
+    "circular": {
+      "pooled": {
+        "rows": 345,
+        "content_f1": 0.010189595381411239,
+        "content_hit_rows": 12,
+        "content_hit_tokens": 12,
+        "all_word_f1": 0.055691386046786265,
+        "wer": 1.1442879499217526,
+        "unique_generations": 302
+      },
+      "per_recording": {
+        "0:12:Sherlock1:2": {
+          "rows": 39,
+          "content_f1": 0.005698005698005698,
+          "content_hit_rows": 1,
+          "content_hit_tokens": 1,
+          "all_word_f1": 0.054941931038422265,
+          "wer": 1.1183294663573087,
+          "unique_generations": 39
+        },
+        "0:6:Sherlock8:1": {
+          "rows": 306,
+          "content_f1": 0.010762052890080571,
+          "content_hit_rows": 11,
+          "content_hit_tokens": 11,
+          "all_word_f1": 0.0557869048223621,
+          "wer": 1.1483357452966716,
+          "unique_generations": 264
+        }
+      }
+    },
+    "duration_matched": {
+      "pooled": {
+        "rows": 345,
+        "content_f1": 0.005369220151828847,
+        "content_hit_rows": 5,
+        "content_hit_tokens": 5,
+        "all_word_f1": 0.048921879228040865,
+        "wer": 1.0788732394366196,
+        "unique_generations": 302
+      },
+      "per_recording": {
+        "0:12:Sherlock1:2": {
+          "rows": 39,
+          "content_f1": 0.0,
+          "content_hit_rows": 0,
+          "content_hit_tokens": 0,
+          "all_word_f1": 0.04183707732738282,
+          "wer": 1.0649651972157772,
+          "unique_generations": 39
+        },
+        "0:6:Sherlock8:1": {
+          "rows": 306,
+          "content_f1": 0.006053532524120759,
+          "content_hit_rows": 5,
+          "content_hit_tokens": 5,
+          "all_word_f1": 0.04982484417616396,
+          "wer": 1.081041968162084,
+          "unique_generations": 264
+        }
+      }
+    },
+    "absent": {
+      "pooled": {
+        "rows": 345,
+        "content_f1": 0.00357487922705314,
+        "content_hit_rows": 3,
+        "content_hit_tokens": 3,
+        "all_word_f1": 0.026593175617519636,
+        "wer": 1.3524256651017215,
+        "unique_generations": 1
+      },
+      "per_recording": {
+        "0:12:Sherlock1:2": {
+          "rows": 39,
+          "content_f1": 0.010256410256410256,
+          "content_hit_rows": 1,
+          "content_hit_tokens": 1,
+          "all_word_f1": 0.024181497514830848,
+          "wer": 1.2041763341067286,
+          "unique_generations": 1
+        },
+        "0:6:Sherlock8:1": {
+          "rows": 306,
+          "content_f1": 0.0027233115468409583,
+          "content_hit_rows": 2,
+          "content_hit_tokens": 2,
+          "all_word_f1": 0.026900546356097628,
+          "wer": 1.3755426917510853,
+          "unique_generations": 1
+        }
+      }
+    }
+  },
+  "native_replay_exact_rows": 345,
+  "baseline": {
+    "pooled": {
+      "rows": 345,
+      "content_f1": 0.011472279733149298,
+      "content_hit_rows": 12,
+      "content_hit_tokens": 12,
+      "all_word_f1": 0.06208229901206465,
+      "wer": 1.069170579029734,
+      "unique_generations": 302
+    },
+    "per_recording": {
+      "0:12:Sherlock1:2": {
+        "rows": 39,
+        "content_f1": 0.008547008547008546,
+        "content_hit_rows": 1,
+        "content_hit_tokens": 1,
+        "all_word_f1": 0.04937477058539665,
+        "wer": 1.062645011600928,
+        "unique_generations": 39
+      },
+      "0:6:Sherlock8:1": {
+        "rows": 306,
+        "content_f1": 0.011845108413735863,
+        "content_hit_rows": 11,
+        "content_hit_tokens": 11,
+        "all_word_f1": 0.06370188596840469,
+        "wer": 1.0701881331403762,
+        "unique_generations": 264
+      }
+    }
+  },
+  "status": "COMPLETED_HELD_MEG_CONTROLS_CPU",
+  "elapsed_seconds": 25872.16
+}

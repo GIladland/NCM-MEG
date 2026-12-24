@@ -1,0 +1,108 @@
+{
+  "baseline": {
+    "circular": {
+      "all_word_f1": 0.0644015553623131,
+      "content_f1": 0.005526850198981347,
+      "content_hit_rows": 25,
+      "wer": 1.1788060278207109
+    },
+    "duration_matched": {
+      "all_word_f1": 0.0678289015385205,
+      "content_f1": 0.00783624390181767,
+      "content_hit_rows": 37,
+      "wer": 1.0928323029366307
+    },
+    "matched": {
+      "all_word_f1": 0.09150917050183976,
+      "content_f1": 0.017221385172204843,
+      "content_hit_rows": 66,
+      "wer": 1.0703245749613601
+    },
+    "shuffled": {
+      "all_word_f1": 0.06557107299424265,
+      "content_f1": 0.005806047322440766,
+      "content_hit_rows": 26,
+      "wer": 1.1711746522411128
+    }
+  },
+  "baseline_replay": "exact_text",
+  "case": "sherlock8",
+  "changed_code_fraction_by_level": [
+    0.15655737704918032,
+    0.11939890710382514,
+    0.17581967213114755,
+    0.17991803278688526,
+    0.2239344262295082,
+    0.22317150063051702,
+    0.29216188524590164,
+    0.258422131147541,
+    0.31251707650273225
+  ],
+  "changed_final_rows": 1183,
+  "checkpoint": {
+    "checkpoint_sha256": "40afbaebd4d23e67dd327f8106fb7993c13e3638bfaaf4dd798bcf4e336a9807",
+    "epoch": 28,
+    "experiment": "NCM-539",
+    "manifest_sha256": "cdccf26fffbde6247733555aebaae821cebd6e2dfebff6ece09a80c00ba00400",
+    "model_state_sha256": "5f117e6ebfa5fddd5a41106ccf2db1ae3721ddb467daef1ccecf787369b04cb0",
+    "replay_second_start": 512,
+    "seed": 84,
+    "update": 233968
+  },
+  "guidance": [
+    0.0,
+    0.125,
+    0.25,
+    0.375,
+    0.5,
+    0.625,
+    0.75,
+    0.875,
+    1.0
+  ],
+  "job": "9741464",
+  "masked_slots_in_both_cfg_branches": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "no_t5": {
+    "circular": {
+      "all_word_f1": 0.06791170102123385,
+      "content_f1": 0.005289346354920127,
+      "content_hit_rows": 25,
+      "wer": 1.1489567233384854
+    },
+    "duration_matched": {
+      "all_word_f1": 0.07231046409417534,
+      "content_f1": 0.007071050534165289,
+      "content_hit_rows": 32,
+      "wer": 1.07225656877898
+    },
+    "matched": {
+      "all_word_f1": 0.09026477608219347,
+      "content_f1": 0.0144040886254001,
+      "content_hit_rows": 54,
+      "wer": 1.0490726429675425
+    },
+    "shuffled": {
+      "all_word_f1": 0.06466054160544756,
+      "content_f1": 0.005759741169577236,
+      "content_hit_rows": 20,
+      "wer": 1.1502125193199382
+    }
+  },
+  "optimizer_updates": 0,
+  "rows": 1220,
+  "runner_sha256": "e727b65c0625e9d1f06515a9217607974c4a7841a220a5d362a0684641d06de5",
+  "status": "COMPLETED_66K_NO_T5_TOKEN_DECODE"
+}

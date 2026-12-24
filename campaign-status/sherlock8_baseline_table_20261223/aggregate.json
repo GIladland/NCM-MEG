@@ -1,0 +1,118 @@
+{
+  "external_requests": 0,
+  "job_id": "9753917",
+  "new_generations": 0,
+  "results": {
+    "brainmosaic_11k": {
+      "checkpoint": {
+        "concept_epoch": 4,
+        "renderer_epoch": 2
+      },
+      "gains": {
+        "duration_matched": {
+          "all_word_f1": -0.0013950191685935254,
+          "bertscore": -5.546305023262921e-05,
+          "bleu1_corpus": -0.00137539869305843,
+          "content_v2_f1": -0.0005653726965202373,
+          "rouge1_macro_f1": -0.0014128640545103335,
+          "wer_corpus": -0.0002897990726429267
+        },
+        "shuffled": {
+          "all_word_f1": 0.0016088258424956925,
+          "bertscore": 0.0005207221039005283,
+          "bleu1_corpus": 0.0031175703709324584,
+          "content_v2_f1": -0.0009448929940733218,
+          "rouge1_macro_f1": 0.0015999501228150387,
+          "wer_corpus": 0.04569165378670781
+        }
+      },
+      "panel_sha256": "0a436fadfe24a70cb0261e06d9e218e411f7ffa40b52895ed8536837137483c0",
+      "scores": {
+        "duration_matched": {
+          "all_word_f1": 0.057216187792702045,
+          "bertscore": 0.8356105053033985,
+          "bleu1_corpus": 0.05107313813556992,
+          "content_v2_f1": 0.0012944796551353926,
+          "rouge1_macro_f1": 0.05745452906638671,
+          "wer_corpus": 0.9815494590417311
+        },
+        "matched": {
+          "all_word_f1": 0.05582116862410852,
+          "bertscore": 0.8355550422531659,
+          "bleu1_corpus": 0.04969773944251149,
+          "content_v2_f1": 0.0007291069586151553,
+          "rouge1_macro_f1": 0.05604166501187638,
+          "wer_corpus": 0.981839258114374
+        },
+        "shuffled": {
+          "all_word_f1": 0.05421234278161283,
+          "bertscore": 0.8350343201492654,
+          "bleu1_corpus": 0.04658016907157903,
+          "content_v2_f1": 0.0016739999526884772,
+          "rouge1_macro_f1": 0.05444171488906134,
+          "wer_corpus": 1.0275309119010818
+        }
+      }
+    },
+    "t5_ar_66k_epoch23": {
+      "checkpoint": {
+        "checkpoint_sha256": "64add20ba721391ee5b205349252e6b494c2a56fe5db215a4f1934596d4720ce",
+        "epoch": 23,
+        "experiment": "t5-ar-scaling66842-s84",
+        "manifest_sha256": "4665e08d6e3dcaf2d5267fcaef938d7991a844403a4566bf2e09c14033ed47a3",
+        "model_state_sha256": "a2304f2b7d3058e58d19026f9759f87fb83faaf1d03da9bba8dd7ff0853cb291",
+        "replay_second_start": 512,
+        "seed": 84,
+        "update": 192188
+      },
+      "gains": {
+        "duration_matched": {
+          "all_word_f1": 0.02651320219399629,
+          "bertscore": 0.004069603173459169,
+          "bleu1_corpus": 0.02495735703384505,
+          "content_v2_f1": 0.010911897756160052,
+          "rouge1_macro_f1": 0.026444504326773047,
+          "wer_corpus": 0.03371329211746521
+        },
+        "shuffled": {
+          "all_word_f1": 0.028509040917204784,
+          "bertscore": 0.005159001907364291,
+          "bleu1_corpus": 0.02863811832300925,
+          "content_v2_f1": 0.012686712194908915,
+          "rouge1_macro_f1": 0.02858872134350865,
+          "wer_corpus": 0.09302550231839257
+        }
+      },
+      "panel_sha256": "5966ddd076a166c19382c90a2fb5a5e7b1bb1ccab5fb90008ae77a08f4457bbb",
+      "scores": {
+        "duration_matched": {
+          "all_word_f1": 0.07323066602769189,
+          "bertscore": 0.8347987325465093,
+          "bleu1_corpus": 0.07442319777358829,
+          "content_v2_f1": 0.006498947318619449,
+          "rouge1_macro_f1": 0.07450174776053667,
+          "wer_corpus": 1.133404173106646
+        },
+        "matched": {
+          "all_word_f1": 0.09974386822168818,
+          "bertscore": 0.8388683357199684,
+          "bleu1_corpus": 0.09938055480743334,
+          "content_v2_f1": 0.0174108450747795,
+          "rouge1_macro_f1": 0.10094625208730972,
+          "wer_corpus": 1.0996908809891808
+        },
+        "shuffled": {
+          "all_word_f1": 0.0712348273044834,
+          "bertscore": 0.8337093338126041,
+          "bleu1_corpus": 0.07074243648442409,
+          "content_v2_f1": 0.004724132879870584,
+          "rouge1_macro_f1": 0.07235753074380107,
+          "wer_corpus": 1.1927163833075733
+        }
+      }
+    }
+  },
+  "rows": 1220,
+  "scorer_hash": "/home/glandau/.cache/huggingface/hub/models--roberta-large/snapshots/722cf37b1afa9454edce342e7895e588b6ff1d59_L17_no-idf_version=0.3.12(hug_trans=4.55.4)",
+  "status": "COMPLETED_SHERLOCK8_BASELINE_TABLE"
+}

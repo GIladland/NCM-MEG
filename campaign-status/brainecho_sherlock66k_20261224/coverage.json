@@ -1,0 +1,25 @@
+{
+  "held_out_opened": false,
+  "job_id": "9757721",
+  "manifest_sha256": "cdccf26fffbde6247733555aebaae821cebd6e2dfebff6ece09a80c00ba00400",
+  "optimizer_updates": 0,
+  "physical_clock_independently_calibrated": false,
+  "status": "COMPLETED_METADATA_ONLY_BRAINECHO_PREFLIGHT",
+  "train": {
+    "metadata_aligned_spans": 66828,
+    "recordings": 104,
+    "recordings_with_chapter_audit": 104,
+    "rows": 66842,
+    "unresolved": {
+      "Speech interval lies outside the source WAV within tolerance": 14
+    }
+  },
+  "validation": {
+    "metadata_aligned_spans": 1026,
+    "recordings": 2,
+    "recordings_with_chapter_audit": 2,
+    "rows": 1026,
+    "unresolved": {}
+  },
+  "waveform_payloads_read": false
+}
