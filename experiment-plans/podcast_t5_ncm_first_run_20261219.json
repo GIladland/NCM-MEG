@@ -1,0 +1,17 @@
+{
+  "dataset": "pnpl/LibriBrain2 TheMoth",
+  "event_snapshot": "73bac8250692ef1b771b202129f4030ff2b71d16",
+  "source_eligibility": "Use only subject 0 run 1 recordings in the audited 2652-row Moth training pool. Do not read any previously excluded episode or new confirmation episode.",
+  "legacy_training_metadata_sha256": "e47ce0f4dbb6f111e5fbca90bb73bed27d6aad753e792e303e6e37002217911e",
+  "split_policy": "Retain the three inspected training episodes (1, 14, 28) in training. Sort the remaining eligible episode IDs by SHA-256 of themoth_episode_holdout_v1:<episode>. The first three are development and the following three are confirmation. Assign whole recordings before reading event contents.",
+  "training_episodes": [1, 2, 3, 5, 7, 8, 9, 11, 12, 13, 14, 15, 16, 17, 18, 20, 23, 26, 28, 29],
+  "development_episodes": [25, 27, 30],
+  "confirmation_episodes": [4, 10, 21],
+  "excluded_legacy_episodes": [6, 19, 22, 24],
+  "segmentation": {"min_words": 5, "max_words": 14, "max_window_seconds": 6, "hard_pause_seconds": 1, "sample_frequency": 250, "response_tail_seconds": 0},
+  "initialization": "Reuse the released initializers and native winning NCM-520 T5 recipe with fresh trainable parameters. No fitted Sherlock or Moth checkpoint. Fit channel moments and corpus-frequency controls on the new podcast training split only.",
+  "seed": 84,
+  "epochs_after_readiness": 40,
+  "primary_endpoint": "Content F1 matched-minus-duration-matched swap, scored within whole held development episodes. Also report shuffle uplift, all-word F1, WER reduction, hit rows and concentration. Freeze swaps before training.",
+  "required_before_training": ["Physically verify serialized clocks, layouts and bounds", "Seal episode-disjoint spans after cross-split transcript-overlap audit", "Bind training-only normalization and exact ADA, T5 and decoder label assets", "Verify a native deterministic training and checkpoint replay proof", "Check storage and GPU admission"]
+}
